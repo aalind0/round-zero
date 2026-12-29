@@ -1,0 +1,964 @@
+{
+  "id": "pivector-labs",
+  "name": "Pivector Labs",
+  "kind": "company",
+  "aliases": [
+    "PiVector Labs (spelling on its earlier site and job posts)",
+    "Pivector Labs, Inc. (name in the site footer; no registry record found)",
+    "Pi Vector Labs (Founders, Inc. post on X)"
+  ],
+  "website": "https://www.pivectorlabs.com/",
+  "oneLine": "Miniaturized atomic force microscope heads run in parallel to measure copper-pad recess and roughness for hybrid bonding.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src2",
+      "src8"
+    ],
+    "note": "Unresolved. The current site gives Pivector Labs, Inc. at 2 Marina Blvd, San Francisco (the Fort Mason campus where Founders, Inc. ran Blueprint II) and lists four open roles, all in San Francisco. Wellfound and Internshala list the company in Mumbai with 1 to 10 staff, its site said 'Mumbai, IN' and 'Designed & Built in India' on 12 Oct 2026, and a Mumbai role posted in September 2026 is still listed. No Delaware or California record and no Form D were found."
+  },
+  "founded": {
+    "date": null,
+    "precision": null,
+    "sourceIds": [
+      "src18",
+      "src19"
+    ],
+    "note": "No founding or incorporation date found. First visible as a company in 2026: Internshala says it has been hiring since 2026, and the first archived site (12 Oct 2026) is dated 2026."
+  },
+  "founders": [
+    {
+      "name": "Akshay Harlalka",
+      "role": "Co-founder and CEO",
+      "background": "Precision machine designer. Named inventor (as Akshay Dipakkumar Harlalka, the name Founders, Inc. lists) on three ASML patent applications: two on cleaning lithography tool parts (priority 2018 and 2020) and one on positioning the patterning device (priority 2021). He says he spent about eight and a half years on semiconductor equipment design at ASML and Applied Materials; the company also cites Atomic Machines and precision machine design at MIT, which were not independently confirmed.",
+      "sourceIds": [
+        "src22",
+        "src9",
+        "src5",
+        "src1"
+      ]
+    },
+    {
+      "name": "Annirudh KP",
+      "role": "Co-founder and CTO",
+      "background": "First author of a September 2026 arXiv preprint, with IIT Bombay's Kasturi Saha and Siddharth Tallur, on a portable NV-diamond magnetometer with a low-noise digital readout. He says he finished a bachelor's and master's at IIT Bombay in 2025 with a master's thesis on quantum metrology; the company lists low-noise synchronized sensing and FPGA control electronics.",
+      "sourceIds": [
+        "src23",
+        "src5",
+        "src1"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-1",
+      "fit": "adjacent",
+      "mechanism": "Pre-bond surface metrology for hybrid bonding (copper recess, dishing, roughness) at many sites per wafer, aimed at a FOUP-sized module on the CMP tool's load port.",
+      "rationale": "It targets the production-speed gap Primary names and the surface conditions that cause hybrid-bond voids, but it measures surfaces before bonding, not buried defects after. The radar rated Fringe Metrology, another pre-bond surface tool, adjacent for the same reason."
+    }
+  ],
+  "stage": {
+    "value": "pre-seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src8",
+      "src6",
+      "src9",
+      "src10",
+      "src11",
+      "src14",
+      "src15"
+    ],
+    "note": "USD 150K from Founders, Inc., paid up front to every Blueprint II team in September 2026; the instrument and terms are not public (Founders, Inc.'s page now gives USD 200K at a USD 3M valuation for its next batch). Founders, Inc. lists it as YC W27 and the site shows a Y Combinator 'Backed by' logo, but YC's directory has no entry and no YC investment is confirmed. EO's December 2026 profile says it is raising USD 500K (sought, not closed). No Form D and no priced round."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 150000,
+      "currency": "USD",
+      "date": "2026-09",
+      "precision": "month",
+      "investors": [
+        "Founders, Inc. (Blueprint II; USD 150K up front to each of 27 teams; instrument and terms not public)"
+      ],
+      "sourceIds": [
+        "src8",
+        "src6"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": null,
+      "currency": "USD",
+      "date": null,
+      "precision": null,
+      "investors": [
+        "Y Combinator (Winter 2027 batch, per Founders, Inc.'s portfolio and the company's logo; not in YC's directory; YC's standard deal is USD 500K on two SAFEs, not confirmed for Pivector)"
+      ],
+      "sourceIds": [
+        "src10",
+        "src1",
+        "src12",
+        "src13"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2018-11-09",
+      "precision": "day",
+      "title": "ASML Holding application on cleaning lithography reticle and wafer supports (US20220026819A1), Akshay Harlalka inventor",
+      "url": "https://patents.google.com/?inventor=Harlalka",
+      "what": "Earliest of the CEO's three ASML filings; shows precision equipment work inside a lithography toolmaker.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "patent",
+      "date": "2020-06-01",
+      "precision": "day",
+      "title": "ASML Holding application on a cleaning tool inserted into a lithography apparatus (WO2021244822A1)",
+      "url": "https://patents.google.com/?inventor=Harlalka",
+      "what": "Second ASML filing naming him as inventor.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "patent",
+      "date": "2021-12-22",
+      "precision": "day",
+      "title": "ASML Netherlands application on a pusher that offsets inertial forces on the patterning device (EP4453656A1)",
+      "url": "https://patents.google.com/?inventor=Harlalka",
+      "what": "Third ASML filing: coarse positioning combined with a short-stroke actuator, the kind of nanopositioning work the AFM heads need.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "program",
+      "date": "2026-09",
+      "precision": "month",
+      "title": "Joins Founders, Inc.'s Blueprint II hardware batch in San Francisco with USD 150K up front",
+      "url": "https://www.eomag.io/article/founders-inc-blueprint-ii",
+      "what": "Twelve-week program on the Fort Mason campus; Founders, Inc. says the team built its first two-head prototype there in about a month.",
+      "sourceIds": [
+        "src8",
+        "src6"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "hire",
+      "date": "2026-09-07",
+      "precision": "day",
+      "title": "Wellfound posting: Sales and Marketing Specialist, in office in Mumbai",
+      "url": "https://wellfound.com/jobs/4307387-sales-and-marketing-specialist",
+      "what": "Earliest dated public signal found. The role sells AI-powered engineering design services to robotics, automation, medical-device and manufacturing firms, not metrology; the CEO is the hiring contact. Still listed in Dec 2026.",
+      "sourceIds": [
+        "src17",
+        "src16"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "paper",
+      "date": "2026-09-15",
+      "precision": "day",
+      "title": "Portable Vector NV-Diamond Magnetometer for Shot-Noise-Limited, Drift-Free Operation in Unshielded Environments (arXiv 2609.16901)",
+      "url": "https://arxiv.org/abs/2609.16901",
+      "what": "CTO's first-author preprint: a digital readout that cancels laser noise and corrects slow drift, relevant to low-noise sensing but not to AFM itself.",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "company_web",
+      "date": "2026-10-12",
+      "precision": "day",
+      "title": "First archived site: 'PiVector Labs: Deterministic Engineering for Machine Design', Mumbai",
+      "url": "https://web.archive.org/web/20261012184849/https://www.pivectorlabs.com/",
+      "what": "A catalog of instruments (benchtop mini AFM, slide-scanning microscope, microscope retrofit kit, probe-card inspection system, custom inspection systems) plus machine-design services, 'designed and built in India'; no mention of HBM, hybrid bonding or multi-head AFM. Its careers page lists Mumbai roles doing machine design for clients.",
+      "sourceIds": [
+        "src19",
+        "src20"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "talk",
+      "date": "2026-10-13",
+      "precision": "day",
+      "title": "The Founders Inc Podcast, Episode 6: 'The Startup Fixing The Hidden Bottleneck Behind AI Chips'",
+      "url": "https://www.youtube.com/watch?v=ygopeuxTl2k",
+      "what": "First public pitch of the metrology product found: HBM yield, why optical and electron tools fall short, 20 mm AFM heads in parallel and an AFM inside a FOUP. About 3,200 views by Dec 2026.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "company_web",
+      "date": "2026-11-03",
+      "precision": "day",
+      "title": "White paper: 'Inline AFM for hybrid bonding: closing the metrology gap in HBM manufacturing'",
+      "url": "https://www.pivectorlabs.com/insights/inline-afm-for-hybrid-bonding",
+      "what": "States the targets and a milestone table: dual-head prototype scanning a 300 mm wafer done, head synchronization and calibration in progress, partner pilots next, first FOUP systems planned for 2027; names NYCU's 3DIC Research Center as validation partner.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2026-11-06",
+      "precision": "day",
+      "title": "Founders, Inc. launch film: 'they invented a nanoscale video camera' (10:22)",
+      "url": "https://www.youtube.com/watch?v=8Z0ExuGHTEI",
+      "what": "Demo of the dual-head prototype; about 102,000 views by Dec 2026.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2026-11-09",
+      "precision": "day",
+      "title": "Founders, Inc. on X: 'introducing Pi Vector Labs'",
+      "url": "https://x.com/fdotinc/status/2119882810261664106",
+      "what": "Accelerator's launch post, about 39,000 views.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "company_web",
+      "date": "2026-11-10",
+      "precision": "day",
+      "title": "Site rebuilt as 'Pivector Labs | Parallel AFM metrology for HBM and hybrid bonding'",
+      "url": "https://web.archive.org/web/20261110094941/https://www.pivectorlabs.com/",
+      "what": "Second archived capture: the services-and-catalog site has been replaced by the HBM and hybrid-bonding metrology site, under four weeks after the first capture.",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "program",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "Founders, Inc. portfolio lists 'Pivector Labs (YC W27)'",
+      "url": "https://f.inc/portfolio/pivector-labs-yc-w27",
+      "what": "Undated portfolio entry, retrieved Dec 2026; YC's own directory has no entry yet.",
+      "sourceIds": [
+        "src10",
+        "src12"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "program",
+      "date": "2026-12-03",
+      "precision": "day",
+      "title": "Blueprint II demo day at Fort Mason, San Francisco",
+      "url": "https://www.eomag.io/article/founders-inc-blueprint-ii",
+      "what": "Pivector presents among 27 teams.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "press",
+      "date": "2026-12-08",
+      "precision": "day",
+      "title": "EO profile in 'Meet the 27 Frontier Teams of Founders, Inc.'s Blueprint II Batch'",
+      "url": "https://www.eomag.io/article/founders-inc-blueprint-ii",
+      "what": "Reports talks with ASML, SK hynix and Intel, that it is raising USD 500K, a two-head prototype built in under a month, and a prototype cost of USD 10,000 to 20,000.",
+      "sourceIds": [
+        "src8"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Named by the project owner after the p2-1 screen missed it; earliest public signal found: a Wellfound job post",
+    "query": "Pivector Labs / PiVector Labs (name supplied by the project owner)",
+    "url": "https://wellfound.com/jobs/4307387-sales-and-marketing-specialist",
+    "signalType": "hire",
+    "signalDate": "2026-09-07",
+    "precision": "day",
+    "note": "Our systematic p2-1 screen did not find this company, and it has no discovery entry; the project owner named it. The earliest dated public signal we opened is a Wellfound listing for a Mumbai sales role, posted (or last reposted) 7 Sep 2026, which describes PiVector Labs as an engineering design services firm. The earliest signal of the metrology product we opened is the Founders Inc Podcast episode of 13 Oct 2026. An AGTP post on X dated 12 Oct 2026 appeared in search, but the account is suspended and the post could not be opened."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Builds AFM heads about 20 to 30 mm across, against about 100 mm for a conventional head, and runs several over one wafer; a dual-head prototype scans 300 mm wafers site by site. Production targets are under 0.5 nm vertical and 1.5 nm lateral resolution, 40+ heads and 50 to 100 square millimetres of AFM data per hour, in a standalone tool or a FOUP module of up to seven heads that reports over SECS/GEM. The site lists the FOUP module as available to order, while the white paper plans the first FOUP systems for 2027. Its datasheet lists the production targets in a table of system specifications, while the white paper treats them as targets the prototype has not reached.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src6",
+        "src36"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "evidence",
+      "statement": "By the company's own milestone table, the automated single head reaches under 2 nm vertical resolution without vibration isolation, so it cannot yet measure the 0.1 to 0.2 nm dielectric roughness hybrid bonding needs; dual-head synchronization and calibration are still in progress, and multi-head pilots come next. No measurement data on a hybrid-bonding wafer has been published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "commercial",
+      "statement": "No named customer, pilot or LOI. The company offers free sample measurements, says it is in talks with ASML, SK hynix and Intel, and names NYCU's 3DIC Research Center as its validation partner; the NYCU lab's collaboration page does not list Pivector.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src8",
+        "src24"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "team",
+      "statement": "Akshay Dipakkumar Harlalka, the name Founders, Inc. lists for the CEO, is a named inventor on three ASML patent families with priority dates from 2018 to 2021, on lithography tool cleaning and patterning-device positioning. The 2018 family was granted as US11953838B2 on 9 April 2024.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src9",
+        "src33"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "team",
+      "statement": "The CEO says he spent about eight and a half years on semiconductor equipment design at ASML and Applied Materials; the site adds Atomic Machines and precision machine design at MIT. The CTO says he finished IIT Bombay bachelor's and master's degrees in 2025 with a thesis on quantum metrology. Neither founder shows prior AFM product or fab-integration work.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src1"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "team",
+      "statement": "The CTO is first author of an arXiv preprint (15 Sep 2026) with IIT Bombay faculty Kasturi Saha and Siddharth Tallur, on a portable NV-diamond magnetometer whose digital readout cancels laser noise and corrects slow drift in unshielded settings.",
+      "status": "verified",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "geography",
+      "statement": "The current site names Pivector Labs, Inc. at 2 Marina Blvd, San Francisco, which is on the Fort Mason campus where Founders, Inc. ran Blueprint II (address match inferred from EO's description). It also shows the dual-head system 'in our San Francisco lab', asks for samples to be shipped there, and lists four open roles, all in San Francisco.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src8"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "geography",
+      "statement": "The company's own job-board profiles put it in Mumbai: Wellfound lists Mumbai and 1 to 10 employees, with an in-office Mumbai sales role posted 7 Sep 2026 and still open; Internshala lists Mumbai, 2 to 10 employees, hiring since 2026, two postings and one hire.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src16",
+        "src17",
+        "src18"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "pivot",
+      "statement": "The Wayback Machine's first capture (12 Oct 2026) shows 'PiVector Labs: Deterministic Engineering for Machine Design', a Mumbai firm selling a benchtop mini AFM, a slide-scanning microscope, a microscope retrofit kit, a probe-card inspection system and custom machine-design services, with no mention of HBM, hybrid bonding or parallel heads. By the next capture (10 Nov 2026) the site was retitled 'Parallel AFM metrology for HBM and hybrid bonding' and the footer read Pivector Labs, Inc., San Francisco.",
+      "status": "verified",
+      "sourceIds": [
+        "src19",
+        "src20",
+        "src21",
+        "src1"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "services",
+      "statement": "Wellfound describes PiVector Labs as an AI-first engineering design services firm for precision machines, robotics, medical devices and manufacturing systems, and its Mumbai sales role sells those services, not metrology. Whether this business continues alongside the metrology product, and who staffs it, is not stated.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src16",
+        "src17"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "funding",
+      "statement": "Founders, Inc. paid each of its 27 Blueprint II teams USD 150K up front in September 2026; Pivector's two-head prototype cost USD 10,000 to 20,000 and was built in under a month there.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src6"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "funding",
+      "statement": "Founders, Inc.'s portfolio lists the company as YC W27 and the live site shows a Y Combinator logo, which was not on the site on 10 November 2026. YC's directory has no entry, including among the 37 Winter 2027 companies launched so far. EO's profile says it is raising USD 500K (an amount sought, not a closed round), and EDGAR has no Form D or other filing for Pivector.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src10",
+        "src1",
+        "src8",
+        "src12",
+        "src14",
+        "src15",
+        "src35",
+        "src21"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "competition",
+      "statement": "Nearfield Instruments sells QUADRA, whose miniaturized high-speed probes work in parallel for in-line metrology with a claimed 100-fold throughput gain over single-probe AFM tools; it names hybrid-bonded 3D integration as a target and raised a USD 380M Series D at a USD 1.6B valuation on 22 Jun 2026. Nearfield is on the Compute 100.",
+      "status": "verified",
+      "sourceIds": [
+        "src25",
+        "src26"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "Infinitesima pitches its Metron3D probe tool for angstrom-scale hybrid-bonding control at production throughput, and Park Systems sells NX-Hybrid WLI, an automated AFM plus white-light interferometer for advanced packaging with SECS/GEM, the same optical-plus-AFM pairing Pivector lists for its multi-head system.",
+      "status": "verified",
+      "sourceIds": [
+        "src27",
+        "src28",
+        "src1"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "prior art",
+      "statement": "Stanford's Quate group published parallel AFM cantilever arrays (10 to 50 cantilevers, centimetre-scale images) in 1998, aimed at microelectronics, so parallel AFM as such is not new.",
+      "status": "verified",
+      "sourceIds": [
+        "src29"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "timing",
+      "statement": "Pivector cites published hybrid-bonding targets (copper recess of a few nanometres, dishing of 5 nm or less, roughness of 0.1 to 0.2 nm), a single AFM tip imaging an 80 x 80 micrometre area in about five minutes so fabs sample only a few sites per lot, and an expected move of HBM to hybrid bonding in the HBM4E and HBM5 generations.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "exposure",
+      "statement": "Promoted through Founders, Inc.'s media: a podcast episode (13 Oct 2026), a launch film with about 102,000 views (6 Nov 2026), an X post with about 39,000 views (9 Nov 2026) and an EO demo-day profile (8 Dec 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src6",
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "market timing",
+      "statement": "TrendForce, citing Korean press, reports that Samsung and SK hynix kept thermo-compression bonding for HBM4 and pushed hybrid-bonding adoption to 16-high HBM4E at the earliest, while JEDEC discusses relaxing the HBM5 thickness limit, which reduces the urgency.",
+      "status": "verified",
+      "sourceIds": [
+        "src30"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "competition",
+      "statement": "Incumbents already sell in-line AFM for hybrid bonding. Bruker's application note shows its automated InSight 300 AFM measuring copper pad recess and roughness after CMP. Nearfield lists repeat QUADRA orders from production fabs, a US subsidiary (February 2025), a hybrid-bonding white paper (January 2026) and an IBM 3D-metrology collaboration (December 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src31",
+        "src32"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "focus",
+      "statement": "The engineering-services business the October 2026 site sold appears to continue as Pivector Research, a Sacramento, CA brand selling precision mechanical design and AI engineering agents, with the CEO on its team and contact routed to the Pivector Labs domain.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src34"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "review",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "review",
+    "reason": "Geography unresolved, handled as Hoid and ThirdAI Automation were. The site names Pivector Labs, Inc. in San Francisco, the team was in Founders, Inc.'s San Francisco program from September to December 2026, and all four open roles are in San Francisco. But no Delaware or California record (registry searches are behind bot checks) and no Form D were found; the company's job-board profiles list Mumbai with 1 to 10 staff; until October 2026 its site said 'Mumbai, IN' and sold engineering services; and a Mumbai sales role is still open. Confirm the legal entity and where the founders and engineers work after the program. Stage passes: Founders, Inc.'s USD 150K plus a claimed YC W27 place, with no priced round. Not in Primary's portfolio or on the Compute 100. First visible in 2026, with activity in December 2026."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 2,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c16"
+        ],
+        "why": "Plausible match to hybrid-bonding yield through pre-bond recess and roughness at production speed, but it measures surfaces, not buried defects, and the prototype has not yet reached the roughness spec."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c13",
+          "c14",
+          "c15"
+        ],
+        "why": "Asserted: parallel miniaturized heads are what Nearfield already sells and were published in 1998, optical-plus-AFM is on sale from Park, and no patents or measurement data back the FOUP form factor or head count."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c4",
+          "c5",
+          "c6"
+        ],
+        "why": "Relevant work: verified ASML precision-equipment design and a CTO with a first-author low-noise sensing paper; no AFM, metrology-product or fab-integration track record, and the CTO graduated in 2025."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c3",
+          "c2"
+        ],
+        "why": "A prototype and credible early interest: free sample measurements and talks with ASML, SK hynix and Intel, all company-reported; no pilot, LOI or customer, and the named university partner does not list it."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c16",
+          "c18",
+          "c19",
+          "c13"
+        ],
+        "why": "Plausible emerging need: hybrid bonding does need nanometre surface control, but the HBM transition Pivector targets has slipped to 16-high HBM4E at the earliest, and Bruker, Nearfield, Infinitesima and Park already sell in-line AFM for it, so the catalyst does not open a clear window for a new entrant."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c17"
+        ],
+        "why": "Widely announced through an accelerator's media: a 100,000-view launch film, a 39,000-view X post and an EO profile."
+      }
+    },
+    "whyNow": "It rebuilt itself around parallel-AFM metrology for hybrid bonding between 12 Oct and 10 Nov 2026, showed a dual-head prototype at Founders, Inc.'s demo day on 3 Dec 2026 and is listed for YC's Winter 2027 batch, so its first pilots and its US-or-India setup are being decided now.",
+    "pitch": "An ex-ASML precision-machine designer and an IIT Bombay sensing engineer are shrinking atomic force microscope heads to about 20 mm so many can scan one wafer at once, measuring the nanometre copper recess and roughness that decide whether hybrid-bonded HBM stacks bond. The goal is a FOUP-sized module at the polishing tool that checks many sites on every wafer instead of a few per lot.",
+    "countercase": "A weeks-old team with a month-old two-head prototype that cannot yet reach the roughness spec is entering a measurement that four funded incumbents already sell in-line, led by Nearfield with the same parallel-head architecture, production repeat orders and USD 380M raised in June 2026. The HBM hybrid-bonding transition it targets has just slipped to 16-high HBM4E at the earliest, and the founders still appear to run an engineering-services business alongside a Mumbai hiring presence.",
+    "diligenceQuestions": [
+      "Which entity owns the IP and employs the team: is Pivector Labs, Inc. a Delaware corporation with both founders working in San Francisco after Blueprint, and what happens to the Mumbai engineering-services business and its staff?",
+      "What does the dual-head prototype measure today on a real hybrid-bonding test wafer (copper recess repeatability, roughness floor, time per site), and how does that compare with Nearfield QUADRA or Park NX-Hybrid WLI on the same sample?",
+      "Are the talks with ASML, SK hynix and Intel sample evaluations, NDAs or funded pilots, and what is NYCU's 3DIC Research Center doing as validation partner?"
+    ],
+    "killCriteria": [
+      "Leadership and engineering stay in Mumbai with the US entity mainly an address, which fails the geography gate.",
+      "The heads cannot reach sub-nanometre roughness and repeatable recess measurement outside a quiet lab.",
+      "No customer sample shows a cost or throughput advantage over Nearfield QUADRA or optical-plus-AFM tools.",
+      "Revenue and team time stay mainly in engineering services."
+    ],
+    "competitors": [
+      "Nearfield Instruments (QUADRA, parallel miniaturized AFM heads;)",
+      "Infinitesima (Metron3D)",
+      "Park Systems (NX-Hybrid WLI, AFM plus white-light interferometry)",
+      "Bruker (automated AFM and optical profilers)",
+      "KLA, Onto Innovation and Nova (optical metrology for CMP and hybrid bonding)",
+      "Fringe Metrology (pre-bond wafer surface metrology, also on this radar)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.pivectorlabs.com/",
+      "title": "Pivector Labs home page (product, team, 'Backed by' logos; footer: Pivector Labs, Inc., San Francisco)",
+      "publisher": "Pivector Labs",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.pivectorlabs.com/careers",
+      "title": "Careers: four open roles, all in San Francisco",
+      "publisher": "Pivector Labs",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.pivectorlabs.com/insights/inline-afm-for-hybrid-bonding",
+      "title": "Inline AFM for hybrid bonding: closing the metrology gap in HBM manufacturing (white paper with milestone table)",
+      "publisher": "Pivector Labs",
+      "publishedAt": "2026-11-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.youtube.com/watch?v=ygopeuxTl2k",
+      "title": "The Startup Fixing The Hidden Bottleneck Behind AI Chips | The Founders Inc Podcast | Episode 6",
+      "publisher": "Founders, Inc. (YouTube)",
+      "publishedAt": "2026-10-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://www.youtube.com/watch?v=8Z0ExuGHTEI",
+      "title": "they invented a nanoscale video camera (Pivector Labs launch film and description)",
+      "publisher": "Founders, Inc. (YouTube)",
+      "publishedAt": "2026-11-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://x.com/fdotinc/status/2119882810261664106",
+      "title": "Founders Inc on X: 'introducing Pi Vector Labs'",
+      "publisher": "X (Founders, Inc.)",
+      "publishedAt": "2026-11-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.eomag.io/article/founders-inc-blueprint-ii",
+      "title": "$150K Up Front: Meet the 27 Frontier Teams of Founders, Inc.'s Blueprint II Batch",
+      "publisher": "EO",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://f.inc/portfolio/pivector",
+      "title": "Founders, Inc. portfolio: Pivector Labs (founders listed as Akshay Dipakkumar Harlalka and Anni K P on the YC W27 entry)",
+      "publisher": "Founders, Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://f.inc/portfolio/pivector-labs-yc-w27",
+      "title": "Founders, Inc. portfolio: Pivector Labs (YC W27)",
+      "publisher": "Founders, Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://f.inc/about",
+      "title": "How Founders, Inc. Works (current terms: USD 200K at a USD 3M valuation for the next batch)",
+      "publisher": "Founders, Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://www.ycombinator.com/companies?query=pivector",
+      "title": "YC Startup Directory search for 'pivector' (no Pivector entry; /companies/pivector and /companies/pivector-labs return 404)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://www.ycombinator.com/deal",
+      "title": "The Y Combinator Standard Deal (USD 500K on two SAFEs)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Pivector%22&forms=D",
+      "title": "EDGAR full-text search for \"Pivector\" in Form D filings, and for \"Pivector Labs\" in all forms (no results)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=pivector&owner=exclude&action=getcompany",
+      "title": "EDGAR company-name search for 'pivector' (no matching companies)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://wellfound.com/company/pivector-labs",
+      "title": "Pivector Labs on Wellfound: 'AI First Engineering Design Firm', Mumbai, 1-10 employees",
+      "publisher": "Wellfound",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": false
+    },
+    {
+      "id": "src17",
+      "url": "https://wellfound.com/jobs/4307387-sales-and-marketing-specialist",
+      "title": "Sales and Marketing Specialist at Pivector Labs, Mumbai (datePosted 2026-09-07)",
+      "publisher": "Wellfound",
+      "publishedAt": "2026-09-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": false
+    },
+    {
+      "id": "src18",
+      "url": "https://internshala.com/company/pivector-labs-1780648529/",
+      "title": "Pivector Labs company profile: Mumbai, 2-10 employees, hiring since 2026",
+      "publisher": "Internshala",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": false
+    },
+    {
+      "id": "src19",
+      "url": "https://web.archive.org/web/20261012184849/https://www.pivectorlabs.com/",
+      "title": "Archived home page, 12 Oct 2026: 'PiVector Labs: Deterministic Engineering for Machine Design'",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "publishedAt": "2026-10-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://web.archive.org/web/20261012185119/https://www.pivectorlabs.com/careers",
+      "title": "Archived careers page, 12 Oct 2026 (Founding Mechanical Engineer and Sales and Marketing Specialist, Mumbai)",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "publishedAt": "2026-10-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://web.archive.org/web/20261110094941/https://www.pivectorlabs.com/",
+      "title": "Archived home page, 10 Nov 2026: 'Pivector Labs | Parallel AFM metrology for HBM and hybrid bonding'",
+      "publisher": "Internet Archive (Wayback Machine)",
+      "publishedAt": "2026-11-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://patents.google.com/?inventor=Harlalka",
+      "title": "Google Patents, inventor 'Harlalka' (ASML applications US20220026819A1, WO2021244822A1, EP4453656A1; none assigned to Pivector)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://arxiv.org/abs/2609.16901",
+      "title": "Portable Vector NV-Diamond Magnetometer for Shot-Noise-Limited, Drift-Free Operation in Unshielded Environments",
+      "publisher": "arXiv",
+      "publishedAt": "2026-09-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://3dic.lab.nycu.edu.tw/projects/collaboration/",
+      "title": "Kuan-Neng Chen 3DIC Lab, NYCU: collaboration list (no Pivector)",
+      "publisher": "National Yang Ming Chiao Tung University",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://www.nearfieldinstruments.com/quadra/",
+      "title": "QUADRA: automated high-throughput 3D scanning probe metrology",
+      "publisher": "Nearfield Instruments",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://www.nearfieldinstruments.com/portfolio/380-million-series-d-funding/",
+      "title": "Nearfield Instruments secures $380 million Series D funding",
+      "publisher": "Nearfield Instruments",
+      "publishedAt": "2026-06-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://www.infinitesima.com/",
+      "title": "Infinitesima home page (Metron3D for hybrid bonding)",
+      "publisher": "Infinitesima",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://www.parksystems.com/en/products/in-line-metrology-afm/advanced-packaging/nx-hybrid-wli",
+      "title": "Park NX-Hybrid WLI (advanced packaging)",
+      "publisher": "Park Systems",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://repository.bilkent.edu.tr/items/c83802be-2683-4958-9ce6-7d2ed00c397f",
+      "title": "Centimeter scale atomic force microscope imaging and lithography (Minne, Quate et al., Applied Physics Letters)",
+      "publisher": "Bilkent University repository",
+      "publishedAt": "1998-09-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src30",
+      "url": "https://www.trendforce.com/news/2026/07/07/news-samsung-sk-hynix-reportedly-reconsider-hybrid-bonding-timeline-16-high-hbm4e-may-be-earliest-adoption/",
+      "title": "Samsung, SK hynix reportedly reconsider hybrid bonding timeline; 16-high HBM4E may be earliest adoption",
+      "publisher": "TrendForce",
+      "publishedAt": "2026-07-07",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src31",
+      "url": "https://www.bruker.com/en/products-and-solutions/semiconductor-solutions/automated-afm-and-cipt-systems/resource-library/an-5001-surface-metrology-for-hybrid-bonding-in-advanced-semiconductor-packaging.html",
+      "title": "AN5001: Surface metrology for hybrid bonding in advanced semiconductor packaging",
+      "publisher": "Bruker",
+      "publishedAt": null,
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src32",
+      "url": "https://www.nearfieldinstruments.com/news/",
+      "title": "Nearfield Instruments news (QUADRA orders, US subsidiary, hybrid-bonding white paper, IBM collaboration)",
+      "publisher": "Nearfield Instruments",
+      "publishedAt": "2026-12-23",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src33",
+      "url": "https://patents.google.com/patent/US11953838B2/en",
+      "title": "US11953838B2 (ASML Holding; granted 9 Apr 2024)",
+      "publisher": "Google Patents",
+      "publishedAt": "2024-04-09",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src34",
+      "url": "https://pivectorresearch.com/",
+      "title": "Pivector Research (engineering services; Sacramento, CA)",
+      "publisher": "Pivector Research",
+      "publishedAt": null,
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src35",
+      "url": "https://www.ycombinator.com/companies?batch=Winter%202027",
+      "title": "YC Startup Directory, Winter 2027 batch (37 launched companies, no Pivector)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "retrievedAt": "2026-12-24",
+      "id": "src36",
+      "url": "https://www.pivectorlabs.com/datasheets/pivector-multi-head-afm-datasheet.pdf",
+      "title": "Pivector multi-head AFM datasheet",
+      "publisher": "Pivector Labs",
+      "publishedAt": null,
+      "kind": "company",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Why a screen like ours missed it: it was visible only through accelerator channels (Founders, Inc.'s Blueprint II batch, its YouTube podcast and launch film, its X post, the EO demo-day write-up and an AGTP post on X), none of which our p2-1 sources cover, and it has no paper, patent, grant, Form D or YC directory entry; it also switched from engineering services to hybrid-bonding metrology only between 12 Oct and 10 Nov 2026. | Geography is the open question (gate set to review, as for Hoid and ThirdAI Automation). For US: 'Pivector Labs, Inc.' and a San Francisco address in the footer, four San Francisco roles, a San Francisco lab, and the Blueprint II residency (Sep to Dec 2026). For India: Wellfound and Internshala list Mumbai, the 12 Oct 2026 site said 'Mumbai, IN' and 'Designed & Built in India', and the Mumbai sales role for engineering services is still open. Not checked: Delaware entity search (CAPTCHA), California bizfile (Imperva bot check) and OpenCorporates (bot check), none bypassed; LinkedIn (login wall). EDGAR: no Form D for 'Pivector', nothing for 'Pivector Labs' in any form, and no company of that name. | Stage: Blueprint II's instrument and terms are not public; Founders, Inc.'s page now gives USD 200K at a USD 3M valuation (6.67%) for its next batch, which may differ from Blueprint II; the application portal needs a login, and the Wayback Machine was offline when we tried to check the page as of September 2026. YC W27 comes only from Founders, Inc.'s portfolio and the company's logo; YC's directory has no entry. | Services: the 12 Oct 2026 site sold a benchtop mini AFM, slide scanner, microscope retrofit kit, probe-card inspection system and custom machines; the old product URLs now redirect to the home page and the mini-AFM brochure returns 404. The 10 Nov capture listed a benchtop AFM datasheet; the current home page no longer offers the benchtop AFM. Whether the services business still runs is unknown. | Weak inference, not used in ratings: the Internshala profile ID and the Wellfound logo timestamp both decode to 5 Jun 2026, which may be when those profiles were created. | Unverified: the CEO's MIT link and Atomic Machines tenure (MIT DSpace and OpenAlex returned 429); his '8.5 years' at ASML and Applied Materials (patents confirm ASML from 2018 to 2021). Atomic Machines is on the Compute 100, but Pivector is not and no Primary link was found (themes.json exclusions, Compute 100 file, web search). | Proof: no named customer or pilot. The white paper mentions SK hynix and Micron only as market context; EO reports talks with ASML, SK hynix and Intel; no Samsung or Micron engagement was found on any opened page, so the HBM-maker focus is a stated target. NYCU's 3DIC Lab collaboration page does not list Pivector. The multi-head datasheet PDF (created 8 Nov 2026) uses glyph-encoded text and was not used. The launch film has no transcript; the podcast transcript was read for the founders' backgrounds. | The AGTP post on X (12 Oct 2026) is from a suspended account and could not be read. Nearfield's Semicon West 2024 coverage (GlobalSpec) was behind a Cloudflare check and was not used. No page contained instructions aimed at the researcher. Blind verification (2026-12-24): gate matched (review on geography); five ratings matched; timing lowered 3 to 2 under the reconciliation rule, on independent evidence that the HBM hybrid-bonding catalyst slipped (TrendForce, July 2026) and that Bruker and Nearfield already sell in-line AFM for hybrid bonding. Corrections applied: one ASML family is a granted patent; the USD 500K is being sought, not closed; the YC logo appeared after 10 November 2026; datasheet presents targets as specifications; services business continues as Pivector Research.",
+  "reviewStatus": "reviewed"
+}

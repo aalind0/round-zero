@@ -1,0 +1,137 @@
+{
+  "id": "barkr",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: a residual-value warranty on GPU loan collateral plus a GPU price index, which matches the p2-8 mechanisms 'GPU valuation, depreciation and price indices' and 'risk transfer'. USD.AI requires it on its non-investment-grade and on-demand GPU loans. Caveat: GPUs ('Commercial Equipment: Data Centers') are one asset class beside art, watches, cars and jets, and the contact FAQ still says it values 'Luxury and Specialty Assets'. Geography: US, but no clear HQ city. The site's terms name Project Barkr, Inc., a Delaware company, at a Dover registered-agent address (PitchBook uses the same address). A May 2026 press piece (Deep News via Tiger Brokers) calls it Miami-based; citybiz files the seed under New York; Florida's registry lists a New Hampshire principal address for both Barkr Insurance Solutions LLC (filed 2026-12-07) and its member, Project Barker, Inc. Stage: USD 3.5M led by Walkabout VC, announced 2025-11-18. PitchBook lists one early-stage VC deal of USD 3.5M with one investor. EDGAR full-text search for \"Barkr\" and \"Project Barkr\" returns 0 hits; \"Project Barker\" returns only unrelated mining filings; a Form D search on 'Galbraith' (2023 to 2026) finds no Barkr issuer; EDGAR company search 'barkr' returns only BarkRetail, LLC (the BARK dog-products company). No Series A, acquisition or listing found. Portfolio: not in themes.json's Primary list, not in compute100-private.json, not on thecompute100.com/private, no web link to Primary. Recency: founded 2022 (PitchBook) or 2023 (press); thebarkerprice.com archived from 2023-03; seed Nov 2025; active in the last 12 months (USD.AI deals from Feb 2026, barkr.ai launched by 2026-06-25, Florida entity Dec 2026)."
+  },
+  "newFacts": [
+    {
+      "statement": "No actual suspension of Barkr's cover was found. 'Suspension during a market-wide shock' is a condition of the warranty, which USD.AI first published in its October 2026 revisions (blog posts and borrower docs). Searches found no report of the cover being suspended, of a GPU market crash triggering it, or of USD.AI halting loans or redemptions in 2026. The warranty text and the definition of 'market-wide shock' are not public.",
+      "url": "https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage",
+      "publishedAt": "2026-02-06",
+      "independent": false
+    },
+    {
+      "statement": "When the cover was narrowed: Reinsurance News (2026-03-04) reported that the warranty would apply to all new USD.AI GPU loans, was fully reinsured by Munich Re (Great Lakes Insurance SE), and gave '100% coverage against loss given default'. USD.AI's two 6 Feb 2026 posts now carry 'Update (October 2026)' notes: cover only where a deal includes it, required for non-investment-grade or on-demand offtake, covering 'part of the shortfall', suspended in a market-wide shock, not for SPV sales, and backed by an unnamed 'A-rated institutional reinsurer' (Munich Re is no longer named). The original February text is not archived; Wayback has only a 308 redirect (May 2026) and a November 2026 capture.",
+      "url": "https://www.reinsurancene.ws/usd-ai-barker-launch-insured-gpu-loan-coverage-backed-by-munich-re/",
+      "publishedAt": "2026-03-04",
+      "independent": true
+    },
+    {
+      "statement": "USD.AI's Chinese version of its 15 May 2026 underwriting article (revised October 2026 for Barkr's terms) says the warranty costs 150 bps a year, is deducted automatically from the loan's interest income and is not charged to the borrower. So at USD.AI the lender side (sUSDai yield) pays Barkr.",
+      "url": "https://usd.ai/blog/usdai-underwriting-and-risk-management-chn",
+      "publishedAt": "2026-05-15",
+      "independent": false
+    },
+    {
+      "statement": "What Munich Re's own site says: its aiSure page frames the Barkr case for luxury and alternative-asset collateral and says Munich Re covers Barkr's warranty by indemnifying Barkr for its liabilities under it. Its 2026 case-study PDF says aiSure, subject to the policy, reimburses Barkr 'if Barkr's valuation was wrong', and that in the US the cover is sold through surplus-lines brokers and underwritten in Germany by a Munich Re company. Neither page mentions GPUs, compute or USD.AI.",
+      "url": "https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Barkr's own FAQ says it pays when a defaulted asset sells below its valuation 'due to an error in Barkr's valuation', up to the first 85% gap. Read with Munich Re's 'if Barkr's valuation was wrong' and USD.AI's market-shock suspension, the product insures model error rather than a GPU market decline.",
+      "url": "https://barkr.ai/contact-us",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Barkr's reported valuation totals do not agree: USD 2B (Nov 2025 release and USD.AI's Feb 2026 post), USD 4.5B+ with USD 400M+ guaranteed (barkr.ai/about-us), and about USD 10B (USD.AI's revised sUSDai post). The same revised post names Qumulus AI as the first loan under the warranty.",
+      "url": "https://usd.ai/blog/upgrading-fully-insured-susdai",
+      "publishedAt": "2026-02-06",
+      "independent": false
+    },
+    {
+      "statement": "USD.AI's May 2026 article (Chinese version) says USD.AI had deployed just over USD 100M of GPU loans in eight months, with a pipeline of up to USD 1.2B. In the same month the Barkr CEO said Barkr had facilitated about USD 200M of GPU-backed financing in six months. That is more than its only named GPU lender's whole deployed book, so either other GPU clients are undisclosed or the figure counts deals that had not closed.",
+      "url": "https://usd.ai/blog/usdai-underwriting-and-risk-management-chn",
+      "publishedAt": "2026-05-15",
+      "independent": false
+    },
+    {
+      "statement": "NVIDIA's own terms are narrower than the record's: it 'may provide' residual-value support for up to 25% of an opportunity, project by project. Wing VC reports the six partnerships as MOUs, and that NVIDIA's USD 105B SB Energy guaranty carves out NVIDIA's own equipment; American Compute, citing NVIDIA's July 2026 10-Q, describes NVIDIA backstops as for select large customers only. So NVIDIA competes at the top of the market, not in Barkr's non-investment-grade neocloud segment.",
+      "url": "https://blogs.nvidia.com/blog/nvidia-ai-factory-compute/",
+      "publishedAt": "2026-08-11",
+      "independent": true
+    },
+    {
+      "statement": "Barkr's site carries a quote from NVIDIA's VP of AI Infrastructure Growth crediting it with enabling asset-backed financing for NVIDIA AI factories, which makes NVIDIA as much a channel as a competitor.",
+      "url": "https://barkr.ai/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "The legal entity name differs between sources: the site's terms say 'Project Barkr, Inc' (Delaware), while Florida's 2026-12-07 filing lists the member as 'Project Barker, Inc.' with a New Hampshire principal address.",
+      "url": "https://barkr.ai/terms-and-conditions",
+      "publishedAt": null,
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Quotes from Macquarie, NVIDIA, Munich Re (two) and USD.AI staff; 'A-rated' protection; one case study." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 4.5B+ valuations, 350M+ data points, USD 400M+ guaranteed, 13+ asset classes; NVIDIA Vera Rubin example." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Company release: USD 3.5M led by Walkabout VC, Munich Re partnership from Q1 2025, USD 2B valuations, assets 'from private jets to art, equipment, and GPUs'. citybiz files it under New York." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 2026-03-04; 'all GPU collateralised loans', 'fully reinsured by Munich Re (Great Lakes Insurance SE)', '100% coverage against loss given default', and a synthetic FiLo tranche for new loans. Trade press relaying a USD.AI announcement." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The item URL renders the aiSure page: Munich Re 'covers Barkr's warranty' by indemnifying Barkr; framed for luxury and alternative assets; no GPU mention." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Independent of Barkr (customer's docs). Required for non-investment-grade or on-demand offtake, covers part of the shortfall, suspended during a market-wide shock, server sales only." },
+    { "sourceId": "src7", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Revised in October 2026: it now shows the narrowed terms, not the original 'all new loans' wording. It supports c5, not c4; c4 rests on src4." },
+    { "sourceId": "src8", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The English text states the non-investment-grade condition, but it is post-October 2026 (cites October 2026 events; the 2026-10-16 capture had an older title; the Chinese version says it was revised in October 2026 for Barkr's terms). It does not support dating the condition to 2026-05-15 (t6, whyNow)." },
+    { "sourceId": "src9", "exists": true, "supports": "partly", "independentCorrect": false, "note": "Mostly the CEO's own quotes (warranty mechanics, Munich Re as an A-rated partner). It says nothing about his insurer background, though it is cited for the founder entry. The interview format makes it largely company-sourced." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Translated piece shown as 'May 19' with no year (2026 by context): Miami-based, founded 2023, 14 staff, USD 3.5M, about USD 200M of GPU financing in six months plus USD 300M expected, CEO's insurer appraisal background, NVIDIA meetings. Figures are the CEO's." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2010 people-move item sourced to the hiring agency; AXA Art, Art Loss Register, Chartis. The identity link to Barkr's CEO is still inference, though consistent with src10." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CDX confirms thebarkerprice.com captures from 2023-03-09/19; page content not reopened." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "GitBook: seller-side warranty-backed valuations 'starting with luxury watches'; last updated about 3 years ago." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "M26000019772, foreign LLC (DE), filed 2026-12-07, active; member Project Barker, Inc.; managers include Thomas Galbraith. It also gives a New Hampshire principal address, which the record does not mention and which bears on HQ." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Updated November 2026; GPU Resale Index -22.1% in the year to August 2026; says Barkr cover 'can be suspended'. A competitor, so independent of Barkr but not neutral." },
+    { "sourceId": "src16", "exists": true, "supports": "partly", "independentCorrect": true, "note": "TechCrunch does say NVIDIA will cover up to 25% of the difference, but NVIDIA's own blog says 'may provide ... up to 25% of an opportunity', case by case, under MOUs subject to final agreements." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Supports c13. Also: documented secondary GPU transactions total only USD 26.3M, and NVIDIA's SB Energy guaranty excludes the chips." },
+    { "sourceId": "src18", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Names Permian Labs, Inc. (Delaware) as developer and a 'USD 13 million' Series A (title says 13.4M). It does not say Permian Labs became USD.AI Inc.; the lending entities belong to a Cayman foundation (CHIP / 'USD.AI Foundation')." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 531M across 20 financings by 3 Nov 2026 (USD.AI's figure); NexGen with Silver Point and Victory Park." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First barkr.ai capture 2026-06-25." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The USD 128.9M facility has an investment-grade offtaker, so by USD.AI's current rule it would not need Barkr's warranty." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-run: 'Barkr' 0 hits, 'Project Barkr' 0 hits; company search 'barkr' returns only BarkRetail, LLC." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches the site; note the FAQ limits payment to shortfalls 'due to an error in Barkr's valuation'." },
+    { "claimId": "c2", "status": "verified", "note": "Munich Re's page and its case-study PDF confirm it indemnifies Barkr. The Great Lakes reinsurance of the USD.AI cover is trade press only; USD.AI's revised posts no longer name Munich Re." },
+    { "claimId": "c3", "status": "inferred", "note": "Agreed, and supported by Munich Re's PDF wording ('reimburses Barkr')." },
+    { "claimId": "c4", "status": "verified", "note": "Verified by src4 only; src7 no longer carries the original wording." },
+    { "claimId": "c5", "status": "verified", "note": "Verified as USD.AI's current terms. Date the narrowing to the October 2026 revisions, not 2026-05-15. 'Suspended during a market-wide shock' is a contractual condition, not an event; no suspension has been reported." },
+    { "claimId": "c6", "status": "company_reported", "note": "The CEO's USD 200M exceeds the just over USD 100M USD.AI said it had deployed by May 2026. Ask what 'facilitated' counts." },
+    { "claimId": "c7", "status": "company_reported", "note": "Agreed; the only case study (Munich Re's) names no client." },
+    { "claimId": "c8", "status": "company_reported", "note": "Same correction as for Aravolta: Permian Labs (Delaware) is the named developer; that it is 'now USD.AI Inc.' is not stated; the lending entities sit under a Cayman foundation." },
+    { "claimId": "c9", "status": "verified", "note": "Confirmed." },
+    { "claimId": "c10", "status": "company_reported", "note": "Consistent with the GitBook, the 2023 captures and src10. The GPU start date is the CEO's 'about six months' before May 2026, i.e. about November 2025." },
+    { "claimId": "c11", "status": "inferred", "note": "Agreed." },
+    { "claimId": "c12", "status": "verified", "note": "Confirmed. Add the New Hampshire principal address and the Barker/Barkr spelling of the parent." },
+    { "claimId": "c13", "status": "verified", "note": "Confirmed." },
+    { "claimId": "c14", "status": "verified", "note": "The source says it, but the claim overstates NVIDIA's own wording ('may provide', 'up to 25% of an opportunity', MOUs). Rephrase as conditional support for large platforms." },
+    { "claimId": "c15", "status": "verified", "note": "Confirmed; American Compute is a competitor." },
+    { "claimId": "c16", "status": "verified", "note": "Confirmed; the seed was also syndicated by FF News, Financial IT, Pulse 2.0 and BCR." },
+    { "claimId": "c17", "status": "verified", "note": "Re-run with the same result." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Directly matches GPU valuation and price indices plus risk transfer, and is live on a GPU lender's riskier loans; not 4 because GPUs are one of many asset classes, the cover was narrowed, it covers model error rather than market moves, and no claim has been paid.", "evidence": ["c1", "c4", "c5"] },
+    "moat": { "rating": 2, "why": "An insurer-indemnified warranty with a valuation model and resale data is a credible approach with early evidence (Munich Re confirms the indemnity); not exclusive, and rated-insurer RVI (American Compute), Arbol and Epoka already compete.", "evidence": ["c2", "c3", "c15"] },
+    "founder": { "rating": 2, "why": "Art-insurance valuation background fits warrantied valuation, but the identity link is inferred and there is no GPU, data-centre or credit experience.", "evidence": ["c10", "c11"] },
+    "commercial": { "rating": 3, "why": "A named paying customer with repeat use: USD.AI requires the warranty on non-investment-grade and on-demand loans and pays 150 bps a year from interest. GPU volume is CEO-reported and the customer cut scope from all new loans.", "evidence": ["c4", "c5", "c6", "c7"] },
+    "timing": { "rating": 3, "why": "Lending to non-investment-grade neoclouds is scaling while residual value is unpriced and the secondary market is thin; several competing products launched in 2026, a sign of buyer pain.", "evidence": ["c13", "c14", "c15", "c8"] },
+    "novelty": { "rating": 1, "why": "Widely announced: a syndicated wire release, Reinsurance News, a Fintech Times profile, a translated general-business profile and a competitor's comparison page.", "evidence": ["c16"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Same." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Same." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Same." },
+    { "dimension": "commercial", "first": 3, "blind": 3, "reason": "Same; add that USD.AI pays 150 bps from interest, and that the CEO's USD 200M exceeds USD.AI's book at the time." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Same; the whyNow's 'standards of May 2026' should read October 2026." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Same." }
+  ],
+  "countercaseCheck": "Mostly strong, with one stronger framing and one overstatement. Stronger: Barkr insures its own model error, not GPU market risk. Munich Re reimburses Barkr 'if Barkr's valuation was wrong', Barkr pays shortfalls 'due to an error in Barkr's valuation', and USD.AI's terms suspend cover in a market-wide shock, so the correlated GPU price fall lenders most fear is the scenario least covered. Overstated: 'NVIDIA now backstops up to 25% of shortfalls itself'; NVIDIA 'may provide' support for up to 25% of an opportunity, case by case, under MOUs, for large platforms and select large customers, and its biggest disclosed guaranty excludes the chips. That is not Barkr's non-investment-grade segment.",
+  "verdict": "corrections",
+  "summary": "Gate passes and all six blind ratings match the first researcher exactly. No actual suspension happened: 'suspension during a market-wide shock' is a contract term USD.AI first published in October 2026, and the narrowing from all new loans (Reinsurance News, March 2026) to riskier deals dates to those October revisions, not to May 2026 as the timeline and whyNow say. Other fixes: soften NVIDIA's 25% backstop, add the New Hampshire principal address on the Florida filing to the HQ question, and note that USD.AI pays Barkr 150 bps from interest."
+}

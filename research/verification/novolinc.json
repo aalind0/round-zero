@@ -1,0 +1,120 @@
+{
+  "id": "novolinc",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. EDGAR full-text search (unfiltered query worked for me) returns one filing: Form D, NovoLINC Inc., CIK 2103424, filed 2026-01-06; Delaware, incorporated 2022, previous name Novraysen, Inc.; principal place of business Pittsburgh, PA; USD 10,246,130 equity sold to 7 investors, first sale 2025-12-08, Rule 506(b). No other Form D, so the Jan 2025 seed (M Ventures lead; amount undisclosed; TDK portfolio page dates its investment December 2024) has no filing. The company's PR Newswire newsroom lists five releases (Jan 2025 seed, Jun 2025 COO hire, Dec 2025 round, Sep 2026 MaxLINC launch, Oct 2026 400 W/cm2 demo); none announces a Series A, acquisition or listing. The Dec 2025 release says 'funding round', Technical.ly calls it a seed; neither is a priced Series A, and USD 10.2M is under the USD 20M novelty cap. No Primary Venture Partners link found (investors are M Ventures, Foothill, TDK Ventures, Fathom Fund, CMU, Hitachi Ventures); not in research/origin-stories/compute100-private.json. First Wayback capture of novolinc.com 2024-09-26; activity in the last 12 months: Sep and Oct 2026 releases, NSF outcomes report modified 2026-10-04, TW patent publication 2026-04-16. Theme: thermal interface materials (liquid-metal type) are a named p2-2 mechanism. Unverified lead not used: aggregator profiles (not opened) link a Ning Li to Foothill Ventures as a venture partner; worth a diligence question because Foothill is an investor. No page contained instructions aimed at AI agents."
+  },
+  "newFacts": [
+    {
+      "statement": "Full text of the Nature Communications paper: the ASTM D5470 rig (TIMA 5, Nanotest) has a 1 mm2·K/W measurement floor, so the liquid-metal composite is reported only as below 1 mm2·K/W at 50 psi and above; two commercial pastes (8.5 and 14.2 W/m·K) measured 3 to 6 mm2·K/W in the same setup. The author contributions say the two Arieca co-authors contributed the D5470 characterisation, so the key number was measured by the paper's own team (founders plus co-authors), not by an outside lab. The 0.79 mm2·K/W figure in the paper is the FDTR-derived resistance of the bare copper-nanowire scaffold, not an interface measurement; the paper never reports 0.7.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11742011/fullTextXML",
+      "publishedAt": "2025-01-18",
+      "independent": false
+    },
+    {
+      "statement": "The paper's only chip test is a home-built open desktop with a 65 W office-class CPU and an air cooler; no liquid-cooled or AI-class heat-flux test is published. AI-class results (400 W/cm2, 3,300 W) exist only in the company's Oct 2026 release.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11742011/fullTextXML",
+      "publishedAt": "2025-01-18",
+      "independent": false
+    },
+    {
+      "statement": "The paper's competing-interests statement lists four pending PCT applications naming Shen, Cheng and two students and does not mention NovoLINC, although the company site was live from Sep 2024 and TDK dates its investment to Dec 2024.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11742011/fullTextXML",
+      "publishedAt": "2025-01-18",
+      "independent": false
+    },
+    {
+      "statement": "The PI's NSF outcomes report says I-Corps customer discovery (100+ interviews, Spring 2025) focused the initial market on small OEMs and ODMs, not hyperscalers, and that the commercial-analyzer cross-check was of the team's own in-house D5470 setup.",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2414733",
+      "publishedAt": "2026-10-04",
+      "independent": false
+    },
+    {
+      "statement": "NovoLINC's own Taiwan application (US provisional 2024-08-12) describes gallium-based liquid metals as corrosive and prone to leakage, and claims low-melting metals or alloys melting between 31 and 300 °C instead. The shipping MaxLINC chemistry may therefore differ from the room-temperature liquid metal in the peer-reviewed paper; which one is in MaxLINC is not public (inferred).",
+      "url": "https://patents.google.com/patent/TW202615628A/en",
+      "publishedAt": "2026-04-16",
+      "independent": true
+    },
+    {
+      "statement": "Jun 2025 release: Bob Wenner (ex-head of worldwide equipment development engineering at Seagate) joined as COO and board member, and M Ventures' Ilja Aizenberg was described as a board member. On the Jan 2026 Form D, Wenner is an executive officer only and Aizenberg is not listed; the directors are Li, Shen, Rosenblum, Sheng and Tosukhowong.",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-appoints-tech-industry-veteran-bob-wenner-as-coo-to-scale-product-for-ai-data-center-cooling-302479409.html",
+      "publishedAt": "2025-06-12",
+      "independent": false
+    },
+    {
+      "statement": "The MaxLINC launch release is dated 2026-09-17 on PR Newswire; engineering.com republished the release text the next day.",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-launches-maxlinc-achieving-industry-leading-0-7-mmkw-thermal-resistance-for-multi-kilowatt-ai-chips-302882340.html",
+      "publishedAt": "2026-09-17",
+      "independent": false
+    },
+    {
+      "statement": "Indium markets metal TIMs for bare-die AI GPUs and ASICs (hybrid liquid metal, phase-change metal alloys, compressible foils) that target pump-out and die warpage, the same selling points MaxLINC claims. The closest competition is therefore metal TIMs, not greases or phase-change pads.",
+      "url": "https://www.indium.com/blog/innovative-metal-thermal-interface-materials-for-bare-die-ai-gpu-server-processors-and-asics/",
+      "publishedAt": null,
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Form D fields match c5 and t2/t12." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Unfiltered full-text query also worked for me; one hit." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reports the Form D amount and dates; investor list is taken from the company release." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dec 18 2025; calls it a 'funding round', not a seed; claims 0.7 and unnamed hyperscaler, chip, OEM/ODM and cold-plate traction." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Verbatim PR Newswire release of 2025-01-21; no amount." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Investor thesis; its 10 to 200 mm2·K/W range for conventional TIMs is wide of PTM7950's 4 mm2·K/W." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Investment Date: December 2024." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Says Shen and Cheng commercialise via NovoLINC; says nothing about a licence." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Independent as a peer-reviewed venue, but the data are the authors' own (Arieca co-authors ran or contributed the D5470 work), so it shows the claim passed review, not that a third party measured it. Abstract only; methods read via Europe PMC full text." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Award facts are government records, but the outcomes report behind c3 and t14 is PI-written (the record's c3 already treats it as the company's account). The readable report is at nsf.gov/awardsearch/show-award/?AWD_ID=2414733." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors Shen and Cheng; assignee CMU; NSF 1916110 and DE-AR0001761 government rights; national filings CN, EP, JP, KR, MX, US, TW." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Applicant is NovoLINC's Taiwanese-registered US entity; inventors Cheng, Shen, Li and Zexiao Wang." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "US10971423B2 priority provisional 2018-06-08 confirmed; CMU-assigned families for double-sided films (2022), roll-to-roll (2023) and liquid-infused composite (2023) present." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Engineering.com 'Industry News' item reproduces the 2026-09-17 PR Newswire release word for word; it should be independent: false." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CoolIT appears only as the cold-plate supplier and through a product marketing manager quote inside NovoLINC's release; a search found no CoolIT-published account." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Feb 20 2023; more than 90% lower resistance than pastes or adhesives at the same thickness; Cheng quoted." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First capture 2024-09-26." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "0.04 thermal impedance, 8.5 W/m·K." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'lowest total thermal resistance in the industry' and TIM1/TIM1.5 sTIM offerings; a competitor's marketing claim." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page says 'as low as 0.7mm²K/W'." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "verified", "note": "The paper says what the claim says, but add three facts: the D5470 rig bottoms out at 1 mm2·K/W, so '<1' is a floor, not a value; the Arieca co-authors contributed the D5470 characterisation; the chip test was a 65 W air-cooled desktop CPU. The record read only the abstract; the full text is open via the Europe PMC REST full-text endpoint." },
+    { "claimId": "c2", "status": "company_reported", "note": "Agree. The 0.7 figure has no published measurement: the paper's D5470 floor is 1, and its 0.79 is the FDTR-derived resistance of the bare scaffold." },
+    { "claimId": "c3", "status": "company_reported", "note": "Agree; add that the same report sets the initial market as small OEMs and ODMs." },
+    { "claimId": "c4", "status": "inferred", "note": "Agree. The paper's own reference pastes (3 to 6 mm2·K/W) match PTM7950's 4, so the advantage over polymer TIMs is about 4 to 8 times at best. Against solder and liquid-metal TIM1, no comparison exists." },
+    { "claimId": "c5", "status": "verified", "note": "Agree. Wording fix in t12: Tosukhowong is TDK Ventures' investment director, not a partner." },
+    { "claimId": "c6", "status": "company_reported", "note": "Agree." },
+    { "claimId": "c7", "status": "verified", "note": "Agree; 2018 priority confirmed." },
+    { "claimId": "c8", "status": "company_reported", "note": "Agree; TDK is an investor. Aggregator bios were not opened and are not used." },
+    { "claimId": "c9", "status": "company_reported", "note": "Agree; no named customer, OSAT, hyperscaler or OEM evaluation found in any source I opened." },
+    { "claimId": "c10", "status": "company_reported", "note": "Agree; CoolIT's role is the supplier of the cold plate plus a marketing quote in NovoLINC's release." },
+    { "claimId": "c11", "status": "verified", "note": "Agree; no public CMU licence record found; CMU invested in the Dec 2025 round; the paper's competing-interests note lists the pending PCTs only." },
+    { "claimId": "c12", "status": "company_reported", "note": "Agree; Indium's own blog independently describes polymer TIMs as inadequate for high-TDP AI dies, which supports the need but not NovoLINC specifically." },
+    { "claimId": "c13", "status": "verified", "note": "Agree; also note engineering.com is a release reprint, not separate coverage." },
+    { "claimId": "c14", "status": "verified", "note": "Agree; stronger than stated: the Arieca staff contributed the paper's D5470 measurements." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "A TIM, including the liquid-metal type, is a named p2-2 mechanism, and the company is at the sampling, qualification and scale-up step. The evidence that it works at AI heat flux is the company's own, so not 4.", "evidence": ["c1", "c3", "c9", "c10"] },
+    "moat": { "rating": 2, "why": "Credible, peer-reviewed approach and a hard electroplated roll-to-roll process, but no third-party measurement, a 1 mm2·K/W instrument floor behind the headline number, core patents owned by CMU with no public licence, and metal TIM1 incumbents at comparable resistance.", "evidence": ["c1", "c2", "c3", "c4", "c11", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11742011/fullTextXML"] },
+    "founder": { "rating": 3, "why": "Shen's decade of verified nanowire-TIM research and patents, plus Cheng as lead author, is exceptional and relevant. The CEO's Seagate record (investor-reported) and the COO's (company-reported) are not independently verified, so not 4.", "evidence": ["c7", "c8", "https://www.prnewswire.com/news-releases/novolinc-appoints-tech-industry-veteran-bob-wenner-as-coo-to-scale-product-for-ai-data-center-cooling-302479409.html"] },
+    "commercial": { "rating": 1, "why": "Samples for qualification and a company-run demo on a CoolIT cold plate; no named customer, external evaluation or order. The PI's own report points the initial market at small OEMs and ODMs.", "evidence": ["c9", "c10", "c3", "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2414733"] },
+    "timing": { "rating": 3, "why": "The shift to direct liquid cooling and heat flux above 100 W/cm2 make interface resistance a clear pain, and an incumbent (Indium) independently says polymer TIMs fall short. But TIM1 qualification paths are long and no adoption path is evidenced.", "evidence": ["c12", "https://www.indium.com/blog/innovative-metal-thermal-interface-materials-for-bare-die-ai-gpu-server-processors-and-asics/"] },
+    "novelty": { "rating": 1, "why": "Widely announced: five PR Newswire releases, Technical.ly, CMU news, investor write-ups and a much-cited Nature Communications paper.", "evidence": ["c13"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 3, "blind": 2, "reason": "The first researcher read only the abstract. The methods show the '<1' result is the rig's floor, measured by the paper's own team with Arieca co-authors, on a 65 W air-cooled CPU, and the 0.7 figure appears nowhere in the paper. Add CMU ownership of the core IP with no public licence and solder and liquid-metal TIM1 incumbents at comparable resistance: that reads as credible with early evidence (2), not validated (3). Within one point." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree; the NSF report's small OEM/ODM focus is a further caution on the hyperscaler claims." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree; an independent incumbent source now supports the need, where the record cites only the company and its investors." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Close, but a stronger version exists. The headline edge is measured against greases and phase-change pads, whose 3 to 6 mm2·K/W the paper itself confirms. The competition that matters for multi-kilowatt TIM1 is metal TIMs (Indium solder, hybrid liquid metal, phase-change metal alloys), which already claim the lowest resistance and also target warpage and pump-out. The only peer-reviewed number is a floor (<1) from the authors' own rig, tested on a 65 W air-cooled CPU. NovoLINC's own later filing calls gallium liquid metals corrosive, so MaxLINC may not be the material the paper validated. The core patents belong to CMU with no public licence, and after nearly two years of claimed hyperscaler engagement no customer is named while the PI's report points at small OEMs and ODMs.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: Pittsburgh, Form D for USD 10.25M (Dec 2025, incorporated 2022), an earlier undisclosed seed, no Series A, no Primary or Compute 100 link, active in 2026. Every rating is within one point; my moat is 2 against 3, because the paper's full text shows the '<1 mm2·K/W' result is the rig's floor from the team's own measurement (with Arieca co-authors) on a 65 W CPU, and the 0.7 figure is unpublished. Fixes: mark src14 (engineering.com, a release reprint) and the outcomes-report use of src10 non-independent; add the paper's method details, the small OEM/ODM market focus and the board changes."
+}

@@ -1,0 +1,2021 @@
+{
+  "themeId": "p2-3",
+  "researchedAt": "2026-12-24",
+  "searchLog": [
+    {
+      "source": "Primary article",
+      "query": "section 3, Microfluidics takes the wall down",
+      "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+      "result": "Read in full. Primary says the physics is proven but the manufacturable, serviceable, qualified version does not exist; it is a packaging step, not a cooling product; buyers are TSMC, Intel, the OSATs, or a chip's thermal lead outgrowing Ansys. They want 'the team that makes heat removal part of the package'."
+    },
+    {
+      "source": "ARPA-E project search",
+      "query": "COOLERCHIPS program, all projects (pages 1-3 via page buttons)",
+      "url": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/coolerchips",
+      "result": "19 projects. Startups: Chilldyne (alumni, pre-2022), Flexnode (cancelled, facility), Impact Cooling (SEED SBIR, $500,000), JetCool (acquired by Flex). The rest are corporates (HP/HPI Federal, HRL, IBM, Intel Federal, Nokia, NVIDIA, Raytheon, Advanced Cooling Technologies) and universities (Purdue, UC Davis, UF, UIUC, UMD, Missouri, UT Arlington)."
+    },
+    {
+      "source": "ARPA-E project page",
+      "query": "High Density Cooling System for Ultra-Low PUE Data Centers (Impact Cooling)",
+      "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-density-cooling-system-ultra-low-pue-data-centers",
+      "result": "Impact Cooling, private company, location Birmingham, AL, $500,000, Sep 30 2022 to Sep 29 2024, status Alumni. Air jet impingement cooling at elevated pressure."
+    },
+    {
+      "source": "DOE NEPA (energy.gov)",
+      "query": "CX-271071 COOLERCHIPS 1.5 plus-up determination (2026-08-26), Attachment A",
+      "url": "https://www.energy.gov/nepa/articles/cx-271071-cooling-operations-optimized-leaps-energy-reliability-and-carbon",
+      "result": "PDF text extracted (https://www.energy.gov/sites/default/files/2026-09/CX-271071.pdf). 8 projects carried into COOLERCHIPS 1.5: HPI Federal (Embedded Microfluidic Cooling), Advanced Cooling Technologies, IBM, NVIDIA, UC Davis (HoMEDiCS), UIUC (rack-to-processor co-design), UMD (optimization software), UT Arlington (hybrid cooling). No startup and no Purdue project in the plus-up."
+    },
+    {
+      "source": "ARPA-E kickoff PDFs",
+      "query": "COOLERCHIPS kickoff decks (Impact Cooling, Purdue Wei, UT Arlington Agonafer, HP)",
+      "url": "https://arpa-e.energy.gov/sites/default/files/2025-06/Day1_04d_Purdue_Tiwei%20Wei_2023-10-25-Final%20version.pdf",
+      "result": "Purdue: confined direct two-phase jet impingement, partners Binghamton and Seguente. Impact Cooling deck (Day1_06c_Impact_Cooling_Hobby.pdf): air jet impingement. HP: embedded microfluidic cooling."
+    },
+    {
+      "source": "SemiEngineering startup-funding roundups",
+      "query": "Startup Funding Q2 2025, Q3 2025, Q4 2025, Q1 2026, Q2 2026, Q3 2026 (cooling/thermal entries)",
+      "url": "https://semiengineering.com/startup-funding-q3-2026/",
+      "result": "No US seed-stage in-package or in-die cooling company found. Thermal entries were later-stage (Frore, Accelsius, ZutaCore, xMEMS) or foreign (CoolSem, Koolmicro)."
+    },
+    {
+      "source": "SBIR.gov award search",
+      "query": "microchannel cooling; microfluidic cooling; two-phase cooling; jet impingement; chip cooling; thermal management chip; cold plate; vapor chamber; heat spreader; phase change cooling (2023-2026)",
+      "url": "https://www.sbir.gov/awards?keywords=microchannel%20cooling&year%5B2026%5D=2026&year%5B2025%5D=2025&year%5B2024%5D=2024",
+      "result": "Very noisy, title-weighted; FY25-26 data incomplete. Leads: TAUMAT, Global Cooling Technology Group, HEXAspec, Fourier LLC, Teradio. Public API (api.www.sbir.gov) returned 403."
+    },
+    {
+      "source": "NSF awards API",
+      "query": "SBIR/STTR and I-Corps awards with cooling/thermal/microchannel keywords, dateStart 2022+; awardeeName DeepSim, EMCOOL, TAUMAT",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=%22microchannel%22%20cooling&dateStart=01/01/2023",
+      "result": "I-Corps: Agonafer (UMD, 2448770), Calvin Li (Villanova, 2627843), Pourkamali (UT Dallas, 2521488). SBIR: TAUMAT (2322115, 2507456), Global Cooling Technology Group (2124797, 2321862), DeepSim (2055030). No EMCOOL award."
+    },
+    {
+      "source": "newmarketpitch.com",
+      "query": "data center cooling funding deals table",
+      "url": "https://newmarketpitch.com/blogs/news/data-center-cooling-funding-deals",
+      "result": "37 deals. Leads: CAEPlus, MicroRefrigeration, Madrone, Ferveret, MegaCool. Used only as a lead list."
+    },
+    {
+      "source": "YC company directory",
+      "query": "cooling; thermal; CFD",
+      "url": "https://www.ycombinator.com/companies?query=thermal",
+      "result": "DeepSim (S24), Archgen Labs (F26), Standard Physics (W26), Kara (S26), Madrone, Ferveret."
+    },
+    {
+      "source": "Google Patents (xhr query endpoint)",
+      "query": "US applications, priority after 2022-01-01: microchannel/microfluidic cooling in die, lid or interposer; jet impingement chip; hotspot cooling; embedded cooling",
+      "url": "https://patents.google.com/",
+      "result": "Assignees: Koolmicro (KR), nD-HI (TW), Impact Cooling, Maxwell Labs, Seguente, Strategic Thermal Labs, Adeia (large embedded-cooling estate), Diamond Foundry, Kambix Innovations (patent LLC), Kia Silverbrook (individual). Inventor searches: Tiwei Wei, Agonafer, Bakir, Goodson, Miljkovic, Weibel, Joshi, Asheghi, Lorenzini, Bandhauer."
+    },
+    {
+      "source": "SEC EDGAR full-text search (Form D)",
+      "query": "MicroRefrigeration; Maxwell Labs; Impact Cooling; Kara; DeepSim; Archgen; Seguente; CAEPlus; EMCOOL; Global Cooling Technology Group; Taumat",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22MicroRefrigeration%22&forms=D",
+      "result": "Form Ds found for MicroRefrigeration (CIK 2090066) and Maxwell Labs (CIK 1924821; plus an mHUB SPV). None found for the others; the Taumat query returned HTTP 500."
+    },
+    {
+      "source": "WebSearch",
+      "query": "embedded microfluidic cooling startup; two-phase on-chip cooling startup; manifold microchannel startup; 3D IC thermal simulation startup; DARPA Minitherms3D performers",
+      "url": "https://medium.com/@pasrar/the-cold-plate-is-out-of-road-cooling-is-moving-inside-the-silicon-2741e1f626e5",
+      "result": "Context: TSMC IMC-Si (ECTC 2026, 5.3 kW vs 3.0 kW lidless cold plate, commercialization targeted 2027), Microsoft/Corintis in-silicon channels, Vinci thermal simulation. Minitherms3D performers found were HRL and Northrop only. No new US seed-stage in-die company."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Silicon Catalyst / Activate / The Engine chip cooling startups",
+      "url": "https://www.activate.org/news/meet-cohort-2022-activate-fellows",
+      "result": "Activate 2022 lists Impact Cooling (David Hobby, Zach Gilvey). Silicon Catalyst lead Black Solution Nanotech is Taiwanese. No The Engine in-package cooling company found."
+    },
+    {
+      "source": "WebSearch",
+      "query": "ITherm / ECTC 2025-2026 startup-affiliated authors in embedded or two-phase cooling",
+      "url": "https://par.nsf.gov/biblio/10704505-integrated-metal-lidded-microfluidic-cooling-high-power-ai-chip-using-confined-two-phase-liquid-jet-dielectric-fluid-r1233zd",
+      "result": "Purdue (Wei) lidded two-phase jet paper found; no startup-affiliated ITherm/ECTC authors found besides university and corporate labs."
+    },
+    {
+      "source": "WebSearch + OCP document library",
+      "query": "SemiValley Technologies Berkeley two-phase cold plate",
+      "url": "https://www.opencompute.org/documents/9659-global26-poster/",
+      "result": "OCP Global 2026 poster opened (PDF, screenshot): title 'Water-Based Two-Phase Cold Plate Cooling for Scalable AI Data Centers', SemiValley logo, headline 'A live NVIDIA V100 held 69.4 C at 293 W on only 0.15 L/min of water'. Author line not legible; Berkeley address and author name come from search results only."
+    },
+    {
+      "source": "WebSearch",
+      "query": "\"Primary Venture Partners\" chip cooling OR thermal simulation investment 2026",
+      "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+      "result": "No Primary investment in this space found. Surfaced NovoLINC ($10.2M seed, CMU, TIM: p2-2) and CoolSem pre-seed (NL)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "UW-Madison chip cooling spinout",
+      "url": "https://globalventuring.com/university/uw-madison-computes-a-cooldown/",
+      "result": "2014 article on Ebullient (refrigerant pumped to a chamber on the processor). Too old and facility-oriented; not listed."
+    },
+    {
+      "source": "OpenAlex / arXiv API",
+      "query": "embedded microchannel cooling; two-phase jet impingement chip (2024+)",
+      "url": "https://api.openalex.org/works",
+      "result": "Both returned HTTP 429 (shared budget exhausted). Skipped."
+    },
+    {
+      "source": "Purdue Research Foundation licensing",
+      "query": "Tiwei Wei / Weibel cooling technologies available for license",
+      "url": "https://licensing.prf.org/",
+      "result": "Listing pages returned 404; the print view hit a Cloudflare bot check. Not bypassed."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "DeepSim, Inc.",
+      "kind": "company",
+      "website": "https://www.deepsim.io",
+      "oneLine": "GPU-accelerated physics simulator resolving transistor-level hotspots across full AI chips; thermal and mechanical multiphysics EDA.",
+      "foundBy": {
+        "source": "YC company directory",
+        "query": "thermal",
+        "url": "https://www.ycombinator.com/companies/deepsim-inc",
+        "signalType": "accelerator batch (YC S24) + NSF SBIR",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Thermal design and simulation software for chips and multi-chip modules: billions of nodes in minutes, full-chip hotspot resolution; the company says it is 'validating our tool with Intel' (company claim). NSF SBIR Phase I 2055030 was for thermal/mechanical multiphysics EDA for multi-chip modules."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC page); site footer says Mountain View, CA",
+        "url": "https://www.ycombinator.com/companies/deepsim-inc"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "YC S24 batch (YC page). NSF SBIR Phase I 2055030, $256,000, 2021-04-20 (NSF awards API). No priced round, Form D or press round found. CB Insights (aggregator, unverified) lists about $260K raised.",
+        "url": "https://www.ycombinator.com/companies/deepsim-inc"
+      },
+      "founded": "2020 (YC page)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Founded 2020, so recency rests on the YC S24 investment (2024). Activity evidence is thin: the site is live with a 2026 copyright and current Intel-validation claim, but no dated 2026 announcement was found."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Closest company match to Primary's 'thermal lead who can't keep up using Ansys' line. Founders are three Stanford EE PhDs (Connor McClellan CEO, Alexander Gabourie CTO, Cagil Koroglu). Intel validation is a company claim. Competitive pressure: Vinci (Palo Alto) raised $46M seed+A in Dec 2025 and then $250M at a $1.5B valuation for AI chip/thermal simulation, plus Ansys/Synopsys and Cadence Celsius."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/deepsim-inc",
+        "https://www.ycombinator.com/launches/LcV-deepsim-ai-physics-simulations",
+        "https://www.deepsim.io",
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2055030"
+      ]
+    },
+    {
+      "name": "Maxwell Labs, Inc.",
+      "kind": "company",
+      "website": "https://mxllabs.com",
+      "oneLine": "Laser-driven photonic (anti-Stokes) cooling aimed at chip hotspots through GaAs cold plates; Sandia and UNM CRADA.",
+      "foundBy": {
+        "source": "WebSearch / Sandia news release",
+        "query": "photonic laser cooling chip hotspots startup",
+        "url": "https://newsreleases.sandia.gov/a-surprise-contender-for-cooling-computers-lasers/",
+        "signalType": "national-lab CRADA news",
+        "signalDate": "2025-04",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Hotspot management: GaAs cold plates channel laser light to cool spots 'on the order of hundreds of microns' (Sandia/company description). Patents US12287651B2 (priority 2018) and WO2025245274A1 / US20250391725A1 photonics-based cooling (priority 2024-05-21)."
+      },
+      "hq": {
+        "value": "Little Canada / St. Paul, MN, US (SEC Form D address)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482126000001/xslFormDX01/primary_doc.xml"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "Form D filed 2026-02-27: $7,933,180 sold of a $10,734,480 equity offering, first sale 2026-02-13; earlier Form Ds 2022-04-22, 2023-05-26 and 2024-01-05; an mHUB Ventures SPV Form D 2026-02-23. Rounds are not labelled seed or Series A. Investor page says $9.7M raised and lists seed + AFRL SBIR in 2018-2022.",
+        "url": "https://mxllabs.com/investors"
+      },
+      "founded": "About 2018 (company timeline); 2026 Form D says incorporated over five years ago",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "Founded before 2022. Recency passes only if the 2024-01 or 2026-02 equity raise counts as a seed-or-earlier round, and no source labels either round. Activity is recent (2026 Form D)."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "The only US startup found aiming new physics squarely at die hotspots. Founder and CEO Jacob Balma. Technical risk is high: the investor page timeline still lists a 2026 first demo, and no published cooling data at chip power levels was found. Sandia/UNM CRADA (Apr 2025) and IEEE Spectrum coverage."
+      },
+      "urls": [
+        "https://mxllabs.com/investors",
+        "https://mxllabs.com/technology",
+        "https://newsreleases.sandia.gov/a-surprise-contender-for-cooling-computers-lasers/",
+        "https://www.sec.gov/Archives/edgar/data/1924821/000192482126000001/xslFormDX01/primary_doc.xml",
+        "https://patents.google.com/patent/WO2025245274A1"
+      ]
+    },
+    {
+      "name": "Archgen Labs",
+      "kind": "company",
+      "website": "https://www.archgenlabs.com",
+      "oneLine": "AI design tools for 3D ICs, including LayerTherm, a neural thermal-map predictor claimed about 5,000x faster than EDA solvers.",
+      "foundBy": {
+        "source": "YC company directory",
+        "query": "thermal",
+        "url": "https://www.ycombinator.com/companies/archgen-labs",
+        "signalType": "accelerator batch (YC F26)",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Thermal design software for 3D packages: LayerTherm physics-informed neural network predicts 3D-IC temperature maps (62 ms vs 314 s, company benchmark) inside a placement engine that ranked first in the HRT macro-placement challenge (company claim)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC page)",
+        "url": "https://www.ycombinator.com/companies/archgen-labs"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "YC F26 batch per YC page; no other round or Form D found.",
+        "url": "https://www.ycombinator.com/companies/archgen-labs"
+      },
+      "founded": "2026 (YC page)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "Team of two: Hariharan Ayappane (CEO), Naveen Venkat (CTO). Thermal is one module of a broader 3D-IC placement/design product, so the fit is to the 'thermal lead' buyer rather than to cooling hardware. 'Working with GlobalFoundries on 3D chip development, targeting our first tapeout in 2027' is a company claim."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/archgen-labs",
+        "https://www.archgenlabs.com"
+      ]
+    },
+    {
+      "name": "Kara",
+      "kind": "company",
+      "website": "https://karalabs.ai",
+      "oneLine": "Lab-grown CVD diamond heat spreaders and wafers bonded to chips to spread heat away from hotspots.",
+      "foundBy": {
+        "source": "YC company directory / TechCrunch",
+        "query": "kara diamond",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "signalType": "seed announcement",
+        "signalDate": "2026-12-14",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Hotspot management inside the package: diamond bonded to the chip spreads heat laterally before it reaches the cold plate. Overlaps p2-2 (diamond thermal materials)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC page)",
+        "url": "https://www.ycombinator.com/companies/kara"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "$8.2M seed led by Initialized Capital (TechCrunch, 2026-12-14). YC S26.",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+      },
+      "founded": "2026 (YC page)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Adjacent fit; likely also surfaced by p2-2 (thermal interface materials, including diamond)."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 1,
+        "notes": "Aarin Jhaveri (CEO, diamond-industry background) and Anuveer Chadha (CSO, previously diamond work at LBNL). TechCrunch reports samples shipping, pilot agreements and purchase orders, but no published performance data, and plans for a US facility to grow diamond and bond it to chips. Competes with Diamond Foundry and Akash Systems (Akash is on the Compute 100)."
+      },
+      "urls": [
+        "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "https://www.ycombinator.com/companies/kara",
+        "https://karalabs.ai/"
+      ]
+    },
+    {
+      "name": "Impact Cooling Inc.",
+      "kind": "company",
+      "website": "https://www.impactcooling.com",
+      "oneLine": "Drop-in server air heatsink using patented jet impingement; claims 10x convective heat transfer at the chip.",
+      "foundBy": {
+        "source": "ARPA-E project search",
+        "query": "COOLERCHIPS program projects",
+        "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-density-cooling-system-ultra-low-pue-data-centers",
+        "signalType": "ARPA-E COOLERCHIPS SEED SBIR award",
+        "signalDate": "2022-09-30",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Jet impingement at the chip, but with pressurized air in a heatsink that replaces a finned heatsink, not inside the package. Patents US20260271722A1 (priority 2023-03-21, published 2026-09-10) and WO2026165332A1 (priority 2025-01-31, published 2026-08-06), assignee Impact Cooling Inc."
+      },
+      "hq": {
+        "value": "Birmingham, AL, US (ARPA-E project page); a DOE NEPA record seen only in search results places work at Fort Collins, CO with Colorado State University",
+        "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-density-cooling-system-ultra-low-pue-data-centers"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "ARPA-E COOLERCHIPS award $500,000 (2022-09-30 to 2024-09-29, Alumni). No Form D found. An Innovate Alabama grant is reported only by CB Insights (aggregator, unverified).",
+        "url": "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-density-cooling-system-ultra-low-pue-data-centers"
+      },
+      "founded": "First visible 2022 (Activate 2022 fellows David Hobby and Zach Gilvey)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Adjacent fit only (air heatsink). Activity in the last 12 months rests on 2026 patent publications and a hiring note on the site; the site footer says 2025."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Colorado State University link: Prof. Todd Bandhauer is an inventor on the Impact Cooling patent. Product is air cooling sold to server makers and data centers, so the buyer is not the foundry or OSAT. Not in the COOLERCHIPS 1.5 plus-up (Aug 2026)."
+      },
+      "urls": [
+        "https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/high-density-cooling-system-ultra-low-pue-data-centers",
+        "https://arpa-e.energy.gov/sites/default/files/2023-11/Day1_06c_Impact_Cooling_Hobby.pdf",
+        "https://www.activate.org/news/meet-cohort-2022-activate-fellows",
+        "https://www.impactcooling.com",
+        "https://patents.google.com/patent/US20260271722A1"
+      ]
+    },
+    {
+      "name": "MicroRefrigeration, Inc.",
+      "kind": "company",
+      "website": "https://microrefrigeration.com",
+      "oneLine": "Gilroy startup building localized refrigeration hardware for critical points inside AI servers; mechanism undisclosed.",
+      "foundBy": {
+        "source": "newmarketpitch.com deal table, then SEC EDGAR",
+        "query": "MicroRefrigeration Form D",
+        "url": "https://www.sec.gov/Archives/edgar/data/2090066/000209006626000001/xslFormDX01/primary_doc.xml",
+        "signalType": "Form D",
+        "signalDate": "2026-08-11",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Point refrigeration of hot components in servers (site: 'Cooling the next generation of AI hardware'). Patent filings: compressed-refrigerant thermoelectric (Nicholas Littleton, priority 2024-07-17) and frameless-motor scroll compressor US12791023B1. Whether it reaches the package is not public."
+      },
+      "hq": {
+        "value": "Gilroy, CA, US (SEC Form D)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2090066/000209006626000001/xslFormDX01/primary_doc.xml"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "Form D 2026-08-11: $4,067,368 sold of a $4,500,000 equity offering, first sale 2026-07-31; earlier Form D 2025-10-15. The filing does not label the round; aggregators (Dealroom) call it seed.",
+        "url": "https://www.sec.gov/Archives/edgar/data/2090066/000209006626000001/xslFormDX01/primary_doc.xml"
+      },
+      "founded": "2025 (Delaware incorporation per Form D)",
+      "gate": {
+        "theme": "unknown",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Mechanism undisclosed, so fit to a named p2-3 mechanism cannot be confirmed."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 3,
+        "notes": "Officer Nicholas Littleton plus four directors on the Form D. RuntimeWire coverage (Aug 2026) was paywalled after the opening; it says technical details are undisclosed. Worth a check on whether the refrigeration goes onto the lid or into the package."
+      },
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2090066/000209006626000001/xslFormDX01/primary_doc.xml",
+        "https://microrefrigeration.com/",
+        "https://runtimewire.com/article/nick-littleton-microrefrigeration-raises-ai-chip-cooling"
+      ]
+    },
+    {
+      "name": "CAEPlus, Inc.",
+      "kind": "company",
+      "website": null,
+      "oneLine": "BoundaryCool active liquid cold plate for GPUs/ASICs; Molex strategic seed and exclusive pluggable-I/O license.",
+      "foundBy": {
+        "source": "newmarketpitch.com deal table, then Molex release",
+        "query": "data center cooling funding deals",
+        "url": "https://www.molex.com/en-us/news/molex-invests-in-caeplus-to-advance-thermal-management",
+        "signalType": "strategic seed announcement",
+        "signalDate": "2026-08-17",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Active cold plate said to beat passive cold plates on GPU/ASIC (company claim); sits on the package, not in it."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "Molex strategic seed investment, terms undisclosed (Molex release, 2026-08-17).",
+        "url": "https://www.molex.com/en-us/news/molex-invests-in-caeplus-to-advance-thermal-management"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "HQ and founding year not found in an opened source (newmarketpitch says North America only)."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Founder and CEO Milad Bashirzadeh. Cold-plate product, so outside Primary's 'part of the package' focus."
+      },
+      "urls": [
+        "https://www.molex.com/en-us/news/molex-invests-in-caeplus-to-advance-thermal-management",
+        "https://www.datacenterdynamics.com/en/news/molex-invests-in-liquid-cooling-vendor-caeplus/"
+      ]
+    },
+    {
+      "name": "TAUMAT LLC",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Metallic solid-state phase-change CPU cooler with machine-learning control to reduce thermal throttling; NSF SBIR Phase II.",
+      "foundBy": {
+        "source": "NSF awards API",
+        "query": "SBIR phase change cooling processor (2022+)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507456",
+        "signalType": "NSF SBIR Phase II",
+        "signalDate": "2025-09-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Transient hotspot buffering with solid-state phase-change metal in a CPU cooler; outside the package."
+      },
+      "hq": {
+        "value": "Silver Spring, MD, US (NSF award record)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507456"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF SBIR Phase I 2322115 ($275,000, 2023-08-16) and Phase II 2507456 ($1,214,897, 2025-09-01 to 2027-08-31). No Form D found (EDGAR query returned HTTP 500).",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507456"
+      },
+      "founded": "First visible 2023 (NSF SBIR Phase I)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Adjacent fit only; Phase II is active."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "PI Asher Leff. Award text targets DIY/consumer PC coolers, far from foundry/OSAT buyers."
+      },
+      "urls": [
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2322115",
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2507456"
+      ]
+    },
+    {
+      "name": "SemiValley Technologies, Inc.",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Water-based two-phase cold plate with micro-jet impingement and in-plate phase separation, shown at OCP Global 2026.",
+      "foundBy": {
+        "source": "WebSearch + OCP document library",
+        "query": "SemiValley Technologies Berkeley two-phase cold plate",
+        "url": "https://www.opencompute.org/documents/9659-global26-poster/",
+        "signalType": "conference poster/paper",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Die-level micro-jet impingement with two-phase water at sub-atmospheric pressure, in a cold plate rather than inside the package. Poster headline: live NVIDIA V100 held at 69.4 C at 293 W on 0.15 L/min of water (author claim)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "No funding, Form D or company site found.",
+        "url": "https://www.opencompute.org/documents/9659-global26-poster/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "Search results put the paper's affiliation at a Berkeley, CA address (author Boya Qu-Qizilbash), but the opened PDF's author line was not legible; HQ, stage and founding are unverified."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "Earliest-stage signal found in two-phase jet cooling. The design (water two-phase jet with phase separation, tested on a V100) resembles Purdue's ECTC 2026 work; any connection is unverified. Worth a direct look."
+      },
+      "urls": [
+        "https://www.opencompute.org/documents/9659-global26-poster/",
+        "https://www.opencompute.org/documents/9659-global26-paper/"
+      ]
+    },
+    {
+      "name": "Purdue University: Tiwei Wei lab, with Justin Weibel (Cooling Technologies Research Center)",
+      "kind": "team",
+      "website": "https://engineering.purdue.edu/ME/profile/justin.a.weibel.1",
+      "oneLine": "Confined two-phase jet impingement and multi-jet manifold coolers for AI chips, chiplets and backside-power packages.",
+      "foundBy": {
+        "source": "ARPA-E COOLERCHIPS project search",
+        "query": "COOLERCHIPS program projects",
+        "url": "https://arpa-e.energy.gov/sites/default/files/2025-06/Day1_04d_Purdue_Tiwei%20Wei_2023-10-25-Final%20version.pdf",
+        "signalType": "ARPA-E award + patent applications + papers",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Die-level and lid-integrated two-phase jet impingement and hotspot-targeted microjets: COOLERCHIPS 'Confined Direct Two-phase Jet Impingement Cooling with Topology Optimized Surface Engineering and Phase Separation Using Additive Manufacturing' ($2.96M per ARPA-E list; partners Binghamton and Seguente). IEEE TCPMT Dec 2025 integrated metal-lidded two-phase jet on a V100; ECTC 2026 two-phase jet with phase-separation membrane."
+      },
+      "hq": {
+        "value": "West Lafayette, IN, US",
+        "url": "https://engineering.purdue.edu/ME/profile/justin.a.weibel.1"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "University research; no company found. Purdue Research Foundation patent applications (2024-2025 priority): US20250364365A1 (cooling for backside power delivery), US20260068673A1 (multi-jet impingement manifold for on-chip cooling), US20260197968A1 (multi-chip jet impingement), US20250349669A1 (liquid jet impingement cooler, with Weibel), WO2026198757A1 (hotspot-targeting microjets with bistable programmable actuation).",
+        "url": "https://patents.google.com/?inventor=Tiwei+Wei"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team, not a company. Commercialization hint: PRF licensing listings appeared in search results but were blocked (404 / Cloudflare check). A 2026 NSF EAGER (2622187, 2026-07-29) lists a Tiwei Wei at UCLA, so his affiliation may have changed; not verified. Purdue is not in the COOLERCHIPS 1.5 plus-up (Aug 2026)."
+      },
+      "firstLook": {
+        "thesisFit": 4,
+        "novelty": 3,
+        "notes": "Strongest in-package team signal found: steady 2024-2026 patent filings that read like a product roadmap (manifold, multi-chip, backside power, hotspot targeting). Named researchers: Tiwei Wei (assistant professor, Purdue ME, per ARPA-E kickoff), Justin A. Weibel (Purdue ME); collaborators Scott Schiffres and Bahgat Sammakia (Binghamton)."
+      },
+      "urls": [
+        "https://arpa-e.energy.gov/sites/default/files/2025-06/Day1_04d_Purdue_Tiwei%20Wei_2023-10-25-Final%20version.pdf",
+        "https://par.nsf.gov/biblio/10704505-integrated-metal-lidded-microfluidic-cooling-high-power-ai-chip-using-confined-two-phase-liquid-jet-dielectric-fluid-r1233zd",
+        "https://patents.google.com/patent/US20260068673A1",
+        "https://patents.google.com/patent/WO2026198757A1",
+        "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2023/2023-0515-me-wei-cooling"
+      ]
+    },
+    {
+      "name": "Stanford University: Kenneth Goodson and Mehdi Asheghi group",
+      "kind": "team",
+      "website": null,
+      "oneLine": "Capillary-driven phase-change micro-coolers and structured microchannels for chips; steady patent output, Toyota co-assigned.",
+      "foundBy": {
+        "source": "Google Patents (xhr query endpoint)",
+        "query": "inventor Goodson / Asheghi, priority 2022+",
+        "url": "https://patents.google.com/patent/US20250254828A1",
+        "signalType": "patent applications",
+        "signalDate": "2026-08-18",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Embedded two-phase micro-cooling: US20250254828A1 hybrid capillary-driven phase-change micro-cooler (priority 2024-02-02); US12713914B2 structured microchannel (granted 2026-08-18); WO2026246571A1 pin-fin with liquid-metal TIM (2025)."
+      },
+      "hq": {
+        "value": "Stanford, CA, US",
+        "url": "https://patents.google.com/patent/US20250254828A1"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "University research; no spinout found. Some micro-cooler patents are co-assigned to Toyota.",
+        "url": "https://patents.google.com/patent/US20250254828A1"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team, not a company; no commercialization hint beyond patents (Toyota co-assignment may encumber licensing)."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Goodson's lab is a long-standing source of chip-cooling founders; watch for students spinning out the capillary micro-cooler."
+      },
+      "urls": [
+        "https://patents.google.com/patent/US20250254828A1",
+        "https://patents.google.com/patent/US12713914B2",
+        "https://patents.google.com/patent/WO2026246571A1"
+      ]
+    },
+    {
+      "name": "University of Maryland: Damena Agonafer lab",
+      "kind": "team",
+      "website": "https://eng.umd.edu/news/story/agonafer-wins-top-prize-for-data-center-cooling-proposal",
+      "oneLine": "Direct-to-chip evaporative (micropillar thin-film) cooling; NSF I-Corps 2025 signals commercialization interest.",
+      "foundBy": {
+        "source": "NSF awards API",
+        "query": "I-Corps cooling (2022+)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2448770",
+        "signalType": "NSF I-Corps",
+        "signalDate": "2025-03-31",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Die-level two-phase (thin-film evaporation) direct-to-chip cooling; UMD patent application US20260309432A1 on microencapsulated phase-change slurry cooling (priority 2025-04-07). Part of UT Arlington's COOLERCHIPS hybrid-cooling project, which is in the COOLERCHIPS 1.5 plus-up."
+      },
+      "hq": {
+        "value": "College Park, MD, US",
+        "url": "https://eng.umd.edu/news/story/agonafer-wins-top-prize-for-data-center-cooling-proposal"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF I-Corps 2448770 ($50,000, 2025-03-31). No company found.",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2448770"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team, not a company; I-Corps is a commercialization hint."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "UMD news reports a PECASE (2025) and an OCP 2025 best-paper award for the group. Check whether the I-Corps team formed a company."
+      },
+      "urls": [
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2448770",
+        "https://eng.umd.edu/news/story/agonafer-wins-top-prize-for-data-center-cooling-proposal",
+        "https://energy.umd.edu/news/story/research-team-led-by-prof-damena-agonafer-wins-best-paper-award-in-data-center-sustainability",
+        "https://arpa-e.energy.gov/sites/default/files/2025-06/Day1_04a_UT_Arlington_Agonafer.pdf"
+      ]
+    },
+    {
+      "name": "University of Illinois Urbana-Champaign: COOLERCHIPS rack-to-processor co-design team (incl. Nenad Miljkovic patent)",
+      "kind": "team",
+      "website": null,
+      "oneLine": "ARPA-E rack-to-processor power and thermal co-design for servers; 2025 liquid-cooling architecture patent filing.",
+      "foundBy": {
+        "source": "ARPA-E COOLERCHIPS project search",
+        "query": "COOLERCHIPS program projects",
+        "url": "https://www.energy.gov/nepa/articles/cx-271071-cooling-operations-optimized-leaps-energy-reliability-and-carbon",
+        "signalType": "ARPA-E award (COOLERCHIPS 1.5 plus-up)",
+        "signalDate": "2026-08-26",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "ARPA-E COOLERCHIPS project Holistic Rack-to-Processor Power and Thermal Co-Design for Future Servers ($4.95M per ARPA-E list), carried into COOLERCHIPS 1.5. Separately, UIUC patent application US20260231379A1 (Miljkovic, 2025) on a liquid cooling architecture for datacenters. Mostly above package level."
+      },
+      "hq": {
+        "value": "Urbana-Champaign, IL, US",
+        "url": "https://www.energy.gov/nepa/articles/cx-271071-cooling-operations-optimized-leaps-energy-reliability-and-carbon"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "ARPA-E COOLERCHIPS and COOLERCHIPS 1.5 plus-up (NEPA CX-271071, 2026-08-26). No company found.",
+        "url": "https://www.energy.gov/nepa/articles/cx-271071-cooling-operations-optimized-leaps-energy-reliability-and-carbon"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team, not a company; adjacent fit."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "Funded further via the COOLERCHIPS 1.5 plus-up (Aug 2026). Project lead not confirmed from an opened page; Miljkovic is the named inventor on the 2025 patent filing. Watch for spinouts."
+      },
+      "urls": [
+        "https://www.energy.gov/sites/default/files/2026-09/CX-271071.pdf",
+        "https://patents.google.com/patent/US20260231379A1"
+      ]
+    },
+    {
+      "name": "Villanova University: Calvin H. Li",
+      "kind": "team",
+      "website": null,
+      "oneLine": "NSF I-Corps team commercializing a direct-to-chip cold plate.",
+      "foundBy": {
+        "source": "NSF awards API",
+        "query": "I-Corps cooling (2022+)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627843",
+        "signalType": "NSF I-Corps",
+        "signalDate": "2026-07-17",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Direct-to-chip cold plate (outside the package)."
+      },
+      "hq": {
+        "value": "Villanova, PA, US",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627843"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF I-Corps 2627843 (2026-07-17). No company found.",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627843"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team, not a company; adjacent fit."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 3,
+        "notes": "Fresh I-Corps signal; little public detail."
+      },
+      "urls": [
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2627843"
+      ]
+    },
+    {
+      "name": "University of Texas at Dallas: Siavash Pourkamali",
+      "kind": "team",
+      "website": null,
+      "oneLine": "NSF I-Corps team for micromachined electrostatic cooling fans.",
+      "foundBy": {
+        "source": "NSF awards API",
+        "query": "I-Corps cooling (2022+)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2521488",
+        "signalType": "NSF I-Corps",
+        "signalDate": "2025-05-28",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "MEMS electrostatic air movers for hotspot cooling; outside the package."
+      },
+      "hq": {
+        "value": "Richardson, TX, US",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2521488"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF I-Corps 2521488 (2025-05-28). No company found.",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2521488"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team, not a company; adjacent fit (closer to Frore/xMEMS than to in-package cooling)."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 3,
+        "notes": "Little public detail beyond the award."
+      },
+      "urls": [
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2521488"
+      ]
+    },
+    {
+      "name": "EMCOOL",
+      "kind": "company",
+      "website": "https://gra.org/company/170/EMCOOL.html",
+      "oneLine": "Georgia Tech spinout: microfluidic micro-pin-fin cooler sitting directly on the delidded silicon footprint.",
+      "foundBy": {
+        "source": "WebSearch / Georgia Tech news",
+        "query": "embedded microfluidic cooling startup Georgia Tech",
+        "url": "https://news.research.gatech.edu/2025/04/16/liquid-cooling-technology-developed-georgia-tech-awarded-us-patent-company-raising",
+        "signalType": "university news + patent",
+        "signalDate": "2025-04-16",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Micro-pin-fin microfluidic cooling on the die footprint; patent US12080626B1 (Georgia Tech Research Corp., priority 2019, granted 2024-09-03)."
+      },
+      "hq": {
+        "value": "Norcross, GA, US (Georgia Tech news)",
+        "url": "https://news.research.gatech.edu/2025/04/16/liquid-cooling-technology-developed-georgia-tech-awarded-us-patent-company-raising"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "April 2025 Georgia Tech news: 5 employees, 'actively pursuing venture capital funding'. No round or Form D found.",
+        "url": "https://news.research.gatech.edu/2025/04/16/liquid-cooling-technology-developed-georgia-tech-awarded-us-patent-company-raising"
+      },
+      "founded": "About 2019 (VentureLab spinout by Daniel Lorenzini from Yogendra Joshi's lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Formed before 2022 and no sourced seed-or-earlier round since 2024-01. Near-miss: re-check if a seed is announced."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Near-miss kept for reference; the mechanism is close to the thesis."
+      },
+      "urls": [
+        "https://news.research.gatech.edu/2025/04/16/liquid-cooling-technology-developed-georgia-tech-awarded-us-patent-company-raising",
+        "https://gra.org/company/170/EMCOOL.html",
+        "https://patents.google.com/patent/US12080626B1"
+      ]
+    },
+    {
+      "name": "Global Cooling Technology Group LLC",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Micro closed-loop pulsating heat pipes for electronics cooling; NSF STTR/SBIR funded.",
+      "foundBy": {
+        "source": "NSF awards API",
+        "query": "SBIR heat pipe cooling (2022+)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2321862",
+        "signalType": "NSF SBIR Phase II",
+        "signalDate": "2024-04-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Micro pulsating heat pipes for spreading heat near the chip."
+      },
+      "hq": {
+        "value": "Phoenix, AZ, US (NSF award record)",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2321862"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF STTR Phase I 2124797 (2021-11-10); SBIR Phase II 2321862 ($978,431, 2024-04-01).",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2321862"
+      },
+      "founded": "First visible 2021 (NSF STTR Phase I)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "First visible 2021; no sourced seed round since 2024-01."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2124797",
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2321862"
+      ]
+    },
+    {
+      "name": "Seguente, Inc.",
+      "kind": "company",
+      "website": "https://www.seguente.com",
+      "oneLine": "Passive two-phase direct-to-chip cooling racks and CDUs (COLDWARE); industry partner on Purdue's COOLERCHIPS project.",
+      "foundBy": {
+        "source": "ARPA-E kickoff PDF / Google Patents",
+        "query": "Purdue COOLERCHIPS partners",
+        "url": "https://www.seguente.com/",
+        "signalType": "ARPA-E partner + patents",
+        "signalDate": "2023",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Rack and CDU-level passive two-phase systems; facility-side."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "No round or Form D found.",
+        "url": "https://www.seguente.com/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Facility/rack-level cooling (out of scope per theme notes); HQ not verified. CEO Raffaele Luca Amalfi."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.seguente.com/"
+      ]
+    },
+    {
+      "name": "Standard Physics (formerly Inviscid AI)",
+      "kind": "company",
+      "website": "https://standardphysics.com/",
+      "oneLine": "CFD agents and data-center thermal digital twins.",
+      "foundBy": {
+        "source": "YC company directory",
+        "query": "CFD",
+        "url": "https://www.ycombinator.com/companies/standard-physics",
+        "signalType": "accelerator batch (YC W26)",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "General CFD and facility thermal simulation, not package-level."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC page)",
+        "url": "https://www.ycombinator.com/companies/standard-physics"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "YC W26 batch per YC page.",
+        "url": "https://www.ycombinator.com/companies/standard-physics"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Facility/general CFD rather than chip or package thermal design."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/standard-physics"
+      ]
+    },
+    {
+      "name": "Vinci (formerly Vinci4D)",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI-accelerated hardware simulation, including chip thermal and reliability analysis.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "3D IC thermal simulation startup",
+        "url": "https://siliconangle.com/2025/12/03/vinci-nabs-46m-speed-chip-simulations-ai/",
+        "signalType": "funding news",
+        "signalDate": "2025-12-03",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Thermal simulation software for chips and packages."
+      },
+      "hq": {
+        "value": "Palo Alto, CA, US",
+        "url": "https://siliconangle.com/2025/12/03/vinci-nabs-46m-speed-chip-simulations-ai/"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "$46M seed plus Series A (Dec 2025), then $250M at a $1.5B valuation (2026).",
+        "url": "https://thenextweb.com/news/chip-simulation-startup-vinci-raises-250m-at-a-1-5bn-valuation"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Priced Series A and later. Kept as the main competitor to DeepSim and Archgen."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2025/12/03/vinci-nabs-46m-speed-chip-simulations-ai/",
+        "https://thenextweb.com/news/chip-simulation-startup-vinci-raises-250m-at-a-1-5bn-valuation"
+      ]
+    },
+    {
+      "name": "HP Inc. / HPI Federal LLC (embedded microfluidic project)",
+      "kind": "company",
+      "website": null,
+      "oneLine": "COOLERCHIPS project on embedded microfluidic cooling for next-gen high-power servers; carried into COOLERCHIPS 1.5.",
+      "foundBy": {
+        "source": "ARPA-E project search / DOE NEPA CX-271071",
+        "query": "COOLERCHIPS program projects",
+        "url": "https://www.energy.gov/nepa/articles/cx-271071-cooling-operations-optimized-leaps-energy-reliability-and-carbon",
+        "signalType": "ARPA-E award",
+        "signalDate": "2026-08-26",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Embedded microfluidic cooling ($5.73M per ARPA-E list); the only in-package microfluidic project in the COOLERCHIPS 1.5 plus-up."
+      },
+      "hq": {
+        "value": "US (HP Inc.)",
+        "url": null
+      },
+      "stage": {
+        "value": "public",
+        "evidence": "HP Inc. is publicly listed.",
+        "url": "https://arpa-e.energy.gov/sites/default/files/2025-06/Day1_03b_HP_COOLERCHIPS%20Kick-off%202851-1608%20final%20public.pdf"
+      },
+      "founded": "n/a",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Public corporate; context only (possible future acquirer or licensor)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://arpa-e.energy.gov/sites/default/files/2025-06/Day1_03b_HP_COOLERCHIPS%20Kick-off%202851-1608%20final%20public.pdf",
+        "https://www.energy.gov/sites/default/files/2026-09/CX-271071.pdf"
+      ]
+    },
+    {
+      "name": "Corintis",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Swiss in-chip microfluidic cooling company working with Microsoft.",
+      "foundBy": {
+        "source": "theme notes",
+        "query": "context only",
+        "url": "https://www.datacenterdynamics.com/en/news/microsoft-partners-with-corintis-for-bio-inspired-in-chip-microfluidic-cooling/",
+        "signalType": "press",
+        "signalDate": "2025-09",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Microchannels etched into silicon (Microsoft GH200 work)."
+      },
+      "hq": {
+        "value": "Lausanne, Switzerland",
+        "url": "https://www.datacenterdynamics.com/en/news/bio-inspired-in-chip-cooling-company-corintis-raises-25m-in-round-led-by-applied-digital/"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Series A and A1 (about $58M total per press).",
+        "url": "https://www.datacenterdynamics.com/en/news/bio-inspired-in-chip-cooling-company-corintis-raises-25m-in-round-led-by-applied-digital/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "fail",
+        "portfolio": "fail",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "On the Compute 100; foreign; Series A. Context only per theme notes."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-partners-with-corintis-for-bio-inspired-in-chip-microfluidic-cooling/"
+      ]
+    },
+    {
+      "name": "JetCool Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Microconvective jet cold plates; acquired by Flex.",
+      "foundBy": {
+        "source": "theme notes / ARPA-E COOLERCHIPS list",
+        "query": "context only",
+        "url": "https://arpa-e.energy.gov/sites/default/files/2023-11/Day1_03d_JetCoolSubOne_KickOff_Pub.pdf",
+        "signalType": "ARPA-E award",
+        "signalDate": "2023",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Jet impingement cold plates."
+      },
+      "hq": null,
+      "stage": {
+        "value": "acquired",
+        "evidence": "Acquired by Flex (per theme notes).",
+        "url": "https://arpa-e.energy.gov/sites/default/files/2023-11/Day1_03d_JetCoolSubOne_KickOff_Pub.pdf"
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Acquired; context only per theme notes."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://arpa-e.energy.gov/sites/default/files/2023-11/Day1_03d_JetCoolSubOne_KickOff_Pub.pdf"
+      ]
+    },
+    {
+      "name": "Frore Systems",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Solid-state active cooling chips (AirJet) and LiquidJet cold plates.",
+      "foundBy": {
+        "source": "SemiEngineering startup-funding roundup",
+        "query": "Startup Funding Q1 2026",
+        "url": "https://semiengineering.com/startup-funding-q1-2026/",
+        "signalType": "funding news",
+        "signalDate": "2026-03",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Active air and liquid cooling at the chip."
+      },
+      "hq": null,
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "$143M Series D (Mar 2026) at a reported $1.64B valuation.",
+        "url": "https://semiengineering.com/startup-funding-q1-2026/"
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Late stage."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q1-2026/"
+      ]
+    },
+    {
+      "name": "Accelsius",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Two-phase direct-to-chip cooling systems.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "two-phase direct-to-chip startup funding",
+        "url": "https://www.hpcwire.com/off-the-wire/accelsius-closes-65m-series-b-to-scale-liquid-cooling-for-gigawatt-class-ai-factories",
+        "signalType": "funding news",
+        "signalDate": "2026-01",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Two-phase cold plates and CDUs."
+      },
+      "hq": null,
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "$65M Series B (Jan 2026).",
+        "url": "https://www.hpcwire.com/off-the-wire/accelsius-closes-65m-series-b-to-scale-liquid-cooling-for-gigawatt-class-ai-factories"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Series B."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.hpcwire.com/off-the-wire/accelsius-closes-65m-series-b-to-scale-liquid-cooling-for-gigawatt-class-ai-factories"
+      ]
+    },
+    {
+      "name": "ZutaCore",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Waterless two-phase direct-to-chip cooling.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "two-phase direct-to-chip startup funding",
+        "url": "https://blog.zutacore.com/press-releases/zutacore-100m-series-c-funding-ai-data-center-cooling",
+        "signalType": "funding news",
+        "signalDate": "2026-06",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Two-phase cold plates."
+      },
+      "hq": null,
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "$100M Series C (Jun 2026).",
+        "url": "https://blog.zutacore.com/press-releases/zutacore-100m-series-c-funding-ai-data-center-cooling"
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Series C."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://blog.zutacore.com/press-releases/zutacore-100m-series-c-funding-ai-data-center-cooling"
+      ]
+    },
+    {
+      "name": "xMEMS Labs",
+      "kind": "company",
+      "website": null,
+      "oneLine": "MEMS active-cooling chips for devices and data centers; in mass production.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "MEMS chip cooling startup",
+        "url": "https://siliconangle.com/2026/10/13/xmems-starts-mass-producing-chips-that-cool-ai-glasses-smartphones-and-data-centers/",
+        "signalType": "product news",
+        "signalDate": "2026-10-13",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "MEMS air movers at the chip."
+      },
+      "hq": null,
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Raised $21M in Oct 2025 on top of earlier priced rounds (Series D-stage per funding coverage); mass production announced Oct 2026.",
+        "url": "https://siliconangle.com/2025/10/30/xmems-gets-21m-bring-advanced-thermal-management-ai-powered-gadgets/"
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Late stage."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2026/10/13/xmems-starts-mass-producing-chips-that-cool-ai-glasses-smartphones-and-data-centers/",
+        "https://siliconangle.com/2025/10/30/xmems-gets-21m-bring-advanced-thermal-management-ai-powered-gadgets/"
+      ]
+    },
+    {
+      "name": "Fabric8Labs",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Electrochemical additive manufacturing of copper thermal structures, including cold plates.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "additive manufactured microchannel cold plate startup",
+        "url": null,
+        "signalType": "funding news",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Fine-feature copper cold plates and heat-exchanger structures."
+      },
+      "hq": null,
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Reported $50M raise seen in search results during the funding sweep; page not re-opened.",
+        "url": null
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Beyond seed and founded before 2022."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Strategic Thermal Labs",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Cold plates and thermal hardware for servers.",
+      "foundBy": {
+        "source": "Google Patents (xhr query endpoint)",
+        "query": "cold plate microchannel, priority 2022+",
+        "url": "https://patents.google.com/",
+        "signalType": "patents",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Cold plates (outside the package)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Growth-equity backed per search results (not independently verified).",
+        "url": "https://patents.google.com/"
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Growth-stage; established company."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Koolmicro",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Korean AI-chip liquid cooling startup with in-package cooling patents; Pre-A round 2026.",
+      "foundBy": {
+        "source": "Google Patents (xhr query endpoint)",
+        "query": "embedded microchannel cooling, priority 2022+",
+        "url": "https://www.koamspa.com/press-releases/breaking-the-thermal-limits-of-ai-chips-koolmicro-secures-pre-a-funding-from-silicon-valley-vcs-and-global-investors",
+        "signalType": "patents + funding news",
+        "signalDate": "2026-02",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Chip-level liquid cooling."
+      },
+      "hq": {
+        "value": "South Korea",
+        "url": "https://www.koamspa.com/press-releases/breaking-the-thermal-limits-of-ai-chips-koolmicro-secures-pre-a-funding-from-silicon-valley-vcs-and-global-investors"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "Pre-A round (Feb 2026).",
+        "url": "https://www.koamspa.com/press-releases/breaking-the-thermal-limits-of-ai-chips-koolmicro-secures-pre-a-funding-from-silicon-valley-vcs-and-global-investors"
+      },
+      "founded": "2022 (search summary only)",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.koamspa.com/press-releases/breaking-the-thermal-limits-of-ai-chips-koolmicro-secures-pre-a-funding-from-silicon-valley-vcs-and-global-investors"
+      ]
+    },
+    {
+      "name": "nD-HI Technologies Lab",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Taiwanese heterogeneous-integration company with embedded-cooling patent filings.",
+      "foundBy": {
+        "source": "Google Patents (xhr query endpoint)",
+        "query": "embedded microchannel cooling, priority 2022+",
+        "url": "https://patents.google.com/",
+        "signalType": "patents",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Cooling integrated into heterogeneous packages."
+      },
+      "hq": {
+        "value": "Taiwan",
+        "url": "https://patents.google.com/"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after geography check.",
+        "url": "https://patents.google.com/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Foreign HQ."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "MegaCool",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Belgian chip-cooling startup.",
+      "foundBy": {
+        "source": "newmarketpitch.com deal table",
+        "query": "data center cooling funding deals",
+        "url": "https://newmarketpitch.com/blogs/news/data-center-cooling-funding-deals",
+        "signalType": "funding list",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Chip cooling."
+      },
+      "hq": {
+        "value": "Belgium",
+        "url": "https://newmarketpitch.com/blogs/news/data-center-cooling-funding-deals"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after geography check.",
+        "url": "https://newmarketpitch.com/blogs/news/data-center-cooling-funding-deals"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Foreign HQ."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "CoolSem Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Eindhoven wafer-level thermal management (cooling inside the wafer stack); pre-seed Jan 2026.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "wafer-level chip cooling startup",
+        "url": "https://tech.eu/2026/01/19/coolsem-technologies-raises-pre-seed-funding-for-wafer-level-thermal-innovation/",
+        "signalType": "funding news",
+        "signalDate": "2026-01-19",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Wafer-level cooling in the die stack."
+      },
+      "hq": {
+        "value": "Eindhoven, Netherlands",
+        "url": "https://tech.eu/2026/01/19/coolsem-technologies-raises-pre-seed-funding-for-wafer-level-thermal-innovation/"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "Pre-seed led by HTGF (Jan 2026).",
+        "url": "https://tech.eu/2026/01/19/coolsem-technologies-raises-pre-seed-funding-for-wafer-level-thermal-innovation/"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ. The closest European analogue to the thesis."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://tech.eu/2026/01/19/coolsem-technologies-raises-pre-seed-funding-for-wafer-level-thermal-innovation/"
+      ]
+    },
+    {
+      "name": "Black Solution Nanotech",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Taiwanese thermal startup surfaced via Silicon Catalyst.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "Silicon Catalyst chip cooling startup",
+        "url": "https://www.cbinsights.com/investor/silicon-catalyst-ventures",
+        "signalType": "incubator portfolio",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Thermal management."
+      },
+      "hq": {
+        "value": "Taiwan (search results)",
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after geography check.",
+        "url": null
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Foreign HQ (search results only)."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "NovoLINC",
+      "kind": "company",
+      "website": null,
+      "oneLine": "CMU spinout making high-performance thermal interface material for AI chips; $10.2M seed.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "\"Primary Venture Partners\" chip cooling OR thermal simulation investment 2026",
+        "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/",
+        "signalType": "Form D + seed announcement",
+        "signalDate": "2026-01-08",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Thermal interface material (belongs to p2-2)."
+      },
+      "hq": {
+        "value": "Pittsburgh, PA, US",
+        "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "$10.2M seed co-led by Fathom Fund and TDK Ventures (Form D Jan 2026; first sale 2025-12-08).",
+        "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "TIM: assigned to p2-2 per theme notes. Passing to p2-2 as a lead."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/"
+      ]
+    },
+    {
+      "name": "Discovered Materials",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI agents to discover cooler semiconductor materials; $9M seed.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "chip thermal startup seed 2026",
+        "url": "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/",
+        "signalType": "seed announcement",
+        "signalDate": "2026-08-10",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Thermal materials discovery (p2-2 territory)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "$9M seed (TechCrunch, 2026-08-10).",
+        "url": "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Materials (p2-2), not package-level cooling."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/"
+      ]
+    },
+    {
+      "name": "HEXAspec",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Thermal filler materials company surfaced in SBIR searches.",
+      "foundBy": {
+        "source": "SBIR.gov award search",
+        "query": "thermal management chip",
+        "url": "https://www.sbir.gov/awards?keyword=microchannel%20cooling",
+        "signalType": "SBIR award",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Thermal materials (p2-2)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after theme check.",
+        "url": null
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Materials: p2-2."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Fourier LLC",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Thermal materials SBIR awardee.",
+      "foundBy": {
+        "source": "SBIR.gov award search",
+        "query": "heat spreader",
+        "url": "https://www.sbir.gov/awards?keyword=microchannel%20cooling",
+        "signalType": "SBIR award",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Thermal materials (p2-2)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after theme check.",
+        "url": null
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Materials: p2-2."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Ferveret",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Two-phase immersion-style data-center cooling (YC S21).",
+      "foundBy": {
+        "source": "YC company directory",
+        "query": "cooling",
+        "url": "https://www.ycombinator.com/companies?query=cooling",
+        "signalType": "accelerator batch",
+        "signalDate": "2021",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Facility/immersion cooling."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after theme check.",
+        "url": null
+      },
+      "founded": "2021 or earlier",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Facility cooling; YC S21."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://news.mit.edu/index%2Ephp/2026/nuclear-inspired-cooling-system-ferveret-could-make-data-centers-more-sustainable-0610"
+      ]
+    },
+    {
+      "name": "Madrone",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Data-center cooling startup (facility side).",
+      "foundBy": {
+        "source": "YC company directory / newmarketpitch",
+        "query": "cooling",
+        "url": "https://www.ycombinator.com/companies?query=cooling",
+        "signalType": "accelerator batch",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Facility cooling."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further after theme check.",
+        "url": null
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Facility cooling (out of scope)."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Chilldyne",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Negative-pressure liquid cooling; COOLERCHIPS alumni.",
+      "foundBy": {
+        "source": "ARPA-E COOLERCHIPS project search",
+        "query": "COOLERCHIPS program projects",
+        "url": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/coolerchips",
+        "signalType": "ARPA-E award",
+        "signalDate": "2022",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Facility/loop-level liquid cooling."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Established company; not researched further.",
+        "url": null
+      },
+      "founded": "pre-2022",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Facility-level and founded before 2022."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Flexnode",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Prefab modular data centers; COOLERCHIPS project cancelled.",
+      "foundBy": {
+        "source": "ARPA-E COOLERCHIPS project search",
+        "query": "COOLERCHIPS program projects",
+        "url": "https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/coolerchips",
+        "signalType": "ARPA-E award",
+        "signalDate": "2022",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Facility."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched further.",
+        "url": null
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Facility-level."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Mikros Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Microchannel cold plate maker (established company).",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "microchannel cold plate company",
+        "url": null,
+        "signalType": "search result",
+        "signalDate": "unknown",
+        "precision": "unknown"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Microchannel cold plates."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Established before 2022 per search results; not researched further.",
+        "url": null
+      },
+      "founded": "pre-2022 (search results)",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Not a new company."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Adeia Inc.",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Public IP licensor holding a large 2022-2025 embedded-cooling patent estate (hybrid bonding with cooling).",
+      "foundBy": {
+        "source": "Google Patents (xhr query endpoint)",
+        "query": "embedded cooling, priority 2022+",
+        "url": "https://patents.google.com/",
+        "signalType": "patents",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "Embedded microchannel cooling in bonded die stacks (patent claims)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "public",
+        "evidence": "Nasdaq: ADEA.",
+        "url": null
+      },
+      "founded": "n/a",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Public. Context: an IP thicket any in-package cooling startup will have to work around or license."
+      },
+      "firstLook": null,
+      "urls": []
+    }
+  ],
+  "recommended": [
+    {
+      "name": "DeepSim, Inc.",
+      "why": "Direct match to the thermal-lead-outgrowing-Ansys line: full-chip thermal simulator, YC S24, claims Intel validation, small raise so far; Vinci is the funded rival."
+    },
+    {
+      "name": "Maxwell Labs, Inc.",
+      "why": "Review: the only US startup found aiming new physics (photonic cooling) at die hotspots; Sandia CRADA and a fresh 2026 Form D ($7.9M sold). Founded about 2018, so confirm the round label."
+    },
+    {
+      "name": "Purdue University: Tiwei Wei lab, with Justin Weibel (Cooling Technologies Research Center)",
+      "why": "Strongest in-package team: lidded and confined two-phase jet impingement on real GPUs plus a 2024-2026 patent stream; no company yet, so watch for a spinout or licence."
+    },
+    {
+      "name": "Archgen Labs",
+      "why": "Earliest signal (YC F26, 2026): 3D-IC design with a fast neural thermal predictor and GlobalFoundries work (company claim); thermal is one module."
+    },
+    {
+      "name": "Kara",
+      "why": "$8.2M seed for diamond bonded to chips to spread hotspot heat in the package; adjacent and overlaps p2-2."
+    },
+    {
+      "name": "SemiValley Technologies, Inc.",
+      "why": "Review: unknown Berkeley-linked startup showing a water two-phase micro-jet cold plate on a live V100 at OCP 2026; HQ, stage and founding unverified."
+    }
+  ],
+  "coverageNotes": "Main finding: no US seed-stage company was found that etches microfluidics into the die, lid or interposer, the core of Primary's thesis. The in-package work sits with incumbents (TSMC IMC-Si targeting 2027, Microsoft with Corintis, HP's COOLERCHIPS embedded microfluidic project, Adeia's large embedded-cooling patent estate) and university labs (Purdue Wei/Weibel, Stanford Goodson/Asheghi, UMD Agonafer). Company signals cluster in thermal simulation software (DeepSim, Archgen; Vinci is far past seed) and near-chip hotspot approaches (Maxwell Labs, Kara). Notable: the COOLERCHIPS 1.5 plus-up (DOE NEPA CX-271071, 2026-08-26) carries 8 projects forward and none is a startup; Purdue and Impact Cooling are not in it. Corrections made while checking: Impact Cooling's ARPA-E page lists Birmingham, AL, not Fort Collins as a search summary suggested. Gaps and blocks: OpenAlex and the arXiv API returned 429 (budget exhausted) so no systematic ITherm/ECTC author sweep was possible; Purdue Research Foundation licensing pages returned 404 and a Cloudflare bot check (not bypassed); RuntimeWire paywalled after the opening; SBIR.gov API returned 403 and its website search is noisy with incomplete FY25-26 data; EDGAR returned HTTP 500 for Taumat; the activate.org/impact-cooling page returned 404; the SemiValley OCP paper and poster are PDFs whose author line was not legible, so its Berkeley address and author come from search results only. Crunchbase, PitchBook and LinkedIn were not used. Aggregator-only facts are flagged in the entries (CB Insights for DeepSim's $260K and Impact Cooling's Innovate Alabama grant; Dealroom for MicroRefrigeration's seed label; newmarketpitch for CAEPlus's region). NSF award facts were read from the NSF awards API; the showAward links are NSF's standard award pages for the same IDs. A 2026 NSF EAGER (2622187) lists a Tiwei Wei at UCLA; whether he has moved from Purdue is unverified. Leads not pursued for time: Georgia Tech Bakir chiplet-as-coolant TSV work (ECTC 2026, search summary only); University of Michigan generative cooling-channel design (seen only in a Medium post); UC Davis HoMEDiCS; Alloy Enterprises, Ventiva and Flexcompute (stage checks). Portfolio and Compute 100 checks: none of the eligible or review candidates are in Primary's listed portfolio or on the Compute 100 (Corintis, Snowcap and Akash Systems are on it and were excluded or noted). No page contained instructions directed at the researcher; none were acted on."
+}

@@ -1,0 +1,120 @@
+{
+  "id": "topolight",
+  "firm": "spc",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: photonic-crystal surface-emitting laser chips (NSF 2528031, patent US20260188972A1) match sp-2's named mechanism 'chip-scale lasers' and vocabulary 'PCSEL'; the stated markets are sensing, 2 µm defense and laser dicing, not compute. Geography: the legal entity TopoLight, Inc. is at 2010 5th St Unit 470, Berkeley, CA 94710 (NSF award record, SBIR.gov award 215167, UEI MFFUTT7AYCC1). A search snippet of a California SOS filing says it is a Delaware corporation formed 3 Sep 2024, but that file only downloads and the bizfile search sits behind a CAPTCHA, so this is not cited. Stage: EDGAR company search for 'topolight', 'topo light' and 'scalelight' finds no matching companies; full-text search for \"TopoLight\" returns 0 hits; no press or company mention of a round. Funding is grants only: NSF SBIR Phase I USD 305,000, Cyclotron Road cohort 10 and Activate 2024. Not acquired or public. Defense: SBIR.gov keyword search returns only the NSF award, and USAspending shows 1 grant (NSF) and 0 contracts, so no Defense Department award to the company was found. The only DoD money in the lineage is ONR award N00014-19-1-2737 to the university behind UC's BerkSEL application. Portfolio: no hit for TopoLight with South Park Commons, and the F26 Founder Fellowship page does not mention it or its founders. Recency: first visible July 2024 (Activate cohort, Berkeley Lab's 10 July 2024 Cyclotron Road release). In the last 12 months: the NSF grant runs to March 2027, the redesigned site (topolight.ai, built 27 Mar 2026) names a new CEO, and the patent was assigned in January 2026 and published on 2 July 2026. Cyclotron Road pages (the Contractor profile and a May 2026 graduating-cohort post) returned a Cloudflare challenge and were not opened."
+  },
+  "newFacts": [
+    {
+      "statement": "SBIR.gov lists one award for keyword 'TopoLight': NSF SBIR Phase I 2528031 (USD 305,000, topic PH, solicitation NSF 24-579) to TopoLight, Inc., 2010 5th St Unit 470, Berkeley, CA 94710-1996, UEI MFFUTT7AYCC1. It lists no DoD, DOE or other-agency SBIR/STTR award.",
+      "url": "https://www.sbir.gov/awards/215167",
+      "publishedAt": "2025",
+      "independent": true
+    },
+    {
+      "statement": "USAspending keyword search for 'TopoLight' shows 1 grant (NSF 2528031, TOPOLIGHT, INC., USD 305,000, action 30 Jul 2025) and 0 contracts or IDVs: no Defense Department award to the company.",
+      "url": "https://www.usaspending.gov/keyword_search/TopoLight",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Berkeley Lab's own release on the 10th Cyclotron Road cohort lists 'Rushin Contractor, TopoLight: developing the next generation of semiconductor lasers'. This confirms cohort 10 independently of the company site (the record cites only the company for it).",
+      "url": "https://newscenter.lbl.gov/2024/07/10/introducing-the-10th-cohort-of-cyclotron-road-entrepreneurial-fellows/",
+      "publishedAt": "2024-07-10",
+      "independent": true
+    },
+    {
+      "statement": "The same Kanté-group dissertation the record cites for 'electrical injection not yet realized' goes on to report a monolithic process (a nano-post array under the photonic crystal) that achieves room-temperature electrical activation of a PCSEL cavity while keeping its index contrast and symmetry.",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/32016.html",
+      "publishedAt": "2025-12-01",
+      "independent": true
+    },
+    {
+      "statement": "UC's BerkSEL application US20250149855A1 (priority 29 Jan 2022, PCT/US2023/011879) states ONR funding (award N00014-19-1-2737, government rights). Legal events show assignment to the Secretary of the Navy (6 Mar 2025) and to the Regents of the University of California (14 May 2025). Google Patents labels the current assignee 'University of California, San Diego'. Status: pending.",
+      "url": "https://patents.google.com/patent/US20250149855A1/en",
+      "publishedAt": "2025-05-08",
+      "independent": true
+    },
+    {
+      "statement": "Berkeley IPIRA's full list of startups launched on UC Berkeley IP includes ScaleLight but not TopoLight. UC's own listing ties the BerkSEL inventors to ScaleLight, not to TopoLight.",
+      "url": "https://ipira.berkeley.edu/entrepreneurs/startups-launched/all",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "TopoLight's current site, at topolight.ai with topolightinc.com redirecting to it, was built on 27 Mar 2026 according to its page bundle. It names Daniel Klawson co-founder and CEO and Rushin Contractor co-founder and CTO, and lists Activate, Berkeley Lab and NSF as supporters.",
+      "url": "https://www.topolight.ai/",
+      "publishedAt": "2026-03-27",
+      "independent": false
+    },
+    {
+      "statement": "Daniel Klawson's BSAC page (alumnus, Ph.D. 2025 with Ming C. Wu) still lists 2026 work with the Wu lab: a 2026 preprint on a photonic integrated circuit for trapped-ion qubit control and current 2026 BSAC project materials. The CEO appears to have kept academic ties into 2026.",
+      "url": "https://bsac.berkeley.edu/people/daniel-klawson",
+      "publishedAt": null,
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Names Klawson as co-founder and CEO and Contractor as co-founder and CTO; news items for the NSF USD 305,000 award, Activate Berkeley 2024 and Cyclotron Road cohort 10 with USD 100,000 R&D. Page bundle dated 2026-03-27." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Contractor is co-founder and CTO, Berkeley EE PhD, B.Tech IIT Roorkee, M.S. UMBC. Lists data transmission and quantum computing among possible impacts. Undated." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Recipient TOPOLIGHT, INC., Berkeley; initial amendment 30 Jul 2025; runs 1 Oct 2025 to 31 Mar 2027; USD 305,000; PI Contractor; first market compact sensor systems." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 1 Jul 2024. The Activate Berkeley roster lists Contractor as 'developing the next generation of semiconductor lasers'; the TopoLight name appears only in the link markup, not the visible text." },
+    { "sourceId": "src5", "exists": null, "supports": "unknown", "independentCorrect": true, "note": "Cloudflare challenge (HTTP 429) on two attempts; not opened, so the 'CEO' title could not be checked. Cohort membership is independently confirmed by Berkeley Lab's 10 Jul 2024 release (newFacts)." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "29 Jun 2022: Contractor is a co-lead author of the Nature BerkSEL study; about 3,000 holes; ONR was the primary funder." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "31 May 2024: 'Rushin Contractor (Ph.D. '23 EECS)' now works with Kanté on commercial development of the BerkSEL." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "ScaleLight was founded by Kanté in 2024; inventors Kanté, Rushin Manan Contractor, Wanwoo Noh and Walid Redjem; no mention of TopoLight and no company website link." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors and 29 Jan 2022 priority confirmed; ONR N00014-19-1-2737; pending. Google labels the assignee 'University of California, San Diego'; legal events show assignment to the Navy, then the Regents." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors Contractor and Klawson; filed 19 Nov 2025; assigned to Topolight, Inc. 22 Jan 2026; published 2 Jul 2026; priority table shows provisional 63/738,988 on 2024-12-26 while the text says 2025, as the record notes. 3 mm cavity, 3 W VCSEL-array pump, 2 µm defense/ISR first, then laser dicing. No UC or government-interest statement." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Ph.D. 2025, Ming C. Wu; B.S. EE, University of Maryland, 2020; trapped-ion integrated photonics. Does not mention TopoLight." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "0 hits on 28 Dec 2026." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No matching companies; also checked 'topo light' and 'scalelight' with no type filter." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Returns one award: 2528031, TOPOLIGHT, INC., 07/30/2025, 305000." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Published 14 Jun 2023: over 50 W CW single-mode, 0.05° divergence, 3 mm diameter, with uniform current injection across the 3 mm area." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 13 Apr 2026: 500 m link across the River Clyde on 31 Mar 2026; TRL 4/5 to 6/7 is the company's own statement (claim correctly marked company_reported)." },
+    { "sourceId": "src17", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The 'not yet realized' sentence is background. The same abstract reports a monolithic nano-post process that achieves room-temperature electrical activation of a PCSEL cavity, so c12 and the countercase overstate how open the gap is." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No mention of TopoLight, Contractor, Klawson or lasers." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists Nature 2022 and Nature Communications 2024 for the BerkSEL; no mention of ScaleLight or TopoLight." },
+    { "sourceId": "src20", "exists": true, "supports": "unknown", "independentCorrect": true, "note": "The search page loaded but rendered no results in my session; the '2 results' count is unchecked. Both applications were opened directly (src9, src10)." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches the NSF abstract and the patent text; no device measurement is public." },
+    { "claimId": "c2", "status": "verified", "note": "Berkeley Engineering 2022 and the Kanté lab page." },
+    { "claimId": "c3", "status": "verified", "note": "Correct. Also: IPIRA's all-startups list carries ScaleLight, not TopoLight; the UC application carries ONR government rights and Navy and Regents assignments. No licence to TopoLight found anywhere." },
+    { "claimId": "c4", "status": "verified", "note": "NSF abstract, patent [0008] and [0010], and Activate all match." },
+    { "claimId": "c5", "status": "verified", "note": "Degrees, PhD year, co-lead authorship, commercial work with Kanté and PI role all confirmed. The Cyclotron Road 'CEO' wording could not be opened (Cloudflare)." },
+    { "claimId": "c6", "status": "inferred", "note": "Agree. The USPTO record independently links a Daniel Klawson to TopoLight as co-inventor; the match to the BSAC Klawson still rests on name and field. BSAC shows 2026 Wu-lab publications, so his time commitment is a question." },
+    { "claimId": "c7", "status": "verified", "note": "NSF API returns one award. Cyclotron Road cohort 10 is independently confirmed by Berkeley Lab (10 Jul 2024); the USD 100K figure remains the company's. No DoD award on SBIR.gov or USAspending." },
+    { "claimId": "c8", "status": "verified", "note": "Re-run: company search (three name variants) and full-text search both empty." },
+    { "claimId": "c9", "status": "inferred", "note": "Agree; nothing found on customers, pilots or LOIs." },
+    { "claimId": "c10", "status": "verified", "note": "PMC abstract and methods confirm it." },
+    { "claimId": "c11", "status": "company_reported", "note": "OPN reports the company's own TRL statement." },
+    { "claimId": "c12", "status": "contradicted", "note": "In part. The quoted sentence is real but is background: the same December 2025 abstract reports a room-temperature electrical activation scheme for PCSEL cavities (nano-post array). Electrical drive of these cavities is no longer simply 'unsolved', which makes TopoLight's VCSEL-pump workaround look weaker, not stronger." },
+    { "claimId": "c13", "status": "verified", "note": "Add Berkeley Lab's July 2024 Cyclotron Road release to the exposure list; still program listings only, no company press." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "PCSEL-type chip-scale lasers are both a named sp-2 mechanism and in its vocabulary, made in a semiconductor process. But the stated markets are sensing, 2 µm defense and dicing, not compute, and no company device data exist, so not 4. A 2 is defensible under SPC's compute framing.", "evidence": ["c1", "c4", "src3", "src10"] },
+    "moat": { "rating": 2, "why": "The uniform-field cavity physics was demonstrated in Nature by the CTO as co-lead author (early evidence), but that IP is UC's and is listed under ScaleLight. TopoLight's own pending application covers only a VCSEL-pumped packaging route. Kyoto's electrically driven 3 mm PCSELs and Kanté's group's own electrical activation narrow the differentiation.", "evidence": ["c2", "c3", "c10", "c12", "src8", "src9", "src17"] },
+    "founder": { "rating": 3, "why": "The CTO co-led the defining BerkSEL paper, is an inventor on the UC and TopoLight applications and is NSF PI: exceptional and directly relevant. The CEO is a 2025 Berkeley integrated-photonics PhD, matched by inference only; no manufacturing or selling experience on the team.", "evidence": ["c5", "c6", "src6", "src7", "src11"] },
+    "commercial": { "rating": 1, "why": "Only academic BerkSEL lab devices exist; the Phase I (to March 2027) is meant to produce the first company prototype; no customer, pilot or LOI found. Grants are not counted.", "evidence": ["c9", "c2", "src3"] },
+    "timing": { "rating": 2, "why": "A plausible emerging need: compact high-brightness single-mode lasers for sensing and dicing, and independent PCSEL progress (Kyoto at 50 W, Vector's field trial) shows the category moving toward products. The same progress cuts both ways and no buyer is named, so capped at 2.", "evidence": ["c4", "c10", "c11", "src15", "src16"] },
+    "novelty": { "rating": 2, "why": "Visible since July 2024 in Activate and Berkeley Lab cohort releases that deep-tech scouts routinely read, plus an NSF award and a July 2026 patent publication; no company press.", "evidence": ["c13", "src4"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 2, "blind": 3, "reason": "I rated the literal mechanism match (PCSEL is in sp-2's vocabulary); the first discounted for non-compute markets. Within one point; under the protocol the lower stands unless the 3 shows evidence meeting its anchor, and I accept 2 given the 2 µm defense and dicing focus." },
+    { "dimension": "moat", "first": 1, "blind": 2, "reason": "I credited the CTO's demonstrated BerkSEL physics as early evidence. The first rightly notes the company owns none of that IP and its own advantage is asserted. The 1 should stand unless TopoLight shows a UC licence or device data." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 1, "blind": 2, "reason": "I read the independent PCSEL milestones as evidence of an emerging need; the first read them as competitors further ahead. Both readings fit; the catalyst cuts both ways, so 2 is the ceiling and 1 is defensible." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Strong, but one premise needs fixing: electrical injection is not simply 'unsolved'. Kanté's own group reported room-temperature electrical activation of PCSEL cavities in December 2025 (src17). A stronger countercase: the professor's startup, ScaleLight, is the one UC lists against the BerkSEL inventors (and probably the UC licence, which TopoLight may need for freedom to operate against the 2022-priority application). It sits next to a lab that is now electrically driving these cavities. That could make TopoLight's VCSEL-pumped design, with its second laser and conversion loss, both blocked and obsolete. Kyoto (50 W CW) and Vector (field trials) are also further along with electrically driven PCSELs.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: TopoLight, Inc. is a Berkeley, grant-only company (NSF SBIR USD 305K; Cyclotron Road and Activate 2024) with no Form D, no Defense Department award and no SPC link. All six blind ratings are within one point (thesis, moat and timing one higher). Fixes: c12 and the countercase overstate the injection gap, since the cited dissertation itself reports electrical activation. Cyclotron Road cohort 10 is independently confirmed by Berkeley Lab. The ScaleLight/UC licence question stays open."
+}

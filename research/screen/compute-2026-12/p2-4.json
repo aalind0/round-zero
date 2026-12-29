@@ -1,0 +1,1709 @@
+{
+  "themeId": "p2-4",
+  "researchedAt": "2026-12-24",
+  "searchLog": [
+    {
+      "source": "Primary article",
+      "query": "theme 4 section (power from grid to transistor)",
+      "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+      "result": "Read the theme text. It singles out the company that owns high-ratio, high-density conversion at the package."
+    },
+    {
+      "source": "SBIR.gov award search",
+      "query": "\"vertical power delivery\" (web search and public API)",
+      "url": "https://www.sbir.gov/search?keywords=%22vertical%20power%20delivery%22",
+      "result": "Blocked (HTTP 403 on the web search and on api.www.sbir.gov). DOE and DoD SBIR awards are therefore not covered."
+    },
+    {
+      "source": "NSF Awards API (SBIR/STTR)",
+      "query": "keyword \"data center\" AND (\"voltage regulator\" OR \"power delivery\" OR \"power conversion\"), awards since 2024-01-01",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=%22data%20center%22%20AND%20(%22voltage%20regulator%22%20OR%20%22power%20delivery%22%20OR%20%22power%20conversion%22)&dateStart=01/01/2024",
+      "result": "Found Palanquin Power (SBIR Phase I 2528149). The rest were university research awards."
+    },
+    {
+      "source": "NSF Awards API (SBIR and STTR)",
+      "query": "keyword scans since 2024: data center power, voltage regulator, gallium oxide, gallium nitride, silicon carbide, solid-state transformer, power delivery, DC-DC converter, power converter, 48V, magnetic, inductor, power electronics, wide bandgap, power semiconductor",
+      "url": "https://api.nsf.gov/services/v1/awards.json",
+      "result": "Found Zentra Power Systems (2451008), Gallox Semiconductors (STTR 2451404), PeraWatt Energy (STTR 2528417) and Hexaspec (2554320, packaging thermal; out of theme). The first pass used fundProgramName=SBIR, which silently excluded STTR, so Gallox and PeraWatt only showed up on the STTR rerun. Everything else was noise (EV, grid, consumer)."
+    },
+    {
+      "source": "SEC EDGAR full-text search (Form D)",
+      "query": "Palanquin Power, Gallox, Vertical Semiconductor, Zentra, Quantum Power Systems, TYLsemi, EPIC Microsystems, PeraWatt, CorePower Magnetics, DG Matrix, Heron Power, PowerLattice, Ferric, Amber Semiconductor, Claros, Visibl, Diamond Quanta, Hexaspec, Winchester Technologies, Saras Micro Devices, Acleap Power",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22COMPANY%22&forms=D",
+      "result": "Form D found for DG Matrix (2025-03-06, 2026-03-04), Heron Power Electronics (2025-05-28, 2026-02-20), PowerLattice (2025, 2026), CorePower Magnetics (2022-08-22, 2026-09-08), Ferric (2016, 2017, 2024) and Amber Semiconductor (six filings 2022-2026). No Form D found for Palanquin, Gallox, Vertical Semiconductor, Zentra/Quantum Power Systems, TYLsemi, EPIC, PeraWatt, Visibl, Diamond Quanta, Hexaspec, Winchester, Saras or Acleap. For Claros only unrelated entities came back."
+    },
+    {
+      "source": "Silicon Catalyst portfolio",
+      "query": "portfolio-companies page (logos and links)",
+      "url": "https://siliconcatalyst.com/portfolio-companies",
+      "result": "No early-stage US company in theme. VisIC (Israel, GaN), Diamond Quanta (diamond material, p2-2) and energHius (IoT PMICs, out of theme). /portfolio returns 404."
+    },
+    {
+      "source": "PowerAmerica / DOE award list, Dec 2026",
+      "query": "24 wide-bandgap manufacturing projects",
+      "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+      "result": "Data-center SST and 800 V projects from Univ. of Arkansas (Yue Zhao), Univ. of Missouri (Qingyun Huang), ABB and Vertiv (incumbents). Companies listed: RCT Systems (grid SST for storage), Nitride Global (AlON-coated immersion 800 V SiC modules; established materials company), NoMIS Power (founded 2019-2020) and Volynt Aero (eVTOL). None is an eligible early-stage company."
+    },
+    {
+      "source": "Activate fellows",
+      "query": "Cohort 2025 and Cohort 2026 lists",
+      "url": "https://www.activate.org/news/introducing-cohort-2025",
+      "result": "Gallox Semiconductors (2025) and PeraWatt Energy (2026). The other cohort companies seen (e.g., nOhm Devices, Renesin, Adiabatic Machines) are not in this theme."
+    },
+    {
+      "source": "Activate fellows",
+      "query": "Cohort 2026 announcement",
+      "url": "https://activate.org/news/activate-welcomes-50-new-fellows-to-cohort-2026",
+      "result": "PeraWatt Energy (soft magnetic composite cores). No other data-center power company."
+    },
+    {
+      "source": "DOE Lab-Embedded Entrepreneurship Program (LEEP)",
+      "query": "2025 and 2026 cohort announcements",
+      "url": "https://www.energy.gov/technologycommercialization/articles/department-energy-welcomes-29-innovators-lab-embedded",
+      "result": "PeraWatt in the 2026 cohort. Palanquin Power (Michael Solomentsev) joined NREL/NLR West Gate in 2024."
+    },
+    {
+      "source": "NLR (formerly NREL) West Gate profile",
+      "query": "Palanquin Power profile",
+      "url": "https://www.nlr.gov/west-gate/michael-solomentsev-data-center-power-conversion",
+      "result": "Confirmed Palanquin's technology, its bench-scale status and its UT Austin origin. nrel.gov no longer resolves; the lab is now NLR."
+    },
+    {
+      "source": "Open Compute Project",
+      "query": "EMEA 2025 Future Tech Symposium best paper",
+      "url": "https://www.opencompute.org/documents/6372-emea25-overall-best-paper/",
+      "result": "Palanquin Power named overall best paper (the PDF is not text-readable, so I read it visually)."
+    },
+    {
+      "source": "UT Austin Austin Technology Incubator",
+      "query": "company listing and Wayback history",
+      "url": "https://ati.utexas.edu/company/quantum-power-systems/",
+      "result": "Zentra Power Technologies, Inc. listed for SSTs for AI data centers. The URL slug suggests an earlier name, Quantum Power Systems. Wayback's first capture of the page is 2024-09-09; zentrapower.com was first captured 2025-07-14."
+    },
+    {
+      "source": "Y Combinator directory",
+      "query": "industry = Semiconductors (22 companies); PowerMatrix; Steinmetz",
+      "url": "https://www.ycombinator.com/companies/industry/Semiconductors",
+      "result": "No in-theme fit. Visibl (custom power ASIC design for many markets; too general), Steinmetz (EV inverters; a theme negative), PowerMatrix (the URL redirects to NODI Energy, London, grid). Dipole Labs (S2026) not checked."
+    },
+    {
+      "source": "OpenAlex",
+      "query": "title_and_abstract.search: vertical power delivery, integrated voltage regulator, 48 V to 1 V, hybrid switched-capacitor, 800 V DC, solid-state transformer data center, gallium oxide power, backside power delivery, in-package magnetics, vertical GaN (from 2024-01-01)",
+      "url": "https://api.openalex.org/works?filter=title_and_abstract.search:vertical%20power%20delivery,from_publication_date:2024-01-01&select=title,publication_date,authorships&per-page=50",
+      "result": "Mostly incumbents (Intel, TSMC, Infineon, Vicor, Delta, Google, Meta) and universities. Small-company affiliations seen: Winchester Technologies (TSV-based IVR, ECTC 2025), Differential Power S.L. (Spain), Diamet (Japan), Bolt Semiconductor and a defunct NexGen. None checked out as an eligible early-stage US company."
+    },
+    {
+      "source": "arXiv",
+      "query": "vertical power delivery / 48 V AI power (2026 listing hit)",
+      "url": "https://arxiv.org/abs/2611.21982",
+      "result": "Academic and incumbent authors; no startup affiliation."
+    },
+    {
+      "source": "Google Patents",
+      "query": "\"vertical power delivery\", priority after 2023-01-01",
+      "url": "https://patents.google.com/?q=(%22vertical+power+delivery%22)&after=priority:20230101&num=100",
+      "result": "Mostly incumbents. Small or university assignees: Virginia Tech (US20250006423A1), Penn State (US20250357864A1), UC/Berkeley (WO2025106919A1), Acleap Power (patents now assigned to Omnion Power Technology GmbH), Saras Micro Devices, nD-HI Technologies Lab, Chipletz, MobiVolt Defense, Photeon (Austria), Metapwr (China). nD-HI, Chipletz and MobiVolt were not checked."
+    },
+    {
+      "source": "Berkeley AIC-Bakar Fellows",
+      "query": "Pilawa-Podgurski profile",
+      "url": "https://bakarfellows.berkeley.edu/profile/robert-pilawa-podgurski/",
+      "result": "Award for a 48 V-to-1 V vertical-power-delivery regulator (hybrid switched-capacitor). No spinout found."
+    },
+    {
+      "source": "WebSearch tool (leads only; no URL)",
+      "query": "vertical power delivery startup seed; integrated voltage regulator startup; 800V DC data center startup; solid-state transformer startup seed; gallium oxide startup; hybrid switched-capacitor startup; busbar / high-current connector startup AI rack; backside power delivery startup",
+      "url": null,
+      "result": "Leads gated below: EPIC Microsystems, Claros, C2i, PulpoSemi, Hyperscale Power, DG Matrix, Heron, Amperesand, TYLsemi, Vertical Semiconductor, CorePower Magnetics, Saras, Niv-AI, Reed Semiconductor. Busbars and connectors returned only incumbents (Molex, TE, Amphenol). Backside power returned only foundries and EDA vendors."
+    },
+    {
+      "source": "WebSearch tool (leads only; no URL)",
+      "query": "university spinouts: Princeton (Minjie Chen), Berkeley (Pilawa-Podgurski), UIUC, Virginia Tech CPES, MIT, Cornell",
+      "url": null,
+      "result": "Spinouts found: Vertical Semiconductor (MIT), Gallox (Cornell) and Palanquin (UT Austin). No company found for the Princeton, Berkeley, UIUC or CPES power groups."
+    },
+    {
+      "source": "Company and press pages (gating)",
+      "query": "funding, HQ and stage checks",
+      "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/",
+      "result": "Confirmed stages for Vertical Semiconductor, TYLsemi, EPIC, Claros, CorePower, C2i, PulpoSemi and Hyperscale Power. BusinessWire returned 403. The dealroom app hit a bot check, which I did not bypass. RuntimeWire was partly paywalled, but the lead paragraph was readable."
+    },
+    {
+      "source": "Primary portfolio check",
+      "query": "\"Primary Venture Partners\" with Gallox / Palanquin Power / Vertical Semiconductor / Zentra Power",
+      "url": null,
+      "result": "No link between Primary and any of these companies found. None appears in the compute portfolio list in themes.json or on the Compute 100."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Palanquin Power",
+      "kind": "company",
+      "website": "https://palanquinpower.com/",
+      "oneLine": "Rack-level data-center power conversion using differential power processing (series-stacked loads), targeting 99%+ efficiency.",
+      "foundBy": {
+        "source": "NSF SBIR (Awards API)",
+        "query": "\"data center\" AND \"power conversion\" (awards since 2024)",
+        "url": "https://api.nsf.gov/services/v1/awards/2528149.json",
+        "signalType": "grant",
+        "signalDate": "2025-09-05",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Differential power processing converters for rack-level server power, including AC PFC and HVDC-distribution conversion stages, so most power never passes through a full conversion stage."
+      },
+      "hq": {
+        "value": "Golden, CO, US",
+        "url": "https://api.nsf.gov/services/v1/awards/2528149.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF SBIR Phase I 2528149 (USD 305K, awarded 2025-09-05, start 2025-10-01). Also non-dilutive: NREL/NLR West Gate (LEEP) since 2024, a UT Austin proof-of-concept award and a Colorado Advanced Industries grant. No Form D and no priced round found.",
+        "url": "https://www.nlr.gov/west-gate/michael-solomentsev-data-center-power-conversion"
+      },
+      "founded": "2024 (first visible as a company in 2024; exact incorporation date not found)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "UT Austin spinout from Prof. Alex Hanson's power electronics and magnetics group. CEO and co-founder Michael Solomentsev (PhD); Hanson is a co-founder and advisor. Strong ecosystem signals: OCP EMEA 2025 Future Tech Symposium overall best paper, an NREL Industry Growth Forum 2025 early-stage win and DEIC Hyperscaled accelerator. It attacks conversion loss at the rack level, not at the package. The NLR profile says bench scale. The worry: differential power processing needs series-stacked server loads, and hyperscalers may resist that architectural change."
+      },
+      "urls": [
+        "https://palanquinpower.com/",
+        "https://api.nsf.gov/services/v1/awards/2528149.json",
+        "https://www.nlr.gov/west-gate/michael-solomentsev-data-center-power-conversion",
+        "https://www.opencompute.org/documents/6372-emea25-overall-best-paper/",
+        "https://efts.sec.gov/LATEST/search-index?q=%22Palanquin%20Power%22&forms=D"
+      ]
+    },
+    {
+      "name": "Gallox Semiconductors",
+      "kind": "company",
+      "website": "https://www.galloxsemi.com/",
+      "oneLine": "Vertical gallium oxide (Ga2O3) power diodes and normally-off transistors, 2-20 kV, starting with AI data-center power.",
+      "foundBy": {
+        "source": "NSF STTR (Awards API)",
+        "query": "\"gallium oxide\" STTR awards since 2024",
+        "url": "https://api.nsf.gov/services/v1/awards/2451404.json",
+        "signalType": "grant",
+        "signalDate": "2025-01-21",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Ultra-wide-bandgap Ga2O3 power devices for data-center conversion and solid-state transformers (the site gives a 4 MW SST example)."
+      },
+      "hq": {
+        "value": "Ithaca, NY, US",
+        "url": "https://api.nsf.gov/services/v1/awards/2451404.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF STTR Phase I 2451404 (USD 305K, start 2025-02-01; co-PI Khurram Afridi, Cornell). Backers shown on the site are all non-dilutive: Activate, Breakthrough Energy Fellows, US Air Force, NSF, New York State and Cornell. No Form D and no priced round found.",
+        "url": "https://www.galloxsemi.com/"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Cornell spinout launched in 2024 by CEO Jon McCandless with Debdeep Jena and Grace Xing (now advisors). Advisors also include Navitas co-founder Nick Fichtenbaum. Activate Cohort 2025, Breakthrough Energy Fellow, Hello Tomorrow 2025 winner; hiring. Novelty is 2 because fellowship lists and trade press already cover it. The worry: Ga2O3 has poor thermal conductivity and no p-type doping, and vertical normally-off devices are early; data centers are the first market but the road to qualified parts is long. Belongs to p2-4 as a device company, not p2-2, because it sells devices into power conversion rather than wafers."
+      },
+      "urls": [
+        "https://www.galloxsemi.com/",
+        "https://activate.org/gallox-semiconductors",
+        "https://api.nsf.gov/services/v1/awards/2451404.json"
+      ]
+    },
+    {
+      "name": "Vertical Semiconductor",
+      "kind": "company",
+      "website": "https://www.verticalsemi.com/",
+      "oneLine": "Vertical GaN FinFET power transistors on 8-inch CMOS-compatible substrates for AI data-center power systems.",
+      "foundBy": {
+        "source": "WebSearch lead, confirmed on SiliconANGLE",
+        "query": "vertical GaN startup seed AI data center",
+        "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/",
+        "signalType": "funding",
+        "signalDate": "2025-10-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Vertical GaN transistors (roughly 100 V to 1.2 kV) for high-density data-center conversion; plans a 2.5 MW AI rack demonstration."
+      },
+      "hq": {
+        "value": "Cambridge, MA, US",
+        "url": "https://semiconductor-today.com/news_items/2026/oct/vertical-semiconductor-231026.shtml"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 11M seed led by Playground Global, announced 2025-10-15. CHIPS R&D Office letter of intent for up to USD 73M in incentives (a grant, recorded separately and not equity), announced Oct 2026. No Series A found and no Form D found.",
+        "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 1,
+        "notes": "MIT spinout (2024) led by CEO and co-founder Cynthia Liao; the technology was originally ARPA-E supported. A strong fit to Primary's 'new stack for GaN' argument, but it is widely announced (seed press, then the USD 73M CHIPS LOI), so a well-funded round is likely soon. The worry: vertical GaN on foreign substrates is hard to manufacture, and the company must prove reliability and cost against lateral GaN and SiC."
+      },
+      "urls": [
+        "https://www.verticalsemi.com/",
+        "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/",
+        "https://semiconductor-today.com/news_items/2026/oct/vertical-semiconductor-231026.shtml"
+      ]
+    },
+    {
+      "name": "Zentra Power Systems (Zentra Power Technologies, Inc.)",
+      "kind": "company",
+      "website": "https://www.zentrapower.com/",
+      "oneLine": "Solid-state transformers linking medium-voltage grid directly to 800 VDC AI data centers, plus an in-house high-voltage silicon power transistor.",
+      "foundBy": {
+        "source": "NSF SBIR (Awards API)",
+        "query": "power transistor / solid-state transformer SBIR awards since 2024",
+        "url": "https://api.nsf.gov/services/v1/awards/2451008.json",
+        "signalType": "grant",
+        "signalDate": "2025-05-21",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Medium-voltage-to-800 VDC solid-state transformers for AI data centers. NSF SBIR for a 4.5 kV silicon conductivity-controlled bipolar transistor (CCBT) aimed at SST-class converters."
+      },
+      "hq": {
+        "value": "Austin, TX, US",
+        "url": "https://api.nsf.gov/services/v1/awards/2451008.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF SBIR Phase I 2451008 to Zentra Power Systems, Inc. (USD 305K, awarded 2025-05-21, start 2025-06-01, PI Junhong Tong). Listed by UT Austin's Austin Technology Incubator. No Form D (as Zentra or Quantum Power Systems) and no priced round found.",
+        "url": "https://api.nsf.gov/services/v1/awards/2451008.json"
+      },
+      "founded": "unknown (first visible 2024 via the ATI listing)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "The founder and founding date are not public: the site only says it was founded by 'the father of SST', without a name. The ATI URL slug suggests an earlier name, Quantum Power Systems, so an older entity may exist. Wayback shows the ATI page first captured 2024-09-09, so recency likely passes, but confirm the founder and incorporation date."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Interesting: a grant-only SST company aimed squarely at 800 VDC AI data centers, hiring power device, power electronics and firmware engineers in Austin, with its own device program. The worry: SST is now crowded with well-funded rivals (DG Matrix, Heron, Amperesand), the founder is unnamed, and its device work (a 4.5 kV silicon CCBT) is a bet against SiC."
+      },
+      "urls": [
+        "https://www.zentrapower.com/",
+        "https://www.zentrapower.com/Jobs/zentra-job-opennings",
+        "https://ati.utexas.edu/company/quantum-power-systems/",
+        "https://api.nsf.gov/services/v1/awards/2451008.json",
+        "https://web.archive.org/cdx/search/cdx?url=ati.utexas.edu/company/quantum-power-systems/&output=json&limit=5&fl=timestamp,statuscode",
+        "https://web.archive.org/cdx/search/cdx?url=zentrapower.com&output=json&limit=5&fl=timestamp,original,statuscode"
+      ]
+    },
+    {
+      "name": "TYLsemi",
+      "kind": "company",
+      "website": null,
+      "oneLine": "UCIe chiplet platform for custom AI silicon; TYL.Power is a packaged power-delivery system built on an IVR chiplet.",
+      "foundBy": {
+        "source": "WebSearch lead, confirmed on SiliconANGLE",
+        "query": "integrated voltage regulator chiplet startup",
+        "url": "https://siliconangle.com/2026/07/14/custom-ai-chip-design-startup-tylsemi-launches-43m-early-stage-funding/",
+        "signalType": "funding",
+        "signalDate": "2026-07-14",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "IVR chiplet for in-package power delivery (TYL.Power), one of four product lines in a broader chiplet platform."
+      },
+      "hq": null,
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "USD 43M 'early-stage' round led by Matter Venture Partners, announced 2026-07-14; the company did not label it. A database labels it Series A and another calls it seed (search results, not opened). No Form D found.",
+        "url": "https://siliconangle.com/2026/07/14/custom-ai-chip-design-startup-tylsemi-launches-43m-early-stage-funding/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "The round label is ambiguous (unlabeled USD 43M; a database says Series A). Press summaries call it San Jose-based, but no opened page confirmed the HQ, and tylsemi.com did not resolve. Power is only one product line. If treated as a seed, it is above USD 20M, so novelty is capped at 1."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 1,
+        "notes": "CEO Mohit Gupta; search results describe the founders as Alphawave veterans (not confirmed on an opened page). Interesting as a sign that IVR chiplets are becoming a standard block in chiplet platforms. TYL.Power samples are due in 2027 with TSMC. The worry: power delivery is a side product, the round is large, and it is not a power company."
+      },
+      "urls": [
+        "https://siliconangle.com/2026/07/14/custom-ai-chip-design-startup-tylsemi-launches-43m-early-stage-funding/"
+      ]
+    },
+    {
+      "name": "CorePower Magnetics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Nanocrystalline-core transformers and inductors for AI data-center power and grid equipment; CMU spinout.",
+      "foundBy": {
+        "source": "WebSearch lead, confirmed on pulse2 and EDGAR",
+        "query": "magnetics startup AI data center transformer inductor funding",
+        "url": "https://pulse2.com/corepower-magnetics-raises-10-6-million-to-scale-u-s-manufacturing-of-advanced-magnetics-for-ai-data-centers-and-grid-infrastructure/",
+        "signalType": "funding",
+        "signalDate": "2026-09-17",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "High-frequency nanocrystalline magnetics (transformers and inductors) for data-center power conversion and SSTs; component-level, not in-package."
+      },
+      "hq": {
+        "value": "Pittsburgh, PA, US",
+        "url": "https://www.sec.gov/Archives/edgar/data/1901939/000089843226000699/primary_doc.xml"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "USD 10.6M equity co-led by Engine Ventures and Material Impact (pulse2, Sept 2026), round not labeled. Form D filed 2026-09-08: USD 14,357,692 sold of a USD 14,577,692 offering, first sale 2026-08-25. An earlier Form D was filed 2022-08-22. The company also reports about USD 27M in non-dilutive funding.",
+        "url": "https://www.sec.gov/Archives/edgar/data/1901939/000089843226000699/primary_doc.xml"
+      },
+      "founded": "2020",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "Founded in 2020 (before the 2022 cutoff). It passes recency only if the 2026 round counts as a seed, but that round is unlabeled and follows a 2022 equity raise, so it reads more like a Series A. It also overlaps p2-2 (magnetic materials)."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 1,
+        "notes": "Interesting: company-reported paid engagements with Fortune 500 customers and US magnetics manufacturing, at a time when transformer supply is a real data-center bottleneck. The worry: it is likely past the stage gate, the materials overlap p2-2, and component magnetics are not the package-level conversion Primary singles out."
+      },
+      "urls": [
+        "https://pulse2.com/corepower-magnetics-raises-10-6-million-to-scale-u-s-manufacturing-of-advanced-magnetics-for-ai-data-centers-and-grid-infrastructure/",
+        "https://www.sec.gov/Archives/edgar/data/1901939/000089843226000699/primary_doc.xml"
+      ]
+    },
+    {
+      "name": "Berkeley power electronics group (Pilawa-Podgurski)",
+      "kind": "team",
+      "website": "https://bakarfellows.berkeley.edu/profile/robert-pilawa-podgurski/",
+      "oneLine": "Hybrid switched-capacitor regulator for direct 48 V-to-1 V vertical power delivery to AI processors.",
+      "foundBy": {
+        "source": "Berkeley AIC-Bakar Fellows",
+        "query": "48V to 1V vertical power delivery hybrid switched-capacitor",
+        "url": "https://bakarfellows.berkeley.edu/profile/robert-pilawa-podgurski/",
+        "signalType": "award",
+        "signalDate": "2025-02-10",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Single-stage high-ratio (48 V-to-1 V) hybrid switched-capacitor VRM for vertical power delivery; the award page claims about 2x lower loss and 4x smaller size."
+      },
+      "hq": {
+        "value": "Berkeley, CA, US (UC Berkeley)",
+        "url": "https://bakarfellows.berkeley.edu/profile/robert-pilawa-podgurski/"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "No company found. The AIC-Bakar Fellows program funds commercialization-oriented research. UC holds a related patent application (WO2025106919A1, hybrid switched-capacitor high step-down point-of-load converter).",
+        "url": "https://bakarfellows.berkeley.edu/profile/robert-pilawa-podgurski/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "n/a",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Research team, no company yet; tracked as a team and not counted as an eligible company."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Researchers: Prof. Robert Pilawa-Podgurski (PI); Nathan Ellis is named on the UC patent application. This is the closest match in the theme to Primary's 'high-ratio, high-density conversion at the package'. The Bakar award is a commercialization hint. The worry: EPIC Microsystems (Series A), PowerLattice and incumbents already pursue similar hybrid topologies."
+      },
+      "urls": [
+        "https://bakarfellows.berkeley.edu/profile/robert-pilawa-podgurski/",
+        "https://patents.google.com/?q=(%22vertical+power+delivery%22)&after=priority:20230101&num=100"
+      ]
+    },
+    {
+      "name": "University of Arkansas SiC DCX group (Yue Zhao)",
+      "kind": "team",
+      "website": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+      "oneLine": "Single-stage all-SiC 6 kVdc-to-800 Vdc DC transformer, rack-mountable, as the core of data-center SSTs.",
+      "foundBy": {
+        "source": "PowerAmerica / DOE awards",
+        "query": "Dec 2026 project list",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+        "signalType": "grant",
+        "signalDate": "2026-12-07",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "10 kV SiC MOSFET single-stage DCX converting 6 kV to 800 Vdc, targeting emerging 800 V data-center distribution."
+      },
+      "hq": {
+        "value": "Fayetteville, AR, US (University of Arkansas)",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "University project under PowerAmerica; no company found.",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "n/a",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Research team, no company; not counted as an eligible company."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "PI Yue Zhao. PowerAmerica funds manufacturing-readiness projects, a mild commercialization hint. The worry: no spinout signal yet, and incumbents (Vertiv, ABB) won parallel awards for the same 800 V problem."
+      },
+      "urls": [
+        "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      ]
+    },
+    {
+      "name": "University of Missouri SST group (Qingyun Huang)",
+      "kind": "team",
+      "website": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+      "oneLine": "20 kW 2.4 kV-to-800 V SST DC/DC module using a SiC-GaN flying-capacitor multilevel LLC.",
+      "foundBy": {
+        "source": "PowerAmerica / DOE awards",
+        "query": "Dec 2026 project list",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+        "signalType": "grant",
+        "signalDate": "2026-12-07",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "SiC-GaN flying-capacitor multilevel LLC SST module with an integrated medium-frequency transformer, targeting 20 kW/L and over 98% peak efficiency, for 800 V output."
+      },
+      "hq": {
+        "value": "Columbia, MO, US (University of Missouri)",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "University project with the University of Arkansas and NLR; no company found.",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "n/a",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Research team, no company; not counted as an eligible company."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "PI Qingyun Huang. The project text does not name data centers explicitly, only an 800 V output. No commercialization signal beyond the PowerAmerica award."
+      },
+      "urls": [
+        "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      ]
+    },
+    {
+      "name": "Virginia Tech CPES high-density power delivery (Qiang Li)",
+      "kind": "team",
+      "website": "https://patents.google.com/patent/US20250006423A1/en",
+      "oneLine": "PCB-integrated transformer and rectifier array cells for high-density power delivery.",
+      "foundBy": {
+        "source": "Google Patents",
+        "query": "\"vertical power delivery\", priority after 2023",
+        "url": "https://patents.google.com/patent/US20250006423A1/en",
+        "signalType": "patent",
+        "signalDate": "2025-01-02",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "Matrix of PCB-winding transformers with a shared core and on-board rectifiers for high-current, high-density conversion (an in-PCB magnetics approach)."
+      },
+      "hq": {
+        "value": "Blacksburg, VA, US (Virginia Tech)",
+        "url": "https://patents.google.com/patent/US20250006423A1/en"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Patent application US20250006423A1 (filed 2024-07-01, published 2025-01-02), assigned to Virginia Tech Intellectual Properties; no company found.",
+        "url": "https://patents.google.com/patent/US20250006423A1/en"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "n/a",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Research team, no company; not counted as an eligible company."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "Inventors: Pranav Raj Prakash, Ahmed Nabih, Qiang Li. CPES has long licensed matrix-transformer IP to incumbents, so a startup is less likely than a license."
+      },
+      "urls": [
+        "https://patents.google.com/patent/US20250006423A1/en"
+      ]
+    },
+    {
+      "name": "Penn State voltage regulator group (Madhavan Swaminathan)",
+      "kind": "team",
+      "website": "https://patents.google.com/patent/US20250357864A1/en",
+      "oneLine": "Multiphase voltage regulator design aimed at high-current processor power delivery.",
+      "foundBy": {
+        "source": "Google Patents",
+        "query": "\"vertical power delivery\", priority after 2023",
+        "url": "https://patents.google.com/patent/US20250357864A1/en",
+        "signalType": "patent",
+        "signalDate": "2025-11-20",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "Multiphase inductor-based voltage regulator (patent claims cover phase, inductor and output nodes); relevant to IVR and vertical power delivery."
+      },
+      "hq": {
+        "value": "University Park, PA, US (Penn State)",
+        "url": "https://patents.google.com/patent/US20250357864A1/en"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Patent application US20250357864A1 (priority 2024-05-16, published 2025-11-20), assigned to Penn State Research Foundation; no company found.",
+        "url": "https://patents.google.com/patent/US20250357864A1/en"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "n/a",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Research team, no company; not counted as an eligible company."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "Inventors: Ramin Rahimzadeh Khorasani, Rohit Sharma, Madhavan Swaminathan. A thin signal: one patent and no commercialization hint found."
+      },
+      "urls": [
+        "https://patents.google.com/patent/US20250357864A1/en"
+      ]
+    },
+    {
+      "name": "EPIC Microsystems",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Hybrid switched-capacitor vertical power delivery for AI processors.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "vertical power delivery startup funding",
+        "url": "https://www.intelcapital.com/epic-microsystems-raises-21m-to-power-next-gen-ai-data-centers",
+        "signalType": "funding",
+        "signalDate": "2026-03-25",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "High-ratio hybrid switched-capacitor converters for vertical power delivery."
+      },
+      "hq": {
+        "value": "Santa Clara, CA, US",
+        "url": "https://www.intelcapital.com/epic-microsystems-raises-21m-to-power-next-gen-ai-data-centers"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "USD 21M Series A led by Seligman Ventures, announced 2026-03-25 (about USD 26M raised in total).",
+        "url": "https://www.intelcapital.com/epic-microsystems-raises-21m-to-power-next-gen-ai-data-centers"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Announced priced Series A (USD 21M, March 2026)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.intelcapital.com/epic-microsystems-raises-21m-to-power-next-gen-ai-data-centers"
+      ]
+    },
+    {
+      "name": "Claros",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Integrated voltage regulators and a DC power gateway for AI data centers.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "data center power delivery startup seed 2025",
+        "url": "https://www.axios.com/2025/02/27/claros-data-center-energy-startup-stealth",
+        "signalType": "funding",
+        "signalDate": "2025-02-27",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "IVR and rack-level DC power delivery."
+      },
+      "hq": {
+        "value": "McLean, VA, US",
+        "url": "https://virginiabusiness.com/mclean-data-center-power-focused-startup-to-be-acquired-for-232-28m/"
+      },
+      "stage": {
+        "value": "acquired",
+        "evidence": "Navitas agreed to acquire Claros for about USD 232.28M (announced Aug 2026; closing expected before year-end). Founded Oct 2024.",
+        "url": "https://virginiabusiness.com/mclean-data-center-power-focused-startup-to-be-acquired-for-232-28m/"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Being acquired by Navitas (pending or closed). A useful exit comparable: about 2 years from founding to a roughly USD 232M sale."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.axios.com/2025/02/27/claros-data-center-energy-startup-stealth",
+        "https://virginiabusiness.com/mclean-data-center-power-focused-startup-to-be-acquired-for-232-28m/"
+      ]
+    },
+    {
+      "name": "C2i Semiconductors",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Grid-to-core configurable power platform for AI data-center servers.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "grid to core power delivery startup",
+        "url": "https://evertiq.com/news/2026-03-06-indias-c2i-semiconductors-raises-15-million-in-series-a",
+        "signalType": "funding",
+        "signalDate": "2026-03-06",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Server power delivery from input to processor core."
+      },
+      "hq": {
+        "value": "Bengaluru, India",
+        "url": "https://evertiq.com/news/2026-03-06-indias-c2i-semiconductors-raises-15-million-in-series-a"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "USD 15M Series A led by Peak XV Partners with Yali Deeptech and TDK Ventures (March 2026).",
+        "url": "https://evertiq.com/news/2026-03-06-indias-c2i-semiconductors-raises-15-million-in-series-a"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Not US (Bengaluru) and already raised a Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://evertiq.com/news/2026-03-06-indias-c2i-semiconductors-raises-15-million-in-series-a"
+      ]
+    },
+    {
+      "name": "PulpoSemi",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Roughly 100-micrometer voltage-regulator chiplets that sit inside the processor package.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "in-package voltage regulator chiplet startup seed",
+        "url": "https://runtimewire.com/article/pulposemi-raises-10-5m-to-put-voltage-regulators-inside-ai-chip-packages",
+        "signalType": "funding",
+        "signalDate": "2026-12-14",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "In-package voltage regulation chiplets."
+      },
+      "hq": {
+        "value": "Cork, Ireland",
+        "url": "https://runtimewire.com/article/pulposemi-raises-10-5m-to-put-voltage-regulators-inside-ai-chip-packages"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 10.5M round led by ArcTern Ventures, with UMC Capital, Foothill Ventures, WakeUp Capital and Silicon Catalyst Ventures (reported 2026-12-14). Tyndall National Institute spinout.",
+        "url": "https://runtimewire.com/article/pulposemi-raises-10-5m-to-put-voltage-regulators-inside-ai-chip-packages"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Not US (Cork, Ireland). Otherwise a direct fit; worth noting as a competitor to US IVR teams."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://runtimewire.com/article/pulposemi-raises-10-5m-to-put-voltage-regulators-inside-ai-chip-packages"
+      ]
+    },
+    {
+      "name": "Hyperscale Power",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Compact high-frequency solid-state transformers for AI data centers.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "solid-state transformer startup seed 2026",
+        "url": "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/",
+        "signalType": "funding",
+        "signalDate": "2026-03-10",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Medium-voltage SST with a high-frequency link."
+      },
+      "hq": {
+        "value": "Zurich, Switzerland",
+        "url": "https://www.worldfund.vc/articles/hyperscale-power-raises-eu5m-to-shape-the-next-wave-of-intelligent-electric-power-infrastructure"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "EUR 5M seed led by World Fund and Vsquared Ventures (March 2026). Founded in Zurich in 2025.",
+        "url": "https://www.worldfund.vc/articles/hyperscale-power-raises-eu5m-to-shape-the-next-wave-of-intelligent-electric-power-infrastructure"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Not US (Zurich)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/",
+        "https://www.worldfund.vc/articles/hyperscale-power-raises-eu5m-to-shape-the-next-wave-of-intelligent-electric-power-infrastructure"
+      ]
+    },
+    {
+      "name": "DG Matrix",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Multi-port solid-state transformers for data-center power.",
+      "foundBy": {
+        "source": "TechCrunch (SST competitor list) and EDGAR",
+        "query": "solid-state transformer startup",
+        "url": "https://www.sec.gov/Archives/edgar/data/2059108/000205910826000001/primary_doc.xml",
+        "signalType": "funding",
+        "signalDate": "2026-03-04",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "SST for data-center power."
+      },
+      "hq": {
+        "value": "Morrisville, NC, US (2026 Form D; Cary, NC on the 2025 Form D)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2059108/000205910826000001/primary_doc.xml"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Form D filed 2026-03-04: USD 59,999,971 offering, first sale 2026-02-18, about USD 30M sold at filing. Press describes a USD 60M Series A; the dealroom page hit a bot check, which I did not bypass. An earlier Form D was filed 2025-03-06.",
+        "url": "https://www.sec.gov/Archives/edgar/data/2059108/000205910826000001/primary_doc.xml"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "A USD 60M round in Feb 2026, reported as a Series A, is past the stage gate."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2059108/000205910826000001/primary_doc.xml",
+        "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/"
+      ]
+    },
+    {
+      "name": "Heron Power",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Solid-state transformers for grid and data centers; founded by former Tesla executive Drew Baglino.",
+      "foundBy": {
+        "source": "TechCrunch (SST competitor list) and EDGAR",
+        "query": "solid-state transformer startup",
+        "url": "https://www.sec.gov/Archives/edgar/data/2069722/000206972226000002/primary_doc.xml",
+        "signalType": "funding",
+        "signalDate": "2026-02-20",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "SST."
+      },
+      "hq": {
+        "value": "Scotts Valley, CA, US",
+        "url": "https://www.sec.gov/Archives/edgar/data/2069722/000206972226000002/primary_doc.xml"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Form D filed 2026-02-20: USD 139,999,853 offering, USD 138,299,870 sold, first sale 2026-02-06. An earlier Form D was filed 2025-05-28.",
+        "url": "https://www.sec.gov/Archives/edgar/data/2069722/000206972226000002/primary_doc.xml"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "A USD 140M raise in 2026 is far past the stage gate."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/2069722/000206972226000002/primary_doc.xml"
+      ]
+    },
+    {
+      "name": "Amperesand",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Solid-state transformers for data centers.",
+      "foundBy": {
+        "source": "TechCrunch (SST competitor list)",
+        "query": "solid-state transformer startup",
+        "url": "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/",
+        "signalType": "press",
+        "signalDate": "2026-03-10",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "SST."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "TechCrunch says it was incubated by Temasek's early-stage fund and counts it among SST companies that together raised over USD 330M (PitchBook).",
+        "url": "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Search coverage places it in Singapore (not confirmed on an opened page; TechCrunch only says it was incubated by Temasek's early-stage fund). Low priority to re-check."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://techcrunch.com/2026/03/10/hyperscale-power-is-the-latest-startup-to-challenge-140-year-old-transformer-tech/"
+      ]
+    },
+    {
+      "name": "Amber Semiconductor",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Power semiconductor company (product details not verified on an opened page).",
+      "foundBy": {
+        "source": "EDGAR Form D check",
+        "query": "Amber Semiconductor",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Amber%20Semiconductor%22&forms=D",
+        "signalType": "filing",
+        "signalDate": "2026-03-19",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "Solid-state power conversion."
+      },
+      "hq": {
+        "value": "Dublin, CA, US",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Amber%20Semiconductor%22&forms=D"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Six Form D filings, 2022-10-17 through 2026-03-19, show a company that has raised repeatedly; press reports later lettered rounds (not opened).",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Amber%20Semiconductor%22&forms=D"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Not early-stage: six Form D raises from 2022 to 2026, and press reports later lettered rounds (search results, not opened)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://efts.sec.gov/LATEST/search-index?q=%22Amber%20Semiconductor%22&forms=D"
+      ]
+    },
+    {
+      "name": "Ferric",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Integrated voltage regulators with thin-film inductors.",
+      "foundBy": {
+        "source": "EDGAR Form D check",
+        "query": "Ferric Inc",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Ferric%20Inc%22&forms=D",
+        "signalType": "filing",
+        "signalDate": "2024-12-02",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "IVR with in-package magnetics."
+      },
+      "hq": {
+        "value": "New York, NY, US",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Ferric%20Inc%22&forms=D"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "Form D filings in 2016, 2017 and 2024.",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Ferric%20Inc%22&forms=D"
+      },
+      "founded": "before 2016",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Raising since at least 2016; fails recency."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://efts.sec.gov/LATEST/search-index?q=%22Ferric%20Inc%22&forms=D"
+      ]
+    },
+    {
+      "name": "NoMIS Power",
+      "kind": "company",
+      "website": null,
+      "oneLine": "SiC power devices and modules, including 6.5 kV parts; SUNY Poly spinout.",
+      "foundBy": {
+        "source": "PowerAmerica / DOE awards",
+        "query": "Dec 2026 project list",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+        "signalType": "grant",
+        "signalDate": "2026-12-07",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "High-voltage SiC devices usable in SSTs."
+      },
+      "hq": {
+        "value": "Albany, NY, US",
+        "url": "https://semiconductor-today.com/news_items/2021/apr/nomis-090421.shtml"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "Grants only in coverage seen; the research effort began in Sept 2019 and the company was announced as a spin-off in April 2021.",
+        "url": "https://semiconductor-today.com/news_items/2021/apr/nomis-090421.shtml"
+      },
+      "founded": "2020-2021",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Visible as a company since 2021, before the 2022 cutoff, and no sourced seed since 2024."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiconductor-today.com/news_items/2021/apr/nomis-090421.shtml",
+        "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml"
+      ]
+    },
+    {
+      "name": "Saras Micro Devices",
+      "kind": "company",
+      "website": "https://www.sarasmicro.com/",
+      "oneLine": "STILE: substrate-embedded capacitor module that moves decoupling from the board into the processor package.",
+      "foundBy": {
+        "source": "Google Patents lead, confirmed in Electronic Design",
+        "query": "vertical power delivery / in-package passives",
+        "url": "https://www.electronicdesign.com/technologies/power/power-delivery/article/55293056/electronic-design-saras-micro-devices-puts-passives-in-the-package-for-ai-power-delivery",
+        "signalType": "press",
+        "signalDate": "2025-05-29",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "In-package passives: polymer aluminum capacitor tiles embedded in the organic substrate, up to 10 MHz."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "No Form D found and no sourced round. Led by industry veterans (Executive Chairman Mark Pinto, CEO Ron Huemoeller). The company website's about page has existed since 2020-05-29 (page metadata).",
+        "url": "https://www.sarasmicro.com/about/"
+      },
+      "founded": "2020 or earlier",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Visible as a company since at least 2020 and no sourced seed round since 2024. A direct fit for in-package passives; worth a look if the recency rule is relaxed. HQ was not confirmed on an opened page (search results point to Chandler, AZ)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.electronicdesign.com/technologies/power/power-delivery/article/55293056/electronic-design-saras-micro-devices-puts-passives-in-the-package-for-ai-power-delivery",
+        "https://www.sarasmicro.com/about/"
+      ]
+    },
+    {
+      "name": "PeraWatt Energy",
+      "kind": "company",
+      "website": "https://perawatt.com/",
+      "oneLine": "Scalable soft magnetic composite cores for high-frequency power electronics.",
+      "foundBy": {
+        "source": "NSF STTR (Awards API)",
+        "query": "magnetic / inductor STTR awards since 2024",
+        "url": "https://api.nsf.gov/services/v1/awards/2528417.json",
+        "signalType": "grant",
+        "signalDate": "2025-10-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Magnetic core material (soft magnetic composite) for inductors and transformers."
+      },
+      "hq": {
+        "value": "Richmond, CA, US",
+        "url": "https://api.nsf.gov/services/v1/awards/2528417.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF STTR Phase I 2528417 (USD 305K, start 2025-10-01; co-PI from Sandia). Activate Cohort 2026; DOE LEEP 2026.",
+        "url": "https://activate.org/perawatt"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "A magnetic materials company, so it belongs to p2-2. Its stated first market is industrial high-frequency power supplies, not data centers. Pass to the p2-2 researcher."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://perawatt.com/",
+        "https://activate.org/perawatt",
+        "https://api.nsf.gov/services/v1/awards/2528417.json"
+      ]
+    },
+    {
+      "name": "Nitride Global",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Aluminum nitride materials and AlON dielectric coatings; PowerAmerica project on immersion-cooled 800 V SiC modules.",
+      "foundBy": {
+        "source": "PowerAmerica / DOE awards",
+        "query": "Dec 2026 project list",
+        "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+        "signalType": "grant",
+        "signalDate": "2026-12-07",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Dielectric coating for 800 V SiC power modules under immersion cooling."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Described in 2024 trade press as 'a world leader in aluminium nitride technology', i.e., an established materials supplier.",
+        "url": "https://www.alcircle.com/news/nitride-global-inc-unveils-breakthrough-aluminium-oxynitride-coatings-at-pse-24-112461"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "An established materials company (p2-2 territory); search results say it was formerly Nitride Solutions and was founded in 2009 (not confirmed on an opened page)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+        "https://www.alcircle.com/news/nitride-global-inc-unveils-breakthrough-aluminium-oxynitride-coatings-at-pse-24-112461"
+      ]
+    },
+    {
+      "name": "Acleap Power",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Patent assignee for modular multiphase power delivery and transinductor VPD modules.",
+      "foundBy": {
+        "source": "Google Patents",
+        "query": "\"vertical power delivery\", priority after 2023",
+        "url": "https://patents.google.com/patent/US12141017B2/en",
+        "signalType": "patent",
+        "signalDate": "2024-11-12",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Multiphase VPD modules with transinductors."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Filed patents as Acleap Power Inc. (2022). The current assignee of US12141017B2 is Omnion Power Technology GmbH. No website, Form D or recent activity found.",
+        "url": "https://patents.google.com/patent/US12141017B2/en"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "No active US company found; the patents have been reassigned to a German GmbH, and there was no activity in the last 12 months."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://patents.google.com/patent/US12141017B2/en"
+      ]
+    },
+    {
+      "name": "Hexaspec",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Hexagonal boron nitride composite semiconductor packaging materials for heat removal.",
+      "foundBy": {
+        "source": "NSF SBIR (Awards API)",
+        "query": "data center / semiconductor packaging SBIR since 2024",
+        "url": "https://api.nsf.gov/services/v1/awards/2554320.json",
+        "signalType": "grant",
+        "signalDate": "2026-09-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "adjacent",
+        "mechanism": "Thermal packaging material, not power delivery."
+      },
+      "hq": {
+        "value": "Houston, TX, US",
+        "url": "https://api.nsf.gov/services/v1/awards/2554320.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF SBIR Fast-Track 2554320 (start 2026-09-01).",
+        "url": "https://api.nsf.gov/services/v1/awards/2554320.json"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Thermal packaging material; belongs to p2-3 or p2-2, not p2-4."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://api.nsf.gov/services/v1/awards/2554320.json"
+      ]
+    },
+    {
+      "name": "PowerLattice",
+      "kind": "company",
+      "website": null,
+      "oneLine": "On-package power delivery chiplet.",
+      "foundBy": {
+        "source": "Compute 100 list / EDGAR",
+        "query": "PowerLattice",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22PowerLattice%22&forms=D",
+        "signalType": "filing",
+        "signalDate": "2026-10-30",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "In-package voltage regulation."
+      },
+      "hq": {
+        "value": "Camas, WA, US",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22PowerLattice%22&forms=D"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Form D filings in 2025 and 2026 (Camas, WA). Press reports later rounds (search results, not opened). Excluded as a Compute 100 company regardless of stage.",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22PowerLattice%22&forms=D"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "fail",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "On the Compute 100; context only."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://efts.sec.gov/LATEST/search-index?q=%22PowerLattice%22&forms=D"
+      ]
+    },
+    {
+      "name": "Empower Semiconductor",
+      "kind": "company",
+      "website": null,
+      "oneLine": "IVR and vertical power delivery regulators.",
+      "foundBy": {
+        "source": "themes.json incumbent list",
+        "query": "n/a",
+        "url": null,
+        "signalType": "list",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "IVR / VPD."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Named as an incumbent for p2-4 in themes.json; not researched further.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Named incumbent for this theme."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Diamond Quanta",
+      "kind": "company",
+      "website": "https://diamondquanta.com/",
+      "oneLine": "Diamond semiconductor materials and devices.",
+      "foundBy": {
+        "source": "Silicon Catalyst portfolio",
+        "query": "portfolio-companies",
+        "url": "https://siliconcatalyst.com/portfolio-companies",
+        "signalType": "list",
+        "signalDate": "2026-12-24",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Diamond material."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "No Form D found.",
+        "url": "https://siliconcatalyst.com/portfolio-companies"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "A materials company; belongs to p2-2."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconcatalyst.com/portfolio-companies"
+      ]
+    },
+    {
+      "name": "VisIC Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "GaN power devices.",
+      "foundBy": {
+        "source": "Silicon Catalyst portfolio",
+        "query": "portfolio-companies",
+        "url": "https://siliconcatalyst.com/portfolio-companies",
+        "signalType": "list",
+        "signalDate": "2026-12-24",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "GaN devices (mainly automotive)."
+      },
+      "hq": {
+        "value": "Israel",
+        "url": "https://siliconcatalyst.com/portfolio-companies"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Listed in the Silicon Catalyst portfolio. An established Israeli GaN company (founding date not re-verified).",
+        "url": "https://siliconcatalyst.com/portfolio-companies"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Not US and not new."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconcatalyst.com/portfolio-companies"
+      ]
+    },
+    {
+      "name": "Visibl Semiconductors",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Custom power ASIC design partner across many markets (YC W26).",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "industry = Semiconductors",
+        "url": "https://www.ycombinator.com/companies/industry/Semiconductors",
+        "signalType": "list",
+        "signalDate": "2026-12-24",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "General power-IC design services, not data-center specific."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US",
+        "url": "https://www.ycombinator.com/companies/industry/Semiconductors"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC batch company; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/industry/Semiconductors"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Too general: no data-center power mechanism."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/industry/Semiconductors"
+      ]
+    },
+    {
+      "name": "Steinmetz",
+      "kind": "company",
+      "website": null,
+      "oneLine": "EV traction inverters (YC W25).",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "industry = Semiconductors",
+        "url": "https://www.ycombinator.com/companies/steinmetz",
+        "signalType": "list",
+        "signalDate": "2026-12-24",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "EV power electronics."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US",
+        "url": "https://www.ycombinator.com/companies/steinmetz"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC batch company; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/steinmetz"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "EV inverters are a listed theme negative."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/steinmetz"
+      ]
+    },
+    {
+      "name": "PowerMatrix (now NODI Energy)",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Grid energy company; the YC PowerMatrix listing now redirects to NODI Energy.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "power",
+        "url": "https://www.ycombinator.com/companies/powermatrix",
+        "signalType": "list",
+        "signalDate": "2026-12-24",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "Pivoted to grid."
+      },
+      "hq": {
+        "value": "London, UK",
+        "url": "https://www.ycombinator.com/companies/powermatrix"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC batch company; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/powermatrix"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Pivoted to grid; based in London."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/powermatrix"
+      ]
+    },
+    {
+      "name": "Niv-AI",
+      "kind": "company",
+      "website": null,
+      "oneLine": "GPU power telemetry and management software/hardware.",
+      "foundBy": {
+        "source": "WebSearch lead (page not opened)",
+        "query": "AI data center power startup seed 2026",
+        "url": "https://inforcapital.com/news/niv-ai-exits-stealth-to-wring-more-power-performance-out-of-gpus/",
+        "signalType": "funding",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "Power management, not conversion hardware."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "Search results report a USD 12M seed and a Tel Aviv base (page not opened).",
+        "url": "https://inforcapital.com/news/niv-ai-exits-stealth-to-wring-more-power-performance-out-of-gpus/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Reported as Israel-based, and it is power telemetry rather than conversion; both facts are from search results only."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Reed Semiconductor",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Power management ICs.",
+      "foundBy": {
+        "source": "WebSearch lead (page not opened)",
+        "query": "voltage regulator startup",
+        "url": "https://semiconleadersasia.com/news/3/147/reed-semiconductor-sues-monolithic-power-systems-for-patent-infringement.html",
+        "signalType": "press",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "PMICs and voltage regulators."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Search results report founding in 2019 and a large round (page not opened).",
+        "url": "https://semiconleadersasia.com/news/3/147/reed-semiconductor-sues-monolithic-power-systems-for-patent-infringement.html"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Reported founded in 2019 (search results only); not early-stage."
+      },
+      "firstLook": null,
+      "urls": []
+    }
+  ],
+  "recommended": [
+    {
+      "name": "Palanquin Power",
+      "why": "Grant-only UT Austin spinout attacking rack-level data-center conversion loss with differential power processing. OCP EMEA 2025 best paper, NSF SBIR and NLR West Gate, with no priced round yet: an early find."
+    },
+    {
+      "name": "Gallox Semiconductors",
+      "why": "Cornell Ga2O3 power-device spinout whose first market is AI data centers and SSTs. Grant-only, with Activate and Breakthrough Energy backing and an experienced advisor bench (Navitas co-founder)."
+    },
+    {
+      "name": "Zentra Power Systems (review)",
+      "why": "Grant-only Austin company building MV-to-800 VDC SSTs for AI data centers plus its own HV transistor. Needs founder and founding-date confirmation before it is eligible."
+    },
+    {
+      "name": "Vertical Semiconductor",
+      "why": "MIT vertical GaN FinFET spinout aimed at AI-rack power. Seed-stage (USD 11M) with a USD 73M CHIPS LOI, but widely announced, so a Series A is likely soon."
+    },
+    {
+      "name": "Berkeley Pilawa-Podgurski group (team, not a company)",
+      "why": "The closest match to Primary's 'high-ratio conversion at the package': a 48 V-to-1 V hybrid switched-capacitor VPD regulator with a commercialization-oriented award. Watch for a spinout."
+    }
+  ],
+  "coverageNotes": "Searched NSF SBIR/STTR through the NSF Awards API (many keyword scans, 2024-2026); SEC EDGAR Form D full-text search for every serious candidate; Silicon Catalyst's portfolio; the PowerAmerica/DOE Dec 2026 awards; Activate Cohorts 2025 and 2026; DOE LEEP cohorts; NLR West Gate; the YC semiconductor directory; OpenAlex and arXiv for VPD, IVR, 48 V-to-1 V, hybrid switched-capacitor, 800 V DC, SST, Ga2O3, vertical GaN and in-package magnetics; Google Patents for vertical power delivery (priority 2023+); and web search for funding leads, checked on opened pages. Blocked or missing: SBIR.gov web and API (HTTP 403), so DOE and DoD SBIR/STTR awards, often the richest source for power electronics, are not covered. BusinessWire (403), the dealroom app (bot check, not bypassed), LinkedIn, Crunchbase and PitchBook were not used. One Wayback snapshot page was offline, but the CDX API worked. The ARPA-E award lists were not systematically covered (no 2025-26 data-center power program list found; UNL's LincolnPak under VisionOPEN was seen only in search results). APEC and ECCE proceedings were reached only through OpenAlex, not IEEE Xplore, so startup-authored conference papers may be missed. Leads not checked: Dipole Labs (YC S2026), nD-HI Technologies Lab, Chipletz, MobiVolt Defense, Winchester Technologies (TSV-based IVR paper at ECTC 2025; probably an older SBIR firm), Bolt Semiconductor, and an unnamed company with 48 V-to-core silicon prototypes mentioned in a LinkedIn post (not accessible). Several exclusions (Amperesand, Niv-AI, Reed) rest on search results only and are marked as such. Surprises: (1) Claros went from founding (Oct 2024) to an agreed roughly USD 232M sale to Navitas in about two years, a strong exit signal for this theme. (2) Most package-level VPD/IVR startups are already Series A or later, or outside the US (EPIC, PowerLattice, C2i, PulpoSemi), so the purest match to Primary's thesis is currently a university team. (3) SSTs are crowded and well funded (DG Matrix USD 60M, Heron USD 140M in 2026 Form Ds). (4) No early-stage US startup was found for high-current connectors or busbars, or for backside power delivery enablement; those markets look owned by incumbents (Molex, TE, Amphenol; foundries and EDA vendors). No page I read contained instructions directed at the researcher."
+}

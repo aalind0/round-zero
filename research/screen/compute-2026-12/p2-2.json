@@ -1,0 +1,2615 @@
+{
+  "themeId": "p2-2",
+  "researchedAt": "2026-12-24",
+  "searchLog": [
+    {
+      "source": "Primary article",
+      "query": "Primary's call for compute startups, section 2 (materials)",
+      "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+      "result": "Read. Theme scope confirmed; Matterstack named as Primary's company in this theme (excluded)."
+    },
+    {
+      "source": "Primary portfolio check",
+      "query": "Brian Schechter portfolio page; WebSearch \"Primary Venture Partners\" + each eligible/review name",
+      "url": "https://www.primary.vc/portfolio-investors/brian-schechter",
+      "result": "Portfolio page lists Ark, Atero, Cake, Etched, Haiqu and others. No link found between Primary and Kara, NovoLINC, Discovered Materials, Renesin, Beacon Photonics, Diamond Quanta or HEXAspec."
+    },
+    {
+      "source": "Compute 100 list",
+      "query": "research/origin-stories/compute100-private.json",
+      "url": "research/origin-stories/compute100-private.json",
+      "result": "50 private names loaded for the exclusion check (Akash Systems, Ayar Labs, Lightmatter, Atomic Machines, Substrate and others). Akash Systems is the only in-theme hit (excluded)."
+    },
+    {
+      "source": "Y Combinator directory",
+      "query": "diamond",
+      "url": "https://www.ycombinator.com/companies?query=diamond",
+      "result": "Kara (YC S26, CVD diamond heat spreaders)."
+    },
+    {
+      "source": "Y Combinator directory",
+      "query": "materials semiconductor",
+      "url": "https://www.ycombinator.com/companies?query=materials%20semiconductor",
+      "result": "Discovered Materials (formerly Matforge; /companies/matforge redirects there)."
+    },
+    {
+      "source": "Y Combinator directory",
+      "query": "chip packaging; wafer",
+      "url": "https://www.ycombinator.com/companies?query=chip%20packaging",
+      "result": "Noise; no packaging-materials startup."
+    },
+    {
+      "source": "Y Combinator directory",
+      "query": "industry: advanced materials",
+      "url": "https://www.ycombinator.com/companies/industry/advanced-materials",
+      "result": "Kara again; ChemPilot, Primordiant and 83 Sciences are general or defense materials, out of theme."
+    },
+    {
+      "source": "NSF Award Search API",
+      "query": "About 60 SBIR/STTR keyword queries since 2023-01-01 (thermal interface, advanced packaging dielectric, boron nitride, diamond semiconductor, gallium oxide, indium phosphide silicon, heterogeneous integration laser, glass substrate, underfill, co-packaged optics and others)",
+      "url": "https://api.nsf.gov/services/v1/awards.json",
+      "result": "In-theme hits: HEXASPEC (Fast-Track 2554320), Fourier LLC (2415557, 2604933), Iris Light Technologies (2411435), Crystal Sonic (2233368, 2423366), Gallox (2451404), La Luce Cristallina, Thintronics (2322075), Arieca (2233069), Single Crystal Diamond Inc (2429341), Texas Microsintering (2507416), LuxNour (2505353), TopoLight (2528031), Brightlight Photonics (2432932). Overlaps: Himet Materials (p2-4), Lumina Instruments and Fringe Metrology (p2-1), Taumat (cooling). General AI-materials awardees (Tailwater Informatics, FUM Technologies) out of theme."
+    },
+    {
+      "source": "SBIR.gov API",
+      "query": "keyword=thermal interface material",
+      "url": "https://api.www.sbir.gov/public/api/awards?keyword=thermal%20interface%20material&rows=5",
+      "result": "HTTP 403. Dead end."
+    },
+    {
+      "source": "SBIR.gov awards search (HTML)",
+      "query": "\"thermal interface material\" and related keywords, years 2024-2026",
+      "url": "https://www.sbir.gov/awards?keywords=%22thermal+interface+material%22&year%5B%5D=2026&year%5B%5D=2025&year%5B%5D=2024",
+      "result": "Year filter only applied 2024. Mostly repeat SBIR contractors. Leads: Apex Microdevices (Ga2O3 epitaxy, NASA), OSEMI (Ga2O3-AlN, USAF), Agnitron (Ga2O3, established), Great Lakes Crystal Technologies (diamond, Navy), Partow Technologies (wafer bonding), IRGLARE (InP QCLs on silicon), Light Integration Technologies, United Semiconductors (in-space AlN), Aeluma (public)."
+    },
+    {
+      "source": "Activate companies index",
+      "query": "Full index scanned (about 270 companies, all cohorts)",
+      "url": "https://activate.org/activate-companies",
+      "result": "In theme: Renesin (Houston 2026), Epitactic (Boston 2025), Fourier (Boston 2025), Gallox Semiconductors (Boston 2025, p2-4), Astral Materials (Berkeley 2025), TopoLight (Berkeley 2024), Brightlight Photonics (Houston 2025). Out: nOhm Devices, ChipAdd (p2-3), Newfound Materials (energy)."
+    },
+    {
+      "source": "The Engine",
+      "query": "Resident companies (/portfolio returned 404)",
+      "url": "https://engine.xyz/resident-companies",
+      "result": "VioNano Innovations, SiPor, Quantum Formatics, Fourier, Brightlight Photonics, nOhm Devices. Only Fourier is a close fit."
+    },
+    {
+      "source": "MIT START.nano",
+      "query": "2025 cohort announcement",
+      "url": "https://news.mit.edu/2026/sixteen-new-startnano-companies-developing-hard-tech-solutions-with-mitnano-0407",
+      "result": "Vertical Semiconductor (vertical GaN, p2-4), VioNano, Brightlight, nOhm, Quantum Formatics."
+    },
+    {
+      "source": "Silicon Catalyst",
+      "query": "Portfolio companies (logo filenames) and newest cohort",
+      "url": "https://siliconcatalyst.com/portfolio-companies",
+      "result": "Diamond Quanta found. Newest cohort (2026-11-10: Chicago UpDown, energHius, Lightspring, NuNami, PhotonicDx, Sofant, Sparxity) has nothing in theme. /portfolio returned 404."
+    },
+    {
+      "source": "CHIPS NAPMP",
+      "query": "Materials and substrates awards",
+      "url": "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+      "result": "Substrate/materials awards went to Absolics, Applied Materials and Arizona State University (Jan 2025). No startups named. A July 2026 NIST notice did not name recipients."
+    },
+    {
+      "source": "ECTC 2026 proceedings",
+      "query": "Table of contents",
+      "url": "https://www.proceedings.com/content/086/086295webtoc.pdf",
+      "result": "PDF could not be read in the browser; not downloaded. Gap."
+    },
+    {
+      "source": "ECTC 2025 startup coverage",
+      "query": "ECTC startup challenge",
+      "url": "https://www.circuitsassembly.com/ca/features-itemid-fix/400-forefront/42348-storms-outside-breakthroughs-inside-high-performance-packaging-dominates-ectc.html",
+      "result": "Named Micro Qusar Tech, Scrona, EuQlid, Photonect, ICSPI. Not followed up (mostly non-materials or foreign)."
+    },
+    {
+      "source": "OpenAlex",
+      "query": "ECTC source lookup and works search",
+      "url": "https://api.openalex.org/sources?search=Electronic%20Components%20and%20Technology%20Conference&select=id,display_name,works_count",
+      "result": "HTTP 429, shared daily budget exhausted. The error page suggested requesting an API key with an email; ignored. arXiv/Semantic Scholar fallback not run systematically."
+    },
+    {
+      "source": "SEC EDGAR company search",
+      "query": "Form D lookups for every eligible/review name",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar",
+      "result": "Form D found: NovoLINC (CIK 2103424), Beacon Photonics (CIK 2164417), Crystal Sonic (CIK 2036397), Great Lakes Crystal Technologies (CIK 1984027), Boston Materials (CIK 1759052). None found for Kara, Discovered Materials, Renesin, Diamond Quanta, HEXAspec, Epitactic, Gallox, Vertical Semiconductor, Fourier, Periodic Labs, CubeFabs, Mosaic Microsystems."
+    },
+    {
+      "source": "Wayback Machine CDX",
+      "query": "renesin.com capture history",
+      "url": "https://web.archive.org/cdx/search/cdx?url=renesin.com&output=json&from=2025&fl=timestamp,statuscode,length&collapse=timestamp:6",
+      "result": "2024 captures are an unrelated resin-art shop on the same domain; the current AI-materials site is first captured 2026-08-08."
+    },
+    {
+      "source": "Semiconductor Engineering startup funding roundups",
+      "query": "Q1, Q2 and Q3 2026, filtered for materials keywords",
+      "url": "https://semiengineering.com/startup-funding-q3-2026/",
+      "result": "No new US seed-stage materials startup. Seen: nanoSkunkWorkX (Malaysia), Nexstrom (Singapore), SweGaN (Sweden, Series B), Polaris Electro-Optics (Series B), Quintessent (Series A), OpenLight (Series A-1), Itera (glass/liquid-metal circuit prototyping, not a materials play)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "glass core substrate startup seed funding 2026 US",
+      "url": "https://dealroom.co/news/168414-glasscore-raises-25-5m-series-b-for-glass-substrate-push/",
+      "result": "No US seed-stage glass-core startup. GlassCore and Xunlin (China, Series B), PlanX (Korea), Absolics (SKC subsidiary), Ephos (glass photonics, Milan)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "underfill OR thermal interface material startup seed round 2026 AI chips",
+      "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/",
+      "result": "Confirmed NovoLINC, Kara, Discovered Materials; nanoSkunkWorkX (Malaysia). No underfill startup."
+    },
+    {
+      "source": "WebSearch",
+      "query": "adhesives / underfill / encapsulant packaging startup searches",
+      "url": "https://www.signalintegrityjournal.com/articles/4179-yincae-to-showcase-innovative-products-at-wafer-level-packaging-symposium",
+      "result": "Only established suppliers (YINCAE Advanced Materials) and FusionAP (Malaysia, packaging services). No new US adhesive/underfill startup."
+    },
+    {
+      "source": "WebSearch",
+      "query": "wide-bandgap / AlN / SiC substrate startup seed 2025-2026",
+      "url": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
+      "result": "TekSiC (Sweden), SweGaN (Sweden), Nitride Solutions/Nitride Global (US, older company), AGNIT (India). No new US substrate seed."
+    },
+    {
+      "source": "WebSearch + opened pages",
+      "query": "Verification of leads (TechCrunch, Technical.ly, SiliconANGLE, Optica OPN, Semiconductor Today, Rice News, ASU News, Cornell CTL, UT ATI, CompositesWorld, Caplight, Semafor)",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "result": "Facts for Kara, Discovered Materials, NovoLINC, Beacon, Diamond Quanta, HEXAspec, Renesin, Fourier, Boston Materials, Crystal Sonic, Gallox, Intalus checked on opened pages."
+    },
+    {
+      "source": "WebSearch",
+      "query": "\"Crystal Sonic\" sonic lift-off 2026",
+      "url": "https://www.cbinsights.com/company/crystal-sonic",
+      "result": "No 2026 news found for Crystal Sonic."
+    },
+    {
+      "source": "UC tech transfer",
+      "query": "boron arsenide high thermal conductivity",
+      "url": "https://techtransfer.universityofcalifornia.edu/NCD/30201.html",
+      "result": "UCLA Yongjie Hu lab cubic boron arsenide offered for license; US patent 11,948,858 (2024-04-02). No company found (team)."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "NovoLINC",
+      "kind": "company",
+      "website": "https://novolinc.com",
+      "oneLine": "Nanocomposite thermal interface material claiming thermal resistance as low as 0.7 mm²·K/W for AI chips.",
+      "foundBy": {
+        "source": "WebSearch lead, then Technical.ly",
+        "query": "thermal interface material startup seed",
+        "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/",
+        "signalType": "funding",
+        "signalDate": "2026-01-08",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Thermal interface material between die and lid/heat spreader, reworkable, bonds at room temperature."
+      },
+      "hq": {
+        "value": "Pittsburgh, PA, US",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002103424&type=D"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "Form D filed 2026-01-06: USD 10,246,130 equity sold, first sale 2025-12-08, 7 investors. Press describes a seed co-led by Fathom Fund and TDK Ventures with Foothill Ventures, M Ventures, CMU and Hitachi Ventures.",
+        "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/"
+      },
+      "founded": "2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 4,
+        "novelty": 2,
+        "notes": "Most direct fit in the theme: a TIM is named in the call and the company publishes a number (0.7 mm²·K/W) plus thermal-cycling reliability claims. Carnegie Mellon spinout (Form D says incorporated 2022), CEO Ning Li. Worry: performance data is from the company and CMU, with no named customer or independent test; strategic investors (TDK, Hitachi, M Ventures) may already shape the next round."
+      },
+      "urls": [
+        "https://novolinc.com",
+        "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/",
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002103424&type=D",
+        "https://iconnect007.com/article/143781/novolinc-secures-investments-to-assist-ai-computing-with-groundbreaking-thermal-interface-technology/143778/smt",
+        "https://engineering.cmu.edu/news-events/news/2025/02/11-ai-data-center-cooling-breakthrough.html"
+      ]
+    },
+    {
+      "name": "HEXAspec",
+      "kind": "company",
+      "website": "https://www.hexaspec.com",
+      "oneLine": "Hexagonal boron nitride filled molding compounds and encapsulants that conduct heat out of chip packages.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (packaging materials)",
+        "url": "https://api.nsf.gov/services/v1/awards/2554320.json",
+        "signalType": "grant",
+        "signalDate": "2026-09-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Thermally conductive, electrically insulating hBN composite for package encapsulation (packaging dielectric)."
+      },
+      "hq": {
+        "value": "Houston, TX, US",
+        "url": "https://api.nsf.gov/services/v1/awards/2554320.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF SBIR Fast-Track 2554320, USD 1,554,959, start 2026-09-01; earlier NSF PFI grant reported by Rice News (2025-06-04). No Form D and no equity round found.",
+        "url": "https://news.rice.edu/news/2025/rice-student-venture-hexaspec-wins-nsf-grant-enhance-computer-chips-breakthrough-thermal"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Rice spinout from Jun Lou's lab; founders Tianshu Zhai and Chen-Yang Lin. Drop-in packaging material aimed at heat removal, with a large new NSF grant and a Greentown Labs membership. Worry: the thermal-conductivity improvement is stated differently in different sources (10x vs 20x); no customer or qualification data; student-founded and unfunded by equity so far. p2-4 excluded it as a p2-2 company."
+      },
+      "urls": [
+        "https://www.hexaspec.com",
+        "https://news.rice.edu/news/2025/rice-student-venture-hexaspec-wins-nsf-grant-enhance-computer-chips-breakthrough-thermal",
+        "https://api.nsf.gov/services/v1/awards/2554320.json",
+        "https://greentownlabs.com/members/hexaspec",
+        "https://houston.innovationmap.com/hexaspec-nsf-grant-2672380126.html"
+      ]
+    },
+    {
+      "name": "Renesin",
+      "kind": "company",
+      "website": "https://renesin.com",
+      "oneLine": "Low-loss, high-thermal-stability resins and laminates for AI circuit boards and semiconductor package substrates.",
+      "foundBy": {
+        "source": "Activate companies index",
+        "query": "Full index scan",
+        "url": "https://activate.org/renesin",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Ultra-low dielectric loss resin systems for package substrates and high-speed PCBs (packaging dielectrics)."
+      },
+      "hq": {
+        "value": "Texas, US (Activate Houston cohort; member of UT Austin's Austin Technology Incubator; city not confirmed)",
+        "url": "https://activate.org/renesin"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "No equity round, Form D or grant found. Activate 2026 fellow (founder Tim Lee); Austin Technology Incubator company page.",
+        "url": "https://ati.utexas.edu/company/renesin-where-ai-breakthroughs-meet-materials-breakthroughs/"
+      },
+      "founded": "unknown (first visible as this company in 2026)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Directly targets the substrate/PCB dielectric bottleneck the theme names, and the earliest signal in this set (Activate 2026). The company says the resins come from more than a decade of patented research with the US Department of War, first meant for combat vehicles. Worry: almost no public detail (no data sheet, no team page, no funding); the domain previously hosted an unrelated resin-art shop, so older web results about 'Renesin' are not this company."
+      },
+      "urls": [
+        "https://renesin.com",
+        "https://activate.org/renesin",
+        "https://ati.utexas.edu/company/renesin-where-ai-breakthroughs-meet-materials-breakthroughs/",
+        "https://web.archive.org/cdx/search/cdx?url=renesin.com&output=json&from=2025&fl=timestamp,statuscode,length&collapse=timestamp:6"
+      ]
+    },
+    {
+      "name": "Kara (Kara Labs)",
+      "kind": "company",
+      "website": "https://karalabs.ai",
+      "oneLine": "Ultra-high-purity CVD diamond wafers, heat spreaders and diamond-metal composites for cooling AI chips.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "diamond",
+        "url": "https://www.ycombinator.com/companies/kara",
+        "signalType": "funding",
+        "signalDate": "2026-12-14",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Diamond as a thermal material: CVD diamond heat spreaders and bondable diamond plates in the package."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US",
+        "url": "https://www.ycombinator.com/companies/kara"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 8.2M seed led by Initialized Capital, reported by TechCrunch 2026-12-14. YC Summer 2026.",
+        "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 1,
+        "notes": "Founders Aarin Jhaveri (CEO, diamond trade background) and Anuveer Chadha (chemical engineer, prior diamond work at Lawrence Berkeley National Lab). Says it ships samples under pilot agreements and purchase orders (company claim). Worry: two-person team, no published thermal data, crowded diamond-cooling field (Akash Systems is on the Compute 100), and the round was widely covered."
+      },
+      "urls": [
+        "https://karalabs.ai",
+        "https://www.ycombinator.com/companies/kara",
+        "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+      ]
+    },
+    {
+      "name": "Discovered Materials (formerly Matforge)",
+      "kind": "company",
+      "website": "https://discoveredmaterials.com",
+      "oneLine": "AI agents, physics models and a wet lab to discover and license semiconductor thermal and dielectric materials.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "materials semiconductor",
+        "url": "https://www.ycombinator.com/companies/discovered-materials",
+        "signalType": "funding",
+        "signalDate": "2026-08-10",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "AI-driven discovery-to-qualification loop for chip thermal and dielectric materials, monetised by patents and licences."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US",
+        "url": "https://www.ycombinator.com/companies/discovered-materials"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 9M seed led by Lightspeed India with YC, Peak XV and angels, reported 2026-08-10.",
+        "url": "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 1,
+        "notes": "Co-founder Akash Ramdas has a Stanford PhD on interconnect materials; Advaith Sridhar built agent systems. Released a public Material Discovery Bench; hiring in Mountain View and Bengaluru. Not the same company as Matterstack (different founders and name), but its pitch competes with Primary's portfolio company, so a conflict check is needed before any outreach. Worry: no AI-found material is in production yet, and the license model makes revenue slow."
+      },
+      "urls": [
+        "https://discoveredmaterials.com",
+        "https://www.ycombinator.com/companies/discovered-materials",
+        "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/",
+        "https://www.hpcwire.com/aiwire/2026/08/10/discovered-materials-raises-9m-to-advance-ai-driven-semiconductor-materials-discovery/"
+      ]
+    },
+    {
+      "name": "Diamond Quanta",
+      "kind": "company",
+      "website": "https://www.diamondquanta.com",
+      "oneLine": "Engineered-diamond semiconductor platform (doping and interfaces), licensed fab-light for thermal and power uses.",
+      "foundBy": {
+        "source": "Silicon Catalyst portfolio",
+        "query": "Portfolio companies page",
+        "url": "https://siliconcatalyst.com/portfolio-companies",
+        "signalType": "press",
+        "signalDate": "2026-07-22",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Diamond as a semiconductor and thermal material: doped diamond layers and diamond interfaces."
+      },
+      "hq": {
+        "value": "Palo Alto, CA, US",
+        "url": "https://semiconductor-today.com/news_items/2024/may/diamondquanta-210524.shtml"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "Press release 2026-07-22: HAX (SOSV) investment supports an ongoing pre-seed round. No Form D found.",
+        "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-7-22-diamond-quanta-selected-by-hax-to-accelerate-commercialization-of-its-engineered-diamond-platform"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Founded January 2024 by Adam Khan (earlier founded AKHAN Semiconductor). Silicon Catalyst and HAX backing; a peer-reviewed paper in Carbon Trends (2026-06). Worry: strong claims about n-type diamond doping are company claims; the main pitch is diamond as an active semiconductor, which is further from the packaging bottleneck than heat spreaders. p2-4 excluded it as a p2-2 company."
+      },
+      "urls": [
+        "https://www.diamondquanta.com",
+        "https://semiconductor-today.com/news_items/2024/may/diamondquanta-210524.shtml",
+        "https://investor.wedbush.com/wedbush/article/bizwire-2026-7-22-diamond-quanta-selected-by-hax-to-accelerate-commercialization-of-its-engineered-diamond-platform",
+        "https://siliconcatalyst.com/portfolio-companies"
+      ]
+    },
+    {
+      "name": "Beacon Photonics",
+      "kind": "company",
+      "website": "https://www.beaconphotonics.com",
+      "oneLine": "Rare-earth-doped gain waveguides made in silicon foundries, for chip-scale lasers and amplifiers.",
+      "foundBy": {
+        "source": "WebSearch lead, then SiliconANGLE",
+        "query": "lasers on silicon startup funding (exact query not recorded)",
+        "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+        "signalType": "funding",
+        "signalDate": "2026-12-08",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "On-chip light sources for silicon photonics without III-V bonding (rare-earth gain material in a CMOS foundry flow)."
+      },
+      "hq": {
+        "value": "Arlington, VA, US",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002164417&type=D"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 20M seed led by Playground Global with DCVC (2026-12-08). Form D filed 2026-12-15: USD 22,368,565 sold, first sale 2026-09-01, 15 investors. Earlier government funding (DARPA, DIU and others) reported above USD 25M is recorded separately.",
+        "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/"
+      },
+      "founded": "2023",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Seed above USD 20M: passes, novelty capped at 1."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 1,
+        "notes": "CEO Gordon Keeler and CTO Christopher Poulton, ex-DARPA and photonics veterans. An alternative route to the light-source bottleneck that the theme frames as III-V on silicon. Worry: early markets named are quantum, sensing and defense precision lasers as much as AI interconnect; large seed and Playground lead mean it is already well covered."
+      },
+      "urls": [
+        "https://www.beaconphotonics.com",
+        "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+        "https://www.optica-opn.org/home/industry/2026/december/beacon_photonics_raises_us$20_million_to_scale_chip-based_lasers/",
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002164417&type=D"
+      ]
+    },
+    {
+      "name": "Fourier (Fourier LLC)",
+      "kind": "company",
+      "website": "https://fouriercmc.com",
+      "oneLine": "Thermoformable ceramic composites for conformal, thermally conductive substrates, encapsulants and enclosures for electronics.",
+      "foundBy": {
+        "source": "Activate companies index / The Engine resident companies",
+        "query": "Full index scan",
+        "url": "https://www.activate.org/fourier",
+        "signalType": "grant",
+        "signalDate": "2026-09-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Thermally conductive dielectric ceramic substrates and encapsulants; current focus is defense and aerospace electronics rather than AI packages."
+      },
+      "hq": {
+        "value": "Burlington, MA, US",
+        "url": "https://www.highergov.com/grant/2415557"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "NSF SBIR Phase I 2415557 (2024) and Phase II 2604933 (USD 1,243,737, start 2026-09-01). Caplight (aggregator, not verified) lists an USD 18.5M Series A on 2025-04-02. No Form D found.",
+        "url": "https://www.caplight.com/company/fouriercmc"
+      },
+      "founded": "2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Unverified aggregator report of a Series A; confirm before ranking."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "Northeastern spinout (Jason Hoffman-Bice, CEO, with Randall Erb); Activate 2025 fellow and The Engine resident. Interesting as a moldable ceramic dielectric with real thermal conductivity. Worry: likely past seed if the Caplight Series A is real; the AI-packaging use case is not yet shown."
+      },
+      "urls": [
+        "https://fouriercmc.com",
+        "https://www.activate.org/fourier",
+        "https://www.highergov.com/grant/2415557",
+        "https://www.caplight.com/company/fouriercmc",
+        "https://coe.northeastern.edu/news/spinout-company-fourier-llc-to-revolutionize-thermal-management/"
+      ]
+    },
+    {
+      "name": "Epitactic",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Thin-film barium titanate (BaTiO3) electro-optic material platform supplied for integrated photonics.",
+      "foundBy": {
+        "source": "Activate companies index",
+        "query": "Full index scan",
+        "url": "https://activate.org/epitactic",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "New electro-optic material for silicon photonics modulators (not a light source)."
+      },
+      "hq": {
+        "value": "Boston area, MA, US (Activate Boston cohort; company HQ not stated)",
+        "url": "https://activate.org/epitactic"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Activate 2025 fellow (Larissa Little). No funding, Form D or grant found.",
+        "url": "https://activate.org/epitactic"
+      },
+      "founded": "unknown (first visible 2025)",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "HQ and stage not confirmed by a primary source."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "Founder Larissa Little: Harvard PhD (2024) on oxide thin films, earlier materials scientist at Formlabs. A January 2026 arXiv preprint she co-authored reports transferring MBE-grown BaTiO3 films onto silicon; BTO's Pockels coefficient is far above thin-film lithium niobate. Worry: modulator materials are adjacent to the theme's laser focus; Polaris Electro-Optics (Series B) already sells a post-foundry EO material."
+      },
+      "urls": [
+        "https://activate.org/epitactic",
+        "https://arxiv.org/html/2601.14551v1"
+      ]
+    },
+    {
+      "name": "Crystal Sonic",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Sonic Lift-Off: acoustic separation of thin device layers so expensive GaN, SiC and AlN substrates can be reused.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (wide-bandgap substrates)",
+        "url": "https://www.highergov.com/grant/2423366",
+        "signalType": "grant",
+        "signalDate": "2024-09-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Lower-cost wide-bandgap wafers through substrate reuse."
+      },
+      "hq": {
+        "value": "Phoenix, AZ, US",
+        "url": "https://news.asu.edu/20241113-science-and-technology-asu-startup-crystal-sonic-wins-natcast-pitch-competition"
+      },
+      "stage": {
+        "value": "safe",
+        "evidence": "Form D filings (CIK 2036397): USD 200,000 option-type security, first sale 2022-08-04; USD 125,000 option-type security, first sale 2024-12-04 (likely SAFEs). NSF SBIR Phase I 2233368 and Phase II 2423366 (grants, separate). Won the Natcast pitch competition (Nov 2024).",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002036397&type=D"
+      },
+      "founded": "unknown (CB Insights says 2018; not verified)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "Small raise in Dec 2024 qualifies, but no company activity found in the last 12 months."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "ASU spinout (CEO Arno Merkle; co-founders Mariana Bertoni and Pablo Guimerá Coll). Attacks wafer cost for GaN/SiC/AlN, which matters for power and RF more than for AI packages. Worry: no 2026 news; small raises only."
+      },
+      "urls": [
+        "https://news.asu.edu/20241113-science-and-technology-asu-startup-crystal-sonic-wins-natcast-pitch-competition",
+        "https://www.highergov.com/grant/2423366",
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002036397&type=D"
+      ]
+    },
+    {
+      "name": "Great Lakes Crystal Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Single-crystal diamond substrates grown by plasma CVD for electronics.",
+      "foundBy": {
+        "source": "SBIR.gov awards search",
+        "query": "SBIR.gov awards keyword search, 2024 results (exact keyword not recorded)",
+        "url": "https://www.sbir.gov/awards?keywords=",
+        "signalType": "grant",
+        "signalDate": "2025-01-17",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Diamond wafers/substrates as a material supply."
+      },
+      "hq": {
+        "value": "East Lansing, MI, US",
+        "url": "https://www.silicon.co.uk/press-release/great-lakes-crystal-technologies-awarded-2-7m-from-national-security-innovation-capital"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "Form D (CIK 1984027): equity offerings filed 2023-07-13 and 2024-08-14 (about USD 2.4M sold, first sale 2024-07-31); round labels not stated. USD 2.7M National Security Innovation Capital award (Jan 2025, separate from equity).",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001984027&type=D"
+      },
+      "founded": "2019",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "Founded before 2022; recency depends on whether the 2024 raise counts as seed-or-earlier."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Michigan State-linked diamond grower with Navy SBIR and NSIC support; MSU Today covered it in July 2026, so it is active. Worry: older company, defense-led, and diamond substrates are years from AI-package volume."
+      },
+      "urls": [
+        "https://www.silicon.co.uk/press-release/great-lakes-crystal-technologies-awarded-2-7m-from-national-security-innovation-capital",
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001984027&type=D",
+        "https://msutoday.msu.edu/news/2026/07/glct-advancing-diamond-technology-for-next-generation-electronics"
+      ]
+    },
+    {
+      "name": "UCLA Yongjie Hu lab (boron arsenide)",
+      "kind": "team",
+      "website": null,
+      "oneLine": "Cubic boron arsenide semiconductor with very high thermal conductivity for chip heat spreading.",
+      "foundBy": {
+        "source": "UC tech transfer",
+        "query": "boron arsenide thermal conductivity",
+        "url": "https://techtransfer.universityofcalifornia.edu/NCD/30201.html",
+        "signalType": "patent",
+        "signalDate": "2024-04-02",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "High-thermal-conductivity semiconductor (BAs) as a heat spreader or substrate."
+      },
+      "hq": {
+        "value": "Los Angeles, CA, US (UCLA)",
+        "url": "https://techtransfer.universityofcalifornia.edu/NCD/30201.html"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "No company found. UCLA offers the technology for license; US patent 11,948,858 issued 2024-04-02.",
+        "url": "https://techtransfer.universityofcalifornia.edu/NCD/30201.html"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "n/a",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "Research team, not a company; tracked as a team to watch."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "Professor Yongjie Hu's group reported BAs thermal conductivity around 1,300 W/m·K. Commercialization hint: active UC licensing listing. Worry: crystal size and growth cost are unsolved; no founder or spinout visible."
+      },
+      "urls": [
+        "https://techtransfer.universityofcalifornia.edu/NCD/30201.html",
+        "https://physicsworld.com/a/boron-arsenide-crystals-could-cool-computer-chips/"
+      ]
+    },
+    {
+      "name": "Vertical Semiconductor",
+      "kind": "company",
+      "website": "https://www.verticalsemi.com",
+      "oneLine": "Vertical GaN power transistors for AI data-center power.",
+      "foundBy": {
+        "source": "MIT START.nano 2025 cohort",
+        "query": "cohort announcement",
+        "url": "https://news.mit.edu/2026/sixteen-new-startnano-companies-developing-hard-tech-solutions-with-mitnano-0407",
+        "signalType": "funding",
+        "signalDate": "2025-10-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "GaN power devices; a device company, not a material or wafer supplier."
+      },
+      "hq": {
+        "value": "Cambridge, MA, US (per p2-4 file)",
+        "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 11M seed led by Playground Global, 2025-10-15.",
+        "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Out of p2-2 scope: GaN device company. Belongs to p2-4, where it is already listed as eligible. Website taken from the p2-4 file, not opened by me."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+      ]
+    },
+    {
+      "name": "Gallox Semiconductors",
+      "kind": "company",
+      "website": "https://www.galloxsemi.com",
+      "oneLine": "Gallium oxide (Ga2O3) power devices for data-center power conversion.",
+      "foundBy": {
+        "source": "NSF Award Search API / Activate index",
+        "query": "gallium oxide",
+        "url": "https://activate.org/gallox-semiconductors",
+        "signalType": "grant",
+        "signalDate": "2025-02-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "Ga2O3 power devices for converters; a device company."
+      },
+      "hq": {
+        "value": "Ithaca, NY, US",
+        "url": "https://ctl.cornell.edu/about/startups/gallox-semiconductors"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF STTR Phase I 2451404 (USD 305K, 2025-02-01); Activate and Breakthrough Energy Fellows.",
+        "url": "https://ctl.cornell.edu/about/startups/gallox-semiconductors"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Out of p2-2 scope: power device company. Belongs to p2-4, where it is already listed as eligible. Website taken from the p2-4 file, not opened by me."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://activate.org/gallox-semiconductors",
+        "https://ctl.cornell.edu/about/startups/gallox-semiconductors"
+      ]
+    },
+    {
+      "name": "Periodic Labs",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI scientist plus autonomous synthesis labs; superconductors first, with heat-dissipation work for a chipmaker.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "Periodic Labs semiconductor heat dissipation materials",
+        "url": "https://siliconangle.com/2025/10/01/periodic-labs-raises-300m-accelerate-scientific-research-ai/",
+        "signalType": "funding",
+        "signalDate": "2025-10-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "General AI materials discovery; chip heat dissipation is one engagement, not the product."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "USD 300M round led by a16z, called seed by SiliconANGLE/a16z but listed as Series A by Lightspeed.",
+        "url": "https://lsvp.com/company/periodic-labs/"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "General-purpose AI science lab (theme negative: discovery not tied to compute hardware); USD 300M round at about USD 1B pre-money is not a seed-stage sourcing target."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2025/10/01/periodic-labs-raises-300m-accelerate-scientific-research-ai/",
+        "https://a16z.com/announcement/investing-in-periodic-labs/",
+        "https://lsvp.com/company/periodic-labs/"
+      ]
+    },
+    {
+      "name": "Iris Light Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Black phosphorus ink light sources and detectors printed onto silicon photonics.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (lasers on silicon)",
+        "url": "https://www.invo.northwestern.edu/innovation-commercialization/industry-partnership/startups/irislighttechnologies.html",
+        "signalType": "grant",
+        "signalDate": "2024-09-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Back-end-compatible gain material for light sources on silicon photonics."
+      },
+      "hq": {
+        "value": "Chicago, IL, US",
+        "url": "https://www.invo.northwestern.edu/innovation-commercialization/industry-partnership/startups/irislighttechnologies.html"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "NSF SBIR Phase II 2411435 (USD 1M, 2024-09-15). Last equity reported by an aggregator is small and dated Sept 2023 (not verified).",
+        "url": "https://www.thecompanycheck.com/company/b/iris-light/zioy9ogtqvzjdq9tk"
+      },
+      "founded": "2018",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Founded 2018 and no sourced seed-or-earlier round since 2024-01 (grants do not count). Strong technical fit; worth a watch."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.invo.northwestern.edu/innovation-commercialization/industry-partnership/startups/irislighttechnologies.html"
+      ]
+    },
+    {
+      "name": "Boston Materials",
+      "kind": "company",
+      "website": "https://www.bomaterials.com",
+      "oneLine": "Liquid Metal ZRT thermal interface material and Z-axis carbon fiber composites.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "liquid metal thermal interface material startup",
+        "url": "https://www.prnewswire.com/news-releases/mitsubishi-chemical-group-and-boston-materials-form-strategic-collaboration-to-advance-semiconductor-packaging-with-breakthrough-liquid-metal-thermal-materials-302639020.html",
+        "signalType": "press",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Liquid-metal TIM for semiconductor packaging."
+      },
+      "hq": {
+        "value": "Billerica, MA, US",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759052&type=D"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Form D filings since 2019 (latest new filing 2024-09-20, amended 2025); CompositesWorld reports a USD 13.5M raise; aggregators label it Series A/B.",
+        "url": "https://www.compositesworld.com/news/boston-materials-gains-135-million-for-z-axis-fiber-expansion-supply-chain-partnership-establishment"
+      },
+      "founded": "2016",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Founded 2016 with multiple rounds since 2019; past seed."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.bomaterials.com",
+        "https://www.compositesworld.com/news/boston-materials-gains-135-million-for-z-axis-fiber-expansion-supply-chain-partnership-establishment"
+      ]
+    },
+    {
+      "name": "Thintronics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Low-loss build-up dielectric films for chip packaging (Ajinomoto ABF alternative).",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "advanced packaging dielectric",
+        "url": "https://www.highergov.com/grant/2322075",
+        "signalType": "grant",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Packaging build-up dielectric film."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Announced Series A and a Series A extension.",
+        "url": "https://www.rdworldonline.com/thintronics-secures-series-a-extension-to-displace-fiberglass-in-next-gen-electronics/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Announced priced Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.rdworldonline.com/thintronics-secures-series-a-extension-to-displace-fiberglass-in-next-gen-electronics/",
+        "https://www.technologyreview.com/2024/04/11/1091143/thintronics-ajinomoto-dielectric-chip-semiconductor-competition/amp/"
+      ]
+    },
+    {
+      "name": "Quintessent",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Quantum-dot GaAs comb lasers heterogeneously integrated on silicon photonics.",
+      "foundBy": {
+        "source": "Semiconductor Engineering Q3 2026 roundup",
+        "query": "materials keyword filter",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/",
+        "signalType": "funding",
+        "signalDate": "2026-08",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "III-V gain material heterogeneously integrated on silicon."
+      },
+      "hq": {
+        "value": "Goleta, CA, US",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "USD 40M Series A led by Cycle Capital (Q3 2026).",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "founded": "2019",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Announced priced Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q3-2026/"
+      ]
+    },
+    {
+      "name": "Polaris Electro-Optics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Ferroelectric nematic glass electro-optic material applied to finished silicon photonic wafers.",
+      "foundBy": {
+        "source": "Semiconductor Engineering Q3 2026 roundup",
+        "query": "materials keyword filter",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/",
+        "signalType": "funding",
+        "signalDate": "2026-09",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Post-foundry electro-optic material for modulators."
+      },
+      "hq": {
+        "value": "Carlsbad, CA, US",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "USD 50M Series B led by Walden Catalyst Ventures.",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "founded": "2021",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Series B."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q3-2026/"
+      ]
+    },
+    {
+      "name": "OpenLight",
+      "kind": "company",
+      "website": null,
+      "oneLine": "InP-on-silicon photonics PDK with integrated lasers.",
+      "foundBy": {
+        "source": "Semiconductor Engineering Q2 2026 roundup",
+        "query": "materials keyword filter",
+        "url": "https://semiengineering.com/startup-funding-q2-2026/",
+        "signalType": "funding",
+        "signalDate": "2026-04",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Heterogeneous InP lasers on silicon."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "USD 50M Series A-1 led by Matter Venture Partners.",
+        "url": "https://semiengineering.com/startup-funding-q2-2026/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q2-2026/"
+      ]
+    },
+    {
+      "name": "Arieca",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Liquid-metal elastomer composite thermal interface materials.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (exact keyword not recorded)",
+        "url": "https://api.nsf.gov/services/v1/awards.json",
+        "signalType": "grant",
+        "signalDate": "2023",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Thermal interface material."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Announced Series A in 2022.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Series A in 2022."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "CubeFabs",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Modular, AI-run fabs starting with gallium oxide.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "gallium oxide startup seed 2026",
+        "url": "https://dealroom.co/news/147267-cubefabs-raises-6-6m-seed-to-build-modular-ai-driven-chip-fabs/",
+        "signalType": "funding",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "adjacent",
+        "mechanism": "Ga2O3 device manufacturing."
+      },
+      "hq": {
+        "value": "Brooklyn, NY, US",
+        "url": "https://dealroom.co/news/147267-cubefabs-raises-6-6m-seed-to-build-modular-ai-driven-chip-fabs/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 6.6M seed; presented as a 2026 rebrand of Nanotronics (founded 2010), which has raised later rounds.",
+        "url": "https://dealroom.co/news/147267-cubefabs-raises-6-6m-seed-to-build-modular-ai-driven-chip-fabs/"
+      },
+      "founded": "2010 (as Nanotronics)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Rebrand of a 2010 company with prior later-stage funding; overlaps p2-4."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://dealroom.co/news/147267-cubefabs-raises-6-6m-seed-to-build-modular-ai-driven-chip-fabs/"
+      ]
+    },
+    {
+      "name": "Mosaic Microsystems",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Thin-glass interposers and substrates.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "glass interposer startup",
+        "url": null,
+        "signalType": "press",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Glass core/interposer substrate."
+      },
+      "hq": {
+        "value": "Rochester, NY, US",
+        "url": null
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "Last funding found: USD 2M from Corning and BlueSky Capital (about 2020, per search results); no round since 2024-01 found.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Founded before 2022 and no round since 2024-01 found."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Chipletz",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Smart substrate for chiplet packaging.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "glass substrate startup",
+        "url": null,
+        "signalType": "funding",
+        "signalDate": "2023",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Package substrate."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Series B in 2023 with SKC taking a minority stake; CB Insights and Caplight give different dates (search-result summary).",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Series B."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "3D Glass Solutions",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Photosensitive glass substrates and through-glass-via packaging.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "glass substrate startup",
+        "url": null,
+        "signalType": "press",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Glass substrate."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "CB Insights lists Series C (search-result summary; page not opened).",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Later-stage company."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Nexus Photonics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Heterogeneous III-V on silicon nitride photonics.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "III-V on silicon laser startup",
+        "url": "https://www.vcbacked.co/company/nexus-photonics",
+        "signalType": "funding",
+        "signalDate": "2022",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "III-V lasers on silicon platforms."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Series A in 2022 (vcbacked.co, aggregator).",
+        "url": "https://www.vcbacked.co/company/nexus-photonics"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.vcbacked.co/company/nexus-photonics"
+      ]
+    },
+    {
+      "name": "Halo Industries",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Laser-based wafer slicing for SiC and other hard substrates.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "wide-bandgap substrate startup funding",
+        "url": null,
+        "signalType": "funding",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Lower-cost SiC wafers."
+      },
+      "hq": {
+        "value": "California, US (per search-result summary)",
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Series B of up to USD 80M in 2024 per search-result summary (page not opened).",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Series B."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Advent Diamond",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Diamond semiconductor materials and devices.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "diamond wafer funding 2025 2026",
+        "url": "https://www.semiconductor-today.com/news_items/2021/sep/advent-greatlakes-010921.shtml",
+        "signalType": "press",
+        "signalDate": "2021-09-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Diamond as a material."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "No round since 2024-01 found.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Visible since at least 2021 and no round since 2024-01 found."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.semiconductor-today.com/news_items/2021/sep/advent-greatlakes-010921.shtml"
+      ]
+    },
+    {
+      "name": "Matterstack",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Primary's portfolio company in this theme.",
+      "foundBy": {
+        "source": "Primary article",
+        "query": "section 2",
+        "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+        "signalType": "press",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Materials discovery for compute."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "fail",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Primary portfolio."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.primary.vc/articles/primarys-call-for-compute-startups"
+      ]
+    },
+    {
+      "name": "Akash Systems",
+      "kind": "company",
+      "website": null,
+      "oneLine": "GaN-on-diamond electronics and diamond cooling.",
+      "foundBy": {
+        "source": "Compute 100 list",
+        "query": "exclusion check",
+        "url": "research/origin-stories/compute100-private.json",
+        "signalType": "list",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Diamond thermal material."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "fail",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "On the Compute 100."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Soctera",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Thermally optimized III-nitride millimeter-wave power amplifiers.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (exact keyword not recorded)",
+        "url": "https://www.semiconductor-today.com/news_items/2026/aug/soctera-110826.shtml",
+        "signalType": "funding",
+        "signalDate": "2026-08-11",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "RF devices, not compute materials."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "Seed round reported August 2026.",
+        "url": "https://www.semiconductor-today.com/news_items/2026/aug/soctera-110826.shtml"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "RF power amplifiers; no compute-materials mechanism."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.semiconductor-today.com/news_items/2026/aug/soctera-110826.shtml"
+      ]
+    },
+    {
+      "name": "Astral Materials",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Semiconductor crystal growth in microgravity.",
+      "foundBy": {
+        "source": "Activate companies index",
+        "query": "Full index scan",
+        "url": "https://activate.org/astral-materials",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Bulk crystal growth in space; no specific compute-package mechanism."
+      },
+      "hq": {
+        "value": "Mountain View, CA, US",
+        "url": "https://activate.org/astral-materials"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not established.",
+        "url": null
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Weak tie to the theme's packaging and AI-hardware mechanisms; revisit if it targets SiC/GaN wafer supply."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://activate.org/astral-materials",
+        "https://www.militaryaerospace.com/home/article/55271963/nasa-taps-astral-materials-to-conduct-parabolic-flight-tests-for-space-based-semiconductor-manufacturing"
+      ]
+    },
+    {
+      "name": "VioNano Innovations",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Specialty polymer materials for lithography.",
+      "foundBy": {
+        "source": "The Engine resident companies",
+        "query": "list",
+        "url": "https://engine.xyz/resident-companies",
+        "signalType": "accelerator",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Lithography resist materials (front end, not packaging)."
+      },
+      "hq": {
+        "value": "Cambridge, MA, US",
+        "url": "https://engine.xyz/resident-companies"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not established.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Lithography materials are outside the call; in START.nano since its 2021 cohort."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://engine.xyz/resident-companies",
+        "https://mitnano.mit.edu/startnano/startnano-2021-cohort"
+      ]
+    },
+    {
+      "name": "SiPor",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Silicon-based photoresists (from The Engine listing).",
+      "foundBy": {
+        "source": "The Engine resident companies",
+        "query": "list",
+        "url": "https://engine.xyz/resident-companies",
+        "signalType": "accelerator",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Lithography resist."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "No public information found.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Lithography materials, outside the call; no further public information."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://engine.xyz/resident-companies"
+      ]
+    },
+    {
+      "name": "Quantum Formatics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI-driven superconductor discovery.",
+      "foundBy": {
+        "source": "The Engine / MIT START.nano",
+        "query": "list",
+        "url": "https://news.mit.edu/2026/sixteen-new-startnano-companies-developing-hard-tech-solutions-with-mitnano-0407",
+        "signalType": "accelerator",
+        "signalDate": "2026-04-07",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Materials discovery not tied to packaging."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Theme negative: discovery not tied to compute hardware bottlenecks."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://news.mit.edu/2026/sixteen-new-startnano-companies-developing-hard-tech-solutions-with-mitnano-0407"
+      ]
+    },
+    {
+      "name": "Intalus",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Ceramic-infused metals.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "materials startup seed 2026",
+        "url": "https://www.semafor.com/article/05/06/2026/little-known-materials-startup-intalus-raises-11m-seed-round",
+        "signalType": "funding",
+        "signalDate": "2026-05-06",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "General structural materials."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 11M seed (Semafor).",
+        "url": "https://www.semafor.com/article/05/06/2026/little-known-materials-startup-intalus-raises-11m-seed-round"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "General materials, no compute-hardware mechanism."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.semafor.com/article/05/06/2026/little-known-materials-startup-intalus-raises-11m-seed-round"
+      ]
+    },
+    {
+      "name": "Radical AI",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI plus self-driving lab for general materials discovery.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "AI materials discovery startup",
+        "url": "https://www.technologyreview.com/2025/12/15/1129210/ai-materials-science-discovery-startups-investment/amp/",
+        "signalType": "press",
+        "signalDate": "2025-12-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "General materials discovery."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Theme negative: general materials discovery not tied to compute hardware."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.technologyreview.com/2025/12/15/1129210/ai-materials-science-discovery-startups-investment/amp/"
+      ]
+    },
+    {
+      "name": "Lila Sciences",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI 'scientific superintelligence' with autonomous labs across life and materials science.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "AI materials discovery startup",
+        "url": "https://www.technologyreview.com/2025/12/15/1129210/ai-materials-science-discovery-startups-investment/amp/",
+        "signalType": "press",
+        "signalDate": "2025-12-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "General discovery."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "Large later-stage rounds widely reported.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "General discovery; past seed."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "CuspAI",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI materials design platform.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "AI materials discovery startup",
+        "url": "https://www.technologyreview.com/2025/12/15/1129210/ai-materials-science-discovery-startups-investment/amp/",
+        "signalType": "press",
+        "signalDate": "2025-12-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "General discovery."
+      },
+      "hq": {
+        "value": "Cambridge, UK (from general knowledge; not verified on an opened page)",
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "UK headquarters; general discovery."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Orbital Materials",
+      "kind": "company",
+      "website": null,
+      "oneLine": "AI-designed materials, including data-center cooling materials.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "AI materials discovery startup",
+        "url": "https://www.technologyreview.com/2025/12/15/1129210/ai-materials-science-discovery-startups-investment/amp/",
+        "signalType": "press",
+        "signalDate": "2025-12-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "General discovery."
+      },
+      "hq": {
+        "value": "London, UK (from general knowledge; not verified on an opened page)",
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "UK headquarters."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "ChipAdd",
+      "kind": "company",
+      "website": null,
+      "oneLine": "On-chip additively manufactured cooling structures.",
+      "foundBy": {
+        "source": "Activate companies index",
+        "query": "Full index scan",
+        "url": "https://activate.org/chipadd",
+        "signalType": "accelerator",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-3",
+        "fit": "direct",
+        "mechanism": "In-chip cooling, not a material."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Belongs to p2-3 (cooling inside the chip)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://activate.org/chipadd"
+      ]
+    },
+    {
+      "name": "TopoLight",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Photonic-crystal surface-emitting lasers (PCSELs).",
+      "foundBy": {
+        "source": "Activate companies index / NSF",
+        "query": "Full index scan",
+        "url": "https://activate.org/topolight",
+        "signalType": "grant",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "High-power lasers, not integrated on silicon for datacom."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF SBIR Phase I 2528031 (2025).",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "No lasers-on-silicon or compute mechanism shown."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://activate.org/topolight"
+      ]
+    },
+    {
+      "name": "Brightlight Photonics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Chip-scale titanium-sapphire lasers.",
+      "foundBy": {
+        "source": "Activate / The Engine / NSF",
+        "query": "lists",
+        "url": "https://engine.xyz/resident-companies",
+        "signalType": "grant",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Integrated lasers for quantum and bio, not datacom."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF STTR Phase I 2432932.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Targets quantum and biophotonics, not compute interconnect."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://engine.xyz/resident-companies"
+      ]
+    },
+    {
+      "name": "Himet Materials",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Wafer-integrated magnetic materials.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (exact keyword not recorded)",
+        "url": "https://api.nsf.gov/services/v1/awards.json",
+        "signalType": "grant",
+        "signalDate": "2023-09-01",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-4",
+        "fit": "direct",
+        "mechanism": "In-package magnetics for power delivery."
+      },
+      "hq": {
+        "value": "Morgan Hill, CA, US",
+        "url": "https://api.nsf.gov/services/v1/awards.json"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "NSF STTR Phase I (2023).",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Belongs to p2-4 (in-package magnetics)."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Lumina Instruments",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Inspection for glass and other substrates.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (exact keyword not recorded)",
+        "url": "https://api.nsf.gov/services/v1/awards.json",
+        "signalType": "grant",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-1",
+        "fit": "direct",
+        "mechanism": "Metrology/inspection."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Belongs to p2-1 (metrology)."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Fringe Metrology",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Optical metrology.",
+      "foundBy": {
+        "source": "NSF Award Search API",
+        "query": "NSF SBIR/STTR keyword sweep (exact keyword not recorded)",
+        "url": "https://api.nsf.gov/services/v1/awards.json",
+        "signalType": "grant",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-1",
+        "fit": "direct",
+        "mechanism": "Metrology."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Belongs to p2-1 (metrology)."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Absolics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Glass-core substrates for advanced packaging (Covington, GA plant).",
+      "foundBy": {
+        "source": "CHIPS NAPMP awards",
+        "query": "materials and substrates",
+        "url": "https://www.nist.gov/chips/research-development-programs/national-advanced-packaging-manufacturing-program",
+        "signalType": "grant",
+        "signalDate": "2025-01",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Glass-core substrate."
+      },
+      "hq": {
+        "value": "Georgia, US",
+        "url": "https://www.tomshardware.com/tech-industry/manufacturing/glass-substrate-roadmap-examined?type=PatentArticle"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Subsidiary of SKC (a listed Korean company); not an independent startup.",
+        "url": "https://dealroom.co/news/146319-absolics-raises-400b-krw-to-commercialise-glass-substrates/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Corporate subsidiary."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://dealroom.co/news/146319-absolics-raises-400b-krw-to-commercialise-glass-substrates/"
+      ]
+    },
+    {
+      "name": "Aeluma",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Compound-semiconductor materials on large-diameter silicon substrates.",
+      "foundBy": {
+        "source": "SBIR.gov awards search",
+        "query": "SBIR.gov awards keyword search, 2024 results (exact keyword not recorded)",
+        "url": "https://www.sbir.gov/awards?keywords=",
+        "signalType": "grant",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "III-V on silicon."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "public",
+        "evidence": "Publicly traded.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Public company."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "nanoSkunkWorkX (nSWX)",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Graphene-enabled interface for package-level copper routes in AI chip packages.",
+      "foundBy": {
+        "source": "Semiconductor Engineering Q3 2026 roundup",
+        "query": "materials keyword filter",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/",
+        "signalType": "funding",
+        "signalDate": "2026-09-02",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Thin interface material in packages for lower loss and better heat spreading."
+      },
+      "hq": {
+        "value": "Petaling Jaya, Malaysia",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 2M first tranche of seed led by Tin Men Capital.",
+        "url": "https://e27.co/nasa-linked-mit-trained-founders-nswx-raises-us2m-for-ai-chip-packaging-20260902/"
+      },
+      "founded": "2019",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Malaysian headquarters."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q3-2026/",
+        "https://e27.co/nasa-linked-mit-trained-founders-nswx-raises-us2m-for-ai-chip-packaging-20260902/"
+      ]
+    },
+    {
+      "name": "Nexstrom",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Wafer-scale single-crystal 2D TMD semiconductor growth.",
+      "foundBy": {
+        "source": "Semiconductor Engineering Q3 2026 roundup",
+        "query": "materials keyword filter",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/",
+        "signalType": "funding",
+        "signalDate": "2026-09",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "New channel material (front end)."
+      },
+      "hq": {
+        "value": "Singapore",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 12M seed led by Xora Innovation.",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Singapore headquarters."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q3-2026/"
+      ]
+    },
+    {
+      "name": "SweGaN",
+      "kind": "company",
+      "website": null,
+      "oneLine": "GaN-on-SiC epitaxial wafers.",
+      "foundBy": {
+        "source": "Semiconductor Engineering Q3 2026 roundup",
+        "query": "materials keyword filter",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/",
+        "signalType": "funding",
+        "signalDate": "2026-08",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "GaN wafer materials."
+      },
+      "hq": {
+        "value": "Linköping, Sweden",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "USD 14M Series B.",
+        "url": "https://semiengineering.com/startup-funding-q3-2026/"
+      },
+      "founded": "2014",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "fail",
+        "status": "excluded",
+        "reason": "Swedish HQ; Series B."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiengineering.com/startup-funding-q3-2026/"
+      ]
+    },
+    {
+      "name": "NextGO Epi",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Gallium oxide epitaxial wafers.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "gallium oxide wafer startup funding",
+        "url": "https://semiconductor-today.com/news_items/2026/jul/nextgoepi-150726.shtml",
+        "signalType": "funding",
+        "signalDate": "2026-07-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Ga2O3 wafer material."
+      },
+      "hq": {
+        "value": "Berlin, Germany",
+        "url": "https://semiconductor-today.com/news_items/2026/jul/nextgoepi-150726.shtml"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "EUR 2M first funding.",
+        "url": "https://www.electrive.com/2026/07/16/nextgo-epi-secures-funding-for-gallium-oxide-semiconductor-development/"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "German headquarters."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://semiconductor-today.com/news_items/2026/jul/nextgoepi-150726.shtml"
+      ]
+    },
+    {
+      "name": "TekSiC",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Semi-insulating SiC substrates.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "SiC substrate startup 2026",
+        "url": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
+        "signalType": "press",
+        "signalDate": "2026-12-21",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "SiC wafer material."
+      },
+      "hq": {
+        "value": "Sweden",
+        "url": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Government-backed per search summary; not opened.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Swedish headquarters (per search results)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml"
+      ]
+    },
+    {
+      "name": "Diamfab",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Diamond semiconductor epitaxy.",
+      "foundBy": {
+        "source": "WebSearch lead",
+        "query": "diamond wafer startup",
+        "url": null,
+        "signalType": "press",
+        "signalDate": null,
+        "precision": null
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "direct",
+        "mechanism": "Diamond as a material."
+      },
+      "hq": {
+        "value": "France (from general knowledge; not verified on an opened page)",
+        "url": null
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not checked.",
+        "url": null
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "French headquarters."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Ephos",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Glass-based photonic chips.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "glass core substrate startup seed funding 2026 US",
+        "url": "https://techcrunch.com/2024/09/23/ephos-wants-to-shatter-the-market-for-ai-and-quantum-chips-with-a-new-design-based-on-glass",
+        "signalType": "funding",
+        "signalDate": "2024-09-23",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-2",
+        "fit": "adjacent",
+        "mechanism": "Glass photonics platform, not a glass-core substrate."
+      },
+      "hq": {
+        "value": null,
+        "url": null
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 8.5M seed (TechCrunch, 2024-09-23); R&D and manufacturing near Milan.",
+        "url": "https://techcrunch.com/2024/09/23/ephos-wants-to-shatter-the-market-for-ai-and-quantum-chips-with-a-new-design-based-on-glass"
+      },
+      "founded": null,
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Operations in Italy; US HQ not shown; photonics platform rather than a packaging material."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://techcrunch.com/2024/09/23/ephos-wants-to-shatter-the-market-for-ai-and-quantum-chips-with-a-new-design-based-on-glass"
+      ]
+    }
+  ],
+  "recommended": [
+    {
+      "name": "NovoLINC",
+      "why": "The clearest direct fit: a nanocomposite TIM with a published 0.7 mm²·K/W claim, a Form D-confirmed USD 10.2M seed (Fathom, TDK Ventures) and a CMU research base. Check independent test data and strategic-investor rights."
+    },
+    {
+      "name": "HEXAspec",
+      "why": "hBN-filled encapsulants and molding compounds that pull heat out of the package; grant-funded only (NSF SBIR Fast-Track USD 1.55M, 2026), so still pre-equity and early."
+    },
+    {
+      "name": "Renesin",
+      "why": "Low-loss resins for package substrates and AI PCBs, the dielectric bottleneck the call names; Activate 2026 fellow with almost no public exposure. Very thin public data, so verify the team and the material first."
+    },
+    {
+      "name": "Kara (Kara Labs)",
+      "why": "CVD diamond heat spreaders and bondable diamond plates for AI chips; YC S26 with a USD 8.2M seed and claimed pilot purchase orders, but already widely covered."
+    },
+    {
+      "name": "Discovered Materials (formerly Matforge)",
+      "why": "The theme's AI discovery-to-qualification loop aimed at chip thermal and dielectric materials (USD 9M seed). It is a different company from Matterstack but competes with it, so Primary should check the conflict first."
+    },
+    {
+      "name": "Diamond Quanta",
+      "why": "Pre-seed engineered-diamond platform (doping and interfaces) with Silicon Catalyst and HAX backing; claims need technical diligence."
+    }
+  ],
+  "coverageNotes": "Searched: Primary's article and portfolio; the Compute 100 list; Y Combinator directory (queries and the advanced-materials industry page); about 60 NSF SBIR/STTR keyword queries since 2023; SBIR.gov HTML search; the full Activate index (about 270 companies); The Engine residents; MIT START.nano; Silicon Catalyst portfolio and newest cohort; CHIPS NAPMP award pages; Semiconductor Engineering Q1-Q3 2026 funding roundups; SEC EDGAR Form D lookups for every eligible and review name; the Wayback Machine for renesin.com; targeted web searches for glass-core, underfill/adhesive, TIM, diamond, Ga2O3 and wide-bandgap substrate startups. Blocked or incomplete: OpenAlex returned 429 (shared daily budget gone); its error page suggested requesting an API key with an email, which I did not do. The arXiv/Semantic Scholar fallback was not run systematically, so the academic-spinout scan is thin. The ECTC 2026 table of contents is a PDF the browser could not read and was not downloaded. SBIR.gov's API returned 403 and its HTML year filter only applied 2024, so 2025-2026 non-NSF SBIR awards (DoD, DOE, NASA) are under-covered. No Crunchbase, PitchBook or LinkedIn. Unverified: Caplight's Series A for Fourier; CB Insights' 2018 founding year for Crystal Sonic; Iris Light's last-round data (aggregator). Renesin's domain earlier hosted an unrelated resin-art shop, so older search hits are not this company. No page contained instructions aimed at me. Gaps that matter: no US seed-stage glass-core substrate startup found (glass-core activity is Absolics, Chinese and Korean firms); no new US underfill or adhesive startup found (only established suppliers such as YINCAE); no new US company doing III-V lasers on silicon at seed (Quintessent and OpenLight are Series A; Iris Light fails recency; Beacon is a non-III-V route). Overlaps: Vertical Semiconductor, Gallox, CubeFabs and Himet Materials belong to p2-4 (the p2-4 file already lists Vertical and Gallox as eligible). p2-4 excluded HEXAspec and Diamond Quanta as p2-2 companies, so they live here. ChipAdd belongs to p2-3. Lumina Instruments and Fringe Metrology belong to p2-1. Leads not gated (named in NSF/SBIR results only, follow up if time allows): Single Crystal Diamond Inc (Northbridge MA, NSF Phase I 2024, PE-CVD diamond for photonic switches), Texas Microsintering (Austin, NSF Phase I 2025, packaging interconnects), LuxNour (Hillsboro OR, ultra-thin die transfer), La Luce Cristallina (Austin, BaTiO3 on silicon, likely founded before 2022), Apex Microdevices and OSEMI (Ga2O3 epitaxy), Partow Technologies (wafer bonding), IRGLARE (InP QCLs on silicon), Taumat (solid-state phase-change chip cooling), Nitride Global/Nitride Solutions (AlN, likely an older company), ECTC 2025 startup-challenge names, and YC's ChemPilot, Primordiant and 83 Sciences (general or defense materials). HexSeed (UK) and Syenta (Australia) were foreign leads and not gated."
+}

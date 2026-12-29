@@ -1,0 +1,101 @@
+{
+  "id": "beacon-photonics",
+  "firm": "triatomic",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: adjacent to tr-1 only. The company's own launch release names AI infrastructure as one of three markets ('laser arrays and low-noise amplifiers for high-bandwidth optical links'), and the CEO's Laser Focus World interview describes wavelength-spaced laser arrays for co-packaged optics, so AI interconnect is a stated market. But no tr-1 mechanism (compilers and inference, power and cooling, alternative architectures) covers light sources, the CEO puts the next 12 months on quantum and national-security pilots, and every federal award is defense, sensing or quantum work. Geography: Form D principal office 3000 Wilson Blvd, Arlington VA; Delaware corporation; site lists Arlington HQ and a Santa Barbara lab. Stage: EDGAR full-text search for Form D returns one filing (CIK 2164417, filed 2026-12-15): USD 22,368,565 of equity and options or warrants sold, 15 investors, first sale 2026-09-01, Rule 506(b). Press (SiliconANGLE, Optica OPN, Compound Semiconductor, company release) gives a USD 20M seed led by Playground Global with DCVC; the extra ~USD 2.4M on the Form D is unexplained (possibly converted earlier instruments). No earlier equity round, acquisition or listing found. Portfolio: not on triatomic.ai's page (searched for 'Beacon'); a web search for \"Beacon Photonics\" \"Triatomic\" returns nothing linking them. Recency: incorporated 2023 (Form D); launched from stealth 8 Dec 2026; federal awards through Sep 2026."
+  },
+  "newFacts": [
+    {
+      "statement": "SBIR.gov lists four SBIR Phase I awards to BEACON PHOTONICS INC (UEI RWY5ZMTPENK5), all award year 2025, total USD 869,488: Army A244-047 BULLPhROG waveguide optical gyroscope (USD 249,775), USAF AF244-0006 WHOMP wideband heterogeneous optical modulator (USD 139,867), Navy N242-100 COWS compact optical wavelength shifter, visible to NIR (USD 239,948), Navy N242-104 HIPPOS heterogeneous photonics platform for optical switches (USD 239,898). The two 2024 Navy contracts the record calls 'NSWC R&D awards funded by Strategic Systems Programs' are these SBIR Phase I awards; SBIR.gov does not yet show the 2026 awards (Army/OSD NV-magnetometer Phase I, the two USD 0.9M Navy follow-ons).",
+      "url": "https://www.sbir.gov/awards?keywords=%22Beacon%20Photonics%22",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "USAspending recipient profile for UEI RWY5ZMTPENK5 (all fiscal years) shows USD 7.9M total awarded from 24 transactions, not USD 6.7M. Award search returns ten prime contracts whose award amounts sum to USD 7,523,635, all DoD; no grants, IDVs, sub-contracts or sub-grants. Navy N6426726C7454 carries USD 1.2M base-and-options against USD 0.9M obligated. No DIU award appears.",
+      "url": "https://www.usaspending.gov/recipient/5e25e3ed-4897-a2be-5d0d-cbb6385fd620-C/all",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Beacon's own launch release states its three markets and gives the AI one as 'laser arrays and low-noise amplifiers for high-bandwidth optical links'; the company page frames the story around lasers for 'quantum computers, sensors, and optical links'.",
+      "url": "https://www.beaconphotonics.com/news/beacon-photonics-raises-20-million",
+      "publishedAt": "2026-12-08",
+      "independent": false
+    },
+    {
+      "statement": "Keeler also led DARPA's PIPES program (Photonics in the Package for Extreme Scalability), which put optical I/O inside ASIC and FPGA packages, with Intel and Xilinx as the lead teams. That is the program-level precursor of co-packaged optics, so the CEO's background touches the AI-interconnect market directly, not only foundry lasers (LUMOS).",
+      "url": "https://www.darpa.mil/news/2020/photonic-signaling",
+      "publishedAt": "2020-03-16",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Technology page claims sub-kHz linewidths and lists laser, amplifier, wavelength converter (visible to SWIR), modulator, waveguides. Home page is a shell; market wording is on the company and news pages, not cited separately." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 20M seed, Playground lead, DCVC; mostly a rewrite of the release, so independent only for the fact of the round." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reprint of the company release (USD 25M non-dilutive, InP CPO framing); marked not independent, correctly." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CEO interview: three markets, CPO arrays, 'no compound semiconductor materials', signed contracts in quantum and defense, next 12 months on quantum and national-security pilots, Burke and Bowers. Not independent, correctly." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 20 Dec 2026; repeats release figures, so the USD 25M is still company-sourced." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "All Form D fields in c6 match." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One hit." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Sandia research scientist; DARPA programs LUMOS, PIPES, GRYPHON, CHIPS, DODOS, MOABB, POEM, ORACLE; markets communications, computing, defense, quantum." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Keeler quoted as LUMOS program manager, 1 Dec 2020." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The VP-of-silicon-photonics title is in the author bio metadata, not the visible page text; Aug 2023 lidar feature." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Poulton co-author; 1527-1573 nm, 107 mW pump, 1.6 mW, 2.2% slope efficiency, 340 kHz all confirmed." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Abstract: gain waveguide 'can be formed from a III-V semiconductor' as an integrated pump; assignee Beacon; filed 2025-04-23, provisional 2024-04-23; pending." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "BASILICA, USD 2,094,977, funded by OUSD(R&E), 7 offers." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Signed 2026-03-19, performance starts 2026-04-06; 2 offers." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "DARPA EEI CERBERUS, USD 349,960, signed 2026-09-02." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Funded by Navy Strategic Systems Programs; SBIR.gov identifies it as the COWS Phase I." },
+    { "sourceId": "src22", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Profile shows USD 7.9M from 24 transactions (all years), not the USD 6.7M in c5." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "O-band CW WDM sources, 8/16/32 wavelengths, for AI, HPC, high-density optics." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "47.6 mW, 78.5 Hz, 91 nm C+L, 300 mm tools, Varian; data-center interconnects named." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Beacon not listed." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Confirmed on site and release." },
+    { "claimId": "c2", "status": "company_reported", "note": "Confirmed: AI infrastructure is a stated market; pilots and signed contracts are quantum and defense." },
+    { "claimId": "c3", "status": "verified", "note": "Correct. Add that the 2024-25 Navy and USAF awards are SBIR Phase I (optical switch, wavelength shifter, modulator): generic integrated-photonics parts for defense, none datacom." },
+    { "claimId": "c4", "status": "company_reported", "note": "Release and interview both say more than USD 25M." },
+    { "claimId": "c5", "status": "verified", "note": "Ten contracts summing USD 7.52M confirmed; fix the profile figure to USD 7.9M from 24 transactions. SBIR.gov records only USD 0.87M of Phase I SBIR." },
+    { "claimId": "c6", "status": "verified", "note": "" },
+    { "claimId": "c7", "status": "verified", "note": "USD 20M in press; Form D shows USD 22.37M sold, gap unexplained." },
+    { "claimId": "c8", "status": "verified", "note": "Checked US20250329985A1; did not reopen the other two." },
+    { "claimId": "c9", "status": "verified", "note": "Patent says pump gain waveguide can be III-V; CEO says no compound semiconductors. Real tension." },
+    { "claimId": "c10", "status": "verified", "note": "Also led PIPES (in-package optical I/O), relevant to CPO." },
+    { "claimId": "c11", "status": "verified", "note": "" },
+    { "claimId": "c12", "status": "company_reported", "note": "" },
+    { "claimId": "c13", "status": "company_reported", "note": "" },
+    { "claimId": "c14", "status": "verified", "note": "" },
+    { "claimId": "c15", "status": "inferred", "note": "Sound inference; the site's visible-to-SWIR wavelength conversion is the only route Beacon shows." },
+    { "claimId": "c16", "status": "verified", "note": "" },
+    { "claimId": "c17", "status": "company_reported", "note": "" },
+    { "claimId": "c18", "status": "verified", "note": "Also DCD, Unite.AI, Pulse 2.0, Tech Funding News and aggregators." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 1, "why": "AI optical links are a stated market, but adjacent to tr-1: no named mechanism covers lasers, near-term pilots are quantum and defense, and the AI part (O-band CPO arrays) is unproven.", "evidence": ["c2", "c3", "c14", "c15"] },
+    "moat": { "rating": 2, "why": "Credible hard process (rare-earth gain in commercial foundry flows), competitively won DoD laser contracts and three pending applications; no granted patent, no published device data, and EPFL with Applied Materials shows the route is not exclusive.", "evidence": ["c1", "c8", "c16", "c9"] },
+    "founder": { "rating": 3, "why": "CEO ran DARPA LUMOS (foundry lasers) and PIPES (in-package optical I/O) after Sandia; CTO co-authored MIT's erbium-on-silicon laser and led silicon photonics at Analog Photonics; volume shipping not shown.", "evidence": ["c10", "c11", "new: darpa.mil PIPES 2020"] },
+    "commercial": { "rating": 2, "why": "Competitively awarded DoD laser contracts (AFRL BASILICA 7 offers) and Navy Phase I to USD 0.9M follow-ons are external technical evaluation; the signed commercial contracts are unnamed and company-reported; nothing in AI.", "evidence": ["c3", "c5", "c13", "new: SBIR.gov"] },
+    "timing": { "rating": 3, "why": "Clear catalyst with buyer pain: the CW-WDM MSA standardises 8-32 wavelength sources for AI and CPO, and DoD is funding chip-scale lasers for quantum and navigation; Beacon's O-band fit is the open question.", "evidence": ["c14", "c3", "c17"] },
+    "novelty": { "rating": 1, "why": "Widely announced December 2026 launch across tech and trade press.", "evidence": ["c18"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree; add PIPES, which ties the CEO to CPO specifically." },
+    { "dimension": "commercial", "first": 1, "blind": 2, "reason": "I read the competed DoD contracts and Navy follow-ons as external evaluation; the protocol treats grants as non-commercial, so the first's 1 stands under the lower-wins rule unless the coordinator counts competed R&D contracts as evaluation." },
+    { "dimension": "timing", "first": 2, "blind": 3, "reason": "I credited the CW-WDM standard plus DoD demand as a clear catalyst; the first discounted it because Beacon's gain is C/L-band. One point; the lower stands." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "The record's countercase is the right one (O-band mismatch, optical pumping with a III-V pump in its own patent, InP incumbents, EPFL and Applied Materials). It can be sharpened on power: an optically pumped rare-earth laser stacks pump-diode inefficiency on top of the gain medium's (2.2% slope efficiency in the CTO's 2018 MIT device), and in co-packaged optics laser wall-plug efficiency is a main term in pJ/bit. So even a working O-band part may lose to InP or quantum-dot DFB arrays on energy. Precision linewidth matters less in CPO than in quantum, the market where Beacon is actually selling. Also note for this firm: Triatomic already owns iPronics and Volantis, both photonic interconnect.",
+  "verdict": "corrections",
+  "summary": "Gate and all six ratings agree within one point (blind commercial 2 vs 1, timing 3 vs 2). The USD 20M seed and Form D (USD 22.37M, 15 investors) check out. AI interconnect is a stated market, but secondary. Corrections: the USAspending profile shows USD 7.9M from 24 transactions, not USD 6.7M. SBIR.gov records only four 2025 Phase I SBIRs (USD 0.87M), and the 2024 Navy awards are SBIR Phase I. Nothing public supports the USD 25M+ government-funding figure beyond about USD 7.5M of DoD contracts."
+}

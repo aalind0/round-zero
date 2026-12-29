@@ -1,0 +1,225 @@
+{
+ "gallox-semiconductors": {
+  "themes": [
+   {
+    "themeId": "sp-1",
+    "fit": "direct",
+    "mechanism": "Vertical gallium oxide power transistors, a new semiconductor material for megawatt converters."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c4",
+    "c18"
+   ],
+   "why": "Strong match to new devices in a new semiconductor material; no device in a converter yet, so not 4."
+  }
+ },
+ "euqlid": {
+  "themes": [
+   {
+    "themeId": "sp-3",
+    "fit": "direct",
+    "mechanism": "Quantum sensing: nitrogen-vacancy diamond magnetometry that images buried currents in chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c13",
+    "c1"
+   ],
+   "why": "Strong match to quantum sensing used on a real problem; customer results are early, so not 4."
+  }
+ },
+ "lightfinder": {
+  "themes": [
+   {
+    "themeId": "sp-2",
+    "fit": "direct",
+    "mechanism": "A spectrometer and OCT imager built on a silicon photonics chip."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c9",
+    "c11"
+   ],
+   "why": "Strong match to light-based sensors built in semiconductor processes; first products are not shipped, so not 4."
+  }
+ },
+ "archgen-labs": {
+  "themes": [
+   {
+    "themeId": "sp-1",
+    "fit": "direct",
+    "mechanism": "AI placement and thermal models for designing stacked chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Strong match to the tools that design new chips; results are on public benchmarks, not customer chips, so not 4."
+  }
+ },
+ "kernelize": {
+  "themes": [
+   {
+    "themeId": "sp-4",
+    "fit": "direct",
+    "mechanism": "Open-source Triton backends and agents that bring up, verify and tune kernels on new chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c11"
+   ],
+   "why": "Strong match to kernels, compilers and correctness across chips; adoption evidence is early, so not 4."
+  }
+ },
+ "hexaspec": {
+  "themes": [
+   {
+    "themeId": "sp-1",
+    "fit": "adjacent",
+    "mechanism": "Boron-nitride nanosheet fillers for chip packages."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c2",
+    "c12"
+   ],
+   "why": "A new material for chip packages rather than a new device or circuit, so 2."
+  }
+ },
+ "fringe-metrology": {
+  "themes": [
+   {
+    "themeId": "sp-2",
+    "fit": "adjacent",
+    "mechanism": "An optical slope-measuring tool that maps wafer shape."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c3",
+    "c12",
+    "c1"
+   ],
+   "why": "Optics for chipmaking rather than light on chips, so 2."
+  }
+ },
+ "deepsim": {
+  "themes": [
+   {
+    "themeId": "sp-1",
+    "fit": "adjacent",
+    "mechanism": "AI-accelerated thermal simulation for chip and package design."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c7"
+   ],
+   "why": "A design tool, but for heat rather than the circuits themselves, so 2."
+  }
+ },
+ "great-sky": {
+  "themes": [
+   {
+    "themeId": "sp-1",
+    "fit": "direct",
+    "mechanism": "Superconducting neurons linked by single photons: a new AI chip architecture."
+   },
+   {
+    "themeId": "sp-2",
+    "fit": "adjacent",
+    "mechanism": "Single-photon links between superconducting neurons."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c4",
+    "c6"
+   ],
+   "why": "Strong match to new devices and circuits for AI; the largest public chip is tiny, so not 4."
+  }
+ },
+ "quantum-metrology": {
+  "themes": [
+   {
+    "themeId": "sp-3",
+    "fit": "adjacent",
+    "mechanism": "Proposed in-line quantum sensing of hidden subsurface defects."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in South Park Commons' portfolio (southparkcommons.com, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1"
+   ],
+   "why": "Quantum sensing, but no source says what it measures yet, so 2."
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "renesin",
+  "firm": "true",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: low-loss, heat-stable resins and laminates for AI circuit boards and package substrates (renesin.com; UT Austin ATI listing). This is an adjacent fit to tv-1 through 'the materials in between'. The benefit is mainly signal loss; less heat is claimed but not quantified, and none of the named power or cooling mechanisms is matched directly. Geography: the LinkedIn company page, a public page with no login, lists headquarters as Austin, Texas. The company is listed by UT Austin's Austin Technology Incubator, and its founder is an Activate Houston fellow (InnovationMap 2026-07-22). It is US either way. Stage: EDGAR full-text search for \"Renesin\" (all forms) returned 0 hits, and the EDGAR entity typeahead returned nothing. SBIR.gov award search: 'No results found'. NSF award API: totalCount 0. Bing searches for funding terms turned up no round. The only funding is the non-dilutive Activate fellowship (stipend plus R&D funding for 24 months). Not acquired, not public. Portfolio: Bing search for \"Renesin\" \"True Ventures\" returned nothing linking them, and the All companies list on trueventures.com/companies has no Renesin. Recency: LinkedIn says founded 2026; the earliest dated public sign is the Activate cohort (2026-07-14); latest activity is Activate Houston's Meet the Cohort week (2026-10-14)."
+  },
+  "newFacts": [
+    {
+      "statement": "Renesin's LinkedIn company page (public, no login) gives headquarters as Austin, Texas, founded 2026, size 2-10 employees with one listed ('Tim Lee, Ph.D.'), privately held, industry semiconductor manufacturing. It adds claims of lower energy consumption and reduced heat generation for PCBs and substrates in AI data centers, 5G/6G and edge computing. This is company-reported, but it fills the HQ city and founding year that the record lacks.",
+      "url": "https://www.linkedin.com/company/renesin",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Renesin also has a fellow page at LabStart, a nonprofit fellowship for scientist-founders: labstart.co/fellows/tim names Tim Lee and repeats the resins-and-laminates description. It is a second program besides Activate and ATI, undated.",
+      "url": "https://labstart.co/fellows/tim",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "SBIR.gov award search for keyword 'Renesin' returns 'No results found', so there are no SBIR/STTR awards (and so no DoD SBIR route) on record.",
+      "url": "https://www.sbir.gov/awards?keywords=Renesin",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The cited Network World article never mentions glass cloth, copper or resin. It attributes the crunch to PCB materials and manufacturing capacity, with Intel citing advanced organic substrates and Broadcom building its own substrate capacity. Claim c10 and the countercase overstate what it says.",
+      "url": "https://www.networkworld.com/article/4259931/ai-buildout-exacerbates-shortage-of-printed-circuit-boards.html",
+      "publishedAt": "2026-12-11",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: resins and laminates for AI PCBs and substrates, high thermal stability, ultra-low dielectric loss, 'more than a decade of patented research' from Department of War collaborations, first for combat vehicles, 'working to deliver these resins to market'. No data, no patent numbers. Renesin Corp., copyright 2026." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Activate profile: materials inside boards and packages bottleneck AI infrastructure; 'more sustainable, domestically sourced supply chain'. Meta description names Tim Lee as founder. No bio." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "ATI listing: renewable resins for PCBs and substrates, less signal loss and heat. Undated." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2026-07-14: 50 fellows and 41 companies; 'Tim Lee, Renesin' listed under Activate Houston." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2026-07-22, Laura Furr Mericas: Tim Lee, founder of Renesin; fellows get a living stipend and R&D funding for two years. It largely restates Activate's announcement." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2026-10-14: Tim Lee, Renesin at Meet the Cohort; fellows face 'leaving the lab without a salary, a customer'; 24 months of funding." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-ran EDGAR FTS for \"Renesin\" with no form filter: 0 hits, which covers the Form D query." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "NSF API: totalCount 0." },
+    { "sourceId": "src10", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The Google Patents assignee search page loaded but its results stayed on the loading spinner on two tries, so I could not independently confirm zero results. Espacenet and Justia showed bot checks, which I did not get around." },
+    { "sourceId": "src11", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports c8: 14-18 weeks for low-loss laminates, bookings +56.1% against shipments +13.3%, constraints through at least H1 2027 and improvement unlikely before mid-2028, Intel on advanced organic substrates, Broadcom building substrate capacity. Does not support c10's 'glass cloth, copper': neither word appears." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "No data sheet or properties found anywhere." },
+    { "claimId": "c2", "status": "company_reported", "note": "Matches src1, src2 and src3. Lab, patents and licence remain unnamed." },
+    { "claimId": "c3", "status": "verified", "note": "Kept as verified on the record's retrieval. My own rerun of the Google Patents search did not load results, so I could not confirm it independently." },
+    { "claimId": "c4", "status": "verified", "note": "Founder identity confirmed in src4, src5 and src6. LinkedIn's company page lists him as 'Tim Lee, Ph.D.' (company-reported). A search-engine snippet of his personal LinkedIn profile mentions a chemistry B.A. and a Ph.D., but the profile is behind a login wall, so it cannot be cited." },
+    { "claimId": "c5", "status": "verified", "note": "Correction: the HQ city is stated. LinkedIn's company page (company-reported) gives Austin, Texas, consistent with the UT Austin ATI listing; the founder sits in Activate's Houston community." },
+    { "claimId": "c6", "status": "verified", "note": "EDGAR, NSF and SBIR.gov all empty." },
+    { "claimId": "c7", "status": "company_reported", "note": "The site says it is working to deliver the resins to market." },
+    { "claimId": "c8", "status": "verified", "note": "All figures found in src11." },
+    { "claimId": "c9", "status": "verified", "note": "Add LinkedIn and LabStart pages; still no trade press or funding coverage." },
+    { "claimId": "c10", "status": "inferred", "note": "The physics inference holds, but 'glass cloth, copper' is not in src11. Restate it as PCB materials and capacity, plus organic substrates." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 1, "why": "Adjacent to tv-1 through the board and substrate materials layer. The benefit is mainly signal loss; heat and power gains are claimed but unquantified, and no named power or cooling mechanism is matched.", "evidence": ["c1", "c10"] },
+    "moat": { "rating": 1, "why": "Patented Defense-derived chemistry is asserted, but no patent is in its name, no licence is disclosed and no measured property is published.", "evidence": ["c2", "c3"] },
+    "founder": { "rating": 1, "why": "The identity is sourced (Activate, InnovationMap) and LinkedIn's company page lists him with a Ph.D., but field, employer and any link to the underlying patents are unverified. Generic at best; null is also defensible.", "evidence": ["c4"] },
+    "commercial": { "rating": 0, "why": "Pre-market by its own account, with no prototype data, pilot, laminator or customer named.", "evidence": ["c7"] },
+    "timing": { "rating": 2, "why": "Independent reports show real pain in low-loss laminates and substrates. The shortage is about capacity and could cut both ways for a new resin that laminators must qualify, so timing is capped at 2.", "evidence": ["c8", "c10"] },
+    "novelty": { "rating": 2, "why": "Visible only through program pages (Activate, ATI, LabStart), a public cohort release and one regional article. Activate's cohort list is broadcast, so I hold it at specialised publication rather than an earlier signal.", "evidence": ["c9"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "moat", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "founder", "first": null, "blind": 1, "reason": "I credit the sourced identity plus the company-listed Ph.D. as generic; the first check left it null. Either reading is defensible. Null keeps the coverage honest until a background is sourced." },
+    { "dimension": "commercial", "first": 0, "blind": 0, "reason": "Same." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Same, for a similar reason: qualification lag and a shortage that may ease." },
+    { "dimension": "novelty", "first": 3, "blind": 2, "reason": "The first check reads Activate and ATI as an early ecosystem signal; I count the public cohort release and regional press as specialised publication. Within one point, so the lower stands unless Activate cohorts are treated as pre-exposure." }
+  ],
+  "countercaseCheck": "Mostly the strongest, but one line rests on a source that does not say it: Network World does not mention glass cloth. A stronger version: the chemistry comes from 'more than a decade' of government-collaboration patents that Renesin neither owns nor shows a licence to. Patents that old are published, may be government-owned and non-exclusively licensable, and will expire within roughly a decade, so they offer little barrier. Incumbents (Panasonic, Resonac, SABIC, Isola, Rogers) already hold qualified low-loss systems and laminator relationships. And a sole founder with no public background has to get a new resin through laminator and substrate-maker qualification during a capacity shortage, when those partners favour qualified grades.",
+  "verdict": "corrections",
+  "summary": "The gate holds: a 2026 Texas company, grant-only, no Form D, SBIR or NSF award, not a True company. Ratings agree except founder (my 1 against null) and novelty (my 2 against 3), each within one point. The fixes: LinkedIn's company page gives HQ Austin, Texas, and founded 2026, so 'HQ city not stated' is wrong; Network World does not mention glass cloth or copper, so c10 and the countercase need rewording; a LabStart fellow page also exists."
+}

@@ -1,0 +1,425 @@
+{
+ "note": "Each company’s own logo or site icon, fetched 2026-12-25 and 2026-12-28 from its own website. Logos are trademarks of their owners, used only to identify each company.",
+ "logos": {
+  "akash-systems": {
+   "file": "akash-systems.png",
+   "fit": "bleed",
+   "source": "https://cdn.prod.website-files.com/664dfa7c4868ca0067d2431c/665057fd9357c7da30bd70e5_webclip.jpg"
+  },
+  "aravolta": {
+   "file": "aravolta.png",
+   "fit": "bleed",
+   "source": "https://www.aravolta.com/apple-touch-icon.png"
+  },
+  "atomic-machines": {
+   "file": "atomic-machines.png",
+   "fit": "bleed",
+   "source": "https://www.atomicmachines.com/favicon-192x192.png"
+  },
+  "ayar-labs": {
+   "file": "ayar-labs.png",
+   "fit": "pad",
+   "source": "https://ayarlabs.com/wp-content/uploads/2019/07/cropped-Ayar_Labs_Icon-192x192.png"
+  },
+  "barkr": {
+   "file": "barkr.png",
+   "fit": "bleed",
+   "source": "https://barkr.ai/icon1.png?icon1.0bu4mhkjm9k60.png"
+  },
+  "baseten": {
+   "file": "baseten.png",
+   "fit": "bleed",
+   "source": "https://www.datocms-assets.com/104802/1792619555-favicon.png"
+  },
+  "biological-computing-company": {
+   "file": "biological-computing-company.png",
+   "fit": "bleed",
+   "source": "https://cdn.prod.website-files.com/6a5e313cdc30c3120fae4fd7/6a5e313cdc30c3120fae4ff7_tbc-256px.jpg"
+  },
+  "caspia-technologies": {
+   "file": "caspia-technologies.png",
+   "fit": "pad",
+   "source": "https://caspia.ai/favicon.png"
+  },
+  "chipagents": {
+   "file": "chipagents.png",
+   "fit": "pad",
+   "source": "https://chipagents.ai/favicon.ico"
+  },
+  "cognichip": {
+   "file": "cognichip.png",
+   "fit": "bleed",
+   "source": "https://www.cognichip.ai/icon-512.png"
+  },
+  "corintis": {
+   "file": "corintis.png",
+   "fit": "bleed",
+   "source": "https://corintis.com/favicon.png"
+  },
+  "cornelis-networks": {
+   "file": "cornelis-networks.png",
+   "fit": "pad",
+   "source": "https://www.cornelis.com/assets/manifest/favicon-v2.svg (SVG, checked for scripts, rendered to PNG)"
+  },
+  "crusoe": {
+   "file": "crusoe.png",
+   "fit": "pad",
+   "source": "https://cdn.prod.website-files.com/6855c1aa175582ee23e0aa19/68934b7ef165ad996914d921_Webclip.png"
+  },
+  "d-matrix": {
+   "file": "d-matrix.png",
+   "fit": "pad",
+   "source": "https://www.d-matrix.ai/wp-content/uploads/2024/10/cropped-favicon-red-192x192.png"
+  },
+  "deepsim": {
+   "file": "deepsim.png",
+   "fit": "pad",
+   "source": "https://cdn.prod.website-files.com/6664d5a7ac674714fa362acd/6665cad606a7a7aecca36b0e_logo_256x256.png"
+  },
+  "drivenets": {
+   "file": "drivenets.png",
+   "fit": "pad",
+   "source": "https://drivenets.com/wp-content/uploads/favicon.ico"
+  },
+  "efficient": {
+   "file": "efficient.png",
+   "fit": "bleed",
+   "source": "https://cdn.prod.website-files.com/69bab994236209286df3c06a/69f9ad77e42e72b4462e1a35_66ba049edae189b0f561e144_Efficient%20Computer_RGB%20Wing_dark%201%20share.png"
+  },
+  "eliyan": {
+   "file": "eliyan.png",
+   "fit": "pad",
+   "source": "https://eliyan.com/favicon.ico?favicon.0h06dyrsjx400.ico"
+  },
+  "eridu": {
+   "file": "eridu.png",
+   "fit": "pad",
+   "source": "https://eridu.ai/apple-touch-icon.png"
+  },
+  "etched": {
+   "file": "etched.png",
+   "fit": "bleed",
+   "source": "https://www.etched.com/apple-icon-276.png"
+  },
+  "euqlid": {
+   "file": "euqlid.png",
+   "fit": "wide",
+   "source": "https://euqlid.io/ (header wordmark, inline SVG on the homepage; checked for scripts, rendered to PNG)"
+  },
+  "fireworks": {
+   "file": "fireworks.png",
+   "fit": "pad",
+   "source": "https://fireworks.ai/apple-icon.png?7a21affc7a2d4744"
+  },
+  "firmus": {
+   "file": "firmus.png",
+   "fit": "bleed",
+   "source": "https://firmus.co/favicon-light.svg (SVG, checked for scripts, rendered to PNG)"
+  },
+  "fractile": {
+   "file": "fractile.png",
+   "fit": "bleed",
+   "source": "https://fractile.com/assets/icon-192.png"
+  },
+  "fringe-metrology": {
+   "file": "fringe-metrology.png",
+   "fit": "pad",
+   "source": "https://www.fringemetrology.com/imgs/favicon.ico"
+  },
+  "gallox-semiconductors": {
+   "file": "gallox-semiconductors.png",
+   "fit": "bleed",
+   "source": "https://cdn.prod.website-files.com/6acd3090e04bd6b46afc22f3/6acd3090e04bd6b46afc2362_Frame%20427318773.png"
+  },
+  "gimlet-labs": {
+   "file": "gimlet-labs.png",
+   "fit": "pad",
+   "source": "https://gimletlabs.ai/shared-assets/favicon-adaptive.svg (SVG, checked for scripts, rendered to PNG)"
+  },
+  "great-sky": {
+   "file": "great-sky.png",
+   "fit": "pad",
+   "source": "https://www.greatsky.ai/icon.png?icon.1i27f38hwozjp.png"
+  },
+  "hexaspec": {
+   "file": "hexaspec.png",
+   "fit": "pad",
+   "source": "https://images.squarespace-cdn.com/content/v1/65e0eb5f072a5558120e66ef/e9367300-8708-477c-8fe6-7b9d0097be3b/favicon.ico?format=100w"
+  },
+  "hoid": {
+   "file": "hoid.png",
+   "fit": "pad",
+   "source": "https://runhoid.com/favicon.svg (SVG, checked for scripts, rendered to PNG)"
+  },
+  "infinity-inc": {
+   "file": "infinity-inc.png",
+   "fit": "pad",
+   "source": "https://infinity.inc/infinity_small.png"
+  },
+  "kernelize": {
+   "file": "kernelize.png",
+   "fit": "pad",
+   "source": "https://framerusercontent.com/images/ebwZ6QjsoPeDPxR3E0qiZx020Hk.png"
+  },
+  "lambda-labs": {
+   "file": "lambda-labs.png",
+   "fit": "bleed",
+   "source": "https://lambda.com/hubfs/raw_assets/33/public/@projects/Lambda%20Marketing%20Website/lambda-theme/assets/static/img/apple-touch-icon-180x180.png"
+  },
+  "lightfinder": {
+   "file": "lightfinder.png",
+   "fit": "pad",
+   "source": "https://static.wixstatic.com/media/ffe64e_49f7033e5cb74a38b364a3f89fcaec42%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/ffe64e_49f7033e5cb74a38b364a3f89fcaec42%7Emv2.png"
+  },
+  "lightmatter": {
+   "file": "lightmatter.png",
+   "fit": "pad",
+   "source": "https://lightmatter.com/wp-content/uploads/2021/02/cropped-logo-lm-192x192.png"
+  },
+  "majestic-labs": {
+   "file": "majestic-labs.png",
+   "fit": "bleed",
+   "source": "https://cdn.prod.website-files.com/69d00c96947c9a0079cefa2e/69d00c96947c9a0079cefaf9_icon%20256.png"
+  },
+  "matx": {
+   "file": "matx.png",
+   "fit": "pad",
+   "source": "https://matx.com/apple-touch-icon.png"
+  },
+  "maxwell-labs": {
+   "file": "maxwell-labs.png",
+   "fit": "pad",
+   "source": "https://mxllabs.com/favicon.png"
+  },
+  "modal": {
+   "file": "modal.png",
+   "fit": "bleed",
+   "source": "https://modal.com/assets/apple-touch-icon.png"
+  },
+  "nearfield-instruments": {
+   "file": "nearfield-instruments.png",
+   "fit": "pad",
+   "source": "https://www.nearfieldinstruments.com/wp-content/uploads/2020/04/NF-LOGO-MONOGRAM-BLUE-RGB-500x500.png"
+  },
+  "neurophos": {
+   "file": "neurophos.png",
+   "fit": "bleed",
+   "source": "https://neurophos.com/apple-touch-icon.png"
+  },
+  "nexthop-ai": {
+   "file": "nexthop-ai.png",
+   "fit": "bleed",
+   "source": "https://nexthop.ai/wp-content/uploads/2025/12/cropped-logo-with-icon-linkedin-400x400.png"
+  },
+  "novolinc": {
+   "file": "novolinc.png",
+   "fit": "pad",
+   "source": "https://novolinc.com/wp-content/themes/novolinc/images/favicon/apple-touch-icon.png"
+  },
+  "nscale": {
+   "file": "nscale.png",
+   "fit": "pad",
+   "source": "https://cdn.prod.website-files.com/6a82f7ca23e97c6371bbf5cf/6a82f7ca23e97c6371bbf788_66851aef2492ff79aa3bd859_favicon-32.png"
+  },
+  "onetriangle": {
+   "file": "onetriangle.png",
+   "fit": "pad",
+   "source": "https://onetriangle.ai/favicon/onetriangle-apple-touch-20260831.png"
+  },
+  "openrelay": {
+   "file": "openrelay.png",
+   "fit": "bleed",
+   "source": "https://openrelay.inc/apple-touch-icon.png?v=8"
+  },
+  "pivector-labs": {
+   "file": "pivector-labs.png",
+   "fit": "pad",
+   "source": "https://www.pivectorlabs.com/apple-icon.png"
+  },
+  "power-lattice": {
+   "file": "power-lattice.png",
+   "fit": "bleed",
+   "source": "https://www.powerlatticeinc.com/apple-icon.png?apple-icon.20ov_vouem34f.png"
+  },
+  "psiquantum": {
+   "file": "psiquantum.png",
+   "fit": "bleed",
+   "source": "https://images.squarespace-cdn.com/content/v1/63bdc0806d7fbd5344be5be2/652caad6-d15c-47d7-ac5e-bfb5957c1574/favicon.ico?format=100w"
+  },
+  "rebellions": {
+   "file": "rebellions.png",
+   "fit": "pad",
+   "source": "https://rebellions.ai/wp-content/uploads/2025/08/fav-new-300x300.png"
+  },
+  "ricursive-intelligence": {
+   "file": "ricursive-intelligence.png",
+   "fit": "pad",
+   "source": "https://framerusercontent.com/images/k7EC5Z8igoBuqxxVYd3EdHxX2C0.png"
+  },
+  "salience-labs": {
+   "file": "salience-labs.png",
+   "fit": "pad",
+   "source": "https://www.saliencelabs.ai/wp-content/uploads/2026/02/cropped-mstile-icon-270-192x192.png"
+  },
+  "sambanova": {
+   "file": "sambanova.png",
+   "fit": "pad",
+   "source": "https://sambanova.ai/hubfs/sambanova-favicon.png"
+  },
+  "sima-ai": {
+   "file": "sima-ai.png",
+   "fit": "bleed",
+   "source": "https://sima.ai/wp-content/uploads/2022/01/icon.png?w=59"
+  },
+  "snowcap-compute": {
+   "file": "snowcap-compute.png",
+   "fit": "bleed",
+   "source": "https://www.snowcapcompute.com/img/webp/snowcap_webclip.webp"
+  },
+  "standard-kernel": {
+   "file": "standard-kernel.png",
+   "fit": "pad",
+   "source": "https://standardkernel.com/logo/favicon.ico"
+  },
+  "starcloud": {
+   "file": "starcloud.png",
+   "fit": "bleed",
+   "source": "https://www.starcloud.com/wp-content/uploads/2026/11/favicon.svg (SVG, checked for scripts, rendered to PNG)"
+  },
+  "substrate": {
+   "file": "substrate.png",
+   "fit": "pad",
+   "source": "https://assets.substratecdn.com/cec3422baf2c76cb5b9d14aa4a5c644390d6b9b0b5c137757fa2910d7f6a3950.png"
+  },
+  "tensormesh": {
+   "file": "tensormesh.png",
+   "fit": "pad",
+   "source": "https://tensormesh.ai/wp-content/uploads/2026/10/cropped-tensormesh-favicon-192x192.png"
+  },
+  "tensorwave": {
+   "file": "tensorwave.png",
+   "fit": "pad",
+   "source": "https://tensorwave.com/favicon/apple-touch-icon.png"
+  },
+  "thirdai-automation": {
+   "file": "thirdai-automation.png",
+   "fit": "pad",
+   "source": "https://www.thirdaiautomation.com/apple-icon.png?8ed95e93a8c4c72a"
+  },
+  "together": {
+   "file": "together.png",
+   "fit": "pad",
+   "source": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a59cff65ed0f267dd2fbe8_touchicon.png"
+  },
+  "unconventional-ai": {
+   "file": "unconventional-ai.png",
+   "fit": "pad",
+   "source": "https://unconv.ai/icon.svg (SVG, checked for scripts, rendered to PNG)"
+  },
+  "vast-data": {
+   "file": "vast-data.png",
+   "fit": "pad",
+   "source": "https://cdn.prod.website-files.com/6a884fcbb3a4a0ea8daf7abe/6afe0d2017cfaca3c65bb86f_vast-webclip.png"
+  },
+  "velum-labs": {
+   "file": "velum-labs.png",
+   "fit": "bleed",
+   "source": "https://velum-labs.com/favicon.ico?favicon.3d43ffb1.ico"
+  },
+  "vertical-semiconductor": {
+   "file": "vertical-semiconductor.png",
+   "fit": "bleed",
+   "source": "https://framerusercontent.com/images/QD3xdmfw9PCWiDxbleG18NM4RSU.png"
+  },
+  "weka": {
+   "file": "weka.png",
+   "fit": "pad",
+   "source": "https://www.weka.io/favicon-192x192.webp"
+  },
+  "xlight": {
+   "file": "xlight.png",
+   "fit": "bleed",
+   "source": "https://cdn.prod.website-files.com/69a5a14e796da3a2f501c8cc/69a6f6feeb74bffa7c01d2d5_xlight%20webclip.png"
+  },
+  "yield-tools": {
+   "file": "yield-tools.png",
+   "fit": "pad",
+   "source": "https://yieldtools.com/apple-touch-icon.png?v=1779900337"
+  },
+  "zentra-power-systems": {
+   "file": "zentra-power-systems.png",
+   "fit": "pad",
+   "source": "https://www.zentrapower.com/favicon.png"
+  },
+  "archgen-labs": {
+   "file": "archgen-labs.png",
+   "fit": "bleed",
+   "source": "https://archgenlabs.com/assets/logo/apple-touch-icon.png"
+  },
+  "beacon-photonics": {
+   "file": "beacon-photonics.png",
+   "fit": "bleed",
+   "source": "https://www.beaconphotonics.com/apple-touch-icon.png"
+  },
+  "discovered-materials": {
+   "file": "discovered-materials.png",
+   "fit": "bleed",
+   "source": "https://discoveredmaterials.com/apple-icon.png?0cd892a85c40b693"
+  },
+  "systalyze": {
+   "file": "systalyze.png",
+   "fit": "bleed",
+   "source": "https://systalyze.com/apple-touch-icon.png"
+  },
+  "brightlight-photonics": {
+   "file": "brightlight-photonics.png",
+   "fit": "pad",
+   "source": "https://www.brightlightphotonics.com/favicon-192x192.png"
+  },
+  "diamond-quanta": {
+   "file": "diamond-quanta.png",
+   "fit": "pad",
+   "source": "https://www.diamondquanta.com/assets/logo/diamond-quanta-icon-color.png"
+  },
+  "topolight": {
+   "file": "topolight.png",
+   "fit": "pad",
+   "source": "https://www.topolight.ai/favicon.ico"
+  },
+  "kara-labs": {
+   "file": "kara-labs.png",
+   "fit": "pad",
+   "source": "https://www.karalabs.ai/favicon.ico"
+  },
+  "nagare-labs": {
+   "file": "nagare-labs.png",
+   "fit": "wide",
+   "source": "https://www.nagarelabs.ai (header logo, inline PNG data on the homepage)"
+  },
+  "gensee": {
+   "file": "gensee.png",
+   "fit": "wide",
+   "source": "https://www.gensee.ai/images/genseeai-horizontal-logo.png (header logo)"
+  },
+  "palanquin-power": {
+   "file": "palanquin-power.png",
+   "fit": "wide",
+   "source": "https://palanquinpower.com/images/palanquinMetalBlack.png (header logo)"
+  },
+  "epitactic": {
+   "file": "epitactic.png",
+   "fit": "pad",
+   "source": "https://epitactic.com/images/logo.png (header logo)"
+  },
+  "not-diamond": {
+   "file": "not-diamond.png",
+   "fit": "pad",
+   "source": "https://www.notdiamond.ai/images/logo-icon.svg (header logo; SVG checked for scripts, rendered to PNG)"
+  },
+  "neurometric": {
+   "file": "neurometric.png",
+   "fit": "pad",
+   "source": "https://www.neurometric.ai/neurometriclogo.svg (header logo; SVG checked for scripts, rendered to PNG in the browser)"
+  }
+ }
+}

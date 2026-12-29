@@ -1,0 +1,1067 @@
+{
+  "id": "brightlight-photonics",
+  "name": "Brightlight Photonics",
+  "kind": "company",
+  "aliases": [
+    "Brightlight Photonics, Inc. (name on the NSF and NASA awards and the company site)"
+  ],
+  "website": "https://www.brightlightphotonics.com/",
+  "oneLine": "Chip-scale titanium:sapphire lasers and amplifiers made in a wafer-scale, CMOS-compatible process, first for quantum systems, then biomedical imaging and metrology.",
+  "hq": {
+    "city": "Cambridge",
+    "region": "MA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src2",
+      "src3",
+      "src12"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src24",
+      "src5",
+      "src15",
+      "src32",
+      "src36"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Joshua (Josh) Yang",
+      "role": "CEO, co-founder",
+      "background": "B.S. in electrical engineering and mathematics from the University of Texas at Austin; Stanford electrical engineering PhD (2024) in Jelena Vučković's lab, where he co-led the chip-scale Ti:sapphire work as co-first author of the 2024 Nature paper. Named inventor on Stanford's 2023 and 2024 Ti:sapphire amplifier and wafer-scale applications. Helped found Brightlight in summer 2024 after his PhD; PI on all three federal awards (NASA SBIR Phase I and II, NSF STTR); Activate Fellow (cohort 2025). Luminate lists him as the company's only leader, and he is the only founder verifiably full-time.",
+      "sourceIds": [
+        "src8",
+        "src15",
+        "src16",
+        "src19",
+        "src20",
+        "src3",
+        "src9",
+        "src32",
+        "src36",
+        "src34",
+        "src35",
+        "src11"
+      ]
+    },
+    {
+      "name": "Daniil Lukin",
+      "role": "Co-founder (listed by The Engine); a current Harvard postdoctoral fellow, so not verifiably full-time at the company",
+      "background": "Stanford electrical engineering PhD (2022) under Vučković on silicon-carbide-on-insulator quantum photonics; postdoctoral scholar in her lab in 2024 and co-first author of the Nature Ti:sapphire paper. Inventor on all three Stanford Ti:sapphire filings found (2019, 2023, 2024). Now listed by Harvard SEAS's Laboratory for Nanoscale Optics as a current Postdoctoral Fellow in Electrical Engineering; Stanford OTL's FY2024 report also calls him a Harvard postdoctoral fellow.",
+      "sourceIds": [
+        "src2",
+        "src23",
+        "src15",
+        "src18",
+        "src19",
+        "src20",
+        "src33",
+        "src32"
+      ]
+    },
+    {
+      "name": "Alex Place",
+      "role": "Listed by The Engine under founders and leadership; his only documented company role is business contact on the 2024 NASA SBIR Phase I award",
+      "background": "No background is recorded: no source links him to a professional history. He is not a contact on the 2025 NASA Phase II award, and Luminate's page lists only the CEO under leadership.",
+      "sourceIds": [
+        "src2",
+        "src34",
+        "src35",
+        "src11"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "sp-2",
+      "fit": "direct",
+      "mechanism": "Chip-scale lasers: Ti:sapphire lasers and amplifiers patterned into thin-film doped sapphire in a CMOS-compatible, wafer-scale process.",
+      "rationale": "It is a chip-scale laser built with semiconductor fabrication, demonstrated in the lab (Nature, 2024); its stated markets are quantum, biomedicine and metrology, not optical interconnects or AI compute, and the wafer-scale process has no published results yet."
+    },
+    {
+      "themeId": "sp-3",
+      "fit": "direct",
+      "mechanism": "Lasers and photonics for quantum systems: multi-wavelength laser engines for atom-based quantum computers and modules for laser makers.",
+      "rationale": "Quantum developers are its stated entry market and evaluation units were due to go to early quantum partners in 2026, though no partner is named; its NASA awards target optical atomic clocks and cold-atom quantum processors."
+    }
+  ],
+  "stage": {
+    "value": "pre-seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src12",
+      "src13",
+      "src14",
+      "src6",
+      "src7",
+      "src10"
+    ],
+    "note": "About USD 350K of disclosed investment, all from the Luminate NY accelerator: an initial investment of up to USD 100K (a convertible note under Luminate's terms) on joining cohort 9 in April 2026 and a USD 250K follow-on award on 30 September 2026 (instrument not stated). No other investor is named; a Luminate-supplied profile mentions unnamed private investment and U.S. Army funding without amounts, and neither is confirmed. Non-dilutive NASA and NSF awards total about USD 1.33M. No Form D under the company's name or in EDGAR full-text search, and no priced round found."
+  },
+  "funding": [
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 155226,
+      "currency": "USD",
+      "date": "2024-08-02",
+      "precision": "day",
+      "investors": [
+        "NASA SBIR Phase I, contract 80NSSC24PB281: Space-ready Chip-integrated Titanium:Sapphire Lasers (non-dilutive)"
+      ],
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 275000,
+      "currency": "USD",
+      "date": "2024-12-23",
+      "precision": "day",
+      "investors": [
+        "NSF STTR Phase I, award 2432932 (Harvard co-PI)"
+      ],
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-07-07",
+      "precision": "day",
+      "investors": [
+        "Activate Fellowship, Cohort 2025, Activate Houston (amount not disclosed)"
+      ],
+      "sourceIds": [
+        "src9",
+        "src8"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 899995,
+      "currency": "USD",
+      "date": "2025-08-05",
+      "precision": "day",
+      "investors": [
+        "NASA SBIR Phase II, contract 80NSSC25C0075: Space-ready Chip-integrated Titanium:Sapphire Lasers (non-dilutive, to August 2027)"
+      ],
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "kind": "debt",
+      "stage": "pre-seed",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2026-04",
+      "precision": "month",
+      "investors": [
+        "Luminate NY accelerator (NextCorps, funded by New York State): initial cohort 9 investment, a convertible note of up to USD 100K under Luminate's published terms"
+      ],
+      "sourceIds": [
+        "src12",
+        "src14"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2026-09-30",
+      "precision": "day",
+      "investors": [
+        "Luminate NY accelerator, Distinguished Graduate Award: follow-on investment funded by New York State's Finger Lakes Forward initiative (instrument not stated in the award release)"
+      ],
+      "sourceIds": [
+        "src13"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2019-07-31",
+      "precision": "day",
+      "title": "Stanford priority for a chip-integrated Ti:sapphire laser (docket S19-291; US20220278497A1, pending)",
+      "url": "https://patents.google.com/patent/US20220278497A1/en",
+      "what": "Earliest Ti:sapphire-on-chip filing from the Vučković lab; co-founder Lukin is an inventor, the CEO is not. Still listed on Stanford's TechFinder with a licensing contact, so whether Brightlight's Stanford license covers it is unclear.",
+      "sourceIds": [
+        "src18",
+        "src17"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "thesis",
+      "date": "2022",
+      "precision": "year",
+      "title": "Lukin's Stanford PhD: Silicon carbide on insulator quantum photonics with color centers",
+      "url": "https://purl.stanford.edu/nd758vr5389",
+      "what": "The thin-film transfer and etch methods behind SiC-on-insulator photonics, which Stanford says the Ti:sapphire process resembles.",
+      "sourceIds": [
+        "src23",
+        "src17"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "patent",
+      "date": "2023-10-19",
+      "precision": "day",
+      "title": "Stanford priority: diode-pumped photonic integrated Ti:sapphire waveguide amplifier (WO2025085856A1)",
+      "url": "https://patents.google.com/patent/WO2025085856A1/en",
+      "what": "Inventors Vučković, Van Gasse, Lukin and Yang; PCT marked ceased on Google Patents, with Chinese and European filings listed.",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "tlo",
+      "date": "2024",
+      "precision": "year",
+      "title": "Stanford OTL FY2024 annual report: technology licensed to Brightlight",
+      "url": "https://otl.stanford.edu/sites/g/files/sbiybj16766/files/media/file/tiny_but_bright-lasers_article_arfy24_links.pdf",
+      "what": "Stanford's licensing office says the CEO's chip-scale laser design includes technology licensed to Brightlight through the office, that he helped found the company in summer 2024 after his PhD, and that it won a NASA contract in 2024 for optical atomic clocks on spacecraft; exclusivity and scope are not stated.",
+      "sourceIds": [
+        "src32"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "patent",
+      "date": "2024-04-23",
+      "precision": "day",
+      "title": "Stanford priority: wafer-scale thin-film titanium:sapphire photonics (WO2025226825A1)",
+      "url": "https://patents.google.com/patent/WO2025226825A1/en",
+      "what": "Ti-doping an undoped sapphire wafer and layer-transferring the doped surface to another substrate, the route to wafer-scale production; inventors Vučković, Yang, Lukin and Van Gasse.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2024-06-26",
+      "precision": "day",
+      "title": "Titanium:sapphire-on-insulator integrated lasers and amplifiers (Yang, Van Gasse, Lukin et al., Nature 630, 853)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38926612/",
+      "what": "Sub-milliwatt-threshold Ti:sapphire laser, an integrated amplifier reaching 1.0 kW peak power on picosecond pulses, and a laser tunable across 700-1,000 nm pumped by a green diode.",
+      "sourceIds": [
+        "src16",
+        "src15",
+        "src21"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "grant",
+      "date": "2024-08-02",
+      "precision": "day",
+      "title": "NASA SBIR Phase I: Space-ready Chip-integrated Titanium:Sapphire Lasers (USD 155,226)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_80NSSC24PB281_8000_-NONE-_-NONE-/",
+      "what": "First federal award to Brightlight Photonics, Inc., then registered in Sugar Land, Texas; earliest dated trace of the company found. SBIR.gov lists the CEO as PI and Alex Place as business contact; the abstract names optical atomic clocks for navigation as the commercial foothold.",
+      "sourceIds": [
+        "src5",
+        "src34"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "press",
+      "date": "2024-08-07",
+      "precision": "day",
+      "title": "Laser Focus World: the CEO will work on Brightlight Photonics after his PhD",
+      "url": "https://www.laserfocusworld.com/lasers-sources/article/55130333/tisapphire-lasers-go-chipscale",
+      "what": "Quoted as a PhD student, Yang said that after graduating that summer he would work on Brightlight Photonics to commercialize the group's amplifier and laser results.",
+      "sourceIds": [
+        "src36"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "grant",
+      "date": "2024-12-23",
+      "precision": "day",
+      "title": "NSF STTR Phase I: Wafer-scale, foundry-ready Ti:Sapphire integrated photonic lasers and amplifiers (USD 275,000)",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2432932",
+      "what": "Move the platform from academic demo to a CMOS-foundry process (sapphire doping, plasma etch, a narrow-linewidth laser); the abstract leads with low-cost two-photon microscopes for cancer detection, with quantum and atomic clocks as early revenue.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "program",
+      "date": "2025-07-07",
+      "precision": "day",
+      "title": "CEO joins Activate Fellowship, Cohort 2025 (Activate Houston)",
+      "url": "https://activate.org/news/activate-welcomes-47-new-fellows-to-cohort-2025",
+      "what": "Listed among 47 fellows; Activate describes lasers for quantum, biomedical and industrial uses.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "grant",
+      "date": "2025-08-05",
+      "precision": "day",
+      "title": "NASA SBIR Phase II: Space-ready Chip-integrated Titanium:Sapphire Lasers (USD 899,995)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_80NSSC25C0075_8000_-NONE-_-NONE-/",
+      "what": "Two-year contract (August 2025 to August 2027), recipient now in Cambridge, MA; about USD 484K paid out by late 2026. The company-written abstract adds Harvard nanophotonics researchers and Vescent as partners.",
+      "sourceIds": [
+        "src4",
+        "src35"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "filing",
+      "date": "2026-02-19",
+      "precision": "day",
+      "title": "NSF STTR project outcomes report posted",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2432932",
+      "what": "The PI reports key building blocks for on-chip laser operation and reduced materials, fabrication and design risk, with no performance figures.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "program",
+      "date": "2026-03-18",
+      "precision": "day",
+      "title": "Selected for Luminate NY cohort 9 (10 of 138 applicants)",
+      "url": "https://www.esd.ny.gov/esd-media-center/press-releases/esd-announces-startups-selected-round-nine-luminateny",
+      "what": "New York State accelerator for optics and photonics; USD 100K initial investment, program in Rochester from 13 April 2026.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "talk",
+      "date": "2026-07-23",
+      "precision": "day",
+      "title": "CEO speaks at Optica's Startup Program 2026 (Washington, DC)",
+      "url": "https://www.optica.org/events/topical_meetings/startup_and_entrepreneurship_program/speakers/speaker/dr_joshua_yang/",
+      "what": "Speaker page names quantum optics and multiphoton microscopy as the target products.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "hire",
+      "date": "2026-08",
+      "precision": "month",
+      "title": "Hiring a Senior Photonics Engineer in Cambridge (PhD, full-time)",
+      "url": "https://jobs.engine.xyz/companies/brightlight-photonics",
+      "what": "The Engine's job board showed the post as about four months old on 28 December 2026 (month inferred); the description mentions Ti:sapphire lasers and frequency combs and a team of 1-10.",
+      "sourceIds": [
+        "src24",
+        "src25"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "press",
+      "date": "2026-08-31",
+      "precision": "day",
+      "title": "Rochester Business Journal (Luminate-supplied profile): quantum is the entry market; evaluation units to early partners in 2026",
+      "url": "https://rbj.net/2026/08/31/brightlight-photonics-chip-scale-lasers-quantum-systems-massachusetts/",
+      "what": "Plug-and-play laser engines for quantum developers and modules for laser makers; chip inspection, biomedical imaging and spectroscopy later.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "program",
+      "date": "2026-09-30",
+      "precision": "day",
+      "title": "Luminate NY Finals: Distinguished Graduate Award, USD 250,000 follow-on investment",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-announces-round-nine-winners-luminate-ny-startup-accelerator-and-competition",
+      "what": "One of two USD 250K awards (the top award, USD 1M, went to Gekko Photonics); winners must keep an operation in the Finger Lakes region for at least 18 months.",
+      "sourceIds": [
+        "src13"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "NSF STTR (Awards API) and Activate companies index",
+    "query": "Re-screen of chip-scale laser leads; the shared screen's NSF and Activate logs named it (award 2432932; Activate 2025) without a candidate entry",
+    "url": "https://api.nsf.gov/services/v1/awards.json?awardeeName=Brightlight",
+    "signalType": "grant",
+    "signalDate": "2024-12-23",
+    "precision": "day",
+    "note": "Found while re-screening for the photonics theme; it appears only in the search logs of the December 2026 screen. Earlier public signals: the Nature paper (June 2024) and a NASA SBIR Phase I contract (August 2024)."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Patterns microscale waveguides into titanium-doped thin-film sapphire with a CMOS-compatible, wafer-scale process to make lasers and amplifiers. Its site lists widely tunable lasers (over 200 nm), single-frequency laser arrays (over 10 mW, under 5 kHz linewidth), amplifiers (over 100 mW), frequency-doubled lasers and low-loss visible and UV waveguides (under 1 dB/m at 780 nm), and offers custom chips and fiber-coupled devices; none of these figures is independently published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src8"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technology origin",
+      "statement": "The CEO and co-founder Lukin are co-first authors of the June 2024 Nature paper that demonstrated a Ti:sapphire-on-insulator platform: a laser with a sub-milliwatt threshold, an integrated amplifier reaching 1.0 kW peak power on picosecond pulses, and a laser tunable over 700-1,000 nm pumped by a green diode. The devices were made by bonding, grinding and polishing bulk Ti:sapphire, ran continuous-wave, and coupled only 16% of the pump light; pulsed operation was still in development. The paper also used a chip Ti:sapphire laser as the sole optical control in a cavity quantum electrodynamics experiment.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src15",
+        "src21"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "IP",
+      "statement": "Stanford owns three Ti:sapphire filings: US20220278497A1 (priority July 2019, pending; Lukin an inventor), WO2025085856A1 on a diode-pumped integrated amplifier (priority October 2023; Yang and Lukin inventors) and WO2025226825A1 on wafer-scale thin-film Ti:sapphire by doping and layer transfer (priority April 2024; Yang and Lukin inventors). Stanford's licensing office (FY2024 annual report) says the CEO's design includes technology licensed to Brightlight through the office, so a Stanford license exists; its exclusivity, fields and the dockets it covers are not public. The 2019 docket is still listed on Stanford's TechFinder with a licensing contact, and Google Patents shows no patent assigned to Brightlight.",
+      "status": "verified",
+      "sourceIds": [
+        "src18",
+        "src20",
+        "src19",
+        "src17",
+        "src29",
+        "src32"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "market focus",
+      "statement": "Stated markets are quantum (the entry market in the Luminate-supplied profile: laser engines for atom-based quantum computers and modules for laser makers), biomedicine (two-photon microscopy for cancer detection leads the NSF abstract), and metrology, including atomic clocks for defense navigation; the company's NASA SBIR abstracts name deployable optical atomic clocks for GPS-independent navigation as the target commercial market, with cold-atom quantum processors second. Chip inspection and spectroscopy are named as later uses. No source read names AI, data centers or optical interconnects as a market; The Engine tags it under computing, materials, robotics and quantum computing without saying more.",
+      "status": "verified",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src10",
+        "src11",
+        "src12",
+        "src2",
+        "src34",
+        "src35"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "team",
+      "statement": "CEO Joshua Yang holds a B.S. in electrical engineering and mathematics (UT Austin) and a Stanford EE PhD (2024) from the Vučković lab, where he co-led the Ti:sapphire work. He helped found Brightlight in summer 2024 after his PhD (Stanford OTL; Laser Focus World quoted him in August 2024 saying he would work on it after graduating), is PI on the NASA SBIR Phase I and II and the NSF STTR, and is an Activate Fellow; Luminate lists him as the company's only leader.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src8",
+        "src3",
+        "src28",
+        "src32",
+        "src36",
+        "src34",
+        "src35",
+        "src11"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "team",
+      "statement": "Co-founder Daniil Lukin earned a Stanford EE PhD in 2022 on silicon-carbide-on-insulator quantum photonics and was a postdoc in the Vučković lab in 2024; he is co-first author of the Nature paper and an inventor on all three Stanford Ti:sapphire filings. Harvard SEAS's Laboratory for Nanoscale Optics lists him as a current Postdoctoral Fellow, and Stanford OTL's FY2024 report also calls him a Harvard postdoc, so he is not verifiably full-time at the company. The Engine lists him and Alex Place as founders and leadership; Place's only documented company role is business contact on the 2024 NASA SBIR Phase I award, and no background for him is recorded. Only the CEO is verifiably full-time.",
+      "status": "verified",
+      "sourceIds": [
+        "src23",
+        "src15",
+        "src2",
+        "src19",
+        "src33",
+        "src32",
+        "src34",
+        "src11"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "funding",
+      "statement": "Federal R&D awards total USD 1,330,221 (about USD 1.33M): NASA SBIR Phase I (USD 155,226, August 2024 to February 2025), NSF STTR Phase I 2432932 (USD 275,000, February 2025 to January 2026, with Harvard researcher Kiyoul Yang as co-PI) and NASA SBIR Phase II (USD 899,995, August 2025 to August 2027), all on chip-integrated Ti:sapphire lasers. No NSF Phase II was found. These are R&D funds, not sales.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "funding",
+      "statement": "Luminate NY, a New York State-funded optics and photonics accelerator, picked Brightlight for cohort 9 in March 2026 with a USD 100K initial investment (a convertible note of up to USD 100K under Luminate's terms) and on 30 September 2026 gave it a USD 250K Distinguished Graduate follow-on investment, conditional on an operation in the Finger Lakes region for at least 18 months. These USD 350K are the only investment found; a Luminate-supplied profile mentions unnamed private investment without naming any investor.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src13",
+        "src14",
+        "src10"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "stage",
+      "statement": "EDGAR full-text search for \"Brightlight Photonics\" returned no filings on 28 December 2026, and EDGAR's company search lists no Brightlight Photonics entity; no Form D and no priced round was found in any source.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src7"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "commercial",
+      "statement": "Inferred from absence: no customer, pilot, design partner or LOI is named in any source read. The company said in August 2026 it would ship evaluation units to early quantum partners for the rest of 2026, and its site takes product inquiries for custom chips. Vescent is named in the NASA Phase II abstract as a partner for commercialization, ruggedization and miniaturization, not as a customer.",
+      "status": "inferred",
+      "sourceIds": [
+        "src10",
+        "src1",
+        "src35"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "progress",
+      "statement": "The NSF Phase I outcomes report (February 2026) says the team demonstrated key building blocks for on-chip laser operation and reduced materials, fabrication and design risk toward wafer-level manufacturing, but gives no measured results from the wafer-scale process.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "competition",
+      "statement": "Better-funded startups target the same quantum laser need: Beacon Photonics came out of stealth in December 2026 with a USD 20M seed (Playground Global, DCVC) and over USD 25M of government funding for rare-earth lasers made in silicon foundries, citing early contracts with defense and quantum customers; Monarch Quantum raised USD 55M in March 2026 for integrated quantum light engines and reports over USD 60M of contracts with customers or partners including Quantinuum, Infleqtion and NASA.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src26",
+        "src27"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "competition",
+      "statement": "Brightlight's lab was not first: Hong Tang's group at Yale reported the first chip-scale Ti:sapphire laser, integrated with a photonic circuit, in Nature Photonics in February 2023, aiming at the same uses (atomic clocks, sensors, quantum computing).",
+      "status": "verified",
+      "sourceIds": [
+        "src30"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "location",
+      "statement": "The company started in Texas: its 2024 NASA contract lists Sugar Land, TX, and the CEO joined Activate through its Houston community in 2025. Since 2025 its awards, site and The Engine list Cambridge, MA, and the Luminate award requires a Finger Lakes (Rochester) operation.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src9",
+        "src4",
+        "src1",
+        "src13"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "exposure",
+      "statement": "The research was covered by Stanford Report, Stanford EE, Physics Today and Laser Focus World in 2024; the company is listed by Activate, The Engine, Luminate and Optica's startup program, named in New York State's Luminate releases, and profiled by the Rochester Business Journal.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src28",
+        "src21",
+        "src8",
+        "src2",
+        "src11",
+        "src22",
+        "src12",
+        "src13",
+        "src10",
+        "src36"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "progress",
+      "statement": "The company's NASA Phase II abstract says Phase I demonstrated a widely tunable, narrow-linewidth Ti:sapphire laser and simulated watt-level amplification, and that Phase II (to August 2027) brings in Harvard nanophotonics researchers and Vescent (commercialization, ruggedization and miniaturization) to extend the platform to frequency-doubled light at 350-450 nm and to demonstrate self-injection-locked lasers, amplifiers, frequency combs and modulators.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src35"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c4",
+          "c11"
+        ],
+        "why": "Strong match to named mechanisms (chip-scale lasers; lasers for quantum systems), with a Nature demonstration that includes a chip Ti:sapphire laser as the sole optical control in a cavity QED experiment; not 4 because that evidence comes from university chips polished from bulk crystal, the company's wafer-scale process has no published results, and no company device is shown working in a customer's quantum system."
+      },
+      "moat": {
+        "rating": 3,
+        "claimIds": [
+          "c2",
+          "c3",
+          "c13"
+        ],
+        "why": "Validated, differentiated capability with plausible protection: the thin-film Ti:sapphire platform is proven in a peer-reviewed Nature paper, the founders are inventors on Stanford's filings, and Stanford's licensing office says technology was licensed to Brightlight; not 4 because the license's exclusivity and scope are unknown, the 2019 docket is still publicly offered, nothing is assigned to the company, and Yale showed an on-chip Ti:sapphire laser first."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c5",
+          "c6"
+        ],
+        "why": "The CEO co-led the defining Nature work, is an inventor on its filings and is PI on all three federal awards; co-founder Lukin brings deep thin-film quantum photonics but is a current Harvard postdoc, and Place's only documented role is the 2024 NASA business contact, so only the CEO is verifiably full-time; no manufacturing or product-shipping experience is shown."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c10",
+          "c11",
+          "c8",
+          "c7"
+        ],
+        "why": "Prototype stage: evaluation units were due to early partners in 2026 but none is named, and Vescent is a grant partner, not a customer; NASA, NSF and Luminate money is R&D or investment, not customer validation."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c12",
+          "c4"
+        ],
+        "why": "Quantum makers clearly need compact multi-wavelength lasers (Monarch's contracts, Beacon's seed), but those rivals are ahead and quantum is a small, early market, so the catalyst cuts both ways."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c15"
+        ],
+        "why": "Widely announced: university press, Physics Today, Laser Focus World, a New York State award release, Activate, The Engine, Luminate and Optica listings."
+      }
+    },
+    "whyNow": "Luminate NY gave it a USD 250,000 follow-on award on 30 September 2026 as it prepared to ship its first evaluation units to quantum partners by the end of 2026, and no priced round has been found.",
+    "pitch": "A 2024 Stanford spinout run by CEO Josh Yang, co-first author of the Nature paper that put a titanium:sapphire laser on a chip, using technology licensed from Stanford to build wafer-scale Ti:sapphire lasers and amplifiers for the 700-1,000 nm band in Cambridge, MA. Quantum developers and optical atomic clock makers, which need several stable laser colors, are its first markets, biomedical imaging comes next, and it has run on about USD 1.33M of NASA and NSF awards plus USD 350K from the Luminate NY accelerator.",
+    "countercase": "In effect a one-full-time-founder company: co-founder Lukin is a current Harvard postdoc and Place's only documented role is business contact on the 2024 NASA award, the team is 1-10 people with one open engineering role, and it is now split between Cambridge and an 18-month Finger Lakes (Rochester) commitment tied to its Luminate money. Beacon Photonics (USD 20M seed) and Monarch Quantum (USD 55M raised, over USD 60M of reported contracts) already sell into the same quantum laser slot, Brightlight's published chips came from polished bulk crystal rather than its wafer-scale process, Yale showed a chip-scale Ti:sapphire laser first, and none of its markets is AI or data-center compute.",
+    "diligenceQuestions": [
+      "What output power, linewidth, tuning range and pump efficiency have you measured on devices from the wafer-scale doped-sapphire process, as opposed to the 2024 polished-bulk chips, and what is the yield per wafer?",
+      "Stanford's licensing office says technology was licensed to Brightlight: which dockets does the license cover (the 2019 chip-integrated laser, the 2023 amplifier, the 2024 wafer-scale process), is it exclusive, and in which fields?",
+      "Which quantum developers have evaluation units, at which wavelengths, and why would they pick a chip Ti:sapphire source over the rare-earth or diode-based laser systems Beacon and Monarch sell?",
+      "Who works at the company full-time today: does Daniil Lukin plan to leave his Harvard postdoc, what is Alex Place's role, and who will staff the Finger Lakes operation the Luminate award requires?"
+    ],
+    "killCriteria": [
+      "Wafer-scale devices cannot match the power, noise and tuning range of the 2024 lab chips.",
+      "The Stanford license is non-exclusive, or excludes the wafer-scale process or the quantum and atomic-clock fields.",
+      "No quantum developer moves from an evaluation unit to an order in 2027.",
+      "No second technical founder or senior engineer commits full-time to the company."
+    ],
+    "competitors": [
+      "Beacon Photonics (rare-earth lasers on silicon, USD 20M seed)",
+      "Monarch Quantum (integrated quantum light engines)",
+      "Tabletop Ti:sapphire and tunable-laser makers (Coherent, MKS Spectra-Physics, M Squared, Toptica)",
+      "Yale's Hong Tang group (chip-scale Ti:sapphire research)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.brightlightphotonics.com/",
+      "title": "Brightlight Photonics home page (portfolio, specifications, address)",
+      "publisher": "Brightlight Photonics",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://engine.xyz/resident-companies/brightlight-photonics",
+      "title": "Brightlight Photonics, resident company page",
+      "publisher": "The Engine",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2432932",
+      "title": "STTR Phase I: Wafer-scale, foundry-ready Ti:Sapphire integrated photonic lasers and amplifiers (award 2432932), with project outcomes report",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2024-12-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_80NSSC25C0075_8000_-NONE-_-NONE-/",
+      "title": "Contract 80NSSC25C0075: Phase II SBIR, Space-ready Chip-integrated Titanium:Sapphire Lasers (NASA)",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2025-08-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_80NSSC24PB281_8000_-NONE-_-NONE-/",
+      "title": "Contract 80NSSC24PB281: FY24 SBIR Phase I, Space-ready Chip-integrated Titanium:Sapphire Lasers (NASA)",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2024-08-02",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Brightlight%20Photonics%22",
+      "title": "EDGAR full-text search, \"Brightlight Photonics\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=brightlight&type=D&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR company search, \"brightlight\" (two unrelated capital-management entities only)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://activate.org/brightlight-photonics",
+      "title": "Brightlight Photonics, Activate Fellow profile",
+      "publisher": "Activate",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://activate.org/news/activate-welcomes-47-new-fellows-to-cohort-2025",
+      "title": "Activate Welcomes 47 New Fellows to Cohort 2025",
+      "publisher": "Activate",
+      "publishedAt": "2025-07-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://rbj.net/2026/08/31/brightlight-photonics-chip-scale-lasers-quantum-systems-massachusetts/",
+      "title": "Brightlight Photonics shrinks the laser backbone of quantum systems (Special to the RBJ)",
+      "publisher": "Rochester Business Journal",
+      "publishedAt": "2026-08-31",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://luminate.org/brightlight-photonics/",
+      "title": "Brightlight Photonics, Luminate cohort 9 portfolio page",
+      "publisher": "Luminate (NextCorps)",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://www.esd.ny.gov/esd-media-center/press-releases/esd-announces-startups-selected-round-nine-luminateny",
+      "title": "Empire State Development Announces Startups Selected for Round Nine of Luminate NY Accelerator",
+      "publisher": "Empire State Development",
+      "publishedAt": "2026-03-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-announces-round-nine-winners-luminate-ny-startup-accelerator-and-competition",
+      "title": "Governor Hochul Announces Round Nine Winners of Luminate NY Startup Accelerator and Competition",
+      "publisher": "Office of the Governor of New York",
+      "publishedAt": "2026-09-30",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://luminate.org/about/#faqs",
+      "title": "Luminate, About and FAQs (investment terms)",
+      "publisher": "Luminate (NextCorps)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://news.stanford.edu/stories/2024/06/a-chip-scale-titanium-sapphire-laser",
+      "title": "Chip-scale titanium-sapphire laser puts powerful technology in reach",
+      "publisher": "Stanford Report",
+      "publishedAt": "2024-06-26",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38926612/",
+      "title": "Titanium:sapphire-on-insulator integrated lasers and amplifiers (Nature 630, 853-859)",
+      "publisher": "PubMed (Nature)",
+      "publishedAt": "2024-06-26",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://techfinder.stanford.edu/technology/chip-integrated-titaniumsapphire-laser",
+      "title": "Chip-integrated Titanium:Sapphire Laser (Stanford docket S19-291)",
+      "publisher": "Stanford Office of Technology Licensing (TechFinder)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://patents.google.com/patent/US20220278497A1/en",
+      "title": "US20220278497A1: Chip-integrated Titanium:Sapphire Laser (Stanford)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2022-09-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://patents.google.com/patent/WO2025226825A1/en",
+      "title": "WO2025226825A1: Wafer-scale thin-film titanium:sapphire photonics (Stanford)",
+      "publisher": "Google Patents (WIPO)",
+      "publishedAt": "2025-10-30",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://patents.google.com/patent/WO2025085856A1/en",
+      "title": "WO2025085856A1: Diode-pumped photonic integrated titanium-sapphire waveguide amplifier (Stanford)",
+      "publisher": "Google Patents (WIPO)",
+      "publishedAt": "2025-04-24",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://physicstoday.aip.org/news/miniaturizing-the-titanium-sapphire-laser",
+      "title": "Miniaturizing the titanium:sapphire laser",
+      "publisher": "Physics Today",
+      "publishedAt": "2024-08-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.optica.org/events/topical_meetings/startup_and_entrepreneurship_program/speakers/speaker/dr_joshua_yang/",
+      "title": "Joshua Yang, speaker, Optica Startup Program 2026",
+      "publisher": "Optica",
+      "publishedAt": "2026-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src23",
+      "url": "https://purl.stanford.edu/nd758vr5389",
+      "title": "Silicon carbide on insulator quantum photonics with color centers (Daniil Lukin, PhD thesis, 2022)",
+      "publisher": "Stanford Digital Repository",
+      "publishedAt": "2022",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://jobs.engine.xyz/companies/brightlight-photonics",
+      "title": "Brightlight Photonics, The Engine job board (founded 2024, 1-10 employees, one open role)",
+      "publisher": "The Engine (Getro)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src25",
+      "url": "https://www.brightlightphotonics.com/assets/jd-senior-photonics-engineer.pdf",
+      "title": "Senior Photonics Engineer, job description",
+      "publisher": "Brightlight Photonics",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src26",
+      "url": "https://thequantuminsider.com/2026/12/08/beacon-photonics-raises-20-million-silicon-laser-technology/",
+      "title": "Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon (press release)",
+      "publisher": "The Quantum Insider",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://www.optica-opn.org/home/industry/2026/april/monarch_quantum_raises_us$55_million_to_expand_quantum_photonics_hardware/",
+      "title": "Monarch Quantum Raises US$55 Million for Quantum Photonics Hardware",
+      "publisher": "Optics & Photonics News",
+      "publishedAt": "2026-04",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://ee-www.stanford.edu/jelena-vuckovic-creates-tiny-titanium-sapphire-laser",
+      "title": "Jelena Vučković creates tiny Titanium-Sapphire Laser",
+      "publisher": "Stanford Electrical Engineering",
+      "publishedAt": "2024-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://patents.google.com/?assignee=Brightlight+Photonics",
+      "title": "Google Patents, assignee \"Brightlight Photonics\" (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src30",
+      "url": "https://thequantuminsider.com/2023/02/13/researchers-say-chip-scale-titanium-doped-sapphire-laser-could-advance-quantum-computing/",
+      "title": "Researchers Say Chip-Scale Titanium-Doped Sapphire Laser Could Advance Quantum Computing (Yale press release)",
+      "publisher": "The Quantum Insider",
+      "publishedAt": "2023-02-13",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src31",
+      "url": "https://www.southparkcommons.com/news/f26-founder-fellowship",
+      "title": "SPC Founder Fellowship Fall 2026 (no mention of Brightlight or its founders)",
+      "publisher": "South Park Commons",
+      "publishedAt": "2026-07-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src32",
+      "url": "https://otl.stanford.edu/sites/g/files/sbiybj16766/files/media/file/tiny_but_bright-lasers_article_arfy24_links.pdf",
+      "title": "Tiny but Bright (Stanford OTL FY2024 annual report article; technology licensed to Brightlight through OTL)",
+      "publisher": "Stanford Office of Technology Licensing",
+      "publishedAt": "2024",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src33",
+      "url": "https://nano-optics.seas.harvard.edu/people/daniil-lukin",
+      "title": "Dr. Daniil Lukin, Postdoctoral Fellow in Electrical Engineering (Ph.D. EE, Stanford, 2022)",
+      "publisher": "Harvard SEAS, Laboratory for Nanoscale Optics",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src34",
+      "url": "https://www.sbir.gov/awards/212164",
+      "title": "NASA SBIR Phase I award 80NSSC24PB281, Space-Ready Chip-Integrated Titanium:Sapphire Lasers (PI Joshua Yang; business contact Alexander Place)",
+      "publisher": "SBIR.gov (U.S. Small Business Administration)",
+      "publishedAt": "2024-08-02",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src35",
+      "url": "https://www.sbir.gov/awards/220585",
+      "title": "NASA SBIR Phase II award 80NSSC25C0075, Space-Ready Chip-Integrated Titanium:Sapphire Lasers (company-written abstract)",
+      "publisher": "SBIR.gov (U.S. Small Business Administration)",
+      "publishedAt": "2025-08-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": false
+    },
+    {
+      "id": "src36",
+      "url": "https://www.laserfocusworld.com/lasers-sources/article/55130333/tisapphire-lasers-go-chipscale",
+      "title": "Ti:sapphire lasers go chipscale",
+      "publisher": "Laser Focus World",
+      "publishedAt": "2024-08-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "AI and data centers: not a stated market in any source read (company site, NSF abstract and outcomes report, Activate, Luminate, ESD, RBJ, Optica); the markets are quantum first, then biomedical imaging, metrology and atomic clocks, with chip inspection and spectroscopy as later uses. The Engine's 'computing' tag is a category label only. Gate (South Park Commons): theme pass (chip-scale lasers; also quantum lasers); geography pass (Cambridge, MA per company site, NSF, NASA Phase II and ESD); stage pass (about USD 350K of disclosed Luminate investment, no Form D, no priced round); portfolio pass (searching the company and founders with \"South Park Commons\" found nothing, and SPC's Fall 2026 Fellowship page does not name them; note that SPC's compute job post names Jelena Vučković, the founders' PhD lab head, among its community, which is a relationship to check but not an investment); recency pass (first federal award August 2024; awards, Luminate and hiring in 2026). Funding: the RBJ piece is labelled 'Special to the RBJ' and carries the same title as Luminate's own post, so it is treated as Luminate-supplied, not independent; its mentions of private investment and U.S. Army non-dilutive funding could not be confirmed (no Army award appears in HigherGov's federal award list for the company's UEI, and the SBIR.gov API returned 403). HigherGov (an aggregator) was used only as a lead to the NASA contract numbers, which were then opened on USAspending. The Luminate follow-on's instrument is not stated; Luminate's FAQ describes the initial money as a convertible note of up to USD 100K, so it is recorded as debt. PitchBook (not opened) reportedly lists USD 275K raised; not used. Personal data omitted: the NSF and NASA Phase I records give a residential-looking Texas place of performance and contact details, which are not recorded. Founders: Lukin's 2024 status comes from Stanford (postdoc); he is now a Harvard SEAS postdoctoral fellow (src33), as Stanford OTL's FY2024 report also says (src32). Alex Place's identity is not established; a Princeton physicist of that name (2022 PhD on tantalum qubits) exists, but no source links him to Brightlight, so no background is recorded; SBIR.gov names him business contact on the 2024 NASA Phase I (src34), his only documented company role. The CEO's Forbes 30 Under 30 listing appears only in Optica's speaker bio and is not used. Founding: The Engine's board says 2024 and the first NASA contract was signed 2 August 2024; incorporation state and date were not checked. IP: Stanford OTL's FY2024 report says technology was licensed to Brightlight through OTL (src32); the agreement, its exclusivity and the dockets it covers are not public, and the 2019 Stanford docket remains on TechFinder with a licensing contact. Nature.com returned 503 (not retried around); the paper is cited through PubMed, Stanford and Physics Today. Yale's 2023 Nature Photonics page also returned 503 and Yale's news page 404; the Yale result is cited through the press release reprinted by The Quantum Insider. Competitor claims (Beacon, Monarch) are company statements carried by trade press. No Wayback Machine used. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: c3 was wrong that no license is documented: Stanford OTL's FY2024 annual report article 'Tiny but Bright' (src32) says the CEO's design includes technology licensed to Brightlight through OTL; exclusivity, fields and dockets are not public (the blind check found the S23-369 TechFinder listing returns 404 and the S24-146 print page needs a Stanford login), so c3, t1, a new tlo entry (t16), the moat reason, the IP question and the license kill criterion now say so. The PDF was opened on 2026-12-28 but its text did not render in the browser, so its wording is taken from the blind check. Founders: Lukin is a current Harvard SEAS postdoctoral fellow (src33, opened) and Place's only documented role is business contact on the 2024 NASA Phase I (src34, opened; it also lists Yang as PI, and Phase II lists Yang as PI and business contact, src35), so only the CEO is verifiably full-time (founders, c5, c6, pitch, founder reason, a new diligence question and kill criterion); the phone numbers and emails on SBIR.gov are not recorded. Added the company-written NASA Phase II abstract (src35, opened) for the atomic-clock and cold-atom markets and the Harvard and Vescent partners (c4, c10, new c16, t9, sp-3 rationale), and Laser Focus World of 7 August 2024 (src36, opened) for the CEO's summer-2024 start (t17, c5, c15, founded). Funding: the null-amount 'unknown' entry for unnamed private investors and U.S. Army funding was removed, since no other investor, Form D or Army award was found; the RBJ mention stays in stage.note and c8 as unconfirmed. The USD 350K from Luminate NY is the only investment; the blind summary calls all of it convertible-note money, but the award release does not state the USD 250K follow-on's instrument, so it stays 'unknown' and only the USD 100K is recorded as debt. src14 (Luminate FAQ) is now marked not independent, since Luminate invests in the company. No source names AI, data centers or interconnects as a market, and no claim, pitch or whyNow implies one. Countercase replaced with the blind check's stronger one (one full-time founder, Cambridge and Finger Lakes split, rivals ahead). Ratings: moat differs by one point (record 2, blind 3): the higher stands, because the record's 2 rested on the now-wrong 'no license' finding and the blind 3 cites a peer-reviewed capability (c2) and a documented Stanford license (c3, src32), which meets the anchor for 3 (validated, differentiated capability with plausible protection); not 4, since exclusivity is unknown. Thesis differs by one point (record 3, blind 4): the lower stands, because the cavity QED demonstration the blind 4 cites used university chips polished from bulk crystal, the company's wafer-scale process has no published results and no company device is shown working in a customer's quantum system, so 'evidence the solution works on that problem' is not yet met. Founder 3, commercial 1, timing 2 and novelty 1 matched. Moat moved from 2 to 3; no other rating moved. The blind check also noted the Optica bio's Forbes 30 Under 30 claim (not checked against Forbes, not used) and an EDGAR 'bright light' company search with only unrelated SPAC entities (no URL given, not cited).",
+  "reviewStatus": "reviewed"
+}

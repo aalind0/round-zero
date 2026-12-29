@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "Round Zero",
+    "tagline": "Founders True can lead now",
+    "port": 8131
+  },
+  "firm": {
+    "name": "True Ventures",
+    "short": "True",
+    "possessive": "True's",
+    "website": "https://www.trueventures.com"
+  },
+  "call": {
+    "short": "2027 asks",
+    "noun": "True's 2027 asks",
+    "eyebrow": "True's ask"
+  },
+  "leadLabel": "True can lead",
+  "portfolioList": null,
+  "author": {
+    "name": "Aalind Singh",
+    "linkedin": "https://www.linkedin.com/in/aalindsingh",
+    "credential": "Wharton MBA '27",
+    "mx": "1RWZu4mblBXdu42b0JXYodHQk5WasFWY"
+  }
+}

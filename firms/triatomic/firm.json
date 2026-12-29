@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "Round Zero",
+    "tagline": "Next-gen compute companies Triatomic could lead",
+    "port": 8131
+  },
+  "firm": {
+    "name": "Triatomic Capital",
+    "short": "Triatomic",
+    "possessive": "Triatomic's",
+    "website": "https://www.triatomic.ai"
+  },
+  "call": {
+    "short": "thesis",
+    "noun": "Triatomic's thesis",
+    "eyebrow": "Triatomic's thesis"
+  },
+  "leadLabel": "Triatomic could lead",
+  "portfolioList": null,
+  "author": {
+    "name": "Aalind Singh",
+    "linkedin": "https://www.linkedin.com/in/aalindsingh",
+    "credential": "Wharton MBA '27",
+    "mx": "1RWZu4mblBXdu42b0JXYodHQk5WasFWY"
+  }
+}

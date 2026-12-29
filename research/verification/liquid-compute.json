@@ -1,0 +1,89 @@
+{
+  "id": "liquid-compute",
+  "firm": "triatomic",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "fail",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "excluded",
+    "notes": "Re-gated before opening the record. Theme: fails on the theme's stated negative, GPU resellers. The live business is reselling GPU capacity. The Terms of Service (updated 17 Nov 2026) say Liquid Compute Co., a Delaware corporation, 'provides dedicated GPU compute capacity', including B200 and B300 bare-metal clusters, through 'Upstream Providers' (data-center operators and hardware suppliers) while remaining responsible for performance. Customers book On-demand capacity by the hour, day or week, and can rent booked days back out through Liquid Compute for a fee. The product page describes pricing, matching and delivery under a signed order form; the home page adds an OTC desk, physical delivery and lending. The About page puts the exchange last ('and, in time, an exchange'). That regulated exchange is the only part that differs from a reseller, it is still pending, and it matches no tr-1 mechanism (compilers and inference, power and cooling, alternative architectures). Even if the coordinator counts the pending exchange, the best outcome is 'review', not an eligible adjacent fit. Geography: New York (YC directory, releases); Delaware corporation (ToS); the Form DCM cover sheet names PMEX Markets, Inc., New York NY. Stage: USD 15M seed announced 15 Sep 2026, co-led by FirstMark and Chemistry (company release, Pulse 2.0, YC launch post). EDGAR full-text search for Form D finds 0 hits for 'Liquid Compute', 'PMEX', 'Ronit Jain' and 'Aarav Patel'. No later round, acquisition or listing found. Portfolio: not on triatomic.ai, and no web result links the company to Triatomic. Recency: YC says founded 2024, batch Winter 2025; active in December 2026 (market notes on 10 and 14 Dec, ToS updated 17 Nov). CFTC: PMEX Markets has been a pending DCM applicant (filing 59665) since 2026-02-09, and PMEX Clearing, Inc. a pending DCO applicant since the same date; both are still pending today."
+  },
+  "newFacts": [
+    {
+      "statement": "Liquid Compute's Terms of Service (last updated 17 Nov 2026) make Liquid Compute Co. (Delaware) the provider of the compute itself: it 'provides dedicated GPU compute capacity', including NVIDIA B200 and B300 clusters on bare metal, with provisioning, monitoring and hardware replacement. It may deliver through Upstream Providers but remains responsible to the customer. It offers Reserved (order-form) and On-demand (hourly, daily, weekly) capacity, and lets customers rent out booked days through it for a fee. Legally the live business is GPU resale as principal plus a resale marketplace, which goes further than 'brokering' (c1).",
+      "url": "https://liquidcompute.com/terms",
+      "publishedAt": "2026-11-17",
+      "independent": false
+    },
+    {
+      "statement": "The About page sets out the company's order of build: a reference index, physical delivery of contracted capacity, credit against it, 'and, in time, an exchange'. The site footer says PMEX Markets is pending DCM designation and DCO registration.",
+      "url": "https://liquidcompute.com/about",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "The Form DCM cover sheet in CFTC filing 59665 names the applicant as PMEX Markets, Inc., with principal executive offices in New York, NY. The applications have now been pending for more than 10 months, longer than the 180-day review period the CFTC cites for DCM applications under CEA Section 6(a).",
+      "url": "https://www.cftc.gov/filings/documents/2026/orgdcmpmexcoverpage260211.pdf",
+      "publishedAt": "2026-02-11",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Winter 2025, founded 2024, team of 5, New York, one job (Head of GTM); launch post lists the seed syndicate including YC." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "LCI for A100-B300, OTC desk, physical delivery, financing; exchange 'coming soon'." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 15M seed, investors and angels incl. Charlie Noyes; Patel shown only as 'Co-Founder' (YC says CTO)." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'prices GPU capacity, finds the other side of the trade, and delivers it under a signed order form'." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Business Wire release: USD 15M, co-leads, partners, BGC quote; says YC W24, which conflicts with YC's W25." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 250M facility with K8; K8 is a seed investor; Stanley Lee quoted as CPO." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "PMEX Markets, Pending, 2026-02-09; documents include the exchange rules and the cover page." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "PMEX Clearing, Inc., Pending Registration, 2026-02-09." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CEO confirms PMEX is the exchange entity; binary-style draft rulebook; Forbes figures (USD 3M in 2025, seeking USD 7M at ~USD 60M); Kalshi weather-market research." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Names Liquid Compute with Nodal and Architect as exchange partners; Compute Clear for physical delivery." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Still 'later this year ... pending regulatory review' on 28 Dec 2026, so the 5 Oct date slipped." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "ICE Futures U.S. spec, symbol HPR, cash settled, clearing venue ICEU." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-ran four of the five queries: 0 hits each." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Disclosure: own-book figures are indicative quotes and logged settled trades, unaudited, small samples." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Redirects to the Liquid Compute page." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Not listed." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Accurate as far as it goes, but understates the reseller role: the ToS make Liquid Compute Co. the contracting provider of the GPU capacity, with hourly On-demand booking. This is what decides the gate." },
+    { "claimId": "c2", "status": "verified", "note": "" },
+    { "claimId": "c3", "status": "verified", "note": "" },
+    { "claimId": "c4", "status": "company_reported", "note": "No Form D; repeated by Pulse 2.0 and the YC launch post, both from the release." },
+    { "claimId": "c5", "status": "verified", "note": "Verified as what DeFi Rate relays from Forbes; the Forbes figures themselves are second-hand." },
+    { "claimId": "c6", "status": "company_reported", "note": "" },
+    { "claimId": "c7", "status": "company_reported", "note": "BGC's head of strategy is quoted inside the company release." },
+    { "claimId": "c8", "status": "verified", "note": "" },
+    { "claimId": "c9", "status": "verified", "note": "" },
+    { "claimId": "c10", "status": "verified", "note": "" },
+    { "claimId": "c11", "status": "company_reported", "note": "" },
+    { "claimId": "c12", "status": "company_reported", "note": "" },
+    { "claimId": "c13", "status": "company_reported", "note": "" },
+    { "claimId": "c14", "status": "verified", "note": "" },
+    { "claimId": "c15", "status": "verified", "note": "" }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 0, "why": "The live business is GPU resale as principal (ToS), the theme's stated negative. The differentiating exchange is pending and matches no tr-1 mechanism, so for this firm it is excluded rather than adjacent.", "evidence": ["c1", "c2", "new: liquidcompute.com/terms"] },
+    "moat": { "rating": 1, "why": "DCM/DCO licences would be a real barrier but are not granted after 10+ months; resale and indexes are easy to copy, and CME/ICE and Compute Desk are ahead.", "evidence": ["c2", "c9", "c10"] },
+    "founder": { "rating": 1, "why": "Recent Berkeley engineers; the only relevant prior work is second-hand (Kalshi-linked trading research via Forbes and DeFi Rate); no exchange, clearing or GPU-operations record.", "evidence": ["c11", "c12"] },
+    "commercial": { "rating": 2, "why": "BGC confirms a data partnership in the release, and Compute Desk independently names it an exchange partner. The K8 facility comes from an investor; own-book trades are small and unaudited, with no named buyer or volume.", "evidence": ["c7", "c8", "c6", "c13"] },
+    "timing": { "rating": 2, "why": "Real demand for compute price and hedging tools (CME, ICE, Compute Desk). But the regulatory catalyst cuts both ways, with licensed incumbents positioned first and its own approval pending, so timing is capped at 2.", "evidence": ["c14", "c9", "c2"] },
+    "novelty": { "rating": 1, "why": "A YC company with a Business Wire seed release: widely announced.", "evidence": ["c15"] }
+  },
+  "comparison": [
+    { "dimension": "gate.theme", "first": "pass (adjacent)", "blind": "fail", "reason": "The ToS show Liquid Compute Co. sells GPU capacity as principal through upstream providers, with hourly On-demand booking. That is the theme's named negative, not merely 'close to' it, and the only non-reseller part is unapproved. Gate disagreement: goes to the coordinator." },
+    { "dimension": "thesis", "first": 1, "blind": 0, "reason": "The same point: I score the stated exclusion as no fit for this firm." },
+    { "dimension": "moat", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "founder", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "commercial", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree, including the both-ways cap." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "The record's countercase is strong: licensed incumbents first, Compute Desk supplying every venue, an application pending 10+ months on a binary event-contract rulebook, and a small-sample desk financed by an investor. It can be made sharper. The cash-settled layer is consolidating on CME and ICE with third-party indexes (Silicon Data, Ornn, Compute Desk), so even an approved PMEX would compete for liquidity it cannot bootstrap. That leaves physical GPU resale, which Liquid Compute's own ToS show it already runs as principal, and which is the part Triatomic excludes. SF Compute already runs a GPU order-book marketplace, so the physical layer is crowded too.",
+  "verdict": "dispute",
+  "summary": "The facts check out: USD 15M seed (company-reported, no Form D), and PMEX Markets and PMEX Clearing still pending at the CFTC since 9 Feb 2026. The six ratings are within one point (thesis 0 vs 1). The dispute is the gate: Liquid Compute's Terms of Service make it the contracting provider of GPU capacity, sourced from upstream operators and also sold hourly. That is GPU resale, the theme's stated negative, so the lead should be excluded for Triatomic unless the coordinator counts the unapproved exchange."
+}

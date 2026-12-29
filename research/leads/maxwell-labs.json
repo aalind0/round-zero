@@ -1,0 +1,712 @@
+{
+  "id": "maxwell-labs",
+  "name": "Maxwell Labs",
+  "kind": "company",
+  "aliases": [
+    "Maxwell Labs Inc. (Form D issuer, CIK 1924821, Delaware)",
+    "Maxwell Laboratories Inc (patent applicant name)"
+  ],
+  "website": "https://mxllabs.com",
+  "oneLine": "Photonic cold plates that use laser-driven anti-Stokes fluorescence to pull heat from chip hotspots; earlier, radiative-cooling coatings.",
+  "hq": {
+    "city": "Little Canada (St. Paul area)",
+    "region": "MN",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src14",
+      "src8"
+    ]
+  },
+  "founded": {
+    "date": "2020",
+    "precision": "year",
+    "sourceIds": [
+      "src2",
+      "src8"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Jacob Balma",
+      "role": "CEO, co-founder",
+      "background": "B.S. in physics, University of Minnesota Duluth; HPC and AI researcher at Hewlett Packard Enterprise and performance engineer at Cray. Inventor on both patent families.",
+      "sourceIds": [
+        "src11",
+        "src8",
+        "src15",
+        "src16"
+      ]
+    },
+    {
+      "name": "Mike Karpe",
+      "role": "Chief growth officer, co-founder",
+      "background": "Professional background not established in sources read.",
+      "sourceIds": [
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "name": "Alejandro Rodriguez",
+      "role": "CTO, co-founder (joined October 2024)",
+      "background": "Professor of electrical and computer engineering at Princeton; MIT physics PhD; nanophotonics and inverse design. Co-inventor on the photonic cooling application.",
+      "sourceIds": [
+        "src10",
+        "src11",
+        "src12",
+        "src16"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-3",
+      "fit": "direct",
+      "mechanism": "Hotspot-targeted cooling: laser light steered onto thin GaAs cold-plate tiles above the hotspots as they form.",
+      "rationale": "It targets the die hotspots Primary names and plans to move the cold plate into the package; it is optical refrigeration, not microfluidics, and the physics at chip power density is unproven."
+    }
+  ],
+  "stage": {
+    "value": "undisclosed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src7",
+      "src1",
+      "src8"
+    ],
+    "note": "Past seed. Twin Cities Business (Apr 2026) reports USD 4.5M of seed funding and a closed USD 5.2M Series A; the Feb 2026 Form D shows USD 7.93M of equity sold to 31 investors. The record format has no Series A value, so 'undisclosed' is used only to pass the format; the gate records the stage failure."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": null,
+      "amount": 1072366,
+      "currency": "USD",
+      "date": "2022-04-12",
+      "precision": "day",
+      "investors": [
+        "4 investors, not named (Form D)"
+      ],
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 74972,
+      "currency": "USD",
+      "date": "2022-11-02",
+      "precision": "day",
+      "investors": [
+        "US Air Force (AFWERX) SBIR Phase I, radiative cooling coatings"
+      ],
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": null,
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2023-05-16",
+      "precision": "day",
+      "investors": [
+        "1 investor, not named (Form D; equity plus options or warrants, USD 367,500 offered)"
+      ],
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "kind": "debt",
+      "stage": null,
+      "amount": 67000,
+      "currency": "USD",
+      "date": "2023-12-21",
+      "precision": "day",
+      "investors": [
+        "1 investor, not named (Form D filed 2024-01-05: debt plus options or warrants, USD 1.5M offered, USD 67,000 sold)"
+      ],
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2025-06-24",
+      "precision": "day",
+      "investors": [
+        "BEST START program (DEVCOM Army Research Laboratory, University of St. Thomas, Energetics Technology Center)"
+      ],
+      "sourceIds": [
+        "src8",
+        "src10"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "series-a",
+      "amount": 7933180,
+      "currency": "USD",
+      "date": "2026-02-13",
+      "precision": "day",
+      "investors": [
+        "31 investors (Form D), not named",
+        "mHUB Ventures Maxwell Labs I, a Series of CGF2021 LLC (SPV, USD 510,510 from 17 investors, first sale 2026-02-11)"
+      ],
+      "sourceIds": [
+        "src1",
+        "src5",
+        "src7"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2018-09-07",
+      "precision": "day",
+      "title": "Provisional 62/728,196, later US12287651B2 'Fine-grain dynamic solid-state cooling system'",
+      "url": "https://patents.google.com/patent/US12287651B2/en",
+      "what": "Balma's first filing: a grid of temperature sensors and solid-state cooling units that cool sub-regions of a heat source, with a coating that boosts infrared emission. Continuation filed 2022-07-22 by Maxwell Laboratories Inc; granted 2025-04-29. Not laser cooling.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "filing",
+      "date": "2022-04-22",
+      "precision": "day",
+      "title": "First Form D: USD 1.07M equity, 4 investors",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482122000001/xslFormDX01/primary_doc.xml",
+      "what": "Delaware corporation incorporated in 2020, based in St. Louis Park, MN; first sale 2022-04-12.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "grant",
+      "date": "2022-11-02",
+      "precision": "day",
+      "title": "Air Force SBIR Phase I: radiative cooling coatings for HPC (USD 74,972)",
+      "url": "https://www.sbir.gov/awards/204674",
+      "what": "The abstract says the company was founded in 2019 and sells radiative cooling coatings, radiative heatsinks and thermal compounds; the project tests the coatings for military uses.",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "filing",
+      "date": "2023-05-26",
+      "precision": "day",
+      "title": "Form D: USD 250,000 sold of USD 367,500",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482123000001/xslFormDX01/primary_doc.xml",
+      "what": "Equity plus options or warrants, one investor; address now Little Canada, MN.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "filing",
+      "date": "2024-01-05",
+      "precision": "day",
+      "title": "Form D: debt offering, USD 67,000 sold of USD 1.5M",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482124000002/xslFormDX01/primary_doc.xml",
+      "what": "Debt plus options or warrants (a convertible-style instrument), first sale 2023-12-21; the round's later sales are not on file.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "patent",
+      "date": "2024-05-21",
+      "precision": "day",
+      "title": "Provisional 63/650,148, later WO2025245274A1 'Photonics-based cooling of heat sources'",
+      "url": "https://patents.google.com/patent/WO2025245274A1/en",
+      "what": "First laser-cooling filing (Balma, Rodriguez): a coupler and fluorescent extractor layer that up-convert light aimed at a hotspot region. PCT filed 2025-05-21, published 2025-11-27, pending.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "hire",
+      "date": "2024-10-29",
+      "precision": "day",
+      "title": "Princeton professor Alejandro Rodriguez named CTO",
+      "url": "https://mxllabs.com/news",
+      "what": "Brings nanophotonics and inverse-design expertise; he had collaborated with Sandia's Raktim Sarma.",
+      "sourceIds": [
+        "src10",
+        "src12"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "press",
+      "date": "2025-04-08",
+      "precision": "day",
+      "title": "CRADA with Sandia National Laboratories and the University of New Mexico",
+      "url": "https://newsreleases.sandia.gov/a-surprise-contender-for-cooling-computers-lasers/",
+      "what": "Maxwell designs photonic cold plates, Sandia grows ultra-pure GaAs layers by molecular beam epitaxy and builds the devices, UNM measures thermal performance.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "grant",
+      "date": "2025-06-24",
+      "precision": "day",
+      "title": "USD 500,000 through the BEST START program (Army Research Laboratory)",
+      "url": "https://mxllabs.com/news",
+      "what": "Non-dilutive award via the University of St. Thomas to advance laser cooling for defence and commercial uses.",
+      "sourceIds": [
+        "src10",
+        "src8"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2025-10-16",
+      "precision": "day",
+      "title": "IEEE Spectrum feature by Balma and Rodriguez: 'You Can Cool Chips With Lasers?!?!'",
+      "url": "https://spectrum.ieee.org/laser-cooling-chips",
+      "what": "The founders describe the cold-plate stack and a demo of 1 mm tiles on CPUs with an external thermal camera; they say capacity must rise by many orders of magnitude.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2025-11-26",
+      "precision": "day",
+      "title": "Star Tribune: Minnesota startup thinks lasers are the key to cooling computer chips",
+      "url": "https://www.startribune.com/data-center-technology-lasers-cooling-water-energy-usage-maxwell-labs-groove-capital/601504933",
+      "what": "Founded 2020; USD 4.5M raised to date including the BEST START award; working on a two-part Series A (USD 5M by January, USD 25M by end of 2026).",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "filing",
+      "date": "2026-02-23",
+      "precision": "day",
+      "title": "Form D: mHUB Ventures Maxwell Labs I SPV (USD 510,510)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2112417/000211241726000001/xslFormDX01/primary_doc.xml",
+      "what": "An mHUB Ventures special-purpose vehicle administered by Sydecar raised USD 510,510 from 17 investors, first sale 2026-02-11.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "filing",
+      "date": "2026-02-27",
+      "precision": "day",
+      "title": "Form D: USD 7.93M equity sold of USD 10.73M",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482126000001/xslFormDX01/primary_doc.xml",
+      "what": "Equity only (no debt or options), 31 investors, first sale 2026-02-13; incorporated over five years ago.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "press",
+      "date": "2026-04-10",
+      "precision": "day",
+      "title": "Twin Cities Business: Startup Snapshot, Maxwell Labs",
+      "url": "https://tcbmag.com/startup-snapshot-maxwell-labs/",
+      "what": "Reports USD 4.5M of seed funding, a closed USD 5.2M Series A, and a target to commercialize by 2028.",
+      "sourceIds": [
+        "src7"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Sandia National Laboratories news release",
+    "query": "photonic laser cooling chip hotspots startup",
+    "url": "https://newsreleases.sandia.gov/a-surprise-contender-for-cooling-computers-lasers/",
+    "signalType": "national-lab CRADA news",
+    "signalDate": "2025-04-08",
+    "precision": "day",
+    "note": "Surfaced by web search in the p2-3 discovery pass and put in review because the 2026 round was unlabelled. The profile found a press-reported Series A, so it fails the stage gate."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "stage",
+      "statement": "Twin Cities Business (Apr 2026) reports USD 4.5M of seed funding and a closed USD 5.2M Series A. The Star Tribune (Nov 2025) reported a two-part Series A in progress. The Form D filed 2026-02-27 shows USD 7,933,180 of equity sold to 31 investors from 2026-02-13. The company's investor page says USD 9.7M raised, which matches 4.5M plus 5.2M.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src8",
+        "src1",
+        "src9"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "founding",
+      "statement": "The 2022 Form D gives Delaware incorporation in 2020 and the Star Tribune says founded in 2020; the 2022 SBIR abstract says founded in 2019, Twin Cities Business says incorporated in 2022, and the company's timeline puts its scientific foundation in 2018-2022.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src8",
+        "src14",
+        "src7",
+        "src9"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "pivot",
+      "statement": "In 2022 the company described its products as radiative cooling coatings, radiative heatsinks and thermal compounds, and its 2018-priority patent covers a grid of solid-state cooling units; the laser-cooling patent family starts in May 2024 and the Princeton CTO joined in October 2024.",
+      "status": "verified",
+      "sourceIds": [
+        "src14",
+        "src15",
+        "src16",
+        "src10"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "technology",
+      "statement": "The photonic cold plate stacks a coupler, an anti-Stokes fluorescent extractor, a back reflector and a hotspot sensor; a laser is steered to the tile above each hotspot. The first version used ytterbium doping; tiles of about 100 by 100 micrometres fed by on-chip waveguides are planned.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src13",
+        "src16"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "partners",
+      "statement": "Under a CRADA announced 2025-04-08, Sandia grows the GaAs epitaxial layers and builds the devices Maxwell designs and UNM tests them. Sandia's lead physicist said laser cooling cannot cool bulk materials but might work on hotspots of hundreds of microns.",
+      "status": "verified",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "physics",
+      "statement": "The founders write that hotspots produce tens of watts per square millimetre, that lab laser cooling has reached up to 90 W of cooling power in ytterbium-doped silica, and that cooling capacity must rise by many orders of magnitude for chips.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "physics",
+      "statement": "A peer-reviewed review (Seletskiy, Epstein and Sheik-Bahae, Rep. Prog. Phys. 2016) reports cryogenic optical refrigeration of rare-earth-doped solids and, as the significant semiconductor result, observed cooling of CdS nanostructures; its abstract mentions no net cooling of GaAs, the cold plate's main material (full text paywalled).",
+      "status": "verified",
+      "sourceIds": [
+        "src17",
+        "src12"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "physics",
+      "statement": "Our inference: Melgaard et al. (Sci. Rep. 2016) define cooling efficiency as cooling power over absorbed laser power, set by the pump-to-mean-fluorescence wavelength ratio minus one times the extraction and absorption efficiencies. With pumps only a few percent longer in wavelength than the fluorescence (they pumped at 1020 nm), cooling is at most a few percent of absorbed power, so each watt removed from a hotspot needs tens of watts of laser light delivered to that spot and then re-emitted.",
+      "status": "inferred",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "physics",
+      "statement": "The 2024 record for laser-cooling silica glass (Fraunhofer IOF and UNM, Optics Express) used a 97 W laser to cool a ytterbium-doped rod by 67 K from room temperature, a setup with almost no heat load.",
+      "status": "verified",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "commercial",
+      "statement": "No customer, pilot or published cooling measurement found; the investor page says the first demo is imminent (2026) and Twin Cities Business says it hopes to commercialize by 2028.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9",
+        "src7"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "fail",
+    "portfolio": "pass",
+    "recency": "review",
+    "status": "excluded",
+    "reason": "Stage: a closed USD 5.2M Series A is reported by Twin Cities Business (Apr 2026) and expected by the Star Tribune (Nov 2025), and the Feb 2026 Form D shows USD 7.93M of equity to 31 investors, consistent with a priced round. Recency is also doubtful: incorporated 2020 per Form D (founded 2019 per its 2022 SBIR abstract), seed raised before 2024, and the only round since January 2024 with a filing is a USD 67K debt sale whose first sale was 2023-12-21. HQ Little Canada, MN (Form D). No Primary link found; not on the Compute 100. Research stopped after the gate."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the stage gate (Series A), so research stopped after the gate."
+      },
+      "moat": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the stage gate (Series A)."
+      },
+      "founder": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the stage gate (Series A)."
+      },
+      "commercial": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the stage gate (Series A)."
+      },
+      "timing": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the stage gate (Series A)."
+      },
+      "novelty": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the stage gate (Series A)."
+      }
+    },
+    "whyNow": "Not ranked: it closed a Series A in early 2026 (Form D filed 27 February 2026; reported by Twin Cities Business on 10 April 2026), so it is kept only as context for hotspot cooling.",
+    "pitch": "A Minnesota startup designing photonic cold plates that turn hotspot heat into anti-Stokes fluorescence, with GaAs devices grown at Sandia under a CRADA and a Princeton nanophotonics professor as CTO. It aims at hotspot-targeted chip cooling, but it is past seed and has not shown cooling at chip power density.",
+    "countercase": "Laser cooling removes at most a few percent of the absorbed laser power as heat, so a hotspot producing tens of watts per square millimetre would need tens of times more laser power focused on the same spot; the founders' own best lab figure is 90 W of cooling in total, from bulk doped glass, and the peer-reviewed review we read cites semiconductor cooling only in CdS nanostructures, not in GaAs, the cold-plate material. The company also moved from radiative coatings to laser cooling in 2024 and has no demo yet.",
+    "diligenceQuestions": [
+      "What net cooling power density (W per square millimetre) has a GaAs cold-plate tile shown at room temperature, measured by Sandia or UNM rather than modelled?",
+      "How many watts of laser light must reach a 10 W per square millimetre hotspot per watt removed, and what is the full energy balance after recovering the fluorescence?",
+      "Who led the Series A and at what terms, and how does the USD 5.2M reported in the press reconcile with the USD 7.93M on the Form D?"
+    ],
+    "killCriteria": [
+      "No measured net cooling in the GaAs cold plate.",
+      "The laser power needed per watt removed makes the whole system use more energy than liquid cooling."
+    ],
+    "competitors": [
+      "cold-plate vendors (CoolIT, Boyd)",
+      "embedded microfluidic cooling (TSMC, Corintis with Microsoft)",
+      "die-level jet impingement (JetCool, now part of Flex)",
+      "thermoelectric hotspot coolers"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482126000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Maxwell Labs Inc. (filed 2026-02-27)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-02-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482122000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Maxwell Labs Inc. (filed 2022-04-22)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2022-04-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482123000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Maxwell Labs Inc. (filed 2023-05-26)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2023-05-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1924821/000192482124000002/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Maxwell Labs Inc. (filed 2024-01-05)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2024-01-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://www.sec.gov/Archives/edgar/data/2112417/000211241726000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, mHUB Ventures Maxwell Labs I a Series of CGF2021 LLC (filed 2026-02-23)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-02-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Maxwell%20Labs%22",
+      "title": "EDGAR full-text search: \"Maxwell Labs\" (five Form Ds: four by the issuer, one SPV; also searched \"Balma\")",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://tcbmag.com/startup-snapshot-maxwell-labs/",
+      "title": "Startup Snapshot: Maxwell Labs",
+      "publisher": "Twin Cities Business",
+      "publishedAt": "2026-04-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.startribune.com/data-center-technology-lasers-cooling-water-energy-usage-maxwell-labs-groove-capital/601504933",
+      "title": "Minnesota startup thinks lasers are the key to cooling computer chips",
+      "publisher": "Minnesota Star Tribune",
+      "publishedAt": "2025-11-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://mxllabs.com/investors",
+      "title": "Investors | Maxwell Labs",
+      "publisher": "Maxwell Labs",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://mxllabs.com/news",
+      "title": "News & Press | Maxwell Labs",
+      "publisher": "Maxwell Labs",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://mxllabs.com/about",
+      "title": "About | Maxwell Labs",
+      "publisher": "Maxwell Labs",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://newsreleases.sandia.gov/a-surprise-contender-for-cooling-computers-lasers/",
+      "title": "A surprise contender for cooling computers: lasers",
+      "publisher": "Sandia National Laboratories",
+      "publishedAt": "2025-04-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://spectrum.ieee.org/laser-cooling-chips",
+      "title": "You Can Cool Chips With Lasers?!?! (by Jacob Balma and Alejandro W. Rodriguez)",
+      "publisher": "IEEE Spectrum",
+      "publishedAt": "2025-10-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://www.sbir.gov/awards/204674",
+      "title": "Development of Radiative Cooling Coatings for high-performance computing systems (SBIR Phase I, USAF)",
+      "publisher": "SBIR.gov",
+      "publishedAt": "2022-11-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://patents.google.com/patent/US12287651B2/en",
+      "title": "US12287651B2, Fine-grain dynamic solid-state cooling system",
+      "publisher": "Google Patents",
+      "publishedAt": "2025-04-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://patents.google.com/patent/WO2025245274A1/en",
+      "title": "WO2025245274A1, Photonics-based cooling of heat sources",
+      "publisher": "Google Patents",
+      "publishedAt": "2025-11-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://iopscience.iop.org/article/10.1088/0034-4885/79/9/096401",
+      "title": "Laser cooling in solids: advances and prospects (Seletskiy, Epstein, Sheik-Bahae; Rep. Prog. Phys. 79, 096401)",
+      "publisher": "IOP Publishing",
+      "publishedAt": "2016-08-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4742913/",
+      "title": "Solid-state optical refrigeration to sub-100 Kelvin regime (Melgaard et al., Sci. Rep. 6, 20380)",
+      "publisher": "Scientific Reports (via PubMed Central)",
+      "publishedAt": "2016-02-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://iof.fraunhofer.de/en/pressrelease/2024/research-team-succeeds-in-cooling-silica-glass-by-a-record-67-ke.html",
+      "title": "New Milestone in Laser Cooling: Research Team Succeeds in Cooling Silica Glass by a Record 67 Kelvins",
+      "publisher": "Fraunhofer IOF",
+      "publishedAt": "2024-03-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate first, per the brief; research stopped after the gate, so the six ratings are null. Stage: the round label comes from two local papers (Star Tribune, Twin Cities Business), which presumably got it from the company; the Form Ds do not label rounds. The Feb 2026 Form D (USD 7.93M, equity only) is larger than the USD 5.2M Series A reported in April; converted notes or SAFEs may explain the gap (our guess, unverified). The mHUB SPV probably invested in the same round (inferred from timing). The record format has no Series A stage value, so stage.value is 'undisclosed' with a note. Seed: Star Tribune and TCB say USD 4.5M, including the USD 500K BEST START award; Form Ds account for about USD 1.4M of that, so the rest was likely raised without amended filings. Founding date conflicts (2018, 2019, 2020, 2022) are listed in claim c2; the Form D year (2020) is recorded. HQ: Form Ds say St. Louis Park (2022) then Little Canada, MN; the company says St. Paul. The Register article returned a paid bot gate (TollBit) and was not used. The Rep. Prog. Phys. full text is paywalled; only the abstract was read (a free copy on a UNM page is a PDF that could not be read as text). Aggregators (CB Insights, PremierAlts, Caplight) were not used; they name Groove Capital, mHUB, Monozukuri Ventures, Arosa Capital and others. The Star Tribune names Groove Capital as among the first institutional investors. Wayback CDX shows mxllabs.com redirecting in 2013-2016 (likely a previous owner) and a live company site from September 2024; playback was offline. No Primary link found by search; not on the Compute 100 file. Personal details in the filings (home towns, phone numbers, emails) were not recorded. No page contained instructions directed at the researcher.",
+  "reviewStatus": "agent_draft"
+}

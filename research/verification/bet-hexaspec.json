@@ -1,0 +1,168 @@
+{
+  "id": "hexaspec",
+  "comparablesChecked": [
+    {
+      "id": "k1",
+      "ok": true,
+      "note": "DuPont 10-Q for Q1 2021 (Note 2) reopened: definitive agreement with Advent International on 8 Mar 2021 to buy Laird Performance Materials for USD 2.3B. DuPont 10-K for 2021: completed 1 Jul 2021 for cash consideration of USD 2.404B after adjustments. Basis filing is right. DCD (9 Mar 2021) confirms over 4,300 staff and 11 plants, and that Laird PM sells electromagnetic shielding as well as thermal management, so the price covers a shielding business too."
+    },
+    {
+      "id": "k2",
+      "ok": true,
+      "note": "Cleary Gottlieb page returned HTTP 504 and could not be reopened. Adhesives & Sealants Industry (30 Sep 2014) reopened: Henkel signed an agreement to acquire Bergquist, a thermal-management supplier with fiscal 2013 sales of about EUR 130M (about USD 165M); no price given. small_exit follows the undisclosed-price rule only: Bergquist was a sizeable business, not a small one. The exact day (18 Sep 2014) rests on the Cleary page I could not open."
+    },
+    {
+      "id": "k3",
+      "ok": true,
+      "note": "Textile World reprint of Henkel's 15 Sep 2022 release reopened: Henkel completed the purchase of Nanoramic's Thermexit thermal-interface gap-pad business, built on a nano-filler technology; both parties agreed not to disclose financial details. Date, acquirer and type are right."
+    },
+    {
+      "id": "k4",
+      "ok": true,
+      "note": "Element Solutions 10-K for 2023 reopened: Kuprion completed 19 May 2023 for USD 15.9M net of cash, plus payments not to exceed USD 259M tied to product-qualification and revenue milestones through 31 Dec 2030. The 2025 10-K adds milestone payments of USD 3.9M (Q1 2024) and USD 4.9M (achieved Q4 2025, paid Q1 2026), so about USD 24.7M has been paid or earned so far. Basis filing is right."
+    },
+    {
+      "id": "k5",
+      "ok": true,
+      "note": "TrendForce (7 Oct 2025) reopened: on 22 Sep 2025 Huahai Chengke announced CSRC registration approval to buy 70% of Hysol Huawei for RMB 1.12B from 13 shareholders; the target makes packaging resin, glue and filler with about 5,000 t a year of capacity and serves mainstream Chinese packaging houses. Amount and null amountUSD are right. The date is the regulatory approval, not completion: the GMT Eight summary says the 70% stake had been transferred by 23 Nov and that Huahai Chengke now holds 100%, so it already owned the other 30%. That page shows no clear publication date."
+    },
+    {
+      "id": "k6",
+      "ok": true,
+      "note": "Rogers 8-K (event date 22 Jan 2015, Item 2.01) and exhibit 99.1 (23 Jan 2015) reopened: Arlon acquired from Handy & Harman for an aggregate price of about USD 157M; Arlon makes high-frequency circuit materials and engineered silicones, with trailing revenue of USD 100.4M and operating income of USD 16.7M. Basis filing is right."
+    },
+    {
+      "id": "k7",
+      "ok": true,
+      "note": "Merck KGaA release (20 Sep 2019) reopened: completed acquisition of Intermolecular, about 90 staff, at USD 1.20 a share in cash, an equity value of about USD 62M (agreement 6 May 2019). Basis announced is right."
+    },
+    {
+      "id": "k8",
+      "ok": true,
+      "note": "XG Sciences 10-K for 2020 reopened: about USD 50M raised in equity and equity-linked securities, USD 4M in licence fees and USD 16.5M in senior debt; going-concern doubt; revenue of USD 0.78M in 2020 and USD 1.37M in 2019 with gross losses. NanoXplore release (29 Aug 2022) reopened: XG ceased operations in July 2022 and its milling platform and patents were sold by its senior secured creditor. Shutdown and date are right."
+    },
+    {
+      "id": "k9",
+      "ok": true,
+      "note": "Element Solutions 10-K for 2025 reopened: Micromax, a supplier of advanced electronics inks and pastes, acquired 2 Feb 2026 for about USD 500M net of cash, subject to adjustments. Basis filing is right."
+    },
+    {
+      "id": "k10",
+      "ok": true,
+      "note": "SiliconANGLE (16 Mar 2026) reopened: USD 143M Series D at a USD 1.64B valuation. It is a mark, not an exit, and Frore makes cooling hardware (LiquidJet cold-plate trays), not a material, so it is a different job."
+    }
+  ],
+  "missedComparables": [
+    {
+      "name": "Applied Graphene Materials (main operating subsidiaries)",
+      "outcome": "small_exit: Universal Matter UK bought all shares of AGM UK and AGM US, the main operating subsidiaries of AIM-listed Applied Graphene Materials plc, for a total of USD 1.3M; agreements signed 21 Feb 2023, completed 28 Mar 2023.",
+      "amountUSD": 1300000,
+      "date": "2023-03-28",
+      "url": "https://www.european-coatings.com/news/markets-companies/universal-matter-completes-acquisition-of-applied-graphene-materials-main-operating-businesses/",
+      "why": "A second failed 2D-nanoplatelet filler and dispersion company beside XG Sciences: the same kind of business as a nanosheet filler maker, sold for about USD 1M. It strengthens the failure tail and the case that a cheap 2D filler is not enough without a qualified application. It does not change the ceiling."
+    },
+    {
+      "name": "Fabric8Labs",
+      "outcome": "acquisition (agreed; closing not confirmed): TDK agreed on 10 Jun 2026 to buy Fabric8Labs for up to USD 400M in cash, an upfront payment plus a multi-year earnout. Fabric8Labs makes metal parts by electrochemical additive manufacturing for data-centre thermal management, power components and advanced packaging.",
+      "amountUSD": 400000000,
+      "date": "2026-06-10",
+      "url": "https://www.tdk.com/en/news_center/press/20260610_01.html",
+      "why": "Adjacent only: it makes thermal hardware (cold-plate parts), not a package material, so it is not a ceiling for HEXAspec. It matters as a 2026 price for an AI thermal startup, because the buyer again used an earnout (like Kuprion), and because it adds TDK as a buyer of AI thermal technology. The up-to figure includes earnout that may not be paid."
+    },
+    {
+      "name": "Entegris (acquirer, not a comparable)",
+      "outcome": "Entegris completed the purchase of Advanced Abrasives Corporation, a diamond super-abrasive consumables maker, and signed a long-term development partnership with Element Six for diamond thermal management in advanced packaging; no price given.",
+      "amountUSD": null,
+      "date": "2026-11",
+      "url": "https://www.indianchemicalnews.com/ma/entegris-bets-big-on-ai-chip-cooling-as-it-acquires-diamond-specialist-partners-with-element-six-32575",
+      "why": "The bet already cites this page. Entegris says it is entering chip- and package-level thermal materials and will research thermal interface materials, so it is a new potential buyer for this theme; the outcomes file lists no deal for it, rightly, because the company it bought makes abrasives, not a thermal filler."
+    }
+  ],
+  "blind": {
+    "writtenBefore": "bets/hexaspec.json was opened",
+    "ceilingId": "k6",
+    "ceilingWhy": "If everything works, HEXAspec becomes a qualified specialty supplier of high-conductivity, insulating filler (or a filled mold compound) for AI and HBM packages. That is a niche inside the epoxy molding compound market, sold to compounders and packaging houses who requalify slowly. A specialty electronics-materials business at about USD 100M of revenue is a realistic top for that, and Arlon (USD 157M, Rogers 8-K, with USD 100.4M trailing revenue) is the numbered comparable of that size. Micromax (USD 500M, Element Solutions 10-K) is a plausible upper bound for a mature packaging-materials line, and Laird Performance Materials (USD 2.3B) is the category-winner stretch for electronics thermal materials. The two direct comparables cannot be the ceiling: Hysol Huawei, the only molding-compound maker in the set, has no USD amount (RMB 1.12B for 70%), and Thermexit's price was not disclosed. Kuprion (USD 15.9M upfront, up to USD 259M in milestones) is the likelier early ending: a pre-qualification nanomaterial bought by a packaging-materials house on an earnout. Frore (a cooling device, private mark) and Intermolecular (a discovery platform) do different jobs. At the default 10% ownership, Arlon or Micromax is a small outcome against the USD 625M fund; only the Laird stretch reaches a strong outcome.",
+    "stretchId": "k1",
+    "path": "acquisition",
+    "likelyAcquirers": [
+      "Element Solutions (MacDermid Alpha)",
+      "Henkel",
+      "DuPont",
+      "Resonac or Sumitomo Bakelite (molding-compound makers)",
+      "3M"
+    ],
+    "caps": [
+      "A filler is a fraction of a mold compound's cost, and the compounders that would buy it (Sumitomo Bakelite, Resonac, Shin-Etsu) hold qualified positions and can source boron nitride from 3M, Saint-Gobain and others.",
+      "Requalifying a package's mold compound takes years per customer, so revenue arrives slowly even if the material works.",
+      "Where in-package heat matters most for AI, between HBM dies, the largest maker is moving toward hybrid bonding, which removes molded fill between dies.",
+      "Rice owns the core pending application, and no licence is public."
+    ],
+    "proof": {
+      "technical": {
+        "rating": 1,
+        "why": "The team's peer-reviewed paper shows the ball-mill process makes ultrathin, high-aspect-ratio boron-nitride flakes (c5), and the NSF Fast-Track funds molding and package tests (c2). That is a lab result by the team. No conductivity value, baseline, molding data or package result is public, and no one outside the team has measured the compound (c3, c4).",
+        "claimIds": [
+          "c5",
+          "c2",
+          "c3",
+          "c4"
+        ]
+      },
+      "commercial": {
+        "rating": 0,
+        "why": "No named pilot, design partner, LOI or evaluation (c10). The I-Corps interviews were customer discovery (c7), the Tesoro accelerator place is the company's own claim and is a programme, not an evaluation by Amkor or TSMC (c10), and grants and prizes do not count. The 0 anchor (no named pilot or customer) is met exactly.",
+        "claimIds": [
+          "c10",
+          "c7",
+          "c1"
+        ]
+      }
+    },
+    "decidingRisk": {
+      "type": "technical",
+      "severity": "fatal",
+      "risk": "At a loading that still flows and molds on standard transfer and compression tools, the nanosheet-filled compound may not beat the high-conductivity grades already sold (alumina-filled compounds at about 6 W/m·K, boron-nitride fillers from 3M) in through-plane conductivity and junction temperature. The company's 10x and 20x claims have no value or baseline. If the gain is small, no compounder or packaging house will pay to requalify a package, and the company has nothing to sell.",
+      "retiredBy": "A compounder or packaging house, not the team, measures through-plane conductivity at a stated filler loading against a named commercial high-conductivity grade, with spiral flow, wire sweep, CTE and Dk/Df in range, and a package test shows a lower junction temperature.",
+      "claimIds": [
+        "c3",
+        "c4",
+        "c2",
+        "c14"
+      ]
+    },
+    "milestone": "Independently measured through-plane conductivity, at a moldable loading, clearly above a named commercial high-conductivity compound; one or two paid evaluations with a compounder or OSAT (Amkor via Tesoro would count); nanosheet output at pilot scale (kilograms per batch, repeatable); and an exclusive Rice licence in hand."
+  },
+  "review": [
+    {
+      "field": "outcome.likelyAcquirers",
+      "theirs": "Henkel, DuPont, Element Solutions (MacDermid Alpha), Merck KGaA, Darmstadt (EMD Electronics)",
+      "yours": "Henkel, DuPont, Element Solutions (MacDermid Alpha), with Merck KGaA the weakest; I would also name a molding-compound maker (Resonac, Sumitomo Bakelite) and 3M, though neither has a sourced deal in the theme file",
+      "evidence": "Merck KGaA's only deal in the theme file is Intermolecular, a materials-discovery platform (Merck release, 20 Sep 2019), not a filler or compound maker. The buyers that fit a filler company best are those who resell it: compound makers and the boron-nitride filler sellers the lead names as competitors (c4). The rule that likely acquirers come from the theme file keeps those out, so this is a gap in the theme file's acquirer list rather than an error in the bet. Minor."
+    },
+    {
+      "field": "outcome.ceilingWhy",
+      "theirs": "Hysol Huawei, a leading supplier to China's packaging houses, went for RMB 1.12B for 70%",
+      "yours": "Hysol Huawei, a molding-compound maker with about 5,000 t a year of capacity that serves mainstream Chinese packaging houses; Huahai Chengke paid RMB 1.12B for the 70% it did not already own",
+      "evidence": "TrendForce (7 Oct 2025) does not call it leading; it gives the capacity and says it serves mainstream Chinese packaging houses. GMT Eight's summary says Huahai Chengke holds 100% after the deal, so the 70% was the remainder. Wording only; the ceiling (Arlon, k6) is the same as mine."
+    },
+    {
+      "field": "outcome.stretchWhy",
+      "theirs": "Laird Performance Materials ... a thermal-materials category leader sold to DuPont for USD 2.3B",
+      "yours": "Same stretch (k1), described as a shielding and thermal-materials leader",
+      "evidence": "DuPont's 2021 10-K and DCD (9 Mar 2021) describe Laird PM as electromagnetic shielding and thermal management solutions, so part of the USD 2.3B paid for a shielding business, which makes the stretch even less like a filler company. Wording only."
+    },
+    {
+      "field": "outcome.caps (fifth cap)",
+      "theirs": "XG Sciences ... shut down before its material reached volume products",
+      "yours": "XG Sciences shut down after its revenue never passed about USD 1.4M a year",
+      "evidence": "XG's 2020 10-K lists revenue of USD 1.37M (2019) and USD 0.78M (2020) with gross losses, and says it supplied Callaway Golf and DuPont, so some of its material did reach commercial products. The revenue figure makes the point more exactly. Minor."
+    },
+    {
+      "field": "milestone.proves",
+      "theirs": "Independent through-plane and junction-temperature win while molding on standard tools; named evaluations at two or three compounders or packaging houses, one paid; an exclusive Rice licence",
+      "yours": "The same, plus repeatable pilot-scale nanosheet output",
+      "evidence": "The only verified technical result is a lab-scale ball-mill paper (c5); a compounder will not start a qualification without a repeatable supply of functionalized flakes. A minor addition, not a disagreement on substance."
+    }
+  ],
+  "verdict": "minor"
+}

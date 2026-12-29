@@ -1,0 +1,111 @@
+{
+  "id": "hoid",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "review",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "review",
+    "notes": "Re-gated before opening the record. Theme: runhoid.com and the 20 Aug 2026 blog describe an agentic AI compiler that proposes kernel rewrites (CUDA, Triton, CuTe DSL), keeps only numerically equivalent and faster ones and runs them on its own runtime; NVIDIA and AMD supported. That is the p2-5 mechanisms 'automatic or AI-generated kernels', 'cross-hardware compilers' and 'numerical verification'. Geography: the sources conflict. For the US: the TNW contributed release boilerplate says 'based in San Francisco'; the a16z speedrun profile says 'Located in San Francisco, California', Residency 007; a16z's SR007 page says that residency was twelve weeks at its San Francisco office, 27 Jul to 11 Oct 2026 (Demo Day 6 Oct); SiliconANGLE calls the company 'Hoid Inc.'. For Serbia: the only registered entity I could open is Hoid d.o.o. (Stari Grad, Belgrade), founded 4 Aug 2026, 100% owned by 'HOID Inc.', with all three founders as directors (CompanyWall, from Serbian registry data); The Recursive calls it 'Serbian-founded' and 'operating from San Francisco and Belgrade'; Biznis.rs headlines it as a Belgrade startup; descubre.vc lists HQ Serbia. HOID Inc.'s state or country of incorporation is not confirmed: Delaware and California registry searches are not usable (California bizfile and OpenCorporates both put up bot checks, not attempted), and EDGAR has no entity. The structure (an 'Inc.' parent formed around the speedrun SAFE, a Belgrade operating subsidiary registered during the residency) is typical of a CEE flip, but no source says where the founders and engineers work today. I agree with 'review'. Stage: EDGAR full-text search for \"Hoid\" with forms=D returns one unrelated 2016 hit (Osterhout Group); company search for 'hoid' returns only two individuals. Only round: USD 7.8M 'total' seed (EUR 6.7M) led by Inovo.vc, with Triatomic Capital, a16z speedrun and angels, announced 7 Dec 2026; speedrun's standard terms are USD 500K for 10% via a SAFE plus USD 500K into the next round. Under USD 20M, not acquired, not public: pass. Portfolio: not on primary.vc/portfolio/by-investor, not in compute100-private.json, not on thecompute100.com/private (which lists Standard Kernel). Recency: founded June 2026 (The Recursive, TNW); runhoid.com first captured by Wayback on 3 Oct 2026; X account joined July 2026; posts 11 Sep, 7 Dec and 14 Dec 2026; hoid-ai GitHub repos flopsmaxx (about 14 Dec) and glm-5.4-mi355x (commit dated 24 Dec 2026). Pass. No page I opened contained instructions aimed at AI agents (I did not open AGENTS.md in the flopsmaxx repo)."
+  },
+  "newFacts": [
+    {
+      "statement": "Hoid published glm-5.4-mi355x, a GLM-5.4 inference engine for eight AMD MI355X GPUs, with a self-run comparison against TokenSpeed, vLLM and SGLang (P90 decode per user of 204 vs 149.9, 145.2 and 101.0 tokens/s at one user). It is labelled experimental and unofficial: 15-minute runs on 78 of 393 AgentX sessions, simulated draft acceptance, mostly single runs, and the same traces for tuning and measurement. It is the first public Hoid result on non-NVIDIA hardware and the first against vLLM/SGLang, so claim c2 ('only published results are on a single NVIDIA B200') and the 'no published benchmark' part of c3 are out of date. The latest commit is dated 24 Dec 2026, so it may postdate the first researcher's retrieval.",
+      "url": "https://github.com/hoid-ai/glm-5.4-mi355x",
+      "publishedAt": "2026-12-24",
+      "independent": false
+    },
+    {
+      "statement": "Hoid released flopsmaxx, which runs FLUX 3 Klein on the user's own Modal B300 GPUs; the CTO's X post (14 Dec 2026, reposted by @hoid_ai) says the compiler found the 'fastest' Flux 3 Klein configuration, a 4K image in 2.13 s on 2x B300. This is a second NVIDIA platform (B300) beyond the B200 results in the August blog, and it is company-reported.",
+      "url": "https://github.com/hoid-ai/flopsmaxx",
+      "publishedAt": "2026-12-14",
+      "independent": false
+    },
+    {
+      "statement": "@hoid_ai (joined July 2026) reposted the CEO's 11 Sep 2026 post about a collaboration with Oruk Labs and OpenWhispr to run a transcription model fast on Apple devices; the hoid-ai org holds forks of openwhispr and NeMo-Speech.cpp. I found no mention of Hoid in OpenWhispr's README or local-models docs, so the partnership is company-reported only.",
+      "url": "https://x.com/hoid_ai",
+      "publishedAt": "2026-09-11",
+      "independent": false
+    },
+    {
+      "statement": "a16z speedrun SR007 was a twelve-week residency at a16z's San Francisco office from 27 Jul to 11 Oct 2026 (Demo Day 6 Oct), with USD 500K for 10% via a SAFE plus USD 500K into the next round. Hoid is listed in Residency 007, which places the company in an SF program for at least part of 2026. The record's gate reason says no source places it in the US day to day; this is the closest I found, though it does not show where the team works now.",
+      "url": "https://a16z.com/applications-for-a16z-speedrun-sr007-are-now-open/",
+      "publishedAt": "2026-04-20",
+      "independent": true
+    },
+    {
+      "statement": "descubre.vc files the round under Europe and lists Hoid's HQ as Serbia, based on a single vcaonline.com source. This is a low-quality database entry, but it adds to the Serbian side of the geography conflict.",
+      "url": "https://www.descubre.vc/en/news/hoid-raises-usd-7-8-million-in-total-in-seed-funding-2026-12-08",
+      "publishedAt": "2026-12-08",
+      "independent": true
+    },
+    {
+      "statement": "runhoid.com was first captured by the Wayback Machine on 3 Oct 2026 (three captures to 8 Dec 2026), and that capture renders no text. The site has no legal pages or address.",
+      "url": "https://web.archive.org/web/20261003202144/https://runhoid.com/",
+      "publishedAt": "2026-10-03",
+      "independent": true
+    },
+    {
+      "statement": "Coverage is inconsistent on the AMD benchmark Hoid cites: SiliconANGLE says AMD's engineers made DeepSeek-V4-Pro run '10-times faster', while SemiAnalysis's own page says 110.5x throughput per GPU in 26 days. Hoid's site counter shows 100x. Cite SemiAnalysis, not the press.",
+      "url": "https://inferencex.semianalysis.com/blog/mi355x-deepseek-v4-pro-sglang-110x-in-26-days",
+      "publishedAt": "2026-05-26",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page and FAQ describe the agentic harness and low-latency runtime; the 100x and 26-day stats link to SemiAnalysis pages (AMD's results, not Hoid's). 'Backed by a16z speedrun' logo. No address or legal entity." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "20 Aug 2026 post: graph IR for agents, rewrites gated by numerical and end-to-end speed checks, kernels in CUDA/Triton/CuTe DSL; results on one B200 against the best stock PyTorch configuration. Supports c1 and c2 as of August." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Blog index lists Megakernels, 3 Oct 2026, by Pavle Pađin." },
+    { "sourceId": "src4", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports c5 (Databricks) and c7, and names 'Hoid Inc.'. It does not itself say NVIDIA and AMD are supported (c2 cites it), and it misstates AMD's gain as 10x." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded June 2026; operating from San Francisco and Belgrade; Forbes-attributed three enterprise deals and expected seven-figure Q1 2027 revenue; Together AI comparison." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Marked 'Contributed. Not produced by the TNW newsroom'. Boilerplate: 'Founded in 2026 and based in San Francisco'; body: 'based in San Francisco and Belgrade'. Correctly non-independent." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Says the company disclosed no customers, revenue or team size and has not published benchmarks for its agent (true on 7 Dec)." },
+    { "sourceId": "src8", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Headline calls it a Belgrade AI startup, but the body says it operates from Belgrade and San Francisco, and the article is a rewrite of Netokracija. It shows press framing, not HQ." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Hoid d.o.o., Stari Grad, Belgrade, active, founded 4 Aug 2026, owner HOID Inc. 100%, directors Zeljković, Pađin, Mrkaić. The parent's jurisdiction is not shown." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Residency 007; founded 2026; 3 employees; located in San Francisco; 30% over vLLM/SGLang claim; USD 196K contracted run rate in one month; pilots with an audio lab, inference providers and an autonomous-driving company; Vladimir listed as CRO." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "17 PRs by ppadjinTT, 21 Oct 2025 to 13 Jun 2026: SDXL pipeline, Wan 5B/14B tests, a finding-missed-fusions skill and a graph-break skill." },
+    { "sourceId": "src12", "exists": true, "supports": "partly", "independentCorrect": true, "note": "27 PRs by vzeljkovicTT, but the first is #931 'Infra Refactor', created 13 Aug 2025, not 28 Aug 2025 as timeline t1 says (it is on page 2 of the results). The last is 4 Jun 2026." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Profile reads 'Cofounder & CTO @ Hoid'. That the ppadjinTT account is the same person is inferred from the name only." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "26 days after the 24 Apr 2026 release, 31 performance PRs, 110.5x throughput per GPU on MI355X; published 26 May 2026." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Hyperloom 1.2.0 docs dated 27 Nov 2026 describe an LLM-driven agentic code optimizer loop with framework and kernel agents." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One hit, Osterhout Group 2016 (unrelated); no Hoid Form D." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Only two individuals match 'hoid'; no Hoid entity on EDGAR." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "29 Sep 2026: two agents took Gemma 4 31B from 2 to 3 req/s on one MI355X in an evening, with a GSM8K gate. Independent of Hoid, though it is OpenRelay's own claim." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src2 and the FAQ." },
+    { "claimId": "c2", "status": "contradicted", "note": "NVIDIA plus AMD support stands. 'Only published results are on a single NVIDIA B200' is out of date: flopsmaxx (B300, about 14 Dec) and glm-5.4-mi355x (8x MI355X against vLLM, SGLang and TokenSpeed, 24 Dec) are both public. Rewrite as: company-published results on B200, B300 and MI355X, none independent." },
+    { "claimId": "c3", "status": "company_reported", "note": "The 30% claim is still unbacked as stated. But there is now a company-run, unofficial MI355X comparison against vLLM and SGLang with simulated draft acceptance and no held-out traces. Replace 'no published benchmark backs this' with 'only a caveated self-run benchmark'." },
+    { "claimId": "c4", "status": "verified", "note": "Counts are right (17 and 27). Fix Zeljković's first PR date to 13 Aug 2025. The work is mostly model bring-up, tests and tooling rather than core compiler passes, as the record says." },
+    { "claimId": "c5", "status": "company_reported", "note": "Matches src4 and src10." },
+    { "claimId": "c6", "status": "company_reported", "note": "Matches src10 and src5; no customer named anywhere. The Oruk Labs/OpenWhispr collaboration (11 Sep) is a named partner, but only Hoid says so." },
+    { "claimId": "c7", "status": "verified", "note": "SiliconANGLE, TFN, IT Brief UK and The Recursive agree. speedrun's part is by its standard terms a SAFE (inferred), so funding.kind could note SAFE for that slice." },
+    { "claimId": "c8", "status": "verified", "note": "Registry data confirmed. Add descubre.vc's 'HQ Serbia' to this side of the conflict." },
+    { "claimId": "c9", "status": "company_reported", "note": "Confirmed. Add that SR007 was a twelve-week residency at a16z's SF office (27 Jul to 11 Oct 2026)." },
+    { "claimId": "c10", "status": "verified", "note": "Matches src14. Use 110.5x, not SiliconANGLE's 10x." },
+    { "claimId": "c11", "status": "verified", "note": "AMD and OpenRelay pages confirmed. The Together AI point is The Recursive's assertion, not opened at source." },
+    { "claimId": "c12", "status": "company_reported", "note": "Stated in TNW, The Recursive and IT Brief." },
+    { "claimId": "c13", "status": "verified", "note": "Also IT Brief UK, Hackernoon, Unite.ai, theoutpost.ai and descubre.vc." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to AI-generated kernels with numerical verification across chips. Not 4: every result is company-run, and non-NVIDIA evidence is one experimental AMD engine.", "evidence": ["c1", "c2", "newFacts[0]", "newFacts[1]"] },
+    "moat": { "rating": 2, "why": "Credible approach with early evidence: reproducible public repos on B200, B300 and MI355X, the last against tuned vLLM/SGLang. No owned IP, all self-run, and AMD, OpenRelay and Together run the same loop, so not 3.", "evidence": ["c1", "c3", "c11", "newFacts[0]"] },
+    "founder": { "rating": 2, "why": "Relevant work: about ten months each of verified Tenstorrent tt-xla bring-up and tooling PRs, plus a Databricks performance SWE. Early-career, no prior company.", "evidence": ["c4", "c5"] },
+    "commercial": { "rating": 1, "why": "Credible early interest only. The run rate, pilots, enterprise deals and the Oruk/OpenWhispr collaboration all come from Hoid or its investor; no named customer and no external evaluation, so the anchor for 2 is not met.", "evidence": ["c6", "newFacts[2]"] },
+    "timing": { "rating": 3, "why": "SemiAnalysis independently documents 26 days of per-chip tuning; buyer pain is clear. Vendors (AMD Hyperloom) and providers automate it in-house, so a third-party adoption path is not shown.", "evidence": ["c10", "c11"] },
+    "novelty": { "rating": 1, "why": "Widely announced on 7-9 Dec 2026 across tech, funding and Serbian press.", "evidence": ["c13"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree. The first rationale's 'NVIDIA-only' results is now out of date (AMD MI355X repo), but that does not reach 4." },
+    { "dimension": "moat", "first": 1, "blind": 2, "reason": "The first rating did not see the public benchmark repos, which are early, if self-run, evidence for a credible approach. Under the reconciliation rule the lower rating stands unless 2 is accepted on company-published but reproducible evidence; I think the anchor for 2 ('early evidence') is met. Coordinator's call." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "commercial", "first": 2, "blind": 1, "reason": "Every commercial claim is company- or investor-sourced and unnamed; the protocol treats company claims as claims, so 'documented pilot' is not evidenced. Under the reconciliation rule the lower (1) should stand." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "The record's countercase is strong (the loop is becoming a feature; vendor and in-house competition; a Belgrade operating base; drift toward an inference provider). But its 'only published results are on a B200' line is out of date. A stronger version: Hoid's public output is a series of bespoke per-model engines (Qwen megakernel, Flux on B300, GLM-5.4 on MI355X), and its fast early revenue (USD 196K run rate in a month) fits paid optimization services. So it may be selling the hand-tuning it claims to automate, with no evidence the agent, not the founders, produced the engines. Add to that a Serbian operating company with all three founders as directors, under an unverified 'Inc.' parent.",
+  "verdict": "corrections",
+  "summary": "Gate agrees with the first researcher: theme, stage, portfolio and recency pass; geography stays in review because the only verified operating entity is Belgrade's Hoid d.o.o. under a HOID Inc. parent whose jurisdiction I could not confirm, while the company and speedrun say San Francisco. All ratings are within one point (moat 2 vs 1; commercial 1 vs 2). The key correction is that c2 and c3 are out of date: Hoid has now published self-run results on B300 and on AMD MI355X against vLLM and SGLang. There are also minor date and figure fixes (t1 13 Aug 2025; AMD gain 110.5x, not 10x)."
+}

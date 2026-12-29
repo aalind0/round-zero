@@ -1,0 +1,826 @@
+{
+  "id": "neurometric",
+  "name": "Neurometric",
+  "kind": "company",
+  "aliases": [
+    "Neurometric AI (press-release name)",
+    "Neurometric, Inc. (MarketScreener)",
+    "NeuroMetric (Unite.AI spelling)"
+  ],
+  "website": "https://www.neurometric.ai/",
+  "oneLine": "OpenAI-compatible router (TaskRouter) that sends each task to the cheapest model clearing a quality bar, plus its own task-specific small models.",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src2",
+      "src14"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src14"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Rob May",
+      "role": "CEO and co-founder",
+      "background": "Co-founder and CEO of Backupify, a SaaS backup company acquired by Datto in December 2014, then co-founder and CEO of Talla (AI assistants for knowledge workers), then founder of BrandGuard (AI brand governance), whose technology Sightly acquired in April 2025. B.S. in electrical engineering and MBA from the University of Kentucky. Managing Director of HalfCourt Ventures (over 100 investments) and writer of the Investing in AI newsletter; his December 2026 profile still reads \"4x founder, AI investor\". Calls Neurometric his fifth startup. Says he spent years in inference optimization and chip design before it (not verified).",
+      "sourceIds": [
+        "src17",
+        "src18",
+        "src12",
+        "src1",
+        "src29",
+        "src28"
+      ]
+    },
+    {
+      "name": "Byron Galbraith",
+      "role": "CTO (listed as a founder by MarketScreener)",
+      "background": "Co-founder of Talla, its Chief Data Scientist and CTO from 2015 to 2021. PhD in Cognitive and Neural Systems (Boston University) and MS in Bioinformatics (Marquette); research in neural networks, high-performance computing and NLP. Co-hosted the company's podcast and co-wrote its 2025 inference-time compute series. MarketScreener lists him as founder and CTO of Neurometric, Inc.; the company's 2026 posts and podcasts feature other team members, so his current role is unconfirmed beyond that entry.",
+      "sourceIds": [
+        "src15",
+        "src16",
+        "src6"
+      ]
+    },
+    {
+      "name": "Calvin Cooper",
+      "role": "COO (co-founder status not stated)",
+      "background": "Named COO in the June 2026 release and co-hosts the company podcast; no other professional background found in public pages.",
+      "sourceIds": [
+        "src2",
+        "src6"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tv-2",
+      "fit": "direct",
+      "mechanism": "Per-task model routing against a customer-set quality floor and latency cap, backed by published cost-versus-quality benchmarks per task.",
+      "rationale": "TaskRouter starts traffic on frontier models, benchmarks each task against small and open models, and moves the route once a cheaper model clears the quality target; the router is the product, not a gateway add-on. It routes per request or named route rather than per agent step, and part of its revenue is hosting its own small models, which sits close to inference resale."
+    }
+  ],
+  "stage": {
+    "value": "pre-seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src1",
+      "src2",
+      "src27",
+      "src14",
+      "src19"
+    ],
+    "note": "USD 4M closed in early 2026 (\"earlier this spring\" per the CEO) and announced on 2026-06-25; the CEO calls it a pre-seed and CB Insights lists it as a USD 4M seed. No source names a lead or says whether it was a priced round or SAFEs. No Form D, no EDGAR entity and no later round found."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 4000000,
+      "currency": "USD",
+      "date": "2026",
+      "precision": "year",
+      "investors": [
+        "Betaworks",
+        "ex/ante",
+        "Everywhere Ventures",
+        "Encoded Ventures",
+        "Vermillion Ventures",
+        "Abstraction Capital",
+        "Mu Ventures",
+        "Angels including Jason Calacanis and Dharmesh Shah",
+        "(no lead named; priced round or SAFEs not disclosed)"
+      ],
+      "sourceIds": [
+        "src2",
+        "src27",
+        "src1"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "press",
+      "date": "2014-12-11",
+      "precision": "day",
+      "title": "Datto acquires Backupify; Rob May was its co-founder and CEO",
+      "url": "https://techcrunch.com/2014/12/11/datto-snags-cloud-service-backupify-giving-it-end-to-end-disaster-recovery/",
+      "what": "The CEO's earlier exit, an enterprise SaaS company; the company says the TaskRouter team is largely the Backupify team.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "company_web",
+      "date": "2025-01-28",
+      "precision": "day",
+      "title": "First company blog post: Neurometric was started to focus on alternatives to NVIDIA GPUs",
+      "url": "https://blog.neurometric.ai/p/deepseek-shorting-nvidia-and-the",
+      "what": "Earliest dated trace found; the original focus was helping teams adopt non-NVIDIA AI hardware, a different business from today's router.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "talk",
+      "date": "2025-08-01",
+      "precision": "day",
+      "title": "Launches the Inference Time Tactics podcast (May, Cooper, Galbraith)",
+      "url": "https://blog.neurometric.ai/archive?sort=new",
+      "what": "Repositioned around inference-time compute (chain of thought, ensembles, best-of-N) and an evaluation platform previewed later that month.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "product",
+      "date": "2025-12-02",
+      "precision": "day",
+      "title": "Launches a leaderboard for thinking algorithms",
+      "url": "https://blog.neurometric.ai/archive?sort=new",
+      "what": "Benchmarks model plus inference-strategy combinations on CRM-Arena tasks.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "hire",
+      "date": "2026-01-08",
+      "precision": "day",
+      "title": "Hires Yash Sharma as Senior Director of AI Research",
+      "url": "https://blog.neurometric.ai/p/welcome-our-new-senior-director-of",
+      "what": "Recent Max Planck PhD in model generalization, hired to build a research team on small task models and test-time compute.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "talk",
+      "date": "2026-01-22",
+      "precision": "day",
+      "title": "Rob May on The Deep View: Conversations, on the ROI problem for AI inference",
+      "url": "https://tdv.transistor.fm/episodes/1-how-to-solve-the-roi-problem-for-ai-inference-rob-may",
+      "what": "Pitch at the time: thinking algorithms paired with small, specialized models.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "company_web",
+      "date": "2026-03-12",
+      "precision": "day",
+      "title": "Blog: unsupervised LLM routing matches a label-aware oracle on 240 CRM queries",
+      "url": "https://blog.neurometric.ai/p/unsupervised-llm-routing-matching",
+      "what": "The only technical write-up of the routing method found: sentence embeddings plus K-means clusters, each assigned its best model, method and judge.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "product",
+      "date": "2026-03-25",
+      "precision": "day",
+      "title": "Launches an SLM marketplace of 115 free small task models; Auto-SLM generator beta follows on 21 April",
+      "url": "https://blog.neurometric.ai/archive?sort=new",
+      "what": "Moves from benchmarking into supplying its own small models, sold at the time as flat-fee hosting (with ClawPack for OpenClaw agents).",
+      "sourceIds": [
+        "src6",
+        "src4"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2026-06-25",
+      "precision": "day",
+      "title": "Announces USD 4M and an automated token engineering platform",
+      "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/",
+      "what": "AlleyWatch interview and PR Newswire release: Task Endpoint Manager, SLM marketplace and Auto-SLM Creator; round closed earlier in 2026.",
+      "sourceIds": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "product",
+      "date": "2026-07-29",
+      "precision": "day",
+      "title": "Neurometric models go live on TrustedRouter",
+      "url": "https://trustedrouter.com/providers/neurometric",
+      "what": "Third-party router lists Neurometric as an active US provider with four models, including three of its own task models.",
+      "sourceIds": [
+        "src6",
+        "src22"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "product",
+      "date": "2026-10-07",
+      "precision": "day",
+      "title": "TaskRouter leaves beta",
+      "url": "https://blog.neurometric.ai/p/introducing-taskrouter-the-ai-router",
+      "what": "Router API that starts on frontier models, tests tasks against small models and switches routes when one matches; claims a first Fortune 500 production customer.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "product",
+      "date": "2026-11-05",
+      "precision": "day",
+      "title": "TaskRouter adds kernel-optimized models from Makora",
+      "url": "https://blog.neurometric.ai/p/taskrouter-now-supports-kernel-optimized",
+      "what": "Kimi 3 and Gemma 4 26B served with Makora's generated kernels.",
+      "sourceIds": [
+        "src10"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch then AlleyWatch",
+    "query": "Neurometric token engineering",
+    "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/",
+    "signalType": "funding",
+    "signalDate": "2026-06-25",
+    "precision": "day",
+    "note": "Surfaced by the December 2026 compute screen through AlleyWatch's funding interview. The company's own blog goes back to January 2025, when it was a GPU-alternatives company."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "TaskRouter is an OpenAI-compatible endpoint that starts by routing to the models a customer already uses, analyses traffic, and moves a route to a cheaper model once it meets a customer-set minimum quality and optional p50 latency cap; if no model meets the target the route is not created. It charges published model token rates plus a 5% platform fee on credits, and left beta on 7 October 2026. The home page still invites visitors to join early access, and the FAQ page still describes the earlier flat-fee hosting and ClawPack offer.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src9",
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "product",
+      "statement": "Neurometric serves its own task-specific small models (tool choice, structured extraction, grounded document QA, conversation summary, classification, text-to-SQL) at about USD 0.011 per million input tokens, and TrustedRouter, a third-party router, lists it as an active US provider with four models.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src22"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "evaluation",
+      "statement": "Publishes cost and accuracy results for 259 tasks (3,108 graded results); the best small model matched or beat the best frontier model on 24 of them at a median 168 times lower cost. The company labels these directional: synthetic eval sets, LLM-judge pass rates, about 100 samples per task, prices observed 20 September 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "technology",
+      "statement": "Its routing write-up (March 2026) embeds queries with an off-the-shelf sentence model (all-MiniLM-L6-v2), clusters them with K-means and assigns each cluster its best model, inference method and judge; on 240 CRM queries this reached 74.0% against a label-aware oracle's 74.2% and a single best model's 62.5%.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "IP",
+      "statement": "No patents or applications were found under the assignee Neurometric, and the public GitHub organization holds ten repositories, mostly forks (vLLM, Harbor, Gas Town) plus small tools such as an OpenClaw manager and a TaskRouter MCP server.",
+      "status": "verified",
+      "sourceIds": [
+        "src24",
+        "src21"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "pivots",
+      "statement": "The company's stated focus has changed several times: alternatives to NVIDIA GPUs (January 2025), inference-time compute and a thinking-algorithm leaderboard (August to December 2025), flat-fee hosting of small models with ClawPack for OpenClaw agents (early 2026, still on its FAQ page), automated token engineering (June 2026) and the TaskRouter API (October 2026), alongside a services engagement to audit, evaluate and deploy models.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src7",
+        "src6",
+        "src4",
+        "src2",
+        "src9",
+        "src3"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "Rob May, CEO and co-founder, co-founded and ran Backupify (sold to Datto in December 2014), co-founded and ran Talla, and founded BrandGuard (AI brand governance), whose technology Sightly acquired in April 2025; he holds a B.S. in electrical engineering. He was Managing Director of HalfCourt Ventures in March 2026, and in December 2026 his Substack profile still reads '4x founder, AI investor at Half Court Ventures', with newsletter posts through 20 December, so whether he is full-time at Neurometric is unverified.",
+      "status": "verified",
+      "sourceIds": [
+        "src17",
+        "src18",
+        "src12",
+        "src1",
+        "src29",
+        "src28"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "Byron Galbraith, CTO, co-founded Talla and was its CTO and Chief Data Scientist from 2015 to 2021, with a Boston University PhD in Cognitive and Neural Systems. MarketScreener lists him as founder and CTO of Neurometric, Inc. (founded 2025 in that listing); the company's 2026 posts and podcasts feature other team members, so his current role is unconfirmed beyond the database entry.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src16",
+        "src6"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "The company names Calvin Cooper as COO and Yash Sharma (recent Max Planck PhD) as Senior Director of AI Research, and says TaskRouter was built by the team behind Backupify. The CEO's stated background in inference optimization and chip design was not confirmed in any source.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src11",
+        "src9",
+        "src1"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "funding",
+      "statement": "Raised USD 4M, closed earlier in 2026 and announced on 25 June 2026, with participation from Betaworks, ex/ante, Everywhere, Encoded, Vermillion, Abstraction and Mu Ventures and angels including Jason Calacanis and Dharmesh Shah. No source names a lead or says whether it was a priced round or SAFEs. The CEO calls it a pre-seed; CB Insights lists a USD 4M seed.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src27",
+        "src1",
+        "src14"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "stage",
+      "statement": "EDGAR full-text search for Form D filings mentioning \"Neurometric\" returned no results on 28 December 2026 and EDGAR has no company of that name; no priced Series A was found in any source.",
+      "status": "verified",
+      "sourceIds": [
+        "src19",
+        "src20"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "commercial",
+      "statement": "The company says one customer cut a core workflow from USD 40,000 a year to USD 250 a month while accuracy rose from 70% to 96%, that its first Fortune 500 TaskRouter customer cut inference costs by over 90% (millions of dollars) with 200 ms lower latency, and that it has active Fortune 500 customers on its small models. No customer is named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src9"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "commercial",
+      "statement": "Inferred from absence: no source other than the company names a customer, pilot, design partner or LOI; the only third-party trace of use is TrustedRouter listing its models as active routes.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src9",
+        "src22"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "OpenRouter's flagship Auto Router already chooses cost-optimal models per request, adjusts reasoning effort, and for agent sessions keeps or switches models across turns; it routed 3.61 billion tokens in the seven days to 28 December 2026, billed at the routed model's rate.",
+      "status": "verified",
+      "sourceIds": [
+        "src25"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "timing",
+      "statement": "The New Stack (July 2026) reports that as agentic AI scales, token consumption rather than model choice is becoming the main cost driver, and that teams are routing routine agent steps to the smallest model that can do them.",
+      "status": "verified",
+      "sourceIds": [
+        "src26"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "exposure",
+      "statement": "Announced through PR Newswire and covered by AlleyWatch, Unite.AI and The Deep View podcast, with a CB Insights profile.",
+      "status": "verified",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src12",
+        "src13",
+        "src14",
+        "src27"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c3",
+          "c4"
+        ],
+        "why": "Strong match to routing against an accuracy bar and to cost-versus-quality evaluation; not 4 because the evidence that it works is its own directional, LLM-judged benchmarks and unnamed customers."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c4",
+          "c5",
+          "c14"
+        ],
+        "why": "Generic: off-the-shelf embeddings and clustering, fine-tuned open models and a benchmark library others can rebuild; no patents, and OpenRouter ships a similar router."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c7",
+          "c8",
+          "c9"
+        ],
+        "why": "Relevant work: three earlier companies (a Backupify exit, Talla, and BrandGuard, whose technology was sold) and a CTO with an ML PhD who ran Talla's NLP; no verified record in model serving or routing, the CTO's 2026 role is unconfirmed, and the CEO still presents himself as an AI investor. Blind rating 3 does not meet its anchor, so 2 stands."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c12",
+          "c13"
+        ],
+        "why": "Credible early interest only: a live self-serve API, its models listed on a third-party router (a distribution channel) and company-reported Fortune 500 savings with no customer named. Not 2: no external evaluation or documented pilot exists (lowered from 2 to the blind rating)."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c15",
+          "c14"
+        ],
+        "why": "Clear buyer pain from agent token spend, reported independently; not 4 because the adoption path for a separate router is unproven while gateways build routing in."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c16"
+        ],
+        "why": "Widely announced: wire release, NYC startup press and podcasts."
+      }
+    },
+    "whyNow": "Neurometric took its TaskRouter API out of beta on 7 October 2026 and added kernel-optimized models on 5 November, after announcing a USD 4M pre-seed on 25 June 2026.",
+    "pitch": "A New York team from Backupify and Talla selling an OpenAI-compatible router that starts customers on frontier models, benchmarks each task against small and open models, and moves the route once a cheaper model clears the customer's quality floor. It also builds and hosts task-specific small models when none qualifies, so it supplies the cheaper option as well as choosing it.",
+    "countercase": "Routing is turning into a free feature of the platforms it sits on: OpenRouter's Auto Router already picks cost-optimal models per request and follows agent sessions with no routing fee, while TaskRouter adds a 5% platform fee on credits, and much of Neurometric's third-party reach is as a model provider on someone else's router (TrustedRouter) rather than as the router. Its proof is its own synthetic, LLM-judged benchmarks and unnamed customers, it has changed its pitch about five times in two years, and in December 2026 the CEO still presents himself as an AI investor and writes a weekly newsletter, which suggests a founder-led experiment rather than a company with pull.",
+    "diligenceQuestions": [
+      "Who is the Fortune 500 TaskRouter customer, what share of its traffic now runs on small models, and what does it pay in platform fees versus hosted-model usage?",
+      "On live customer traffic rather than synthetic sets, how often does a route that passed the LLM-judged quality bar later fail, and how is that detected without labels?",
+      "Why would a team pay a 5% fee for TaskRouter instead of using OpenRouter's Auto Router or a model provider's built-in routing, and how much revenue comes from routing versus hosting Neurometric's own models or services work?"
+    ],
+    "killCriteria": [
+      "The savings and accuracy claims do not hold on customer traffic as measured by the customer.",
+      "Revenue comes mainly from services engagements or hosting rather than the router.",
+      "The CEO is not full-time on the company."
+    ],
+    "competitors": [
+      "OpenRouter Auto Router",
+      "Not Diamond",
+      "Martian",
+      "RouteLLM (LMSYS, open source)",
+      "Model providers' built-in routing",
+      "LLM gateways with routing (Portkey, LiteLLM)",
+      "Small-model fine-tuning platforms (Arcee, Predibase)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/",
+      "title": "Neurometric Raises $4M to Build the Infrastructure Layer That Matches Every AI Task to the Right Model (CEO Q&A)",
+      "publisher": "AlleyWatch",
+      "publishedAt": "2026-06-25",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.prnewswire.com/news-releases/neurometric-raises-4-million-and-introduces-automated-token-engineering-platform-for-agentic-ai-302809740.html",
+      "title": "Neurometric Raises $4 Million and Introduces Automated Token Engineering Platform for Agentic AI",
+      "publisher": "PR Newswire (Neurometric AI release)",
+      "publishedAt": "2026-06-25",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.neurometric.ai/",
+      "title": "Neurometric home page: task-specific models and TaskRouter, benchmarks, services",
+      "publisher": "Neurometric",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.neurometric.ai/about",
+      "title": "Frequently Asked Questions (flat-fee SLM hosting, ClawPack, Auto-SLM)",
+      "publisher": "Neurometric",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://taskrouter.com/",
+      "title": "Task Router: OpenAI-compatible LLM routing API",
+      "publisher": "Neurometric",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://blog.neurometric.ai/archive?sort=new",
+      "title": "Neurometric Blog archive (January 2025 to November 2026)",
+      "publisher": "Neurometric (Substack)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://blog.neurometric.ai/p/deepseek-shorting-nvidia-and-the",
+      "title": "Deepseek, Shorting NVIDIA, And The Coming AI Hardware Revolution",
+      "publisher": "Neurometric Blog (Rob May)",
+      "publishedAt": "2025-01-28",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://blog.neurometric.ai/p/unsupervised-llm-routing-matching",
+      "title": "Unsupervised LLM Routing: Matching Oracle Performance Without Labels",
+      "publisher": "Neurometric Blog (Rob May)",
+      "publishedAt": "2026-03-12",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://blog.neurometric.ai/p/introducing-taskrouter-the-ai-router",
+      "title": "Introducing Taskrouter: The AI Router API That Learns To Optimize For Your Workloads",
+      "publisher": "Neurometric Blog (Rob May)",
+      "publishedAt": "2026-10-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://blog.neurometric.ai/p/taskrouter-now-supports-kernel-optimized",
+      "title": "TaskRouter Now Supports Kernel Optimized Models From Makora",
+      "publisher": "Neurometric Blog (Rob May)",
+      "publishedAt": "2026-11-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://blog.neurometric.ai/p/welcome-our-new-senior-director-of",
+      "title": "Welcome Our New Senior Director of AI Research - Yash Sharma",
+      "publisher": "Neurometric Blog (Rob May)",
+      "publishedAt": "2026-01-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://www.unite.ai/rob-may-ceo-and-co-founder-of-neurometric-interview-series/",
+      "title": "Rob May, CEO and Co-Founder of NeuroMetric - Interview Series",
+      "publisher": "Unite.AI",
+      "publishedAt": "2026-03-26",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://tdv.transistor.fm/episodes/1-how-to-solve-the-roi-problem-for-ai-inference-rob-may",
+      "title": "How to solve the ROI problem for AI inference (The Deep View: Conversations, E28)",
+      "publisher": "The Deep View",
+      "publishedAt": "2026-01-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://www.cbinsights.com/company/neurometric",
+      "title": "Neurometric company profile (founded 2024, New York, Seed VC USD 4M)",
+      "publisher": "CB Insights",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://www.marketscreener.com/insider/BYRON-GALBRAITH-A3JG15/",
+      "title": "Byron Galbraith: positions (Talla 2015-2021; Neurometric, Inc. CTO)",
+      "publisher": "MarketScreener",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://mlconf.com/speakers/byron-galbraith/",
+      "title": "Byron Galbraith, speaker bio (Talla Chief Data Scientist and co-founder)",
+      "publisher": "MLconf",
+      "publishedAt": "2017",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://techcrunch.com/2014/12/11/datto-snags-cloud-service-backupify-giving-it-end-to-end-disaster-recovery/",
+      "title": "Datto Snags Cloud Service Backupify",
+      "publisher": "TechCrunch",
+      "publishedAt": "2014-12-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://venturebeat.com/author/rob-may-talla",
+      "title": "Rob May, Talla (author bio)",
+      "publisher": "VentureBeat",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src19",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Neurometric%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Neurometric\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=neurometric&type=&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR company search, \"neurometric\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://github.com/NeurometricAI",
+      "title": "NeurometricAI GitHub organisation (10 public repositories)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src22",
+      "url": "https://trustedrouter.com/providers/neurometric",
+      "title": "Neurometric AI models, pricing and privacy (provider page)",
+      "publisher": "TrustedRouter",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://www.trueventures.com/companies",
+      "title": "True Ventures companies (all companies view)",
+      "publisher": "True Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://patents.google.com/?assignee=Neurometric&oq=assignee:Neurometric",
+      "title": "Google Patents, assignee \"Neurometric\" (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://openrouter.ai/openrouter/auto",
+      "title": "Auto Router (openrouter/auto): description and live routing mix",
+      "publisher": "OpenRouter",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://thenewstack.io/agentic-ai-token-costs/",
+      "title": "Why cheaper models alone won't save your AI budget",
+      "publisher": "The New Stack",
+      "publishedAt": "2026-07-04",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://www.citybiz.co/article/866042/neurometric-raises-4-million-launches-token-engineering-platform-for-enterprise-ai-workloads/",
+      "title": "Neurometric Raises $4 Million, Launches Token Engineering Platform for Enterprise AI Workloads",
+      "publisher": "citybiz",
+      "publishedAt": "2026-06-25",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src28",
+      "url": "https://substack.com/@robmayhcv",
+      "title": "Rob May (@robmayhcv) Substack profile: '4x founder, AI investor at Half Court Ventures' (posts through 20 Dec 2026)",
+      "publisher": "Substack",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src29",
+      "url": "https://beepartners.vc/brandguard/",
+      "title": "BrandGuard: Brand Safe AI Marketing (portfolio page; technology acquired by Sightly, April 2025)",
+      "publisher": "BEE Partners",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Portfolio check: Neurometric is not on True Ventures' all-companies page (src23) and searching \"Neurometric\" \"True Ventures\" found no link; CB Insights shows the named investors plus seven unlisted ones, so an undisclosed True cheque cannot be fully ruled out. True's list does include Concentrate, an LLM gateway with routing, fallbacks and spend tracking, which overlaps this space. Founding date conflicts: CB Insights says 2024, MarketScreener says Neurometric, Inc. was founded in 2025, and the first blog post (January 2025) already speaks of having started the company; recorded as 2024. The incorporation state and record were not checked. The round's instrument (priced equity or SAFE) is not public; CB Insights dates it 1 January 2026, which looks like a placeholder, so the date is recorded at year precision. Whether Calvin Cooper is a co-founder, and his background, were not found; whether Rob May is full-time is unknown because Unite.AI (March 2026) still lists him as Managing Director of HalfCourt Ventures. Byron Galbraith's current CTO role rests on MarketScreener and the 2025 podcast credits; no 2026 public mention of him was found. The CEO's claimed chip-design background was not confirmed. All customer results (USD 40K a year to USD 250 a month; a Fortune 500 cutting over 90%) are company statements with no named customer. The TaskRouter home page mentions \"Neurometric Code\" for coding agents; not examined. Substack's archive API refused paging, so the archive was read from the rendered page and sitemap. HPCwire's cost article was behind a bot check and was not used. No Wayback Machine use. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: AlleyWatch (src1) marked not independent, since it is a CEO Q&A whose facts are his own words; the USD 4M funding entry changed from equity to unknown because no source names a lead or says whether it was priced or SAFEs (c10, stage note; citybiz added as src27); BrandGuard added as the CEO's earlier AI brand-governance company, whose technology Sightly acquired in April 2025 (BEE Partners, src29; BrandGuard's own About page, which reportedly still lists him as CEO, was not opened); his investor role shown as current in December 2026 (Substack profile, src28), so full-time status stays unverified and the kill criterion on it cannot be ruled out; Galbraith's 2026 role noted as unconfirmed beyond MarketScreener (c8); the home page's lingering 'Join early access' and the FAQ's flat-fee positioning added to c1. Ratings: commercial 2 -> 1 (blind 1). Anchor 2 needs an external evaluation or a documented pilot; the higher rating cited a paid API, a distribution listing and anonymous company-reported customers, none of which meets it, so the lower stands. Founder stays 2 (blind 3): the higher rating rests on general SaaS and AI shipping, now three earlier companies, not exceptional inference or routing experience, and the CEO's divided time is real, so it does not meet anchor 3 and the lower stands. Thesis 3, moat 1, timing 3 and novelty 1 matched. Countercase strengthened with the 5% platform fee against free in-gateway routing, reach as a provider rather than a router, and the CEO's continuing investor role.",
+  "reviewStatus": "reviewed"
+}

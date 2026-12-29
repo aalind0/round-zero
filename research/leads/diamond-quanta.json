@@ -1,0 +1,1062 @@
+{
+  "id": "diamond-quanta",
+  "name": "Diamond Quanta",
+  "kind": "company",
+  "aliases": [
+    "Diamond Quanta Inc. (name on the company site and on the patent assignment)"
+  ],
+  "website": "https://www.diamondquanta.com/",
+  "oneLine": "Thin engineered-diamond films on glass and silicon: scratch-proof display coatings and heat-spreading layers for AI chip packages.",
+  "hq": {
+    "city": "Mountain View",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src21",
+      "src8",
+      "src22"
+    ]
+  },
+  "founded": {
+    "date": "2024-01",
+    "precision": "month",
+    "sourceIds": [
+      "src4",
+      "src8"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Adam Khan",
+      "role": "Founder and CEO",
+      "background": "Founded AKHAN Semiconductor (Gurnee, IL, 2013), a lab-grown diamond thin-film company, and was its CEO until the board chairman became interim CEO in September 2021; AKHAN raised over USD 30M and ceased operations in 2024. Named inventor on AKHAN patent records on diamond semiconductors and diamond-on-glass coatings (about 19 in a December 2026 search; the count was not reconfirmed). Diamond Technologies Inc. bought all AKHAN patents in June 2025, though Google Patents still lists AKHAN as assignee of the abandoned 2011-priority n-type application. Company-reported: research at Stanford's nanofabrication facilities and Argonne National Laboratory, B.S. in physics (UIC) and graduate study in nanomaterials engineering (UC Riverside).",
+      "sourceIds": [
+        "src16",
+        "src8",
+        "src14",
+        "src28",
+        "src17",
+        "src1"
+      ]
+    },
+    {
+      "name": "Afaq Piracha",
+      "role": "Co-founder and CTO (named in September 2025 and October 2026; not on the December 2026 team page)",
+      "background": "Diamond photonics researcher: single-crystal diamond membrane nanophotonics at the University of Melbourne (Nano Letters, 2016), telecom-band photonic-crystal cavities in diamond at Harvard SEAS (Applied Physics Letters, 2021), and a 2020 Carbon paper on seeding CVD diamond onto GaN and AlN for a low thermal barrier. Last author of the 2026 Carbon Trends paper with LLNL.",
+      "sourceIds": [
+        "src27",
+        "src5",
+        "src8",
+        "src10"
+      ]
+    },
+    {
+      "name": "Michael Pierantozzi",
+      "role": "Co-founder and COO (business development)",
+      "background": "Moved from adviser to co-founder and COO in September 2025. Company-reported: technology and IP management roles at HPE, HP, Intellectual Ventures and KPMG; M.S. in Management Science and Engineering (Stanford). Leads operations, partnerships and commercialization.",
+      "sourceIds": [
+        "src5",
+        "src1"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tv-1",
+      "fit": "direct",
+      "mechanism": "Diamond heat-spreading layers, thermal interface layers and diamond-coated glass interposers for AI chip packages.",
+      "rationale": "Chip and package cooling and diamond for heat are both named mechanisms, and the Adamantine Thermal line targets AI accelerators and glass interposers. But it is one of two product lines (the other is scratch-resistant display coatings), it has only company thermal maps and is entering partner evaluation, and the n-type power-device work that first tied the company to data-center power is now long-term research."
+    }
+  ],
+  "stage": {
+    "value": "pre-seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src8",
+      "src6",
+      "src5",
+      "src21",
+      "src7",
+      "src25",
+      "src26",
+      "src31"
+    ],
+    "note": "Pre-seed from Heller Industries and CoreLabs Capital (September 2025, amounts not disclosed), Luminate NY (USD 100,000 initial investment, 2026; not among the round nine winners on 30 September 2026, so no follow-on award), SOSV through HAX (more than USD 1M per the CEO, July 2026, which he says closed the pre-seed) and Omni Ventures (quoted as an investor in December 2026; investment date not disclosed). Instruments are not stated. No Form D, no NSF award and no priced round found. The CEO said in October 2026 that a seed round would open in the first quarter of 2027."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-09-30",
+      "precision": "day",
+      "investors": [
+        "Heller Industries (strategic investment financing plus an MoU naming it exclusive ODM and system integrator for the Diamond Optics production tools; amount not disclosed)",
+        "CoreLabs Capital (investment financing for productization and customer pilots; amount not disclosed; two board observers)"
+      ],
+      "sourceIds": [
+        "src5",
+        "src8"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 100000,
+      "currency": "USD",
+      "date": "2026-03-18",
+      "precision": "day",
+      "investors": [
+        "Luminate NY accelerator, round nine (NextCorps, funded by New York State): initial USD 100,000 investment; instrument not stated; not among the round nine finals winners announced 2026-09-30"
+      ],
+      "sourceIds": [
+        "src21",
+        "src31"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 1000000,
+      "currency": "USD",
+      "date": "2026-07",
+      "precision": "month",
+      "investors": [
+        "SOSV through HAX (CEO: \"more than USD 1 million\", closing the pre-seed; amount is a lower bound; instrument not stated)"
+      ],
+      "sourceIds": [
+        "src8",
+        "src6"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-12-17",
+      "precision": "day",
+      "investors": [
+        "Omni Ventures (general partner Simon Lancaster quoted as an investor; amount and date of investment not disclosed)"
+      ],
+      "sourceIds": [
+        "src7"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2011-07-30",
+      "precision": "day",
+      "title": "AKHAN priority date: Diamond Semiconductor System and Method (US20240071763A1, inventor Adam Khan)",
+      "url": "https://patents.google.com/patent/US20240071763A1/en",
+      "what": "The founder's n-type diamond method (a minimal acceptor dose to open ion tracks, then substitutional donors, then anneal; electron mobility above 770 cm2/Vs claimed). Family members in the US, CN, EP, JP, KR, TW and WO; the 2023 US continuation is Abandoned and Google Patents still lists AKHAN Semiconductor as its assignee. Diamond Technologies Inc. bought all AKHAN patents in June 2025.",
+      "sourceIds": [
+        "src28",
+        "src17"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2016-04-27",
+      "precision": "day",
+      "title": "Scalable fabrication of integrated nanophotonic circuits on arrays of thin single-crystal diamond membrane windows (Piracha et al., Nano Letters)",
+      "url": "https://api.crossref.org/works?query.author=Afaq+Piracha&query.bibliographic=diamond&rows=15&select=title,author,published,container-title,DOI",
+      "what": "The future CTO's University of Melbourne work on single-crystal diamond photonics.",
+      "sourceIds": [
+        "src27"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "patent",
+      "date": "2016-08-09",
+      "precision": "day",
+      "title": "AKHAN priority date: thin-film diamond coating system (US10760157, reissued as USRE50498E1 in July 2025)",
+      "url": "https://patents.google.com/patent/USRE50498E1/en",
+      "what": "Nanocrystalline CVD diamond on optical-grade substrates for transparent, hard coatings, the same product idea as Adamantine Optics; current assignee Diamond Technologies Inc.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2020-10",
+      "precision": "month",
+      "title": "Mixed-size diamond seeding for low-thermal-barrier growth of CVD diamond onto GaN and AlN (Carbon), with A. H. Piracha",
+      "url": "https://api.crossref.org/works?query.author=Afaq+Piracha&query.bibliographic=diamond&rows=15&select=title,author,published,container-title,DOI",
+      "what": "The CTO's one listed paper on diamond for device heat removal.",
+      "sourceIds": [
+        "src27"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "press",
+      "date": "2021-09-16",
+      "precision": "day",
+      "title": "AKHAN appoints chairman Tom Lacey as interim CEO",
+      "url": "https://semiconductor-today.com/news_items/2021/sep/akhan-160921.shtml",
+      "what": "The founder steps back from the CEO role at AKHAN during a capital raise.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "patent",
+      "date": "2024-01-12",
+      "precision": "day",
+      "title": "Provisional 63/620,477, later US20250230578A1: Systems and Methods for Substituent Doping of Diamonds",
+      "url": "https://patents.google.com/patent/US20250230578A1/en",
+      "what": "Lithium, boron and phosphorus co-doping of nanocrystalline diamond films by implantation, annealing and pulsed laser; filed by Khan in August 2024, published July 2025, assigned to Diamond Quanta on 28 January 2026; pending.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2024-05-21",
+      "precision": "day",
+      "title": "Diamond Quanta emerges from stealth (Palo Alto)",
+      "url": "https://www.semiconductor-today.com/news_items/2024/may/diamondquanta-210524.shtml",
+      "what": "Founded January 2024; pitched as an n- and p-type diamond semiconductor for power electronics and quantum photonics, including AI data centers.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "paper",
+      "date": "2025-02-24",
+      "precision": "day",
+      "title": "Advanced co-doping techniques for enhanced charge transport in diamond-based materials (Khan and Kim, MRS Advances)",
+      "url": "https://api.crossref.org/works/10.1557/s43580-025-01206-x",
+      "what": "The co-doping paper the CEO cites as independent validation of electron mobility above 555 cm2/Vs; Crossref lists only Khan and Kim, both of the company, as authors. Full text not read (publisher unavailable).",
+      "sourceIds": [
+        "src12",
+        "src18",
+        "src10"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2025-06-23",
+      "precision": "day",
+      "title": "Diamond Technologies Inc. acquires AKHAN's complete asset portfolio",
+      "url": "https://semiconductor-today.com/news_items/2025/jun/diamondtech-akhan-190625.shtml",
+      "what": "All patents, trade secrets, machinery and materials; DTI targets diamond substrates and spreaders for chips and diamond coatings for optics and displays.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2025-09-19",
+      "precision": "day",
+      "title": "SemiWiki CEO interview: display coatings are the beachhead",
+      "url": "https://semiwiki.com/semiconductor-services/silicon-catalyst/361756-ceo-interview-with-adam-khan-of-diamond-quanta/",
+      "what": "CEO names display coatings with Tier-1 glass suppliers as the beachhead, diamond diodes and FETs as next, and claims 20+ mutual NDAs, two MoUs and a joint evaluation SOW.",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2025-09-30",
+      "precision": "day",
+      "title": "Strategic corporate update: Heller Industries and CoreLabs Capital invest",
+      "url": "https://www.streetinsider.com/Press+Releases/Diamond+Quanta+Announces+Strategic+Corporate+Update/25396298.html",
+      "what": "Heller becomes exclusive ODM for the diamond-optics production tools; Pierantozzi joins as COO beside CTO Piracha; CoreLabs adds board observers.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "program",
+      "date": "2025-11-05",
+      "precision": "day",
+      "title": "Admitted to Silicon Catalyst's 24-month semiconductor accelerator",
+      "url": "https://siliconcatalyst.com/silicon-catalyst-announces-seven-newly-admitted-companies-to-semiconductor-industry-accelerator",
+      "what": "Listed in Mountain View; a Silicon Catalyst adviser sits on the board.",
+      "sourceIds": [
+        "src22",
+        "src1"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "paper",
+      "date": "2025-12-09",
+      "precision": "day",
+      "title": "arXiv 2512.08719: sub-melt nanosecond pulsed-laser densification of diamond (with LLNL)",
+      "url": "https://arxiv.org/abs/2512.08719v1",
+      "what": "Preprint of the Carbon Trends paper; seven authors, four from LLNL.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "product",
+      "date": "2026-01-19",
+      "precision": "day",
+      "title": "Adamantine Thermal announced after CES 2026",
+      "url": "https://iconnect007.com/article/148467/diamond-quanta-launches-adamantine-thermal-advancing-packaging-roadmap-postces-2026/148464/ein",
+      "what": "Low-temperature diamond on 300 mm silicon and on glass, laser-densified for wafer and chip bonding; aimed at glass interposers; entering partner evaluation. Adamantine Optics launched at the same CES.",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "press",
+      "date": "2026-02-19",
+      "precision": "day",
+      "title": "Power Electronics News: industry efforts in scaling diamond",
+      "url": "https://www.powerelectronicsnews.com/analyzing-industry-efforts-in-scaling-diamond-semiconductor-technology/",
+      "what": "Independent analysis: no public wafer specifications or products, everything appears to be R&D; n-type doping still needs industrialized breakthroughs.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "program",
+      "date": "2026-03-18",
+      "precision": "day",
+      "title": "Selected for Luminate NY round nine (USD 100,000 initial investment)",
+      "url": "https://www.esd.ny.gov/esd-media-center/press-releases/esd-announces-startups-selected-round-nine-luminateny",
+      "what": "New York State's optics and photonics accelerator; ten startups from 138 applicants.",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "paper",
+      "date": "2026-06",
+      "precision": "month",
+      "title": "Carbon Trends 100664: sub-melt pulsed-laser densification and strain-field relaxation in single-crystal diamond",
+      "url": "https://api.crossref.org/works/10.1016/j.cartre.2026.100664",
+      "what": "Peer-reviewed version of the LLNL collaboration, announced by the company on 10 June 2026 (journal issue September 2026).",
+      "sourceIds": [
+        "src11",
+        "src3"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "press",
+      "date": "2026-07-22",
+      "precision": "day",
+      "title": "Selected by HAX (SOSV); residency in Newark, NJ",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-7-22-diamond-quanta-selected-by-hax-to-accelerate-commercialization-of-its-engineered-diamond-platform",
+      "what": "HAX's investment supports the ongoing pre-seed; the release describes an IP-led, fab-light licensing model.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "press",
+      "date": "2026-10-07",
+      "precision": "day",
+      "title": "Press Democrat: Diamond Quanta brings diamond production to Sonoma County (Petaluma pilot site)",
+      "url": "https://www.pressdemocrat.com/2026/10/07/petaluma-diamond-valley/",
+      "what": "1,000 sq ft ISO 5 cleanroom for the Diamond Forge 1 pilot tool, permitted for 10 jobs; SOSV put in more than USD 1M; seed round planned for Q1 2027.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t20",
+      "type": "press",
+      "date": "2026-11-09",
+      "precision": "day",
+      "title": "LLNL and Diamond Quanta sign a CRADA on pulsed-laser processing of diamond",
+      "url": "https://www.llnl.gov/article/55211/llnl-partners-diamond-quanta-break-barriers-semiconductor-manufacturing",
+      "what": "LLNL will tune laser wavelength, pulse width and energy for the company's materials, to be transferred into Diamond Forge 1. The article states no terms for inventions or licenses.",
+      "sourceIds": [
+        "src30",
+        "src9"
+      ]
+    },
+    {
+      "id": "t21",
+      "type": "press",
+      "date": "2026-12-17",
+      "precision": "day",
+      "title": "To show an Adamantine Thermal diamond-glass interposer at CES 2027 (6-9 January)",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-17-diamond-quanta-to-showcase-adamantine-thermal-diamond-glass-interposers-at-ces-2027",
+      "what": "Live side-by-side heat-spreading demo of diamond-coated versus plain glass for high-power AI packaging; Omni Ventures quoted as an investor.",
+      "sourceIds": [
+        "src7"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Silicon Catalyst portfolio companies page",
+    "query": "Portfolio companies (logo filenames) and newest cohort",
+    "url": "https://siliconcatalyst.com/portfolio-companies",
+    "signalType": "program",
+    "signalDate": "2025-11-05",
+    "precision": "day",
+    "note": "Surfaced in the p2-2 and p2-4 screens through Silicon Catalyst's portfolio page (admitted 5 November 2025). Earlier public signals exist: the May 2024 stealth launch, the January 2024 provisional patent, and the founder's AKHAN filings going back to 2011."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "The Adamantine platform grows thin CVD diamond at low temperature on glass and 300 mm silicon, densifies it with pulsed lasers and bonds it wafer-to-wafer or chip-to-wafer. Products: Adamantine Optics (scratch-resistant anti-reflective diamond coatings for displays and sensors, hardness above 40 GPa) and Adamantine Thermal (diamond spreading layers, thermal interface layers and diamond-glass interposers for AI accelerators and power modules, effective thermal conductivity up to 5 times copper).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src23",
+        "src7"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "market focus",
+      "statement": "The near-term markets are display and optical coatings plus chip and package thermal layers; active diamond microelectronics is longer-term research (Press Democrat, October 2026). In September 2025 the CEO called display coatings the beachhead; the December 2026 CES demo is a diamond-coated glass interposer for AI processors.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src18",
+        "src7"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "pivot",
+      "statement": "The pitch has moved: at launch (May 2024) Diamond Quanta was an n- and p-type diamond semiconductor company for power electronics and quantum photonics, including AI data-center power; in September 2025 diamond Schottky and PiN diodes and FETs were still the next step after display coatings; by October 2026 active devices were long-term research and the products were coatings and thermal layers.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src18",
+        "src8"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "doping claims",
+      "statement": "The company claims true substitutional co-doping that gives n- and p-type diamond with high mobility. Its pending application reports lithium, boron and phosphorus co-doped nanocrystalline films with 5.0e18 cm-3 carriers and 347 cm2/Vs (van der Pauw) without stating the carrier type, and claims donors at 0.15 to 0.3 eV and mobility above 800 cm2/Vs are possible; the CEO cites above 555 cm2/Vs from the MRS Advances paper and in September 2025 called it validated by independent labs and partners, but that paper's only authors are Khan and Kim, both of the company, so the figure is the company's own result; the founder's 2011-priority AKHAN application claimed above 770 cm2/Vs with a similar acceptor-then-donor method. No outside reproduction was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src13",
+        "src18",
+        "src12",
+        "src10",
+        "src28"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "expert doubt",
+      "statement": "Independent views are cautious: a review of n-type diamond notes that phosphorus, the shallowest substitutional donor, sits about 0.6 eV below the conduction band and gives very low room-temperature conductivity. Power Electronics News (February 2026) found no public wafer specifications or products from Diamond Quanta, said its releases stress mobility rather than wafer size or defect density, and put diamond competing with SiC or GaN power devices at least a decade away.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src19"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "peer-reviewed evidence",
+      "statement": "Carbon Trends (2026), with four LLNL co-authors, shows that sub-melt nanosecond pulsed-laser annealing densifies single-crystal CVD diamond by a few nanometres and relaxes dislocation strain to about 2 to 3 micrometres deep without graphitization. It concerns surface repair of single-crystal diamond, not doping and not the thin films on glass the products use.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "partnership",
+      "statement": "LLNL signed a CRADA (announced 9 November 2026) to optimize pulsed-laser processing for Diamond Quanta's materials; the company supplies the diamond and sets requirements, and plans to transfer the method into its Diamond Forge 1 pilot system in Petaluma. LLNL's own article says its team will finish developing the method for the company's application and help transfer it into a product; it says nothing about who owns inventions made under the CRADA or about any license.",
+      "status": "verified",
+      "sourceIds": [
+        "src30",
+        "src9"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "IP owned",
+      "statement": "Google Patents shows one published application assigned to Diamond Quanta: US20250230578A1 on substitutional co-doping (priority January 2024, filed by Khan, assigned to the company on 28 January 2026, pending). No granted patent and nothing on the thermal or optics products was found in its name.",
+      "status": "verified",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "IP risk",
+      "statement": "Diamond Technologies Inc. bought AKHAN's complete asset portfolio in June 2025, including all patents and trade secrets, and plans diamond substrates and spreaders for chips and diamond coatings for optics and displays. The founder is inventor on AKHAN patent records (about 19 in one search; the count was not reconfirmed), among them a July 2025 reissue on nanocrystalline diamond coatings for transparent substrates now assigned to DTI, the same product idea as Adamantine Optics. The 2011-priority n-type family is Abandoned in the US (US20240071763A1), where Google Patents still lists AKHAN as assignee; the status and owner of its foreign members were not checked.",
+      "status": "verified",
+      "sourceIds": [
+        "src17",
+        "src15",
+        "src14",
+        "src28"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "founder history",
+      "statement": "The founder's previous company, AKHAN Semiconductor (founded 2013), made the same claims for diamond on glass and in chips; its chairman became interim CEO in September 2021, it raised over USD 30M and ceased operations in 2024, and its assets were sold in mid-2025.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src8",
+        "src17"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "team",
+      "statement": "Independent press names three leaders: Khan (CEO), Piracha (CTO) and Pierantozzi (COO), photographed with a senior process engineer at the Petaluma site in October 2026. Piracha's diamond work is published (Melbourne 2016, Harvard 2021, diamond-on-GaN thermal growth 2020), but the company's own team page in December 2026 lists only Khan and Pierantozzi.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src27",
+        "src1"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "team",
+      "statement": "Company-reported: Khan holds 38 or more diamond-technology patents and did research at Stanford nanofabrication facilities and Argonne; Pierantozzi held technology and IP roles at HPE, HP and Intellectual Ventures; the founders say they are full-time and have put in their own capital.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src18"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "funding",
+      "statement": "Named investors: Heller Industries and CoreLabs Capital (September 2025), Luminate NY (USD 100,000 initial investment, 2026; not among the round nine winners), SOSV via HAX (more than USD 1M per the CEO, July 2026, closing the pre-seed) and Omni Ventures (quoted as an investor in December 2026; investment date not disclosed). The CEO said a seed round would open in the first quarter of 2027.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src21",
+        "src31",
+        "src6",
+        "src8",
+        "src7"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "stage",
+      "statement": "EDGAR full-text search for \"Diamond Quanta\" returned only an unrelated 2015 Quanta Services 8-K, EDGAR's company search found no entity of that name, and NSF's award search returned nothing, on 28 December 2026. No priced round was found in any source.",
+      "status": "verified",
+      "sourceIds": [
+        "src25",
+        "src26"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "commercial",
+      "statement": "No customer is named. The company claims more than 20 mutual NDAs, two MoUs and a joint evaluation statement of work (September 2025) and says Adamantine Thermal entered partner evaluation in January 2026; the one named go-to-market MoU is with Heller Industries, an investor. Sono-Tek, ExtenD and LLNL are suppliers or research partners.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src18",
+        "src23",
+        "src5",
+        "src8"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "operations",
+      "statement": "The Petaluma site has a 1,000 sq ft ISO Class 5 cleanroom built around the Diamond Forge 1 pilot tool (synthesis, surface preparation, metrology), is permitted for 10 jobs and was expected to produce its first parts within months of October 2026; the plan is to license processes and supply equipment to customers' lines.",
+      "status": "verified",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "competition",
+      "statement": "Kara (Y Combinator) raised an USD 8.2M seed led by Initialized Capital in December 2026 for CVD diamond heat spreaders for AI chips and says it is shipping samples with pilot agreements and purchase orders; Diamond Technologies Inc. also targets diamond spreaders for chips with the AKHAN assets.",
+      "status": "verified",
+      "sourceIds": [
+        "src24",
+        "src17"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "timing",
+      "statement": "Cooling AI chips is described in December 2026 trade coverage as one of the industry's most stubborn and expensive bottlenecks. The company's target host, the glass interposer, is by its own account only now entering advanced-packaging workflows, so the insertion point is not yet in volume.",
+      "status": "verified",
+      "sourceIds": [
+        "src24",
+        "src23"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "exposure",
+      "statement": "Widely announced: newswire releases since May 2024, coverage in Semiconductor Today, Power Electronics News, SemiWiki and regional business press, and programs including Plug and Play, NVIDIA Inception, Silicon Catalyst, Luminate NY and HAX, with booths at CES 2026 and 2027.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src19",
+        "src8",
+        "src22",
+        "src21",
+        "src3"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "thermal claim",
+      "statement": "Inferred: \"up to 5 times copper\" (about 2,000 W/m-K) is the conductivity of high-quality crystalline diamond, as the company's own patent background states; its films are thin, low-temperature and, in its filings, nanocrystalline, and it has published no measured film conductivity, thickness or grain size, only thermal-map images, so the figure is unsupported.",
+      "status": "inferred",
+      "sourceIds": [
+        "src2",
+        "src13"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "IP risk",
+      "statement": "Inferred from the abstracts and claims of the two filings: the acceptor-plus-donor co-doping in the company's only owned filing, pending US20250230578A1 (boron with lithium and phosphorus), is close to the method of the founder's 2011-priority AKHAN family (a minimal acceptor dose to create ion tracks, then substitutional donors, then anneal), so that application faces the founder's own earlier filings as prior art. No legal opinion was sought, and the status of each family member was not checked.",
+      "status": "inferred",
+      "sourceIds": [
+        "src13",
+        "src28"
+      ]
+    },
+    {
+      "id": "c22",
+      "field": "founder history",
+      "statement": "A stockholder suit, Becker v. Akhan Technologies, Inc. (N.D. Ill., 1:23-cv-04191), was filed on 29 June 2023 against Akhan Technologies, Inc. and Adam Khan. On 23 October 2024 the court granted the defendants' motions to dismiss for lack of subject-matter jurisdiction, without prejudice and with no ruling on the merits; the case closed on 21 January 2025. The docket gives the cause only as a stockholders' suit; the complaint was not read.",
+      "status": "verified",
+      "sourceIds": [
+        "src29"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 2,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "why": "Diamond heat layers and diamond-glass interposers for AI packages match named mechanisms, but that line is one of two (display coatings came first), is pre-evaluation with only company thermal maps, and the data-center power story was dropped; plausible, not strong."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c8",
+          "c9",
+          "c21",
+          "c6",
+          "c20",
+          "c17"
+        ],
+        "why": "Differentiators (n-type co-doping, 5x-copper films on glass, low-temperature 300 mm growth) are asserted; the peer-reviewed result is a laser anneal on single-crystal diamond, the one owned filing is a pending application that appears close to the founder's own 2011 AKHAN method, and the founder's earlier diamond-film patents belong to a competitor."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c10",
+          "c11",
+          "c12"
+        ],
+        "why": "Long, relevant diamond-film work and a CTO with published diamond research, but the founder's previous company on the same idea raised over USD 30M and closed without volume product, and the CTO is missing from the current team page."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c15",
+          "c16"
+        ],
+        "why": "Prototype and claimed early interest (NDAs, MoUs, partner evaluations) with no named customer or independent evaluation; the one named MoU is with an investor."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c18",
+          "c17"
+        ],
+        "why": "AI chip heat is a real and growing need, but glass interposers are not yet in volume and funded diamond-spreader rivals are already sampling, so the adoption path is uncertain."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c19"
+        ],
+        "why": "Widely announced through newswire releases, trade press, five accelerator programs and two CES booths."
+      }
+    },
+    "whyNow": "On 7 October 2026 the CEO said SOSV's investment of more than USD 1M closed the pre-seed and that a seed round would open in early 2027, and the company shows a diamond-coated glass interposer for AI-chip heat at CES on 6 to 9 January 2027.",
+    "pitch": "A Mountain View pre-seed company from the founder of AKHAN Semiconductor that grows thin CVD diamond on glass and silicon, densifies it with pulsed lasers (work published and now under a CRADA with Lawrence Livermore) and offers it as scratch-proof display coatings and as heat-spreading layers for AI chip packages and glass interposers. It runs a small pilot line in Petaluma and plans to license its process rather than fab, backed so far by SOSV's HAX, Heller Industries, CoreLabs, Luminate NY and Omni Ventures.",
+    "countercase": "The company may own less of its process than a licensing model needs: its only owned filing, a pending co-doping application, appears close to the acceptor-plus-donor method in the founder's own 2011-priority AKHAN family, the mobility result the CEO calls independently validated comes from a paper by two company staff, the laser process is being finished by Lawrence Livermore staff under a CRADA whose IP terms are not public, and AKHAN's diamond-on-glass coating patents now belong to Diamond Technologies Inc., which also targets chip heat spreaders. It is the founder's second attempt after AKHAN raised over USD 30M and closed in 2024 without a volume product, the pitch has moved from n-type power devices to display coatings to AI-package heat in under three years, and better-funded Kara is already shipping diamond-spreader samples with pilot agreements and purchase orders.",
+    "diligenceQuestions": [
+      "What freedom to operate do you have against the AKHAN patents Diamond Technologies bought in 2025, especially the diamond-on-glass coating reissue; how does your pending co-doping application differ from the founder's 2011-priority AKHAN n-type family; and who owns inventions made under the LLNL CRADA?",
+      "What thermal conductivity and thermal boundary resistance have you measured on your diamond-on-glass and diamond-on-silicon films (thickness, grain size, method, third-party lab), and which packaging house or interposer maker is evaluating them?",
+      "Has any lab outside the company (the MRS Advances paper is your own) confirmed n-type conduction (Hall sign, activation energy, temperature dependence) in your co-doped films, is Afaq Piracha still CTO and full-time, and how much of the team works on thermal versus display coatings?"
+    ],
+    "killCriteria": [
+      "Diamond Technologies' AKHAN patents cover the diamond-on-glass or thermal products and no license is available.",
+      "Measured film conductivity or boundary resistance gives no meaningful gain over copper or existing heat spreaders in a real package.",
+      "No packaging or OEM partner moves from evaluation to paid development during 2027.",
+      "The founder's AKHAN filings anticipate the co-doping application and the CRADA leaves the laser-process IP outside the company, so there is little of its own to license."
+    ],
+    "competitors": [
+      "Kara (Y Combinator, CVD diamond heat spreaders for AI chips, USD 8.2M seed)",
+      "Diamond Technologies Inc. (owns AKHAN's diamond-film patents and equipment)",
+      "Element Six and Coherent (CVD diamond heat spreaders)",
+      "Akash Systems (GaN-on-diamond)",
+      "SP3 Diamond Technologies (silicon-on-diamond wafers)",
+      "Diamfab (diamond epitaxy and devices, France)",
+      "Cover-glass makers such as Corning (for the optics line)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.diamondquanta.com/about.html",
+      "title": "About Diamond Quanta (team, locations, backers)",
+      "publisher": "Diamond Quanta",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.diamondquanta.com/adamantine.html",
+      "title": "The Adamantine Platform (Optics and Thermal)",
+      "publisher": "Diamond Quanta",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.diamondquanta.com/newsroom.html",
+      "title": "Diamond Quanta newsroom (releases, coverage, interviews)",
+      "publisher": "Diamond Quanta",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.semiconductor-today.com/news_items/2024/may/diamondquanta-210524.shtml",
+      "title": "Diamond Quanta emerges from stealth mode with lab-grown diamond technology",
+      "publisher": "Semiconductor Today (rewrite of the company's launch release)",
+      "publishedAt": "2024-05-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.streetinsider.com/Press+Releases/Diamond+Quanta+Announces+Strategic+Corporate+Update/25396298.html",
+      "title": "Diamond Quanta Announces Strategic Corporate Update (Business Wire release, syndicated)",
+      "publisher": "Diamond Quanta via Business Wire (StreetInsider copy)",
+      "publishedAt": "2025-09-30",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-7-22-diamond-quanta-selected-by-hax-to-accelerate-commercialization-of-its-engineered-diamond-platform",
+      "title": "Diamond Quanta Selected by HAX to Accelerate Commercialization of Its Engineered Diamond Platform (Business Wire release, syndicated)",
+      "publisher": "Diamond Quanta via Business Wire (Wedbush copy)",
+      "publishedAt": "2026-07-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-17-diamond-quanta-to-showcase-adamantine-thermal-diamond-glass-interposers-at-ces-2027",
+      "title": "Diamond Quanta to Showcase Adamantine Thermal Diamond-Glass Interposers at CES 2027 (Business Wire release, syndicated)",
+      "publisher": "Diamond Quanta via Business Wire (Wedbush copy)",
+      "publishedAt": "2026-12-17",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.pressdemocrat.com/2026/10/07/petaluma-diamond-valley/",
+      "title": "Diamond Quanta brings high-tech diamond production to Sonoma County",
+      "publisher": "The Press Democrat (Jeff Quackenbush)",
+      "publishedAt": "2026-10-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://www.newswise.com/articles/llnl-partners-with-diamond-quanta-to-break-barriers-in-semiconductor-manufacturing",
+      "title": "LLNL partners with Diamond Quanta to break barriers in semiconductor manufacturing (copy of the llnl.gov article, src30)",
+      "publisher": "Lawrence Livermore National Laboratory (via Newswise)",
+      "publishedAt": "2026-11-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://arxiv.org/abs/2512.08719v1",
+      "title": "Reducing dislocation defect levels via sub-melt nanosecond pulsed-laser induced densification of diamond (Khan, Kim, Guss, Laurence, Ly, Tumkur, Piracha)",
+      "publisher": "arXiv",
+      "publishedAt": "2025-12-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://api.crossref.org/works/10.1016/j.cartre.2026.100664",
+      "title": "Crossref record: Sub-melt nanosecond pulsed-laser induced densification and strain-field relaxation in single-crystal diamond (Carbon Trends 100664)",
+      "publisher": "Crossref (Elsevier)",
+      "publishedAt": "2026-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://api.crossref.org/works/10.1557/s43580-025-01206-x",
+      "title": "Crossref record: Advanced co-doping techniques for enhanced charge transport in diamond-based materials (MRS Advances; authors Khan and Kim, both of the company)",
+      "publisher": "Crossref (Springer Nature)",
+      "publishedAt": "2025-02-24",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://patents.google.com/patent/US20250230578A1/en",
+      "title": "US20250230578A1: Systems and Methods for Substituent Doping of Diamonds (assignee Diamond Quanta Inc.)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2025-07-17",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://patents.google.com/?inventor=Adam+Khan&assignee=Akhan&num=100",
+      "title": "Google Patents search: inventor Adam Khan, assignee AKHAN (about 19 results on first retrieval; not reconfirmed on a second load)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://patents.google.com/patent/USRE50498E1/en",
+      "title": "USRE50498E1: Thin film diamond coating system and method (current assignee Diamond Technologies Inc.)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2025-07-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://semiconductor-today.com/news_items/2021/sep/akhan-160921.shtml",
+      "title": "AKHAN appoints chairman Tom Lacey as interim CEO",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2021-09-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://semiconductor-today.com/news_items/2025/jun/diamondtech-akhan-190625.shtml",
+      "title": "Diamond Technologies acquires Akhan's asset portfolio, including patents in diamond films",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2025-06-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://semiwiki.com/semiconductor-services/silicon-catalyst/361756-ceo-interview-with-adam-khan-of-diamond-quanta/",
+      "title": "CEO Interview with Adam Khan of Diamond Quanta",
+      "publisher": "SemiWiki (Daniel Nenni)",
+      "publishedAt": "2025-09-19",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src19",
+      "url": "https://www.powerelectronicsnews.com/analyzing-industry-efforts-in-scaling-diamond-semiconductor-technology/",
+      "title": "Analyzing industry efforts in scaling diamond semiconductor technology",
+      "publisher": "Power Electronics News (Abhishek Jadhav)",
+      "publishedAt": "2026-02-19",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.osti.gov/etdeweb/biblio/21031464",
+      "title": "The n-type doping of diamond: Present status and pending questions (Pinault et al., Physica B 401-402)",
+      "publisher": "OSTI ETDEWEB (Elsevier article)",
+      "publishedAt": "2007-12-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.esd.ny.gov/esd-media-center/press-releases/esd-announces-startups-selected-round-nine-luminateny",
+      "title": "Empire State Development Announces Startups Selected For Round Nine Of Luminate NY Accelerator",
+      "publisher": "Empire State Development (New York State)",
+      "publishedAt": "2026-03-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://siliconcatalyst.com/silicon-catalyst-announces-seven-newly-admitted-companies-to-semiconductor-industry-accelerator",
+      "title": "Silicon Catalyst Announces Seven Newly Admitted Companies to Semiconductor Industry Accelerator",
+      "publisher": "Silicon Catalyst",
+      "publishedAt": "2025-11-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src23",
+      "url": "https://iconnect007.com/article/148467/diamond-quanta-launches-adamantine-thermal-advancing-packaging-roadmap-postces-2026/148464/ein",
+      "title": "Diamond Quanta Launches Adamantine Thermal, Advancing Packaging Roadmap Post-CES 2026 (Business Wire release)",
+      "publisher": "I-Connect007 (company release)",
+      "publishedAt": "2026-01-19",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Diamond%20Quanta%22",
+      "title": "EDGAR full-text search, \"Diamond Quanta\" (one unrelated hit: Quanta Services 8-K, 2015)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=diamond+quanta&owner=include&action=getcompany",
+      "title": "EDGAR company search, \"diamond quanta\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://api.crossref.org/works?query.author=Afaq+Piracha&query.bibliographic=diamond&rows=15&select=title,author,published,container-title,DOI",
+      "title": "Crossref works by Afaq H. Piracha on diamond (Nano Letters 2016, Carbon 2020, Applied Physics Letters 2021, Carbon Trends 2026)",
+      "publisher": "Crossref",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://patents.google.com/patent/US20240071763A1/en",
+      "title": "US20240071763A1: Diamond Semiconductor System and Method (inventor Adam Khan; priority 2011-07-30; status Abandoned; current assignee Akhan Semiconductor Inc)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2024-02-29",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://www.courtlistener.com/docket/67539689/becker-v-akhan-technologies-inc/",
+      "title": "Becker v. Akhan Technologies, Inc., 1:23-cv-04191 (N.D. Ill.) docket",
+      "publisher": "CourtListener (Free Law Project, from PACER)",
+      "publishedAt": "2025-01-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src30",
+      "url": "https://www.llnl.gov/article/55211/llnl-partners-diamond-quanta-break-barriers-semiconductor-manufacturing",
+      "title": "LLNL partners with Diamond Quanta to break barriers in semiconductor manufacturing",
+      "publisher": "Lawrence Livermore National Laboratory",
+      "publishedAt": "2026-11-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src31",
+      "url": "https://luminate.org/governor-hochul-announces-round-nine-winners-of-luminate-ny-startup-accelerator-and-competition/",
+      "title": "Governor Hochul Announces Round Nine Winners of Luminate NY Startup Accelerator and Competition",
+      "publisher": "Luminate NY (NextCorps)",
+      "publishedAt": "2026-09-30",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate for True: US (Mountain View, CA), pre-seed with no priced round, founded January 2024 and active in December 2026; not on trueventures.com/companies (full list checked 2026-12-28) and a search for \"Diamond Quanta\" \"True Ventures\" found no link. AKHAN outcome, from sources: the chairman took over as interim CEO in September 2021; the Press Democrat (Jeff Quackenbush) says AKHAN raised over USD 30M and ceased operations in 2024; Diamond Technologies Inc. bought all its assets in June 2025. DTI's location conflicts (Hudson, MA per Semiconductor Today; Phoenix area per the Press Democrat). Doping claims are treated as company claims: no outside reproduction of n-type conduction was found, the patent application does not state carrier type, and quoted mobilities differ by source (347, above 555, above 770, above 800 cm2/Vs). The Carbon Trends full text (Elsevier) and the MRS Advances full text (Springer 503) could not be opened; the arXiv abstract and Crossref records were used. A 2025 Journal of Applied Physics perspective on diamond doping was behind a bot check and was not used. Business Wire pages returned 403, so releases are cited from syndicated copies; the Mercury News story hit a bot check. The September 2025 release dateline says Palo Alto; later sources say Mountain View. Piracha is named CTO in September 2025 and October 2026 but is absent from the December 2026 team page: unresolved. Plug and Play and NVIDIA Inception memberships come only from the company newsroom. Diamond Quanta is not among the Luminate NY round nine winners (30 September 2026), so it received no follow-on award. No California or Delaware registry, SBIR.gov or USAspending check was run; NSF award search returned nothing. CB Insights, Dealroom and PitchBook pages were not opened. No page contained instructions to the researcher. | Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: the 2011-priority AKHAN n-type application (US20240071763A1, src28) is Abandoned in the US and Google Patents still lists AKHAN as its assignee (t1, c9, founder background); its acceptor-then-donor method appears close to the company's only owned filing, recorded as an inference (c21) and placed in the countercase with the founders-only MRS Advances paper and the CRADA's unstated IP terms (countercase taken from the check); src12 (authors Khan and Kim only, though the CEO calls it independent validation) and src4 (a rewrite of the launch release) marked not independent; src8 retitled as the Press Democrat story and the outlet corrected in c2, t19 and these notes; the about-19 patent count marked unconfirmed; LLNL's own article added (src30, c7: no IP or license terms stated); not among the Luminate NY round nine winners (src31), so USD 100,000 is the only Luminate money on record; Omni Ventures' December 2026 date is a quote date. Becker v. Akhan Technologies added from the docket (c22): a stockholders' suit dismissed for lack of jurisdiction without a merits ruling. The check describes fiduciary-duty and dilution allegations; those are not on the docket page and the complaint was not read, so they are not recorded, and the suit is not weighed in any rating. Ratings: the blind check rated thesis, moat, founder and timing one point higher; the lower stands on each. Thesis 2: the thermal line matches a named mechanism, but its evidence is company-reported (c1), display coatings were the stated beachhead (c2), and the check itself said the lower should stand until an independent thermal result appears. Moat 1: the peer-reviewed laser result is on single-crystal diamond, not the products' films (c6), and the one owned filing faces the founder's prior art (c21); the check agreed this supports 1. Founder 2: the verified record shows relevant work; the case for exceptional rests on a CTO whose current role is unconfirmed (c11) and on company-reported patent counts (c12). Timing 2: the higher rating's evidence of pull is rivals sampling (c17), which cuts both ways and caps timing at 2, and the target host is not in volume (c18). A request to add SOSV's own statement that its more-than-USD 1M check closed the pre-seed was not applied: the verification attributes that statement to the CEO (Press Democrat) and gives no SOSV URL, so the record keeps it as the CEO's.",
+  "reviewStatus": "reviewed"
+}

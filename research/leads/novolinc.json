@@ -1,0 +1,813 @@
+{
+  "id": "novolinc",
+  "name": "NovoLINC",
+  "kind": "company",
+  "aliases": [
+    "NovoLINC Inc.",
+    "Novraysen, Inc. (previous name on the Form D)"
+  ],
+  "website": "https://novolinc.com",
+  "oneLine": "A copper-nanowire composite thermal interface material for AI chips, sold as MaxLINC, spun out of Carnegie Mellon.",
+  "hq": {
+    "city": "Pittsburgh",
+    "region": "PA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src4"
+    ]
+  },
+  "founded": {
+    "date": "2022",
+    "precision": "year",
+    "sourceIds": [
+      "src1"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Ning Li",
+      "role": "Co-founder and CEO",
+      "background": "Executive officer and director on the Form D. TDK Ventures says she spent nearly two decades in research, product development and commercialization at Seagate Technology and is a serial entrepreneur.",
+      "sourceIds": [
+        "src1",
+        "src6"
+      ]
+    },
+    {
+      "name": "Sheng Shen",
+      "role": "Co-founder; Chief Scientific Officer (Jan 2025), CTO (Oct 2026)",
+      "background": "Professor of mechanical engineering at Carnegie Mellon; corresponding author of the 2025 Nature Communications paper behind the product; inventor on CMU's nanowire thermal-interface patent families since 2018; PI of the NSF PFI-TT award that led to the company. Executive officer and director on the Form D.",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src10",
+        "src13",
+        "src1"
+      ]
+    },
+    {
+      "name": "Rui Cheng",
+      "role": "Co-founder; CTO (Jan 2025)",
+      "background": "Postdoctoral researcher and innovation commercialization fellow in Shen's CMU lab; lead author of the 2025 Nature Communications paper; co-inventor on the CMU liquid-infused composite application and on NovoLINC's own Taiwan filing. His current role is not stated in 2026 sources.",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src11",
+        "src12",
+        "src5"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-2",
+      "fit": "direct",
+      "mechanism": "Thermal interface materials: a reworkable copper-nanowire scaffold infused with a thermal-bridge liquid, made roll-to-roll.",
+      "rationale": "The call names thermal interface materials, including liquid-metal types; the company is now sampling for customer qualification and building a scale-up plant, which is the discovery-to-qualified-volume step the theme cares about."
+    },
+    {
+      "themeId": "p2-3",
+      "fit": "adjacent",
+      "mechanism": "Lowers interface resistance between die, lid and cold plate in direct liquid cooling.",
+      "rationale": "It does not move coolant into the chip, but it attacks one of the resistances in the heat path the cooling theme describes, and its demos pair it with liquid cold plates."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src1",
+      "src3",
+      "src4"
+    ],
+    "note": "Two seed financings: an undisclosed seed led by M Ventures announced in Jan 2025, and a USD 10.2M round (Form D, first sale 2025-12-08) co-led by Fathom Fund and TDK Ventures. No priced Series A found."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "seed",
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-01-21",
+      "precision": "day",
+      "investors": [
+        "M Ventures (lead)",
+        "Foothill Ventures",
+        "TDK Ventures (investment dated December 2024 on its portfolio page)"
+      ],
+      "sourceIds": [
+        "src5",
+        "src7"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 10246130,
+      "currency": "USD",
+      "date": "2025-12-08",
+      "precision": "day",
+      "investors": [
+        "Fathom Fund (co-lead)",
+        "TDK Ventures (co-lead)",
+        "Foothill Ventures",
+        "M Ventures",
+        "Carnegie Mellon University",
+        "Hitachi Ventures"
+      ],
+      "sourceIds": [
+        "src1",
+        "src4",
+        "src3"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2018-06-08",
+      "precision": "day",
+      "title": "Metal nanowire based thermal interface materials (US10971423B2, Carnegie Mellon; inventor Sheng Shen)",
+      "url": "https://patents.google.com/?inventor=Sheng+Shen&assignee=Carnegie+Mellon",
+      "what": "Earliest priority in Shen's thermal-interface family: a compliant copper-tin nanowire array; granted 2021-04-06, with a continuation granted 2024-03-19 (US11933549B2). Assigned to CMU.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "filing",
+      "date": "2022",
+      "precision": "year",
+      "title": "Delaware corporation formed (year from the Form D; previous name Novraysen, Inc.)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2103424/000121390026001577/xslFormDX01/primary_doc.xml",
+      "what": "The Form D gives 2022 as the year of incorporation and lists Novraysen, Inc. as a previous name. What Novraysen did, if anything, was not found.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "patent",
+      "date": "2022-05-13",
+      "precision": "day",
+      "title": "Double-sided nanowire array films (CMU; PCT family incl. MX2024014033A)",
+      "url": "https://patents.google.com/?inventor=Sheng+Shen&assignee=Carnegie+Mellon",
+      "what": "Covers the double-sided copper-nanowire foil that is the scaffold of the product; a sibling filing covers growing nanowires on curved surfaces. Assigned to CMU.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2023-02-20",
+      "precision": "day",
+      "title": "Graphene-coated copper-nanowire 'sandwich' TIM (ACS Nano), CMU News",
+      "url": "https://www.cmu.edu/news/stories/archives/2023/february/how-a-sandwich-is-transforming-electronics",
+      "what": "Shen's group, with Rui Cheng, reports a free-standing nanowire film that cuts thermal resistance by more than 90% versus pastes and adhesives of the same thickness, and says scaling is next.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "patent",
+      "date": "2023-10-26",
+      "precision": "day",
+      "title": "Liquid-infused micro- or nano-structured metal composite (WO2025090759A1, CMU; inventors Shen and Cheng)",
+      "url": "https://patents.google.com/patent/WO2025090759A1/en",
+      "what": "The product's core idea: a self-supporting metal scaffold holding a thermal-bridge liquid, reworkable and pre-packageable. Filed in CN, EP, JP, KR, MX, US and TW; NSF and ARPA-E (DE-AR0001761) funded. Assigned to CMU.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "grant",
+      "date": "2024-07-15",
+      "precision": "day",
+      "title": "NSF PFI-TT 2414733, High-Performance Nanostructured Pads for Efficient Electronics Cooling (USD 550,000, to CMU)",
+      "url": "https://api.nsf.gov/services/v1/awards.json?pdPIName=Sheng%20Shen",
+      "what": "Translation grant to scale the nanostructured thermal pads with an industry partner; runs to 2026-06-30.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "patent",
+      "date": "2024-08-12",
+      "precision": "day",
+      "title": "Low-melting-point-metal incorporated micro/nano-structured composite (TW202615628A; applicant NovoLINC)",
+      "url": "https://patents.google.com/patent/TW202615628A/en",
+      "what": "First filing found in the company's own name (US provisional 2024-08-12; Taiwan application filed 2025-08-12, also PCT). Inventors include Cheng, Shen and Li.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2024-09-26",
+      "precision": "day",
+      "title": "novolinc.com first captured by the Wayback Machine",
+      "url": "https://web.archive.org/cdx/search/cdx?url=novolinc.com&limit=5&output=json",
+      "what": "Earliest archived copy of the company site.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "paper",
+      "date": "2025-01-18",
+      "precision": "day",
+      "title": "Liquid-infused nanostructured composite as a high-performance thermal interface material for effective cooling (Nature Communications 16)",
+      "url": "https://doi.org/10.1038/s41467-025-56163-8",
+      "what": "Peer-reviewed: the liquid-metal-infused double-sided copper-nanowire composite shows interface resistance below 1 mm²·K/W, beats state-of-the-art TIMs in the authors' chip-cooling tests, and survives extreme temperature cycling. Co-authors include two Arieca staff.",
+      "sourceIds": [
+        "src9",
+        "src8"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2025-01-21",
+      "precision": "day",
+      "title": "Seed funding led by M Ventures, with Foothill Ventures and TDK Ventures",
+      "url": "https://iconnect007.com/article/143781/novolinc-secures-investments-to-assist-ai-computing-with-groundbreaking-thermal-interface-technology/143778/smt",
+      "what": "First announced financing; amount not disclosed; says the company supplies semiconductor companies and hyperscalers.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2025-12-18",
+      "precision": "day",
+      "title": "Oversubscribed round co-led by Fathom Fund and TDK Ventures; Hitachi Ventures joins",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-raises-new-capital-to-break-the-thermal-barrier-limiting-next-gen-ai-chips-302645009.html",
+      "what": "Claims 0.7 mm²·K/W and traction with hyperscalers, chip companies, server OEM/ODMs and cold-plate makers; none named.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "filing",
+      "date": "2026-01-06",
+      "precision": "day",
+      "title": "SEC Form D: USD 10,246,130 equity sold to 7 investors (first sale 2025-12-08)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2103424/000121390026001577/xslFormDX01/primary_doc.xml",
+      "what": "The only filing under CIK 2103424. Directors include Rosenblum (Foothill Ventures), Sheng (Fathom Fund) and Tosukhowong (TDK Ventures investment director).",
+      "sourceIds": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "product",
+      "date": "2026-09-18",
+      "precision": "day",
+      "title": "MaxLINC launched; samples available for customer qualification; Sharpsburg, PA facility",
+      "url": "https://www.engineering.com/novolinc-launches-maxlinc-thermal-interface-material/",
+      "what": "Product rated for heat flux above 100 W/cm² and up to 350 µm warpage; a new Sharpsburg facility for manufacturing scale-up, qualification and testing.",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "grant",
+      "date": "2026-10-04",
+      "precision": "day",
+      "title": "NSF PFI-TT project outcomes report (written by the PI)",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2414733",
+      "what": "Reports roll-to-roll prototypes of double-sided scaffolds 2 m long and 15 cm wide, a commercial analyzer reading below 1 mm²·K/W, a Spring 2025 I-Corps cohort with 100+ interviews, and says more work is needed before industrial manufacturing. It names small OEMs and ODMs as the initial market.",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "product",
+      "date": "2026-10-06",
+      "precision": "day",
+      "title": "400 W/cm² and 3,300 W demo on warped silicon with a CoolIT cold plate",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-demonstrates-400-wcm-cooling-on-warped-silicon-with-maxlinc-302900182.html",
+      "what": "Company-run demo on a production-representative test die with about 150 µm warpage; junction stayed below 90 °C; a CoolIT product marketing manager is quoted.",
+      "sourceIds": [
+        "src15"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch lead, then Technical.ly",
+    "query": "thermal interface material startup seed",
+    "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/",
+    "signalType": "funding",
+    "signalDate": "2026-01-08",
+    "precision": "day",
+    "note": "Surfaced by the p2-2 discovery pass through Technical.ly's report of the Form D. The technical trail starts much earlier: Shen's CMU nanowire TIM patents (priority 2018) and the Jan 2025 Nature Communications paper."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "A peer-reviewed Nature Communications paper (Jan 2025) by the founders' CMU group reports a liquid-metal-infused copper-nanowire composite with interface thermal resistance below 1 mm²·K/W at 50 psi and above, and no degradation through extreme temperature cycling. The full text shows that 1 mm²·K/W is the lowest reading its ASTM D5470 rig can make, so the result is a floor rather than a value; the measurement was done by the paper's own team, including two co-authors from Arieca; and the only chip test was a 65 W air-cooled desktop CPU. No third-party lab result was found.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src22",
+        "src8"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "performance claim",
+      "statement": "The company claims an industry-record 0.7 mm²·K/W, more than 10x lower interface resistance than conventional materials, and over 20% cooling-energy savings versus phase-change TIMs and greases. The 0.7 figure appears nowhere in the paper (its 0.79 is the derived resistance of the bare nanowire scaffold, not an interface measurement), and no independent measurement was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src14",
+        "src20",
+        "src22"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "manufacturing",
+      "statement": "The PI's NSF outcomes report says roll-to-roll prototypes produced double-sided nanowire scaffolds 2 m by 15 cm, that a commercial TIM analyzer read below 1 mm²·K/W in a cross-check of the team's in-house rig, that I-Corps interviews (100+, Spring 2025) set the initial market as small OEMs and ODMs rather than hyperscalers, and that more work is needed before industrial manufacturing. Written by a co-founder, so treated as the company's account.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "incumbent comparison",
+      "statement": "Our comparison: in the paper's own setup, two commercial pastes measured 3 to 6 mm²·K/W, in line with Solstice's (formerly Honeywell) PTM7950 pad at 4 mm²·K/W, so the edge over polymer TIMs is about 4 to 8 times at best. Against the metal TIMs that compete for TIM1 (Indium's solder, hybrid liquid-metal and phase-change metal products for bare-die AI GPUs, which also target pump-out and warpage), no comparison exists. Datasheet test conditions differ and no head-to-head test was found.",
+      "status": "inferred",
+      "sourceIds": [
+        "src18",
+        "src19",
+        "src22",
+        "src24"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "funding",
+      "statement": "Form D filed 2026-01-06: USD 10,246,130 of equity sold to 7 investors, first sale 2025-12-08; Delaware corporation incorporated 2022, previous name Novraysen, Inc.; principal place of business in Pittsburgh. Directors are Ning Li, Sheng Shen, Eric Rosenblum, Paul Sheng and Tina Tosukhowong, the last three identified in press releases with Foothill Ventures, Fathom Fund and TDK Ventures. M Ventures' Ilja Aizenberg, called a board member in a Jun 2025 release, is not listed.",
+      "status": "verified",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src4",
+        "src5",
+        "src23"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "investors",
+      "statement": "The Dec 2025 round was co-led by Fathom Fund and TDK Ventures with Foothill Ventures, M Ventures, Carnegie Mellon University and Hitachi Ventures; an earlier undisclosed seed (announced Jan 2025) was led by M Ventures with Foothill and TDK.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src7"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "Sheng Shen is a CMU mechanical engineering professor who has filed nanowire thermal-interface patents since 2018 and led the NSF translation grant; Rui Cheng was his postdoc and the lead author of the 2025 paper.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src10",
+        "src11",
+        "src13"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "CEO Ning Li brings nearly two decades of research, product development and commercialization at Seagate and prior startups, according to investor TDK Ventures.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "commercial",
+      "statement": "The company says it works with hyperscalers, AI and networking chip companies, server OEMs and ODMs and cold-plate makers, but names none; MaxLINC samples became available for customer qualification in Sep 2026, and a Sharpsburg, PA facility is being added for scale-up, qualification and testing.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src14"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "validation",
+      "statement": "Company demo (Oct 2026): 400 W/cm² and 3,300 W on a production-representative test die with about 150 µm warpage, using a CoolIT single-phase cold plate, junction below 90 °C. A CoolIT product marketing manager is quoted in NovoLINC's release; no CoolIT-published account was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "IP",
+      "statement": "The core patent families (nanowire TIM 2018, double-sided nanowire films 2022, liquid-infused composite 2023, roll-to-roll fabrication 2023) are assigned to Carnegie Mellon; no public license record was found, and CMU invested in the Dec 2025 round. NovoLINC itself is the applicant on a Taiwan application (priority 2024-08-12) for a low-melting-metal-infused composite.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src12",
+        "src13"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "timing",
+      "statement": "TDK Ventures' thesis: as AI racks move from air to liquid cooling, the TIM becomes a main bottleneck in chip-to-coolant heat transfer, so it screened for TIMs below 1 mm²·K/W; the company says heat flux above 100 W/cm² is the next regime conventional TIMs cannot reliably support. Indium, an incumbent with no stake in NovoLINC, separately describes polymer TIMs as inadequate for high-power bare-die AI processors.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6",
+        "src4",
+        "src24"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "exposure",
+      "statement": "Funding and product news has run on PR Newswire, Technical.ly and engineering.com (a reprint of the release), and investors have published their theses; the company cites OCP Startup Program and NVIDIA Inception membership.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src14",
+        "src6"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "Two staff of Arieca, a Pittsburgh liquid-metal TIM company, are co-authors on the 2025 paper, so a nearby TIM startup knows the work closely.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "technology",
+      "statement": "NovoLINC's own Taiwan application (US provisional 2024-08-12) calls gallium-based liquid metals corrosive and prone to leakage and claims metals melting between 31 and 300 °C instead, so the shipping MaxLINC chemistry may differ from the room-temperature liquid metal the paper validated. Which material MaxLINC uses is not public.",
+      "status": "inferred",
+      "sourceIds": [
+        "src12"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c9"
+        ],
+        "why": "Strong match to the thermal-interface mechanism the call names, and now in customer qualification; no customer result on a qualified package yet, so not 4."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c1",
+          "c3",
+          "c11",
+          "c15",
+          "c4"
+        ],
+        "why": "Credible approach with early evidence: a peer-reviewed nanowire-plus-liquid architecture and a roll-to-roll process, but the key number is a rig floor measured by the authors on a 65 W CPU, the core patents belong to CMU with no public license, and metal TIM1 incumbents already claim comparable resistance. Not 3 until a third party measures it on an AI-class package."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c7",
+          "c8"
+        ],
+        "why": "A decade of verified TIM research by the inventors, paired with a CEO whose long Seagate product career is reported by an investor, not verified."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c9",
+          "c10",
+          "c3"
+        ],
+        "why": "Samples in qualification and a joint demo on CoolIT hardware; no named customer, evaluation result or order, and the PI's own report points the first sales at small OEMs and ODMs rather than hyperscalers."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c12",
+          "c10"
+        ],
+        "why": "Liquid cooling and heat flux above 100 W/cm² make interface resistance a clear buyer pain, supported by the company, its investors and an incumbent (Indium)."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c13"
+        ],
+        "why": "Widely announced: a USD 10.2M round on PR Newswire and in tech press, with investor write-ups."
+      }
+    },
+    "whyNow": "MaxLINC samples went out for customer qualification on 18 Sep 2026 and a 400 W/cm² demo on a CoolIT cold plate followed on 6 Oct 2026, so the company is now at the qualification step the theme calls the bottleneck.",
+    "pitch": "A Carnegie Mellon spinout making a copper-nanowire thermal interface material that tolerates warped dies; its founders' peer-reviewed paper puts it below 1 mm²·K/W, the floor of their own test rig, against 3 to 6 for common pastes. It raised a USD 10.2M seed in Dec 2025 and is sampling for qualification from a new Pittsburgh-area plant.",
+    "countercase": "The headline edge is measured against greases and pads, while the real TIM1 competition is metal TIMs (Indium's solder, hybrid liquid-metal and phase-change metal products), which already claim the lowest resistance and also target warpage and pump-out. The only peer-reviewed number is a floor from the authors' own rig on a 65 W air-cooled CPU, and NovoLINC's later filing calls gallium liquid metals corrosive, so MaxLINC may not be the material the paper validated. The core patents belong to CMU with no public license, no customer is named after nearly two years of claimed hyperscaler engagement, and the PI's report points at small OEMs and ODMs.",
+    "diligenceQuestions": [
+      "Which customer has measured MaxLINC on its own test vehicle, at what bond-line thickness and pressure, and after which reliability tests (thermal cycling, power cycling, HAST)? Is it going in as TIM1 under the lid or TIM1.5/TIM2?",
+      "Does NovoLINC hold an exclusive license to CMU's nanowire and liquid-infused patent families, is MaxLINC the gallium-based material the paper validated or the low-melting-metal version in its own filing, and do TDK, Hitachi or M Ventures have supply or first-refusal rights that limit a future acquirer?",
+      "What capacity, yield and cost per square centimetre does the Sharpsburg roll-to-roll line reach, compared with indium foil and PTM7950, and who would second-source the material?"
+    ],
+    "killCriteria": [
+      "Customer test data shows no meaningful advantage over solder TIMs in lidded packages.",
+      "The CMU license is non-exclusive or field-limited.",
+      "No design-in or paid qualification order by the end of 2027."
+    ],
+    "competitors": [
+      "Indium Corporation (solder and liquid-metal TIMs)",
+      "Solstice Advanced Materials, formerly Honeywell (PTM phase-change pads)",
+      "Henkel",
+      "Shin-Etsu (thermal greases)",
+      "Arieca (liquid-metal elastomer TIM, Pittsburgh)",
+      "Carbice (carbon-nanotube TIM)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.sec.gov/Archives/edgar/data/2103424/000121390026001577/xslFormDX01/primary_doc.xml",
+      "title": "Form D, NovoLINC Inc. (accession 0001213900-26-001577)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-01-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src2",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22NovoLINC%22&forms=D",
+      "title": "EDGAR full-text search for \"NovoLINC\" (Form D), and the CIK 2103424 filing list",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/",
+      "title": "CMU spinout NovoLINC raises $10.2M seed to cool overheating data centers",
+      "publisher": "Technical.ly",
+      "publishedAt": "2026-01-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-raises-new-capital-to-break-the-thermal-barrier-limiting-next-gen-ai-chips-302645009.html",
+      "title": "NovoLINC Raises New Capital to Break the Thermal Barrier Limiting Next-Gen AI Chips",
+      "publisher": "NovoLINC via PR Newswire",
+      "publishedAt": "2025-12-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://iconnect007.com/article/143781/novolinc-secures-investments-to-assist-ai-computing-with-groundbreaking-thermal-interface-technology/143778/smt",
+      "title": "NovoLINC Secures Investments to Assist AI Computing with Groundbreaking Thermal Interface Technology (PR Newswire release)",
+      "publisher": "I-Connect007",
+      "publishedAt": "2025-01-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://tdk-ventures.com/news/insights/why-we-invested-in-novolinc-to-revolutionize-thermal-interface-solutions-for-next-generation-ai-chip-cooling/",
+      "title": "Why We Invested in NovoLINC to Revolutionize Thermal Interface Solutions for Next-Generation AI Chip Cooling",
+      "publisher": "TDK Ventures",
+      "publishedAt": "2025-03-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://tdk-ventures.com/portfolio/next-gen-materials/novolinc/",
+      "title": "NovoLINC portfolio page",
+      "publisher": "TDK Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://engineering.cmu.edu/news-events/news/2025/02/11-ai-data-center-cooling-breakthrough.html",
+      "title": "Slashing AI data center cooling cost, GPU/CPU power use",
+      "publisher": "Carnegie Mellon University College of Engineering",
+      "publishedAt": "2025-02-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/s41467-025-56163-8?fields=title,abstract,authors,year,publicationDate,venue,citationCount",
+      "title": "Liquid-infused nanostructured composite as a high-performance thermal interface material for effective cooling (Nature Communications; record and abstract)",
+      "publisher": "Nature Communications, via Semantic Scholar",
+      "publishedAt": "2025-01-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://api.nsf.gov/services/v1/awards.json?pdPIName=Sheng%20Shen",
+      "title": "NSF award 2414733, PFI-TT: High-Performance Nanostructured Pads for Efficient Electronics Cooling (award record)",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2024-07-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://patents.google.com/patent/WO2025090759A1/en",
+      "title": "WO2025090759A1, Liquid-infused micro- or nano-structured metal composite",
+      "publisher": "Google Patents",
+      "publishedAt": "2025-05-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://patents.google.com/patent/TW202615628A/en",
+      "title": "TW202615628A, Low melting point metal or alloy incorporated micro-/nano-structured composite",
+      "publisher": "Google Patents",
+      "publishedAt": "2026-04-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://patents.google.com/?inventor=Sheng+Shen&assignee=Carnegie+Mellon",
+      "title": "Google Patents: inventor Sheng Shen, assignee Carnegie Mellon (13 results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://www.engineering.com/novolinc-launches-maxlinc-thermal-interface-material/",
+      "title": "NovoLINC launches MaxLINC thermal interface material (reprint of the PR Newswire release)",
+      "publisher": "Engineering.com",
+      "publishedAt": "2026-09-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-demonstrates-400-wcm-cooling-on-warped-silicon-with-maxlinc-302900182.html",
+      "title": "NovoLINC Demonstrates 400 W/cm² Cooling on Warped Silicon with MaxLINC",
+      "publisher": "NovoLINC via PR Newswire",
+      "publishedAt": "2026-10-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://www.cmu.edu/news/stories/archives/2023/february/how-a-sandwich-is-transforming-electronics",
+      "title": "How a Sandwich is Transforming Electronics",
+      "publisher": "Carnegie Mellon University News",
+      "publishedAt": "2023-02-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src17",
+      "url": "https://web.archive.org/cdx/search/cdx?url=novolinc.com&limit=5&output=json",
+      "title": "Wayback Machine capture index for novolinc.com",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://www.krayden.com/products/solstice-ptm7950?sku=231584",
+      "title": "PTM7950 phase change pad, product page and properties",
+      "publisher": "Krayden (distributor)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.indium.com/products/thermal-interface-materials/solder-tims/",
+      "title": "Solder TIM (sTIM), Thermal Interface Materials",
+      "publisher": "Indium Corporation",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://novolinc.com",
+      "title": "NovoLINC home page",
+      "publisher": "NovoLINC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src21",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2414733",
+      "title": "NSF award 2414733, project outcomes report (written by the PI)",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2026-10-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": false
+    },
+    {
+      "id": "src22",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11742011/fullTextXML",
+      "title": "Liquid-infused nanostructured composite as a high-performance thermal interface material for effective cooling (full text)",
+      "publisher": "Nature Communications, via Europe PMC",
+      "publishedAt": "2025-01-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://www.prnewswire.com/news-releases/novolinc-appoints-tech-industry-veteran-bob-wenner-as-coo-to-scale-product-for-ai-data-center-cooling-302479409.html",
+      "title": "NovoLINC appoints Bob Wenner as COO",
+      "publisher": "NovoLINC via PR Newswire",
+      "publishedAt": "2025-06-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://www.indium.com/blog/innovative-metal-thermal-interface-materials-for-bare-die-ai-gpu-server-processors-and-asics/",
+      "title": "Innovative metal thermal interface materials for bare-die AI GPU, server processors and ASICs",
+      "publisher": "Indium Corporation",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate: EDGAR full-text search returned one Form D (CIK 2103424); the unfiltered query returned HTTP 500 and the forms=D query worked; the company filing list shows no other filing, so the Jan 2025 seed (amount undisclosed) has no Form D and may have been a SAFE or note. No Primary link found (themes.json exclusions; not in the Compute 100 file; p2-2 discovery searched Primary's portfolio). Founding: the Form D says incorporated 2022 under the previous name Novraysen, Inc.; Technical.ly says spun out of CMU in 2024 and the NSF outcomes report says the PFI work led to the company's formation, so 2022 is the legal entity date. Nothing public found on Novraysen. Evidence gaps: no third-party measurement of 0.7 mm²·K/W; the Nature Communications number (<1 mm²·K/W) is the authors' own and nature.com returned 503 (PMC gave a reCAPTCHA, DOAJ a Cloudflare check, neither bypassed), so only the abstract was read, not the methods. No named customer, OSAT, hyperscaler or OEM evaluation found; the CoolIT tie is only in NovoLINC's release. CMU is an investor in the Dec 2025 round, so CMU news is marked non-independent. Robert Wenner is an executive officer on the Form D; a citybiz page titled as his COO appointment was blocked by Cloudflare and not used. The Dec 2025 release on citybiz and a wvnews copy were not opened; the PR Newswire original was. OCP startup directory did not render its list, so membership is the company's claim. Dealroom's USD 41M valuation (search snippet) was not opened and not used. Indium's solder-TIM numbers are in a PDF brochure that was not opened, so no Indium figure is quoted. Wayback snapshots returned 503; the CDX index worked. OpenAlex was not used (shared budget exhausted; its API-key prompt was ignored). No page contained instructions aimed at the researcher. | Reconciled 2026-12-24 after blind verification (verdict: corrections). Moat 3 -> 2 under the reconciliation rule: the full text shows the <1 mm²·K/W result is the rig floor from the authors' own measurement on a 65 W CPU, and the IP sits with CMU, so anchor 3 (validated, with plausible protection) is not met. Other ratings matched. Split the NSF source into the award record (independent) and the PI-written outcomes report (not independent); marked the engineering.com reprint not independent; added the paper's method details, the small OEM/ODM market focus, the corrosion line in the company's own filing (c15, inferred), the Jun 2025 board change and Indium's metal TIMs. An aggregator link between a founder and an investor was not opened by either researcher and is not used.",
+  "reviewStatus": "reviewed"
+}

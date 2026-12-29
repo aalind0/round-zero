@@ -1,0 +1,804 @@
+{
+  "id": "vertical-semiconductor",
+  "name": "Vertical Semiconductor",
+  "kind": "company",
+  "aliases": [
+    "Vertical Semiconductor Inc. (as named by SiliconANGLE)",
+    "Vertical Semi"
+  ],
+  "website": "https://www.verticalsemi.com/",
+  "oneLine": "Vertical gallium-nitride FinFET power transistors, 100 V to 1.2 kV, made on 200 mm engineered substrates in CMOS foundries.",
+  "hq": {
+    "city": "Cambridge",
+    "region": "MA",
+    "country": "US",
+    "sourceIds": [
+      "src6",
+      "src8"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src7",
+      "src10",
+      "src8"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Cynthia Liao",
+      "role": "CEO and co-founder",
+      "background": "Business administration degree (Western University, Ontario); about ten years in energy infrastructure and energy and climate policy; MIT Sloan Fellows MBA (2024). Says she does not have a power electronics background; met the co-founders through an MIT class in 2023.",
+      "sourceIds": [
+        "src7",
+        "src8",
+        "src16"
+      ]
+    },
+    {
+      "name": "Joshua Perozek",
+      "role": "CTO and co-founder",
+      "background": "PhD, MIT EECS (February 2025, advisor Tomás Palacios) on scalable vertical GaN power devices, including vertical finFETs made on 8-inch substrates with a CMOS-compatible flow. Co-author of the award-winning 2019 vertical GaN FinFET letter and the 2020 first demonstration on an engineered substrate; earlier papers (2016-17) on GaN transistors across 200 mm silicon wafers. Moved the process to MIT Lincoln Laboratory, which made the first 200 mm GaN finFETs.",
+      "sourceIds": [
+        "src13",
+        "src12",
+        "src7",
+        "src11"
+      ]
+    },
+    {
+      "name": "Tomás Palacios",
+      "role": "Co-founder and advisor",
+      "background": "MIT professor whose GaN group developed the vertical GaN FinFET over about a decade; inventor on MIT's exclusively licensed vertical GaN transistor patent (ARPA-E funded).",
+      "sourceIds": [
+        "src7",
+        "src9",
+        "src14",
+        "src15"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-4",
+      "fit": "direct",
+      "mechanism": "GaN devices for data-center power: 1,200 V switches for medium-voltage-to-800 V DC conversion and 100 V switches for the low side of 800 V-to-rack and board conversion.",
+      "rationale": "A transistor supplier, not a converter maker. Its Gen 1 voltage classes (1,200, 650 and 100 V) map to the grid-to-rack stage (solid-state transformers and 800 V front ends) and the rack-to-board stage (an 800:1 converter needs a 1,200 V high-side and 100 V low-side switch, per the CEO). Nothing in its line-up addresses the board-to-package step to about 1 V. No converter maker or hyperscaler is named as a partner."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src3",
+      "src2",
+      "src20"
+    ],
+    "note": "USD 11M seed led by Playground Global (Oct 2025). No later equity round reported, and no Form D found under the name on EDGAR. The CHIPS R&D award (up to USD 73M) is a letter of intent, not a final award; if finalised, Commerce takes a minority, non-voting equity stake as a condition. That is a government award, not a priced venture round, but a large Series A is likely to follow."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 11000000,
+      "currency": "USD",
+      "date": "2025-10-15",
+      "precision": "day",
+      "investors": [
+        "Playground Global (lead)",
+        "JIMCO Technology Fund",
+        "milemark capital",
+        "Shin-Etsu Chemical"
+      ],
+      "sourceIds": [
+        "src2",
+        "src3"
+      ]
+    },
+    {
+      "kind": "loi",
+      "stage": null,
+      "amount": 73000000,
+      "currency": "USD",
+      "date": "2026-10-22",
+      "precision": "day",
+      "investors": [
+        "US Department of Commerce, CHIPS R&D Office: letter of intent for up to this amount, not a final award; Commerce would take a minority non-voting equity stake as a condition"
+      ],
+      "sourceIds": [
+        "src5",
+        "src4"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2014-06-27",
+      "precision": "day",
+      "title": "MIT patent family 'Structures for nitride vertical transistors' (Palacios, Sun), granted as US10256352B2 in 2019",
+      "url": "https://patents.google.com/patent/US10256352B2/en",
+      "what": "Vertical III-nitride transistor with a gate wrapped around a narrow channel; made under ARPA-E grant DE-AR0000452. MIT's licensing office lists the case (17168) as exclusively licensed without naming the licensee. Expected expiry 2035.",
+      "sourceIds": [
+        "src15",
+        "src14"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2017-01-09",
+      "precision": "day",
+      "title": "Perozek et al., AlGaN/GaN transistor structure across a 200 mm Si(111) substrate (J. Phys. D)",
+      "url": "https://doi.org/10.1088/1361-6463/aa5208",
+      "what": "The future CTO's early work on GaN on 200 mm silicon wafers, the wafer size the company now builds on.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2019-01",
+      "precision": "month",
+      "title": "Zhang, Sun, Perozek, ..., Palacios: Large-area 1.2 kV GaN vertical power FinFETs with a record switching figure of merit (IEEE Electron Device Letters)",
+      "url": "https://ieeexplore.ieee.org/document/9147090",
+      "what": "1.2 kV, 5 A vertical GaN FinFETs on GaN substrates; switching figure of merit benchmarked ahead of silicon and SiC devices. Won the 2019 IEEE Electron Devices Society George E. Smith Award (announced July 2020). The link is the IEEE award editorial.",
+      "sourceIds": [
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2020-06",
+      "precision": "month",
+      "title": "Zubair, Perozek, Niroula, Aktas, Odnoblyudov, Palacios: First demonstration of GaN vertical power FinFETs on engineered substrate (Device Research Conference)",
+      "url": "https://doi.org/10.1109/drc50226.2020.9135176",
+      "what": "First move of the device off costly bulk GaN onto an engineered substrate, the basis of the company's 200 mm route.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2021-05-30",
+      "precision": "day",
+      "title": "Palacios et al., GaN 2.0: power FinFETs, complementary gate drivers and low-cost vertical devices (ISPSD 2021)",
+      "url": "https://doi.org/10.23919/ispsd50666.2021.9452205",
+      "what": "Invited overview at the main power-device conference of the group's FinFET and low-cost vertical GaN work, with Perozek as co-author.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "paper",
+      "date": "2024-12-01",
+      "precision": "day",
+      "title": "Perozek and Palacios: Self-aligned fabrication of vertical, fin-based structures (J. Vac. Sci. Technol. B)",
+      "url": "https://doi.org/10.1116/6.0004047",
+      "what": "A self-aligned process for narrow vertical fins, the step that makes the FinFET manufacturable.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "thesis",
+      "date": "2025-02",
+      "precision": "month",
+      "title": "Perozek, PhD thesis: Novel structures for scalable vertical gallium nitride power devices (MIT)",
+      "url": "https://dspace.mit.edu/entities/publication/af852e1c-5489-4198-9d1a-9de00b7a6735",
+      "what": "Shows vertical GaN finFETs fabricated on 8-inch substrates with a fully CMOS-compatible flow, plus record high-aspect-ratio fin diodes toward GaN superjunctions.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2025-10-15",
+      "precision": "day",
+      "title": "verticalsemi.com first archived by the Wayback Machine",
+      "url": "https://web.archive.org/cdx/search/cdx?url=verticalsemi.com&output=json&limit=5&fl=timestamp,original,statuscode",
+      "what": "First capture is the day of the seed announcement: the company was in stealth for its first year.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2025-10-15",
+      "precision": "day",
+      "title": "USD 11M seed led by Playground Global",
+      "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/",
+      "what": "Seed with JIMCO, milemark capital and Shin-Etsu Chemical; the company said it had shown devices on 8-inch wafers and planned prototype sampling by end-2025 and an integrated solution in 2026.",
+      "sourceIds": [
+        "src3",
+        "src2"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2025-10-22",
+      "precision": "day",
+      "title": "Compound Semiconductor feature: the vertical GaN transistor, time for take-off",
+      "url": "https://compoundsemiconductor.net/article/122797/The_vertical_GaN_transistor_Time_for_take-off",
+      "what": "Editor's profile: incorporated after the founders graduated in summer 2024, six employees, foundry model on 200 mm engineered substrates; notes earlier start-up attempts at vertical GaN failed.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "program",
+      "date": "2026-04-07",
+      "precision": "day",
+      "title": "Joins MIT.nano's START.nano program (16-company cohort)",
+      "url": "https://news.mit.edu/2026/sixteen-new-startnano-companies-developing-hard-tech-solutions-with-mitnano-0407",
+      "what": "Uses MIT.nano facilities for fast iteration on devices.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "talk",
+      "date": "2026-09-17",
+      "precision": "day",
+      "title": "Power Electronics News interview with the CEO",
+      "url": "https://www.powerelectronicsnews.com/power-corner-scaling-vertical-gan-finfets-on-an-engineered-substrate/",
+      "what": "Gen 1 at 1,200, 650 and 100 V; targets 50% lower specific on-resistance than current vertical GaN; testing is all internal; engineering samples early 2027 and qualified, packaged products with gate drive by end-2027; working with unnamed alpha customers.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "press",
+      "date": "2026-09-24",
+      "precision": "day",
+      "title": "DCD analysis: Can we power it? Yes we GaN",
+      "url": "https://www.datacenterdynamics.com/en/analysis/can-we-power-it-yes-we-gan/",
+      "what": "CEO says it is scaling with an unnamed commercial foundry partner and buys GaN epiwafers on a non-GaN engineered substrate; the same piece covers onsemi's competing vertical GaN.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "grant",
+      "date": "2026-10-22",
+      "precision": "day",
+      "title": "CHIPS R&D Office letter of intent for up to USD 73M",
+      "url": "https://www.nist.gov/news-events/news/2026/10/department-commerce-announces-letters-intent-4-companies-389-million-rd",
+      "what": "One of four letters of intent (USD 389M total, with Helion, Commonwealth Fusion and Sibelco). Funds vertical GaN R&D and a 2.5 MW AI rack demonstration with unnamed commercial partners; Commerce takes a minority non-voting equity stake if awarded.",
+      "sourceIds": [
+        "src5",
+        "src4",
+        "src6"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "press",
+      "date": "2026-12-03",
+      "precision": "day",
+      "title": "Founders' article in Compound Semiconductor: Vertical GaN for megawatt racks",
+      "url": "https://compoundsemiconductor.net/article/126051/Vertical_GaN_for_megawatt_racks",
+      "what": "Company-authored: maps the device to solid-state transformers, 800 V DC-DC converters and solid-state breakers; next milestone is launch from a qualified commercial production facility.",
+      "sourceIds": [
+        "src10"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch lead, confirmed on SiliconANGLE",
+    "query": "vertical GaN startup seed AI data center",
+    "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/",
+    "signalType": "funding",
+    "signalDate": "2025-10-15",
+    "precision": "day",
+    "note": "Surfaced by the p2-4 discovery pass from its seed announcement; also listed in p2-2 through MIT's START.nano cohort. The technical trail starts much earlier: an MIT patent filed in 2014 and the award-winning 2019 vertical GaN FinFET letter co-authored by the future CTO."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Makes vertical GaN FinFETs that use only n-type GaN (no p-GaN in the channel, no epitaxial regrowth) and are normally-off, on 200 mm engineered substrates in a CMOS-compatible flow; Gen 1 devices at 1,200, 650 and 100 V. Its Gen 1 performance figures (50% lower specific on-resistance than current vertical GaN, 1 MHz switching) are targets, not measurements.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "validation",
+      "statement": "The 2019 IEEE Electron Device Letters paper by the Palacios group (first author Yuhao Zhang; the CTO is third author) showed 1.2 kV, 5 A vertical GaN power FinFETs on bulk GaN with a record switching figure of merit and won the 2019 EDS George E. Smith Award.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "technology origin",
+      "statement": "The group showed vertical GaN FinFETs on an engineered substrate in 2020 (Device Research Conference) and published a self-aligned fin process in 2024; the CTO's 2025 MIT thesis reports vertical finFETs fabricated on 8-inch substrates with a fully CMOS-compatible flow, but no device data from the company's engineered-substrate platform has been published.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src13"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "IP",
+      "statement": "MIT's licensing office lists its vertical GaN transistor invention (case 17168, Palacios and Sun; US10256352B2, ARPA-E funded, expiring 2035) as exclusively licensed, without naming the licensee. That Vertical holds it is our inference from the founders; no patent or application assigned to Vertical Semiconductor was found.",
+      "status": "inferred",
+      "sourceIds": [
+        "src14",
+        "src15",
+        "src21"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "team",
+      "statement": "The CTO did his PhD on scalable vertical GaN under Palacios and moved the process to MIT Lincoln Laboratory's 200 mm line; the CEO came from ten years in energy infrastructure and policy and an MIT Sloan Fellows MBA, without power electronics experience.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src8",
+        "src13"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "funding",
+      "statement": "Raised an USD 11M seed in October 2025 led by Playground Global, with JIMCO Technology Fund, milemark capital and Shin-Etsu Chemical.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src2"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "government",
+      "statement": "On 2026-10-22 Commerce signed a letter of intent for up to USD 73M in CHIPS R&D funding for vertical GaN and a 2.5 MW AI rack demonstration; the award is not final and comes with a minority, non-voting government equity stake.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "commercial",
+      "statement": "As of September 2026 all device testing was internal; the company says it works with unnamed early alpha customers and an unnamed commercial foundry partner, and targets engineering samples in early 2027 and qualified products by end-2027. The rack demonstration's commercial partners are not named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9",
+        "src8",
+        "src4"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "execution",
+      "statement": "The schedule has slipped about a year on the company's own dated statements: in October 2025 it planned prototype sampling by end-2025 and an integrated solution in 2026; in September 2026 it gave early 2027 for engineering samples and end-2027 for qualified products.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src9"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "power chain",
+      "statement": "The company positions its 1,200 V devices for solid-state transformers and 800 V front ends and its 100 V devices for the low side of 800:1 conversion, and plans to serve stages from medium voltage down to about 1 V over time.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "competition",
+      "statement": "onsemi unveiled vertical GaN-on-GaN devices in October 2025, sampling 700 V and 1,200 V parts to early-access customers from its Syracuse fab and citing 130+ patents, and in September 2026 was about a year from mass production, roughly a year ahead of Vertical's target. onsemi had bought the fab of NexGen Power Systems, a vertical GaN start-up that stopped operating at the end of 2023.",
+      "status": "verified",
+      "sourceIds": [
+        "src17",
+        "src18",
+        "src8"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "timing",
+      "statement": "Data centers are moving to 800 V DC for megawatt racks (Nvidia from 2027, per DCD); an onsemi GaN executive expects GaN to ramp into data-center mass production in 2026-27, and Commerce picked vertical GaN for a CHIPS R&D award.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src5"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "exposure",
+      "statement": "Widely covered: Reuters, SiliconANGLE, DCD and Compound Semiconductor on the seed, and a Department of Commerce announcement for the CHIPS letter of intent.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src5",
+        "src8",
+        "src7"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "stage",
+      "statement": "No Form D or other EDGAR filing by the company exists (full-text search and company search return nothing), and no Series A was reported as of 2026-12-24.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src22"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "countercase",
+      "statement": "At least two vertical GaN start-ups have failed and been absorbed by incumbents with fabs: NexGen (fab and IP to onsemi) and Odyssey Semiconductor (assets to Power Integrations, July 2024). Compound Semiconductor's editor says earlier efforts were held back by small, costly native GaN substrates; the CEO concedes SiC has about a ten-year head start at high voltage and that field reliability will decide adoption.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src9",
+        "src18",
+        "src23"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c10",
+          "c7"
+        ],
+        "why": "Strong match to GaN devices for 800 V DC data-center power, a mechanism Primary names; no device has yet run in a data-center converter, so not 4."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c2",
+          "c3",
+          "c4",
+          "c11"
+        ],
+        "why": "Credible approach with strong early evidence: award-winning, peer-reviewed devices on bulk GaN and a 200 mm CMOS-compatible process from the founders' lab, but no published device data on the company's engineered-substrate platform, an MIT license whose holder is unconfirmed, and onsemi with 130+ vertical GaN patents. Not 3 until engineered-substrate device data or the license is sourced."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c5",
+          "c2"
+        ],
+        "why": "The CTO and co-founder built the device and its 200 mm process; the CEO brings energy-infrastructure experience but no power-semiconductor or product-shipping record, so not 4."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c8",
+          "c7"
+        ],
+        "why": "Internal testing only, unnamed alpha customers and partners; the CHIPS letter of intent is a government award, not commercial validation."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c12",
+          "c7"
+        ],
+        "why": "The 800 V DC shift is a clear, dated catalyst with buyer pain; vertical GaN's adoption path still depends on qualification in 2027."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c13"
+        ],
+        "why": "Widely announced through Reuters, trade press and a Commerce Department release."
+      }
+    },
+    "whyNow": "Commerce signed a letter of intent for up to $73M in CHIPS R&D funding on 22 October 2026, and the company targets engineering samples in early 2027, about when onsemi expects vertical GaN mass production.",
+    "pitch": "An MIT spinout turning the Palacios group's award-winning vertical GaN FinFET into 100 V to 1.2 kV power switches made on 200 mm engineered substrates in silicon foundries, aimed at 800 V DC data-center power from the grid to the rack. If it yields, it gives GaN's switching speed at SiC's voltages without a bulk-GaN fab.",
+    "countercase": "Incumbents with fabs absorb vertical GaN start-ups: NexGen's fab went to onsemi, which is about a year from mass production with 130+ patents, and Odyssey's assets went to Power Integrations. Vertical has no published device data on its own engineered-substrate platform, only internal testing, a documented one-year slip, an unconfirmed license and no product for package-level power delivery, while lateral GaN and SiC keep getting cheaper.",
+    "diligenceQuestions": [
+      "What yield, dynamic on-resistance and high-temperature reliability data exist for 200 mm engineered-substrate devices from the foundry partner, compared with the lab's bulk-GaN results, and what is the projected cost per amp against 1,200 V SiC?",
+      "Who are the alpha customers and the commercial partners on the 2.5 MW rack, and which socket do they want first: the SST front end, 800 V-to-50 V, or the 100 V low side?",
+      "Does Vertical hold the exclusive license to MIT case 17168 and related Palacios-group IP, and how do the CHIPS equity condition and the timing of a Series A interact?"
+    ],
+    "killCriteria": [
+      "A priced Series A has already closed (stage gate fails).",
+      "Engineered-substrate devices fail reliability qualification or cannot beat 1,200 V SiC on cost per amp.",
+      "The core MIT license is held by someone else."
+    ],
+    "competitors": [
+      "onsemi (vertical GaN-on-GaN, sampling)",
+      "Wolfspeed and onsemi (SiC MOSFETs)",
+      "Infineon (SiC and lateral GaN)",
+      "Navitas (lateral GaN and SiC for 800 V DC)",
+      "EPC (low-voltage lateral GaN)",
+      "Texas Instruments",
+      "Innoscience (lateral GaN-on-Si capacity)",
+      "Power Integrations (holds Odyssey's vertical GaN IP)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.verticalsemi.com/",
+      "title": "Vertical Semiconductor home page",
+      "publisher": "Vertical Semiconductor",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.verticalsemi.com/articles/vertical-semiconductor-raises-11-million-to-deliver-the-next-wave-of-power-for-ai-chips-and-data-centers-3",
+      "title": "Vertical Semiconductor raises $11 million to deliver the next wave of power for AI chips and data centers",
+      "publisher": "Vertical Semiconductor",
+      "publishedAt": "2025-10-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/",
+      "title": "MIT spinoff Vertical Semiconductor gets $11M to build more power-efficient AI chips",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2025-10-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://www.verticalsemi.com/articles/oct2026-press-release-vertical-semiconductor-73m-loi-crdo",
+      "title": "Vertical Semiconductor signs letter of intent with U.S. Department of Commerce for $73 million in CHIPS funding",
+      "publisher": "Vertical Semiconductor",
+      "publishedAt": "2026-10-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.nist.gov/news-events/news/2026/10/department-commerce-announces-letters-intent-4-companies-389-million-rd",
+      "title": "Department of Commerce announces letters of intent with 4 companies for $389 million of R&D awards",
+      "publisher": "NIST, US Department of Commerce",
+      "publishedAt": "2026-10-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://www.semiconductor-today.com/news_items/2026/oct/vertical-semiconductor-231026.shtml",
+      "title": "Vertical Semiconductor gains $73m in US CHIPS Act funding (rewrite of the company release; the award is a letter of intent)",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2026-10-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://compoundsemiconductor.net/article/122797/The_vertical_GaN_transistor_Time_for_take-off",
+      "title": "The vertical GaN transistor: Time for take-off",
+      "publisher": "Compound Semiconductor (Richard Stevenson, editor)",
+      "publishedAt": "2025-10-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.datacenterdynamics.com/en/analysis/can-we-power-it-yes-we-gan/",
+      "title": "Can we power it? Yes we GaN",
+      "publisher": "DatacenterDynamics",
+      "publishedAt": "2026-09-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://www.powerelectronicsnews.com/power-corner-scaling-vertical-gan-finfets-on-an-engineered-substrate/",
+      "title": "Power Corner: Scaling Vertical GaN FinFETs on an Engineered Substrate (interview with the CEO)",
+      "publisher": "Power Electronics News",
+      "publishedAt": "2026-09-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://compoundsemiconductor.net/article/126051/Vertical_GaN_for_megawatt_racks",
+      "title": "Vertical GaN for megawatt racks (by Cynthia Liao and Joshua Perozek)",
+      "publisher": "Compound Semiconductor",
+      "publishedAt": "2026-12-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://ieeexplore.ieee.org/document/9147090",
+      "title": "Editorial: 2019 Electron Devices Society George E. Smith Award",
+      "publisher": "IEEE Electron Device Letters, vol. 41, no. 8",
+      "publishedAt": "2020-07-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://api.crossref.org/works?query.author=Perozek&rows=60&select=DOI,title,container-title,issued,author&sort=published&order=asc",
+      "title": "Crossref metadata: works with author J. Perozek (2016-2026)",
+      "publisher": "Crossref",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://dspace.mit.edu/entities/publication/af852e1c-5489-4198-9d1a-9de00b7a6735",
+      "title": "Novel Structures for Scalable Vertical Gallium Nitride Power Devices (PhD thesis, J. A. Perozek)",
+      "publisher": "MIT DSpace",
+      "publishedAt": "2025-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://tlo.mit.edu/industry-entrepreneurs/available-technologies/new-structures-gan-vertical-transistors",
+      "title": "New Structures for GaN Vertical Transistors (case 17168)",
+      "publisher": "MIT Technology Licensing Office",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://patents.google.com/patent/US10256352B2/en",
+      "title": "US10256352B2: Structures for nitride vertical transistors",
+      "publisher": "Google Patents",
+      "publishedAt": "2019-04-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://news.mit.edu/2026/sixteen-new-startnano-companies-developing-hard-tech-solutions-with-mitnano-0407",
+      "title": "Sixteen new START.nano companies are developing hard-tech solutions with the support of MIT.nano",
+      "publisher": "MIT News",
+      "publishedAt": "2026-04-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://www.onsemi.com/company/news-media/press-announcements/en/onsemi-unveils-vertical-gan-semiconductors-a-breakthrough-for-ai-and-electrification",
+      "title": "onsemi unveils vertical GaN semiconductors: a breakthrough for AI and electrification",
+      "publisher": "onsemi",
+      "publishedAt": "2025-10-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://eetimes.itmedia.co.jp/ee/articles/2510/30/news117.html",
+      "title": "onsemi develops vertical GaN power semiconductors, samples 700 V and 1200 V parts",
+      "publisher": "EE Times Japan",
+      "publishedAt": "2025-10-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://web.archive.org/cdx/search/cdx?url=verticalsemi.com&output=json&limit=5&fl=timestamp,original,statuscode",
+      "title": "Wayback Machine capture index for verticalsemi.com",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Vertical%20Semiconductor%22&forms=D,D/A&startdt=2024-01-01&enddt=2026-12-24",
+      "title": "EDGAR full-text search: \"Vertical Semiconductor\" in Form D and D/A, 2024-2026 (no results)",
+      "publisher": "US SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://patents.google.com/?assignee=Vertical+Semiconductor&after=priority:20230101",
+      "title": "Google Patents: assignee Vertical Semiconductor, priority 2023 or later (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=vertical+semiconductor&type=&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR company search: vertical semiconductor (no entity)",
+      "publisher": "US SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://semiconductor-today.com/news_items/2024/aug/odyssey-010824.shtml",
+      "title": "Odyssey Semiconductor sells its assets to Power Integrations",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2024-08-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://www.cambridgeday.com/2026/04/17/can-cambridge-keep-startups/",
+      "title": "Can Cambridge keep startups?",
+      "publisher": "Cambridge Day",
+      "publishedAt": "2026-04-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate checks: EDGAR full-text search for \"Vertical Semiconductor\" in Form D/D/A (2024-2026) and for \"Vertical Semi\" returned nothing; the EDGAR company list has no entity of that name. A search across all forms returned six hits, all generic phrases in Coherent and Spectral IP filings (one opened and checked). Searches for the founders' names in Form D returned HTTP 500 repeatedly and were not completed. No Series A, acquisition or listing found in news through 2026-12-24. The CHIPS award is still a letter of intent; no final award found. The government equity stake attached to it is noted but not treated as a priced round. Primary: no link found by web search; not in themes.json exclusions or the Compute 100 file. HQ: press says Cambridge, MA; the company's own releases use Boston. Unverified: Caplight lists a grant from the Northeast Microelectronics Coalition Hub (search snippet only, not confirmed); the engineered substrate is probably Qromis-type QST (the 2020 DRC co-authors Aktas and Odnoblyudov and investor Shin-Etsu suggest it), but no source says so; the foundry partner, alpha customers and 2.5 MW rack partners are not named anywhere; the company's MIT license is not confirmed. The CS founders' article is dated 3 Dec 2026 on its page and 11 Dec on the company site. OpenAlex and Semantic Scholar returned rate limits (OpenAlex asked for an API key, which was not requested); Crossref was used instead, so paper affiliations were not checked. No page contained instructions aimed at AI agents. | Reconciled 2026-12-24 after blind verification (verdict: corrections). Moat 3 -> 2 under the reconciliation rule: the award-winning data are on 2019 bulk-GaN devices, the thesis shows 8-inch fabrication without engineered-substrate device data, Gen 1 figures are targets and the license is unconfirmed, so anchor 3 is not met. Other ratings matched. Added Odyssey/Power Integrations as a second failed vertical GaN start-up, onsemi's mass-production timing, the CTO's authorship position, EDGAR company search; moved c9 (documented slip) and c14 to verified; marked the Semiconductor Today rewrite not independent; dropped the speculative 'seed window closing' line and the 'priced round is close' line from whyNow.",
+  "reviewStatus": "reviewed"
+}

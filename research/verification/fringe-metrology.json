@@ -1,0 +1,100 @@
+{
+  "id": "fringe-metrology",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: adjacent to p2-1. The tool measures surface slope, shape and nanotopography of wafers (Lam finalist listing: die warpage plus macro defect detection for advanced packaging); it does not see buried defects today. The NSF Phase II abstract funds an infrared version to look through silicon at 3D-stacked chips, so the buried-defect fit is a funded plan, not a capability. Geography: Fringe Metrology LLC, 1638 S Research Loop Ste 160, Tucson, AZ (NSF award 2535761, SBIR.gov firm page). Stage: grant-only. EDGAR full-text search for \"Fringe Metrology\" returns 0 hits; no equity round in press, on the company site or in the TLA June 2026 article (the CEO says the team is focused on raising a seed). Not acquired, not public. Portfolio: not in themes.json Primary compute list, not in compute100-private.json, no web result linking Primary to the company. Recency: first visible as a company in the Tech Launch Arizona article of 2022-04-21; site first archived 2023-03-12; activity in the last 12 months (Lam Capital finalist May 2026, NSF Phase II starting 2026-09-01, US 12,768,648 B2 granted 2026-10-20). LLC formation date not checked (state registry not used). An aggregator (village.ai) says founded 2024; it conflicts with the 2022 university article and was not relied on."
+  },
+  "newFacts": [
+    {
+      "statement": "KLA's advanced-packaging product page lists the PWG5 with XT Option for wafer-to-wafer bonding, naming pre-bonding incoming wafer shape metrology, post-bonding wafer shape engineering and post-bonding large void detection as uses, and the irArcher 007 for W2W bonding overlay using short-wave infrared through the substrate. So KLA already sells both what Fringe measures today (pre-bond shape) and a through-silicon infrared bonding measurement like the one Fringe's Phase II plans.",
+      "url": "https://www.kla.com/products/packaging-manufacturing/wafer-inspection-and-metrology-for-advanced-packaging",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Lam Capital's own 2026 competition page files Fringe under 'Industry 4.0' and quotes its pitch as an inspection layer for 3D stacking that measures die warpage and detects macro defects at the same time, for advanced packaging. That is a company-written blurb and goes beyond the GamesBeat one-liner on wafer shape.",
+      "url": "https://www.lamcapital.com/2026-venture-competition",
+      "publishedAt": "2026-05-21",
+      "independent": false
+    },
+    {
+      "statement": "SBIR.gov firm page lists Fringe Metrology LLC with 2 employees, first SBIR award in 2024, and USD 1,505,027 in total SBIR awards (Phase I USD 274,769 plus Phase II USD 1,230,258).",
+      "url": "https://www.sbir.gov/portfolio/2407005",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "NSF award 2535761: initial amendment 2026-08-24, start 2026-09-01, end 2028-08-31 (estimated); USD 312,390 obligated in FY2026 and USD 917,868 in FY2027, total USD 1,230,258. Some aggregator summaries quote only the FY2026 tranche.",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2535761",
+      "publishedAt": "2026-11-24",
+      "independent": true
+    },
+    {
+      "statement": "The TLA June 2026 article says the 2026 Lam competition drew about 250 applicants; GamesBeat says 180+. The record uses 180+.",
+      "url": "https://techlaunch.arizona.edu/news/startup-fringe-metrology-gains-momentum",
+      "publishedAt": "2026-06-24",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: 'Measuring surfaces, big and small'; large-scale metrology to 2.5 m plus the SLA for wafers. Customers/partners logos are Composite Mirror Applications, MTEX and Tech Launch Arizona only." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "FringeShot page: 16 mm aperture prototype, apertures 1-300 mm, lateral resolution 1-65 um, <1 nm RMS absolute repeatability, <5 s measurement, pilot units for preorder with initial deliveries planned for 2026. Supports c5 and c11." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "About page lists Berkson (president and founder, 7 years optical engineering), Hyatt (optical scientist and engineer, 15 years) and Wood (lead software engineer). No semiconductor experience stated." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Describes the display source and aperture stop replacing the point source and reticle, and slope, shape and defects in one measurement. Supports c1 as company_reported." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Blog has three case studies (2022-03-30, 2023-06-12, 2024-11-16), all antenna or telescope mirror work; none on wafers." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SBIR.gov award: Phase II, NSF, USD 1,230,258, award year 2026, Tucson address, solicitation NSF 24-580. Abstract names the 300 mm scale-up and the infrared see-through version." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "NSF API returns both awards; the Phase I record carries the project outcomes report (sub-10 um on a 2.5 m panel, then the SLA, 100 mm prototype, <1 nm RMS over 6x6 mm on a reference flat, <0.01 nm repeatability, low-order calibration in progress). The government record is independent; the outcomes report text is written by the awardee, so c2 is rightly company_reported." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "TLA 2026-06-24: Lam finalist, not selling yet, pursuing Phase II and customer pilots, focused on raising a seed, COO Justin Hyatt and software engineer Jackson Wood. Correctly marked not independent." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Supports c9 and names Hyatt as co-inventor. But it is the same publisher as src9 (Tech Launch Arizona), which licensed the invention to the company; src9 is marked independent false, so src10 should be too. The dated first mention still stands for c9." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Wyant College post of 2023-11-15: Liftoff Award at IdeaFunding on 2023-11-09, funded by Startup Tucson; Berkson invented the system with Steward Observatory senior research associate Justin Hyatt." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "GamesBeat 2026-05-29 lists Fringe Metrology (Arizona) among the finalists: structured light-based surface metrology for wafer shape and surface characterization; 180+ applicants; Lightfinder won." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Google Patents US12768648B2: inventor Joel David Berkson, current assignee Fringe Metrology LLC, provisional 2025-03-19, filed 2026-01-08, US20260287339A1 published 2026-09-24, granted 2026-10-20. Field of invention covers slope, form, roughness, total thickness variation and defect detection." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Semantic Scholar: 38 papers, none with semiconductor, wafer or bonding in the title; two 2019 automatic optical surface inspection papers; six LFAST papers dated 2026-08-21." },
+    { "sourceId": "src16", "exists": true, "supports": "partly", "independentCorrect": true, "note": "KLA US12197137B2 matches the description (stress-free shape of both wafers and the bonded pair to predict overlay and feed back to process tools). 'Filed 2023' is the continuation filing; priority goes back to Dec 2020. The KLA product page (newFacts) is the stronger evidence that KLA already sells pre-bond shape metrology." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reran on 2026-12-24: 0 hits." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CDX index: first capture 2023-03-12 (revisit), first 200 response 2023-03-14." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Mechanism confirmed in the granted patent; the robustness and one-shot claims are the company's." },
+    { "claimId": "c2", "status": "company_reported", "note": "Matches the Phase I outcomes report written by the PI." },
+    { "claimId": "c3", "status": "verified", "note": "NSF and SBIR.gov records match. Start date is 2026-09-01; 2026-08-24 is the award (initial amendment) date." },
+    { "claimId": "c4", "status": "verified", "note": "Phase I title and abstract are on antenna dish metrology." },
+    { "claimId": "c5", "status": "company_reported", "note": "Site and TLA article confirm; no fab, OSAT or toolmaker named anywhere I searched." },
+    { "claimId": "c6", "status": "verified", "note": "GamesBeat and the Lam Capital page both list it; the applicant count differs between sources (180+ vs about 250)." },
+    { "claimId": "c7", "status": "verified", "note": "Paper record and team confirmed. SBIR.gov lists 2 employees, so the third person may be a contractor; the TLA article says the company 'works with' the software engineer." },
+    { "claimId": "c8", "status": "verified", "note": "Assignee and dates confirmed on Google Patents; the 2022 UArizona licence is confirmed by src10." },
+    { "claimId": "c9", "status": "verified", "note": "Dated university article of 2022-04-21 names the startup. The publisher is the licensor, so the source is not independent, but the date of first mention is a checkable fact." },
+    { "claimId": "c10", "status": "company_reported", "note": "TLA article and the Phase I outcomes report both describe the mid-project redirect." },
+    { "claimId": "c11", "status": "company_reported", "note": "Matches the FringeShot page." },
+    { "claimId": "c12", "status": "inferred", "note": "Reasonable. KLA's own page treats pre-bond shape and post-bond void detection as separate steps, which supports the inference." },
+    { "claimId": "c13", "status": "verified", "note": "Supported; the product page is a stronger and more direct source than the patent." },
+    { "claimId": "c14", "status": "verified", "note": "Reran EDGAR: 0 hits. No equity round found." },
+    { "claimId": "c15", "status": "verified", "note": "Also on lamcapital.com's competition page with a company-written blurb; still no dedicated press article found." },
+    { "claimId": "c16", "status": "verified", "note": "Six LFAST papers dated 2026-08-21 on Semantic Scholar." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "Warpage and flatness before hybrid bonding sit on the theme's yield bottleneck, but the tool measures surfaces, not buried defects; the through-silicon infrared version is funded R&D, not shown.", "evidence": ["c3", "c12", "c1", "https://www.lamcapital.com/2026-venture-competition"] },
+    "moat": { "rating": 2, "why": "A company-owned granted patent and sub-nanometre repeatability on a reference flat, but no wafer data yet, and KLA already sells pre-bond shape and SWIR through-substrate bonding tools.", "evidence": ["c8", "c2", "c13", "https://www.kla.com/products/packaging-manufacturing/wafer-inspection-and-metrology-for-advanced-packaging"] },
+    "founder": { "rating": 2, "why": "Deep optical-metrology research (fringe projection, deflectometry, two optical-inspection papers) but no semiconductor, fab or tool-shipping experience on a two-to-three-person team.", "evidence": ["c7", "c16"] },
+    "commercial": { "rating": 1, "why": "Prototype with pilot units offered for preorder and investor interest after Lam; no named semiconductor pilot, evaluation or customer. A finalist slot is not commercial validation.", "evidence": ["c5", "c6", "c11"] },
+    "timing": { "rating": 3, "why": "Hybrid bonding makes wafer shape a bond-overlay and void input, and KLA sells dedicated pre-bond shape metrology for W2W bonding, so the buyer pain is clear; incumbents already serve it.", "evidence": ["c13", "c12", "https://www.kla.com/products/packaging-manufacturing/wafer-inspection-and-metrology-for-advanced-packaging"] },
+    "novelty": { "rating": 2, "why": "Exposure is a finalist list (GamesBeat, Lam's page), university news and grant records; but the Lam event put it in front of hundreds of industry and VC attendees, so not higher.", "evidence": ["c15", "c6"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 2, "blind": 2, "reason": "Same reading: adjacent surface metrology with a funded but unbuilt infrared mode." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Same. I add KLA's product page, which shows the incumbent already sells pre-bond shape and an SWIR through-substrate W2W overlay tool." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Same." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Same; I rest it on KLA's product page rather than its patent." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Same." }
+  ],
+  "countercaseCheck": "Close to the strongest, but it understates the incumbent overlap. A stronger version: KLA already sells, on one product page, both what Fringe measures today (pre-bonding incoming wafer shape on PWG5 XT) and what its Phase II infrared version aims at (post-bond large void detection on PWG5 XT, SWIR through-substrate W2W overlay on irArcher 007). So Fringe must win on speed, resolution or cost against an installed KLA flow, with no wafer data yet, no semiconductor customer, and a two-employee team that pivoted from antenna metrology in 2025.",
+  "verdict": "corrections",
+  "summary": "Gate and all six ratings match the first researcher exactly (2, 2, 2, 1, 3, 2). Corrections are minor: src10 is Tech Launch Arizona, the licensor and the same publisher as src9, so it should be marked not independent; c13's 2023 date is a continuation of a 2020 priority; and the countercase should cite KLA's product page, which already lists pre-bond wafer shape, post-bond void detection and SWIR through-substrate bonding overlay."
+}

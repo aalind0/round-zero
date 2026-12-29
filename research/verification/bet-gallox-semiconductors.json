@@ -1,0 +1,121 @@
+{
+  "id": "gallox-semiconductors",
+  "comparablesChecked": [
+    { "id": "k1", "ok": true, "note": "Infineon release (2 Mar 2023): definitive agreement to acquire GaN Systems for USD 830M; more than 200 employees. Amount, date (signing), type and announced basis confirmed." },
+    { "id": "k2", "ok": true, "note": "Transphorm 8-K exhibit 99.1 (10 Jan 2024 PST): Renesas to pay USD 5.10 a share in cash, valuing Transphorm at about USD 339M. Confirmed. Transphorm was already Nasdaq-listed, so this was a take-private of a small public company." },
+    { "id": "k3", "ok": true, "note": "Navitas 8-K exhibit (15 Aug 2022): about USD 100M cash, 24.9M shares and up to USD 25M earn-out. Navitas 10-K Note 18 gives total merger consideration of USD 244.0M (the same 10-K's MD&A says USD 246.2M; immaterial). Filing basis and date confirmed." },
+    { "id": "k4", "ok": true, "note": "onsemi release (9 Dec 2024): SiC JFET business incl. United Silicon Carbide from Qorvo for USD 115M cash, aimed at AI data-center PSUs. Confirmed. This is a resale of a carve-out; the original startup exit (Qorvo buying UnitedSiC, Nov 2021) had no disclosed price." },
+    { "id": "k5", "ok": true, "note": "Semiconductor Today (19 Mar 2024): Odyssey, an Ithaca NY vertical GaN startup, agreed to sell its assets for USD 9.52M cash and wind down; 7 May 2024 item names Power Integrations as buyer. Confirmed. Note it is a Cornell-linked Ithaca spinout like Gallox." },
+    { "id": "k6", "ok": true, "note": "EE Times Japan (30 Oct 2025): NexGen stopped operating at the end of 2023; onsemi bought its Syracuse fab in 2024 and some of its team and IP. Shutdown, 2023-12, reported basis confirmed. Semiconductor Digest (Oct 2022) confirms the Syracuse fab and planned 2023 volume production. Could also be read as an undisclosed asset sale." },
+    { "id": "k7", "ok": true, "note": "Eaton 10-Q for Q2 2025: agreement signed 11 Jul 2025 to buy Resilient Power Systems (SST-based products) for USD 55M cash at closing plus contingent payments that could reach USD 95M. Confirmed. Resilient is an SST maker, i.e. a buyer of Gallox-type devices, not a device maker." },
+    { "id": "k8", "ok": true, "note": "onsemi release (2 Nov 2026) and 8-K (closed 7 Dec 2026): Ferric for about USD 600M cash plus up to USD 175M contingent. Confirmed. Ferric is integrated voltage regulators at the package, a different job from multi-kV devices." },
+    { "id": "k9", "ok": true, "note": "Stock Analysis: Navitas market cap USD 1.91B as of 24 Dec 2026 (EV USD 1.39B). Confirmed. Navitas includes GeneSiC, so k3 and k9 overlap." },
+    { "id": "k10", "ok": true, "note": "Stock Analysis: Wolfspeed market cap USD 1.44B as of 24 Dec 2026 (EV USD 2.23B); Compound Semiconductor confirms emergence from Chapter 11 on 30 Sep 2025 with debt cut about 70%. Confirmed; the post-restructuring equity value understates the business and says nothing about a startup exit." }
+  ],
+  "missedComparables": [
+    {
+      "name": "Avogy",
+      "job": "Venture-backed US vertical GaN-on-GaN power devices (600-1700 V diodes and transistors), ARPA-E funded.",
+      "relevance": "direct",
+      "outcome": { "type": "shutdown", "amountUSD": null, "date": "2017", "precision": "year", "acquirer": null, "basis": "reported" },
+      "why": "The first US vertical wide-bandgap device startup ended in bankruptcy in 2017; its power GaN patents went to NexGen (k6), which itself shut in 2023. With Odyssey (k5) it makes three US vertical-WBG device startups that failed or sold for scraps.",
+      "source": { "url": "https://www.semiconductor-today.com/news_items/2023/dec/knowmade-111223.shtml", "title": "Status of the IP competition for vertical GaN power devices", "publisher": "Semiconductor Today (KnowMade)", "publishedAt": "2023-12-11", "retrievedAt": "2026-12-24" }
+    },
+    {
+      "name": "United Silicon Carbide (UnitedSiC)",
+      "job": "US SiC FET/JFET power device maker (Princeton NJ).",
+      "relevance": "direct",
+      "outcome": { "type": "small_exit", "amountUSD": null, "date": "2021-11-03", "precision": "day", "acquirer": "Qorvo", "basis": "announced" },
+      "why": "The original startup exit behind k4: bought by Qorvo with no price disclosed, then resold to onsemi three years later for USD 115M. Shows that a WBG device startup's realised exit can be undisclosed and below the later carve-out price.",
+      "source": { "url": "https://semiconductor-today.com/news_items/2021/nov/qorvo-041121.shtml", "title": "Qorvo acquires silicon carbide power semiconductor supplier UnitedSiC", "publisher": "Semiconductor Today", "publishedAt": "2021-11-04", "retrievedAt": "2026-12-24" }
+    },
+    {
+      "name": "PowerCubeSemi (context, not a usable outcome)",
+      "job": "Korean Si/SiC/Ga2O3 power device maker with a dedicated Ga2O3 fab, the closest Ga2O3 device peer to try a listing.",
+      "relevance": "direct",
+      "outcome": { "type": "context_only", "amountUSD": null, "date": "2026-06-16", "precision": "day", "acquirer": null, "basis": "reported" },
+      "why": "Filed for a KOSDAQ technology-special listing in January 2026 and withdrew it in June 2026, planning to retry in 2027; raised KRW 8B Series C (2024) and KRW 6B pre-IPO (late 2025). No valuation was published, so it cannot be a comparable, but it shows no Ga2O3 device company has yet reached an exit of any size.",
+      "source": { "url": "https://www.thebell.co.kr/front/newsview.asp?key=202606160940144520102161", "title": "PowerCubeSemi voluntarily withdraws KOSDAQ preliminary review, will retry IPO next year", "publisher": "thebell", "publishedAt": "2026-06-16", "retrievedAt": "2026-12-24" }
+    },
+    {
+      "name": "Novel Crystal Technology and Flosfia (context only)",
+      "job": "Japanese Ga2O3 substrate and epi-wafer maker (NCT, a 2015 Tamura/NICT carve-out) and Kyoto University alpha-Ga2O3 device spinout (Flosfia).",
+      "relevance": "adjacent",
+      "outcome": { "type": "context_only", "amountUSD": null, "date": null, "precision": null, "acquirer": null, "basis": "announced" },
+      "why": "The Ga2O3 leaders are still private, with strategic minority holders rather than exits: AGC invested again in NCT in June 2020 and said NCT held a nearly 100% global share of Ga2O3 wafers; Mitsubishi Electric bought a stake in NCT in July 2023 (amount not read). No priced valuation or exit found for either. Mitsubishi Electric belongs among likely acquirers of Ga2O3 device work, and NCT's near-monopoly on wafers is a supply dependency for Gallox.",
+      "source": { "url": "https://www.agc.com/en/news/detail/1201005_2814.html", "title": "AGC Makes Additional Investment in Novel Crystal Technology, a Next-generation Power Semiconductor Material Developer", "publisher": "AGC", "publishedAt": "2020-06-30", "retrievedAt": "2026-12-24" },
+      "otherSources": [ { "url": "https://us.mitsubishielectric.com/global/common/pdf/global-news/pr/2023/230728-a_3617_en_g.pdf", "title": "Mitsubishi Electric Buys Stake in Novel Crystal Technology to Accelerate Development of Gallium-oxide Power Semiconductors", "publisher": "Mitsubishi Electric", "publishedAt": "2023-07-28", "retrievedAt": "2026-12-24" } ]
+    }
+  ],
+  "blind": {
+    "writtenAt": "2026-12-24, before opening bets/gallox-semiconductors.json",
+    "ceilingId": "k3",
+    "ceilingWhy": "GeneSiC is the closest job that worked: a small US designer of high-voltage wide-bandgap discretes (SiC to 6.5 kV) built on outside fabs, selling into industrial and grid power, bought by a power-semi company for USD 244M (filing). If Gallox works it becomes the leading supplier of multi-kV Ga2O3 discretes for solid-state transformers and MV converters, a high-voltage niche of the power-device market much like GeneSiC's. At 10% ownership that is about 0.04x the USD 625M fund: a Small outcome.",
+    "stretchId": "k1",
+    "stretchWhy": "If Ga2O3 becomes the standard material for MV conversion and Gallox its leading supplier, the analogue is GaN Systems: the category-leading device maker for a new wide-bandgap material, bought by Infineon for USD 830M (about 0.13x the fund at 10%, still Small). A standalone listing like Navitas (k9, USD 1.91B) is the only path to a Strong outcome and none of the vertical-WBG startups got there.",
+    "path": "acquisition",
+    "likelyAcquirers": ["onsemi", "Infineon Technologies", "Navitas Semiconductor", "Power Integrations", "Renesas Electronics", "Mitsubishi Electric (not in the theme file; holds a stake in NCT)"],
+    "pathWhy": "Every private wide-bandgap device company in the set ended in an acquisition (GaN Systems, GeneSiC, UnitedSiC, Odyssey) or a shutdown (NexGen, Avogy); onsemi alone bought UnitedSiC's JFET line, NexGen's fab and Ferric. Standalone outcomes (Navitas via SPAC, Wolfspeed) are rare and volatile.",
+    "proof": {
+      "technical": {
+        "rating": 1,
+        "why": "A weak 1. The core device, a vertical normally-off Ga2O3 transistor above 1 kV, was shown by the co-founders' Cornell group in 2018 and is Cornell-patented; the CEO co-authored AFRL's normally-off Ga2O3 transistor. Gallox has published no device of its own at any rating, and no outside party has tested its parts.",
+        "claimIds": ["c5", "c8", "c1", "c20"]
+      },
+      "commercial": {
+        "rating": 0,
+        "why": "No named pilot, design partner, LOI or customer. The NSF STTR and AFRL contract are R&D money, not sales, and the NextGO Epi and NCT links are suppliers, not buyers.",
+        "claimIds": ["c13", "c10", "c14"]
+      }
+    },
+    "decidingRisk": {
+      "type": "technical",
+      "severity": "fatal",
+      "risk": "Vertical normally-off Ga2O3 may not scale into packaged, reliable, high-current multi-kV parts: the material has no usable p-type doping (no rugged body diode or avalanche) and conducts heat about 25 times worse than SiC, the best reported vertical enhancement-mode device is about 1 A at 900 V, and Gallox targets 100 A above 2 kV in 2027 from university cleanrooms with no published data. If it cannot beat 3.3-10 kV SiC in an SST switching cell on loss and cost, there is no product.",
+      "retiredBy": "Measured data on packaged devices from a commercial fab, published or tested by a third party: at least 3.3 kV blocking, tens of amps, specific on-resistance below SiC at the same rating, 1,000-hour HTRB/HTGB and surge results, and an SST or converter maker's double-pulse or switching-cell test showing lower loss than SiC.",
+      "claimIds": ["c1", "c3", "c15", "c20", "c17"]
+    },
+    "otherRisks": [
+      { "type": "competition", "severity": "slowing", "risk": "10 kV SiC is already sampling for AI data-center SSTs and DOE-funded SST designs use it, so SST makers may design in SiC years before Ga2O3 is qualified; Japanese Ga2O3 players are ahead on material.", "claimIds": ["c17", "c16", "c18"] },
+      { "type": "capital", "severity": "slowing", "risk": "Grant-only so far; a multi-kV device company needs commercial-fab runs, packaging and qualification (tens of millions) before revenue, with substrates from NCT, a partner of competitor Mitsubishi Electric.", "claimIds": ["c10", "c12", "c14"] }
+    ],
+    "milestone": {
+      "proves": "Engineering samples made at a commercial fab with published or third-party data (at least 2-3.3 kV, tens of amps, on-resistance at or below SiC, first reliability results), and two or three named SST, converter or defense-prime evaluators, at least one under a paid sample or development agreement.",
+      "signs": "Roadmap to engineering samples in 1H 2027 (c3), the AFRL field-management contract (c10) and epi supply from NextGO Epi and NCT (c14). No evaluator or customer found."
+    },
+    "oneLine": "A bet that vertical gallium oxide beats 10 kV silicon carbide in data-center solid-state transformers before SiC owns the socket; if it works, a power-semi major buys it the way Navitas bought GeneSiC, a small outcome for a USD 625M fund."
+  },
+  "review": [
+    {
+      "field": "outcome.ceilingId",
+      "theirs": "k2 (Transphorm, USD 339M, Renesas)",
+      "yours": "k3 (GeneSiC, USD 244.0M, Navitas)",
+      "evidence": "Minor; same tier. GeneSiC is the closer job: high-voltage wide-bandgap discretes reaching grid, rail, wind and UPS (Navitas 8-K exhibit, 15 Aug 2022: products for '20MW grid-infrastructure systems', about USD 25M expected 2022 revenue, over 500 customers), the voltage class and buyer set of Gallox's MV converters. Transphorm sold 650-900 V GaN mainly into chargers, PSUs and EV, a broader, lower-voltage market, and its USD 339M is a take-private of a listed company at a 35% premium (Transphorm 8-K exhibit 99.1). The bet itself calls k2 'generous rather than conservative' and GeneSiC near-equal. At 10% ownership: 0.054x vs 0.039x of USD 625M, both Small outcome. The shared 'university spinout' origin is not part of the ceiling test (same job, buyer, market size)."
+    },
+    {
+      "field": "outcome.likelyAcquirers",
+      "theirs": "onsemi, Infineon Technologies, Renesas Electronics, Power Integrations",
+      "yours": "Same plus Navitas Semiconductor and Mitsubishi Electric",
+      "evidence": "Navitas is in the theme's acquirer list and bought the closest high-voltage device maker (GeneSiC). Mitsubishi Electric bought a stake in NCT in July 2023 to develop Ga2O3 power devices (Mitsubishi Electric release, 28 Jul 2023) and works with NCT on 3.3 kV Ga2O3 transistors (lead c16); it is not yet in outcomes/p2-4.json acquirers, so adding it there first is the fix."
+    },
+    {
+      "field": "risks[competition].severity",
+      "theirs": "fatal",
+      "yours": "slowing",
+      "evidence": "Judgment call. SiC lock-in is real (Wolfspeed 10 kV sampling since March 2026, DOE-funded 10 kV SiC converter; c17), but the SST socket is not settled (NVIDIA still weighing SSTs, c18), so if packaged Ga2O3 clearly beats SiC on loss and cost (the technical risk) a converter maker can still switch at the device level. Competition mainly shrinks share and delays revenue; the technical risk is the one that ends the company. Both reviews agree the technical risk decides."
+    },
+    {
+      "field": "risks[capital].risk (and outcomes/p2-4.json comparables)",
+      "theirs": "Two vertical GaN startups failed at the fab-transfer stage (Odyssey, NexGen)",
+      "yours": "Three: add Avogy, bankrupt in 2017, whose power GaN patents went to NexGen",
+      "evidence": "Semiconductor Today / KnowMade, 11 Dec 2023: 'Following Avogy's bankruptcy in 2017' its patents were acquired by NexGen. Also add UnitedSiC's Nov 2021 sale to Qorvo as a small_exit with no disclosed price (Semiconductor Today, 4 Nov 2021); the theme file left it out as 'price not checked', and no price was announced. Neither changes the ceiling; both strengthen the failure base rate."
+    },
+    {
+      "field": "milestone.proves",
+      "theirs": "Packaged samples, independent loss measurement vs SiC, two or more named evaluators, exclusive Cornell licence",
+      "yours": "Same, plus at least one paid sample or development agreement",
+      "evidence": "Small addition, not a dispute. A paid agreement is what would lift commercial proof from 0 to 2 and make a priced Series A raisable; unpaid evaluations alone would leave it at 1. The bet's licence condition is a good addition the blind pass missed."
+    }
+  ],
+  "verdict": "minor"
+}

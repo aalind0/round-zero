@@ -1,0 +1,292 @@
+{
+  "gallox-semiconductors": {
+    "themes": [
+      {
+        "themeId": "tv-1",
+        "fit": "direct",
+        "mechanism": "Gallium oxide power devices for the converters between the grid and AI racks."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c2",
+        "c4",
+        "c18"
+      ],
+      "why": "Strong match to power conversion, the largest controllable loss in a data center; no device has run in a data-center converter yet, so not 4."
+    }
+  },
+  "hexaspec": {
+    "themes": [
+      {
+        "themeId": "tv-1",
+        "fit": "direct",
+        "mechanism": "Packaging materials that carry heat out of chips."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c2",
+        "c12"
+      ],
+      "why": "Strong match to chip cooling through materials; customer results are not yet public, so not 4."
+    }
+  },
+  "palanquin-power": {
+    "themes": [
+      {
+        "themeId": "tv-1",
+        "fit": "direct",
+        "mechanism": "Rack power shelves that only convert the mismatch between servers."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c2",
+        "c3",
+        "c15",
+        "c16"
+      ],
+      "why": "Strong match to rack-level conversion losses; shown in the lab, not yet in a data center."
+    }
+  },
+  "novolinc": {
+    "themes": [
+      {
+        "themeId": "tv-1",
+        "fit": "direct",
+        "mechanism": "A thermal interface material between AI chips and their coolers."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c1",
+        "c9"
+      ],
+      "why": "Strong match to chip cooling; independent results in a deployed server are not public yet."
+    }
+  },
+  "vertical-semiconductor": {
+    "themes": [
+      {
+        "themeId": "tv-1",
+        "fit": "direct",
+        "mechanism": "Vertical GaN power transistors for data-center power systems."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c1",
+        "c10",
+        "c7"
+      ],
+      "why": "Strong match to power conversion for AI racks; no device has yet run in a data-center converter."
+    }
+  },
+  "zentra-power-systems": {
+    "themes": [
+      {
+        "themeId": "tv-1",
+        "fit": "direct",
+        "mechanism": "Solid-state transformers from medium-voltage grid power to 800 V DC."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c1",
+        "c14"
+      ],
+      "why": "Strong match to grid-to-rack conversion; no prototype result is public."
+    }
+  },
+  "openrelay": {
+    "themes": [
+      {
+        "themeId": "tv-2",
+        "fit": "direct",
+        "mechanism": "Sends each inference request to the site and chip that serves it cheapest."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 2,
+      "claimIds": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "why": "Plausible match: it routes requests by cost, but between its own GPUs rather than choosing the model a step needs."
+    }
+  },
+  "tensormesh": {
+    "themes": [
+      {
+        "themeId": "tv-2",
+        "fit": "adjacent",
+        "mechanism": "Reuses computed KV cache so the same tokens are not paid for twice."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 2,
+      "claimIds": [
+        "c1",
+        "c3",
+        "c4",
+        "c15",
+        "c16",
+        "c17"
+      ],
+      "why": "Plausible match: cache reuse cuts token cost directly, but it does not decide which model a step needs."
+    }
+  },
+  "onetriangle": {
+    "themes": [
+      {
+        "themeId": "tv-2",
+        "fit": "adjacent",
+        "mechanism": "Lets a small model do prefill for a large one to cut cost."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 1,
+      "claimIds": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "why": "Adjacent: a cost trick inside one request, shown only in the company's own work."
+    }
+  },
+  "velum-labs": {
+    "themes": [
+      {
+        "themeId": "tv-2",
+        "fit": "adjacent",
+        "mechanism": "Pitches KV cache that moves between models."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 1,
+      "claimIds": [
+        "c1",
+        "c2",
+        "c4"
+      ],
+      "why": "Adjacent and unproven: waitlist only, no public code for the core claim."
+    }
+  },
+  "infinity-inc": {
+    "themes": [
+      {
+        "themeId": "tv-3",
+        "fit": "direct",
+        "mechanism": "An agent that writes a compiler for each new chip and ports models to it."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 3,
+      "claimIds": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "why": "Strong match to code reaching silicon: it takes models to new chips automatically; adoption beyond one chip vendor is unconfirmed."
+    }
+  },
+  "kernelize": {
+    "themes": [
+      {
+        "themeId": "tv-3",
+        "fit": "adjacent",
+        "mechanism": "Open-source compiler backends that bring models up on non-NVIDIA chips."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 2,
+      "claimIds": [
+        "c1",
+        "c2",
+        "c11"
+      ],
+      "why": "Plausible match: compiles models down to alternative chips, without designing silicon."
+    }
+  },
+  "deepsim": {
+    "themes": [
+      {
+        "themeId": "tv-3",
+        "fit": "adjacent",
+        "mechanism": "Physics simulation of heat inside whole chips during design."
+      }
+    ],
+    "gate": {
+      "portfolio": "pass",
+      "reason": "Not in True's portfolio (trueventures.com/companies, checked 2026-12-28)."
+    },
+    "thesis": {
+      "rating": 2,
+      "claimIds": [
+        "c1",
+        "c2",
+        "c3",
+        "c7"
+      ],
+      "why": "Plausible match: a design tool for chips, about heat rather than logic."
+    }
+  }
+}

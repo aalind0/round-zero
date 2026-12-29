@@ -1,0 +1,133 @@
+{
+  "id": "deepsim",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. Theme: p2-3 names 'thermal design and simulation software for 3D packages' as a mechanism and says thermal tools beyond Ansys fit. DeepSim sells a GPU and AI thermal simulator for chip design. It is a design tool, not cooling hardware, and its published results are on single dies, so it fits the theme's softest mechanism. Geography: all US. The YC page says San Francisco; the site footer, the IEDM 2024 affiliation, the NSF award and Lux's company profile say Mountain View; a Lux-hosted job post says Palo Alto. Stage: YC S24. DARPA (20 Jan 2026) says it 'raised seed funding', with no amount, date or lead. FoundersX Ventures says it backed DeepSim at seed. Tracxn (updated 23 Dec 2026) gives Seed stage, USD 500K disclosed over 3 rounds, latest a Seed on 25 Sep 2024 with the amount hidden. EDGAR full-text search for \"DeepSim\" returns 0 hits, and the entity index has no DeepSim filer, so there is no Form D. No priced Series A, acquisition or listing found. Seed size is unknown, so the USD 20M novelty cap cannot be applied or ruled out; nothing suggests a large round. Grants are recorded separately (NSF SBIR Phase I, USD 256K, 2021). Portfolio: not in themes.json primaryPortfolio and not in compute100-private.json; a search for DeepSim with Primary Venture Partners found no link. Recency: YC lists the company as founded in 2020, and Wayback first captured deepsim.io on 2021-12-01 as a placeholder, so recency rests on the YC S24 investment and the later seed. Activity in the last 12 months: the DARPA release (Jan 2026), Wayback captures of a changed site in May and June 2026, and Tracxn's headcount of 5 (Nov 2026). The last two are weak. Process note: my Bash command to print only the allowed fields was rejected, so I read the record with the Read tool in line ranges. The record stores 'gate' and 'assessment' between 'claims' and 'sources', so I saw the assessment while reaching the sources, before the source checks. My six ratings below are the ones I settled on before opening the record (thesis 2, moat 2, founder 3, commercial 1, timing 3, novelty 2), and I left them unchanged."
+  },
+  "newFacts": [
+    {
+      "statement": "Lux Capital's own portfolio job board has a company page for DeepSim (Mountain View, founded 2020, 1-10 employees, stage shown as Pre Seed). It also has a closed 'AI Physics Engineer' post (Palo Alto, USD 140-180K plus 0.5-1.0% equity) that says DeepSim is 'partnering with leading semiconductor companies'. Being on Lux's board suggests a Lux portfolio relationship. It shows no amount, date or lead, and Lux's public 'select portfolio' page does not list DeepSim.",
+      "url": "https://jobs.luxcapital.com/companies/deepsim",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Wayback Machine: the Lux Capital logo is absent from deepsim.io's 'Partners & Collaborators' strip in the 30 Apr 2025 capture and present in the 24 May 2025 capture. The logo's Webflow asset ID decodes to an upload on 15 May 2025. This dates the Lux association to about May 2025 (inferred). The YC, DARPA and Stanford logos date from June 2024. The domain was first captured on 2021-12-01.",
+      "url": "https://web.archive.org/web/20250524061245/https://www.deepsim.io/",
+      "publishedAt": "2025-05-24",
+      "independent": true
+    },
+    {
+      "statement": "FoundersX Ventures lists DeepSim as a portfolio company it 'backed at seed', with a founding year of 2021 (YC says 2020).",
+      "url": "https://foundersx.com/portfolio/deepsim",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Tracxn (updated 23 Dec 2026) gives DeepSim as Seed stage, USD 500K disclosed over 3 rounds, latest a Seed on 25 Sep 2024 with the amount hidden, 5 employees as of 30 Nov 2026 (YC's page says 7), and Vinci, PhysicsX and Luminary Cloud among its competitors. This is aggregator data and unverified; it is consistent with no priced Series A.",
+      "url": "https://tracxn.com/d/companies/deep-sim/__Hv21RGc6wKAnjM8BSA8qOAO8e2985VYpgI2NpPo42qE",
+      "publishedAt": "2026-12-23",
+      "independent": true
+    },
+    {
+      "statement": "EDGAR full-text search for \"DeepSim\" returns 0 hits, and the EDGAR entity index has no filer named DeepSim, so DeepSim has filed no Form D.",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22DeepSim%22",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The IEEE EDS Newsletter (April 2025), in an IEDM 2024 spotlight by the IEDM publicity chairs, featured paper #26.4 and named DeepSim's solver 'Mariana'. It reports the RISC-V result as one existing non-AI tools cannot match, framed as what the authors 'claimed'. This is conference publicity, not an independent benchmark.",
+      "url": "https://www.ieee.org/ns/periodicals/EDS/EDS-APRIL-2025-HTML/InnerFiles/LandPage.html",
+      "publishedAt": "2025-04",
+      "independent": true
+    },
+    {
+      "statement": "MarkTechPost ran an article on DeepSim on 23 Aug 2024. It rewrites the Launch YC post, so DeepSim did get one piece of tech-press coverage, though not an independent one.",
+      "url": "https://www.marktechpost.com/2024/08/23/deepsim-ai-accelerated-3d-physics-simulator-for-engineers/",
+      "publishedAt": "2024-08-23",
+      "independent": false
+    },
+    {
+      "statement": "Cadence and NVIDIA (16 Mar 2026) list Celsius Thermal Solver among the GPU-accelerated Cadence products available in 2026 for chip, chiplet and 3D-IC analysis. An incumbent is moving its thermal sign-off tool onto GPUs, which narrows DeepSim's speed pitch.",
+      "url": "https://www.nasdaq.com/press-release/cadence-and-nvidia-unveil-accelerated-engineering-solutions-purpose-built-agentic-ai",
+      "publishedAt": "2026-03-16",
+      "independent": true
+    },
+    {
+      "statement": "Ansys researchers published an ML thermal solver for chip simulation in Sep 2022, validated against Ansys MAPDL. The incumbent has worked on AI-accelerated chip thermal since before DeepSim's YC batch.",
+      "url": "https://arxiv.org/abs/2209.04741",
+      "publishedAt": "2022-09-10",
+      "independent": true
+    },
+    {
+      "statement": "CUTh-Solver (arXiv June 2026; IEEE TCAD) is an open-source GPU sparse solver for high-resolution steady-state and transient 3D-IC thermal simulation. It reports up to 25.8x speedup over GPU-accelerated COMSOL 6.4. Fast GPU thermal solving for 3D ICs is now available in public academic code.",
+      "url": "https://arxiv.org/abs/2606.17850",
+      "publishedAt": "2026-06-16",
+      "independent": true
+    },
+    {
+      "statement": "Vinci's USD 250M Series B (6 Oct 2026) brings its total to about USD 296M, with the USD 46M announced in Dec 2025. SiliconANGLE confirms the round, the USD 1.5B valuation and the leads (Advent, Temasek, Xora). TNW notes Vinci's 1,000x speed claim is not independently verified, that Vinci added package warpage simulation in Feb 2026 and that it has about 70 staff.",
+      "url": "https://siliconangle.com/2026/10/06/vinci-reels-in-250m-for-its-engineering-simulation-platform/",
+      "publishedAt": "2026-10-06",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Summer 2024, Active, San Francisco, founded 2020, team size 7, primary partner David Lieb. Lists three active founders (McClellan, Gabourie, Chuck Koroglu). The Intel validation line is there." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Billions of nodes in minutes on one GPU, 1000x more detail than a commercial tool on 50+ CPU cores, ~10 nm hotspots in a 1 cm chip, 'worked with semiconductor companies', and the ask to battery, satellite and semiconductor thermal engineers. The page shows 'over 2 years ago' with no exact date; MarkTechPost's 23 Aug 2024 rewrite is consistent with mid-Aug 2024." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Partners & Collaborators logos: YC, Lux Capital, DARPA, Stanford. Footer says Mountain View. Fiona Wang is on the team. The Wayback captures date the Lux logo to May 2025." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Award 2055030, USD 256,000, 20 Apr 2021, PI McClellan; validation planned on op-amps and FEA of multi-chip modules. The page lists residential addresses, which I did not record." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 20 Jan 2026. It says DeepSim worked 'with Stanford University under Thermonat', was selected for YC, raised seed funding (no amount, date or investor) and is in active discussions with several semiconductor companies (none named). DARPA is independent, but the commercial details read as relayed from the performer. SBIR.gov shows no DARPA award to DeepSim, so the Thermonat work ran through Stanford." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "IEDM 2024 (7 Dec 2024), pp. 1-4. Gabourie and McClellan list DeepSim, Mountain View; Koroglu lists Stanford EE. Co-authors: Polanco and Donadio (UC Davis), Su, Malakoutian, Chowdhury and Pop (Stanford). The abstract's RISC-V result uses the ASAP7 academic predictive PDK, and the Intel 16 FinFET result is predicted from ab initio modelling. The abstract mentions 3D integration only as motivation and does not say whether results were compared with measured silicon (I read the abstract only; the paper is paywalled)." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Gabourie, 2021; degree supervisor Eric Pop (also Reed, Saraswat); motivated by self-heating in monolithic 3D ICs." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "42 papers from 2014 to 2024, including Energy Dissipation in Monolayer MoS2 Electronics (Nano Letters 2017). The record says publications run to 2023; the list also has the 2024 IEDM paper." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Includes High Thermal Conductivity Insulators for Thermal Management in 3D ICs (IEEE EDL 2023), nanoscale hotspot thermometry (2022-2023), and 2025 papers." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "GPUMD, J. Chem. Phys., 20 May 2022. Gabourie is the 11th of 20 authors, a contributor rather than a lead author." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "US11176477B2 (HRL Laboratories; priority 2018-02-06, granted 2021-11-16) and EP3918527A1 (priority 2019-01-30), both naming Alexander J. Gabourie." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One result: NSF SBIR Phase I, 2021, California. No Phase II and no DARPA or other agency award." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 46M from Xora, Eclipse and Khosla over two rounds. Deployment at three 'leading semiconductor manufacturers', more than 10 benchmarks and 2 nm resolution are all attributed to Vinci ('According to Vinci'). It does not say which investor led which round; src15 does." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 250M at USD 1.5B; seed led by Eclipse and Series A by Xora; pilots to grow from two to 20 (CEO to Reuters); the 1,000x claim is 'not been independently verified'; about 70 staff." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Closed 17 Jul 2025; first integrated capabilities planned for 1H 2026, fusing multiphysics across the EDA stack, including multi-die advanced packaging. A Synopsys release: independent of DeepSim but self-promotional." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Intel Foundry and Siemens integrated 3D IC thermal workflow (Innovator3D IC plus Calibre 3DThermal), from early planning to sign-off. Undated vendor page." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src2 and src3." },
+    { "claimId": "c2", "status": "verified", "note": "Correct. Add that the RISC-V core uses the ASAP7 academic PDK, the Intel 16 FinFET result is a model prediction, and the abstract does not say whether results were checked against measured silicon. 'The founders published' is fine, but Koroglu lists a Stanford affiliation." },
+    { "claimId": "c3", "status": "verified", "note": "The DARPA statement exists as quoted. The seed and the chipmaker talks are DARPA restating what the performer reported, with no amount, lead or names; weigh them as near-company claims." },
+    { "claimId": "c4", "status": "company_reported", "note": "Agree. I found no third-party confirmation of Intel. A Lux-hosted job post adds the company's claim of 'partnering with leading semiconductor companies', still with no names." },
+    { "claimId": "c5", "status": "verified", "note": "src7, src9, src10 and src11 confirm it. Gabourie is a middle author (11 of 20) on GPUMD." },
+    { "claimId": "c6", "status": "verified", "note": "" },
+    { "claimId": "c7", "status": "verified", "note": "" },
+    { "claimId": "c8", "status": "verified", "note": "The funding (USD 46M plus USD 250M at USD 1.5B, about USD 296M in total) is verified. The 'deployed at three leading chipmakers', '10+ benchmarks' and 1,000x figures are Vinci's own claims as reported by press; TNW says the speed claim is unverified. Split the claim or mark those parts company-reported. Also add that Vinci added package warpage simulation in Feb 2026, which puts it closer to the package problem than DeepSim." },
+    { "claimId": "c9", "status": "verified", "note": "src16 and src17 support it. Add Cadence's 2026 GPU-accelerated Celsius Thermal Solver for chip, chiplet and 3D-IC (newFacts)." },
+    { "claimId": "c10", "status": "verified", "note": "" },
+    { "claimId": "c11", "status": "verified", "note": "Small correction: MarkTechPost published an article on DeepSim on 23 Aug 2024, a rewrite of the launch post rather than independent press. DeepSim was also featured in the IEEE EDS Newsletter's IEDM spotlight (Apr 2025)." },
+    { "claimId": "c12", "status": "company_reported", "note": "Agree." },
+    { "claimId": "c13", "status": "company_reported", "note": "Needs updating. Lux Capital's own portfolio job board lists DeepSim, and the Lux logo first appears in the 24 May 2025 Wayback capture (uploaded 15 May 2025), after an Apr 2025 capture without it. That points to a Lux relationship from about May 2025. Its size, form and lead remain unknown. FoundersX also says it backed DeepSim at seed. The research note that Wayback playback was offline no longer holds." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "Plausible match. The theme names thermal design and simulation software for 3D packages and tools beyond Ansys, but DeepSim's evidence is transistor-to-circuit on single dies (ASAP7 RISC-V, Intel 16 FinFET), not 3D packages or co-designed cooling. The theme's 'wants' line is a team that makes heat removal part of the package.", "evidence": ["c2", "c1", "c12", "c7"] },
+    "moat": { "rating": 2, "why": "A credible, peer-reviewed atoms-to-circuits method built alongside a DARPA program, with early evidence. No patents found, Thermonat IP ran through Stanford, and fast GPU or AI thermal solving is now shipped or published by Cadence (GPU Celsius 2026), Ansys (ML thermal solver 2022), academics (CUTh-Solver, open source) and Vinci.", "evidence": ["c2", "c3", "c8", "newFacts: Cadence-NVIDIA Celsius GPU; Ansys arXiv 2209.04741; CUTh-Solver"] },
+    "founder": { "rating": 3, "why": "Exceptional relevant technical depth: ten years of nanoscale heat work in Eric Pop's group (MoS2 dissipation, 3D-IC thermal insulators, hotspot thermometry, atomistic transport), GPU MD code and ML patents. No shipped EDA product or sales record found, and one founder still publishes with a Stanford affiliation.", "evidence": ["c5", "c6", "c2"] },
+    "commercial": { "rating": 1, "why": "Credible early interest only. The Intel validation and 'partnering with leading semiconductor companies' are company claims; DARPA relays 'active discussions' with no names. No pilot, contract or paying customer is documented.", "evidence": ["c4", "c3"] },
+    "timing": { "rating": 3, "why": "Clear catalyst with buyer pain: DARPA funded Thermonat because tools miss nanoscale heat, Synopsys bought Ansys with multi-die multiphysics on the roadmap, Cadence is moving Celsius onto GPUs, and investors priced Vinci at USD 1.5B. A startup's path into foundry sign-off flows is not evidenced.", "evidence": ["c10", "c9", "c8", "newFacts: Cadence-NVIDIA Celsius GPU"] },
+    "novelty": { "rating": 2, "why": "The seed was never announced in press. Exposure is a YC listing and launch, one rewrite article (MarkTechPost), the DARPA release picked up by trade sites, and the IEEE EDS newsletter. That is specialised exposure, though Demo Day reached investors.", "evidence": ["c11", "newFacts: MarkTechPost; IEEE EDS Newsletter"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 2, "reason": "Both agree it matches a mechanism the theme names. I weight the theme's own wording ('for 3D packages'; 'makes heat removal part of the package') against single-die evidence and a tool that removes no heat, so I score 'plausible' rather than 'strong'. Within one point." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree. I add that GPU and ML thermal solving is now in Cadence's 2026 GPU Celsius, Ansys's 2022 ML solver and open academic code, so speed alone is not a barrier." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 2, "reason": "The first pass treats YC Demo Day and a launch post as 'widely announced'. The seed was never announced and the only press is a launch rewrite, so I score specialised exposure. Within one point; either is defensible." }
+  ],
+  "countercaseCheck": "Close, but it can be sharper. Speed is no longer DeepSim's edge: Cadence is shipping GPU-accelerated Celsius for chip, chiplet and 3D-IC in 2026, Synopsys-Ansys has published ML thermal solvers since 2022, and an open-source GPU 3D-IC thermal solver beats GPU COMSOL by up to 25.8x. What is left is the atoms-to-transistor layer, which targets nanoscale transistor self-heating. A package thermal lead, Primary's stated buyer, needs heat-path and warpage modelling through lids, interfaces and stacks, which Vinci (about USD 296M raised, two pilots, package warpage since Feb 2026) and the incumbents already address. The DARPA-era methods were built with Stanford, so IP ownership is open. The company has 5 to 7 people more than two years after YC, and a seed so small that no amount was ever disclosed, while its direct rival raised about 300 times its disclosed USD 500K.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: US (Mountain View), YC S24 plus an undisclosed seed (no Form D; Tracxn shows USD 500K disclosed and Seed stage), not Primary's, active. Every rating is within one point; I am a point lower on thesis (single-die evidence against a package-cooling theme) and a point higher on novelty. Corrections: Lux Capital is more than an unexplained logo, since its own portfolio job board lists DeepSim and the logo appeared in May 2025, though size and lead are still unknown; c8 should mark Vinci's deployment and 1,000x figures as Vinci's claims; and c11 misses a MarkTechPost rewrite (Aug 2024)."
+}

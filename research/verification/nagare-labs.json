@@ -1,0 +1,100 @@
+{
+  "id": "nagare-labs",
+  "firm": "triatomic",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: Z2RAM is a capacitor-less two-transistor oxide-semiconductor gain cell deposited in layers over logic as an on-die tier between SRAM and HBM (nagarelabs.ai, Business Wire release, IEEE Spectrum, Tom's Hardware). That is tr-2's 'new memory devices' mechanism aimed at the memory wall. Geography: release says 'Atlanta based'; site footer 'Nagare Labs, Inc. · Atlanta, GA'; the Georgia Secretary of State lists NAGARE LABS, INC. (control 26256847) as a Delaware foreign profit corporation, Active/Compliance, registered 10 Dec 2026, principal office in Johns Creek, GA. Stage: only round is USD 5M led by Playground Global, announced 26 Oct 2026 (release, Spectrum, Tom's Hardware, Magica). EDGAR full-text search for \"Nagare Labs\" with forms=D returned 0 hits; EDGAR company search for 'nagare' returns only Nagare Membranes, LLC (NY/DE, Form D 2014, unrelated). No later round, acquisition or listing found. Portfolio: not among the 22 logos on triatomic.ai/#portfolio; searches for \"Nagare Labs\" Triatomic return no co-mention; Playground Global is the only named investor. Recency: founded 2026 per the company site and Magica; activity through Nov-Dec 2026 (Spectrum 21 Nov, GA registration 10 Dec, IEDM 2026 papers). Agree: eligible."
+  },
+  "newFacts": [
+    {
+      "statement": "Duke announced on 13 Nov 2026 that Suman Datta will join Duke as the inaugural Pierre R. Lamond Presidential Distinguished Chair in ECE from 15 July 2027, pending approval by Duke's Board of Trustees. The CEO of an Atlanta company built on a Georgia Tech licence is therefore due to move to a chair at another university in Durham, NC. The record mentions only that the company site lists a Duke professorship.",
+      "url": "https://pratt.duke.edu/news/suman-datta-lamond-presidential-distinguished-chair-ece/",
+      "publishedAt": "2026-11-13",
+      "independent": true
+    },
+    {
+      "statement": "The same Duke page independently confirms Datta spent eight years in Intel's Advanced Transistor Group helping pioneer high-k/metal gate and Tri-gate (FinFET), technologies deployed in Intel microprocessors, and names the 2026 IEEE Andrew S. Grove Award. The record attributes the co-inventor credit only to the company and its release.",
+      "url": "https://pratt.duke.edu/news/suman-datta-lamond-presidential-distinguished-chair-ece/",
+      "publishedAt": "2026-11-13",
+      "independent": true
+    },
+    {
+      "statement": "Georgia registry detail: the principal office address is the same as the CEO's officer address (Johns Creek, GA), and the registered agent is a commercial agent service. No separate company facility is listed, which fits Tom's Hardware's report that work still runs in the university clean room.",
+      "url": "https://ecorp.sos.ga.gov/BusinessSearch",
+      "publishedAt": "2026-12-10",
+      "independent": true
+    },
+    {
+      "statement": "Magica relays the launch as saying the company was founded in 2026 with an 'institutional license' from Georgia Tech, and calls Datta co-founder and CEO. The company site says 'exclusive license'. Neither the Business Wire text on Morningstar nor any Georgia Tech page I could find mentions a licence; a gatech.edu search for Nagare returns nothing.",
+      "url": "https://magica.com/news/nagare-labs-z2ram-ai-memory-funding",
+      "publishedAt": "2026-10-26",
+      "independent": false
+    },
+    {
+      "statement": "Georgia Tech's RoadShow is run by Quadrant-i, part of Georgia Tech's Office of Commercialization. That is consistent with a Georgia Tech venture but does not confirm licence terms or exclusivity.",
+      "url": "https://news.gatech.edu/news/2026/10/22/research-market-georgia-tech-ventures-hold-term-sheets-after-silicon-valley",
+      "publishedAt": "2026-10-22",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Site: 2T-plus-shield cell, Gen 1 six layers 5x SRAM, 14x DRAM, 3x read energy (all 'projected'), 'exclusive license from Georgia Tech', Datta 'Co-founder' (not CEO), Yu 'Co-founder and CTO', VP Eng Chien, Gelsinger board, Natarajan and Wong advisors. Lists Datta as 'Presidential Professor, Duke University' although Duke gives a July 2027 start." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Release: USD 5M led by Playground, Atlanta, Georgia Tech spinout, Datta 'Pettit Chair Professor' and Yu 'Dean's Professor'. Calls Datta 'Co-Founder' only; no CEO title and no licence mention." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Six layers, 185 Mb/mm2, 1-2 ns best-case, 106 layers about 90x SRAM, PEALD under 450 C, oxide recipes, the shield, VT drift, no interface standard; Gelsinger's next milestones are to leave the university lab, sign a fab partner and show 300 mm wafers. 'Patented' is the writer's word for the shield, not a direct Datta quote." },
+    { "sourceId": "src4", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The URL redirects to tollbit.theregister.com (a bot-licensing gate) with the matching headline; body not readable and not worked around. Its quotes (lab prototypes, four years to samples, a decade to production, no interface standard, single-electron effects) are relayed in src5, so the claims stand on src5." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Retention history (1 s at 25 C and 300 ms at 85 C in 2020; over 1,000 s at 25 C in 2025; over 300 s at 85 C in 2026), no fab, seeking an R&D fab partner, Nagare declined measured figures, HBM and heat context, Z-RAM history, AMD V-Cache, IEDM 1T-1FeFET." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "IWO 2T0C from Datta's Notre Dame lab with Georgia Tech; 3.5x and 7.3x area cuts; Imec IGZO 2T0C with 200 s mean retention." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists IEDM 2025 3T0C self-aligned, VLSI 2026 FAB gain cell, EDL 47(3) underlap-overlap 2T, IEDM 2026 1T-1FeFET, all with Datta and Yu." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": false, "note": "It is Datta's own lab page, so not independent of the founder. The award is independently confirmed by Duke Pratt (new fact)." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Nagare Labs among ten ventures; Gelsinger keynote; six had term sheets (unnamed)." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Control 26256847, Delaware, registered 12/10/2026, Active/Compliance, R&D NAICS; officers Datta (CEO), Yu (CFO, Secretary)." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reran: 0 hits." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Only Nagare Membranes, LLC (Form D and D/A, Nov-Dec 2014)." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Yu's recent applications (after 2020: 7 results) cover ferroelectric devices, assigned to Georgia Tech Research Corp, Samsung and Notre Dame; no oxide gain-cell or shield filing." },
+    { "sourceId": "src14", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The saved query did not render results on 28 Dec (Google Patents stalled; not retried around it). A Datta inventor query that did load showed Samsung-assigned ferroelectric applications naming him (US20250194095A1, US20260073964A1) and no gain-cell or shield filing." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src1 and src3." },
+    { "claimId": "c2", "status": "company_reported", "note": "Matches; all marked projected." },
+    { "claimId": "c3", "status": "verified", "note": "Verified through src5 and src3; src4 itself unreadable." },
+    { "claimId": "c4", "status": "verified", "note": "Matches src5, src6 and src7." },
+    { "claimId": "c5", "status": "company_reported", "note": "Correct status. Two fixes: Spectrum's writer, not Datta, calls the shield 'patented'; and the only other licence mention (Magica) says 'institutional', not 'exclusive', relaying the company. No Georgia Tech source confirms a licence." },
+    { "claimId": "c6", "status": "verified", "note": "Can now rest on an independent source: Duke Pratt confirms the Intel HKMG and Tri-gate work and the Grove Award." },
+    { "claimId": "c7", "status": "verified", "note": "Registry roles confirmed. Needs updating: Duke has announced Datta's move to a Duke chair from 15 July 2027 (pending trustees). The site's Duke title is ahead of that date, not a current joint appointment." },
+    { "claimId": "c8", "status": "company_reported", "note": "Matches src1; Gelsinger's board seat is also in src5." },
+    { "claimId": "c9", "status": "verified", "note": "Matches src2 and src3 quotes." },
+    { "claimId": "c10", "status": "verified", "note": "Matches the registry and EDGAR." },
+    { "claimId": "c11", "status": "inferred", "note": "Agree; no customer, evaluation or fab partner found in any source I read." },
+    { "claimId": "c12", "status": "verified", "note": "In src3 and src5 (the single-electron and interface points via src5's reading of The Register)." },
+    { "claimId": "c13", "status": "verified", "note": "Matches src5." },
+    { "claimId": "c14", "status": "verified", "note": "Matches src6, src5 and src7." },
+    { "claimId": "c15", "status": "verified", "note": "Correct; also syndicated widely (Dealroom, Dutch IT Channel, hwbusters, Magica)." },
+    { "claimId": "c16", "status": "verified", "note": "Matches src9 and src2." },
+    { "claimId": "c17", "status": "verified", "note": "Samsung-assigned applications naming the founders exist. The 'sponsored-research relationship' is an inference from assignment, not stated in any source." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to tr-2's 'new memory devices' and memory-wall vocabulary; not 4 because nothing beyond lab cells shows Z2RAM works.", "evidence": ["c1", "c2", "c4", "c13"] },
+    "moat": { "rating": 2, "why": "Credible approach with fast-improving published cells from the founders' labs; the licence is company-reported with unknown scope (and called 'institutional' elsewhere), no shield patent is public, the process is deliberately standard BEOL, and Imec and memory majors work on oxide gain cells.", "evidence": ["c4", "c5", "c14", "c17"] },
+    "founder": { "rating": 3, "why": "Exceptional, directly relevant device and memory records (Datta's Intel HKMG/Tri-gate work, now independently confirmed; Yu's NeuroSim) plus a memory-R&D VP; not 4 because both founders are professors with no stated full-time role and the CEO is due to move to a Duke chair in July 2027.", "evidence": ["c6", "c7", "new:pratt.duke.edu/news/suman-datta-lamond-presidential-distinguished-chair-ece/"] },
+    "commercial": { "rating": 1, "why": "Lab prototypes only; no customer, design partner, evaluation or fab partner named.", "evidence": ["c3", "c11"] },
+    "timing": { "rating": 3, "why": "Independent evidence of buyer pain (HBM yield and heat limits, a roughly 95 C cap on DRAM over logic); the four-year path to samples and the lack of an interface standard weaken the adoption path, so not 4.", "evidence": ["c13", "c3", "c12"] },
+    "novelty": { "rating": 1, "why": "Widely announced: wire release, Register exclusive, Tom's Hardware, IEEE Spectrum and many aggregators, fronted by Pat Gelsinger.", "evidence": ["c15"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree; add that the licence wording differs between sources ('exclusive' on the site, 'institutional' in Magica)." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Same rating; the first profile misses Datta's announced move to Duke (July 2027), which strengthens its 'not 4' reasoning. Intel shipping work is independently confirmed by Duke." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 3, "reason": "One point apart. I rate the documented memory-wall pain as a clear catalyst; the first rating weighs Nagare's long path to samples and faster rival approaches. Under the protocol the lower (2) stands: my 3 does not cite an adoption path that meets the higher anchor any better." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "The countercase is strong on technology and capital but misses the team risk, which is the sharper point for a USD 10-20M check. The CEO has an announced Duke chair from July 2027 (Durham, NC), while the company is in Atlanta on a Georgia Tech licence. The CTO is a Georgia Tech professor. No founder is stated to be full-time, and the registered principal office is the CEO's own address. So the next round would fund a company whose technical leaders split time between two universities, whose licence terms (exclusive or 'institutional') are unconfirmed, and whose founders also invent on Samsung-assigned memory patents.",
+  "verdict": "corrections",
+  "summary": "Gate agrees (eligible) and five of six ratings match; timing differs by one point (first 2, blind 3) and the lower stands. Every key source supports its claim. The Register is behind a TollBit gate but is relayed by Tom's Hardware. Main corrections: Duke announced on 13 Nov 2026 that Datta (CEO) will take a Duke chair from 15 July 2027, which the record omits. The Georgia Tech licence is company-reported only (called 'institutional' in Magica, 'exclusive' on the site). 'Patented shield' is Spectrum's wording. No fab partner exists, and no gain-cell patent is public."
+}

@@ -1,0 +1,127 @@
+{
+  "id": "aravolta",
+  "comparablesChecked": [
+    { "id": "k1", "ok": true, "note": "Stem 8-K Exhibit 99 (16 Dec 2021) reopened: definitive agreement, aggregate purchase price USD 695M on a cash-free, debt-free basis, about 75% cash and 25% Stem stock. Basis 'filing' is right. The date is the signing announcement, not the close." },
+    { "id": "k2", "ok": true, "note": "TechCrunch (30 Dec 2024) reopened: NVIDIA completed the deal; USD 700M is what sources told TechCrunch at the April 2024 announcement. Basis 'reported' is right; neither party published a price." },
+    { "id": "k3", "ok": true, "note": "Ritchie Bros. 8-K Exhibit 99.1 (29 Oct 2020) reopened: definitive agreement to acquire Rouse Services for approximately USD 275M. The release says Rouse deepens ties with fleet owners and asset-backed lenders. Basis 'filing' is right." },
+    { "id": "k4", "ok": true, "note": "TechCrunch (2 May 2024) reopened: USD 230M, which Freshworks 'disclosed in an SEC filing'. The opened source is press citing the filing, not the filing itself; amount and month are right." },
+    { "id": "k5", "ok": true, "note": "SF Compute's own post (26 Nov 2025) reopened: USD 40M Series A 'at a USD 300M valuation'. The post does not say pre- or post-money. A company-announced mark, not an exit." },
+    { "id": "k6", "ok": true, "note": "Transport Topics and Auto Remarketing (both 1 Feb 2022) reopened: Solera agreed to buy Spireon from a Greenbriar fund; terms not disclosed. Spireon then served more than 13,000 customers with nearly 4M connected devices, so 'small_exit' follows the undisclosed-sum rule but should not be read as a small company." },
+    { "id": "k7", "ok": true, "note": "Carrier release (22 Sep 2021) reopened: agreement to acquire Nlyte (DCIM); terms of the transaction were not disclosed." },
+    { "id": "k8", "ok": true, "note": "Moody's release (13 Jan 2025) reopened: agreement to acquire CAPE Analytics; terms not disclosed and the deal was not expected to have a material impact on Moody's results." },
+    { "id": "k9", "ok": true, "note": "DatacenterDynamics (3 Apr 2025) reopened: Voltage Park acquired TensorDock, announced 26 Mar 2025, terms not disclosed." },
+    { "id": "k10", "ok": true, "note": "Data Center Knowledge (22 Oct 2014) reopened: Power Assure dissolved after failing to raise enough money, per its former CTO. Basis 'reported' is right." }
+  ],
+  "missedComparables": [
+    {
+      "name": "Hydra Host",
+      "outcome": "private_valuation (mark, not an exit): USD 100M Series A led by Kindred Ventures with NVIDIA, ARK, Magnetar and others; valuation 'close to USD 800M' as first reported by The Information (approximate, reported)",
+      "amountUSD": 800000000,
+      "date": "2026-06",
+      "url": "https://thenextweb.com/news/hydra-host-100m-series-a-nvidia-gpu-ai-factory",
+      "why": "Its Brokkr operating system runs GPU servers at more than 50 third-party data centres (SiliconANGLE, 15 Jun 2026), and in April 2026 it launched a Lender Dashboard that ties each financed server to its serial number, reads connection status from the IPMI/BMC layer, and adds health and rental-utilization data for lenders (hydrahost.com/post/lender-dashboard-gpu-asset-visibility). That is the same lender job as Aravolta's, by a far better-funded company that also controls the marketplace. It is a broader company (marketplace and GPU-as-a-service), so it is not a fair ceiling for Aravolta, but it is the most important competitor the lead and the theme file miss."
+    },
+    {
+      "name": "Silicon Data",
+      "outcome": "private round, valuation not disclosed: USD 30.5M initial close of a Series A led by the Valor Atreides AI Fund, with CME Ventures and DRW",
+      "amountUSD": null,
+      "date": "2026-08-11",
+      "url": "https://www.silicondata.com/news-room/silicon-data-raises-30-5-million-series-a",
+      "why": "GPU rental-price indices plus SiliconMark performance verification, funded to build 'risk infrastructure for derivatives, insurance and credit markets'; CME plans to use its benchmarks for cash-settled GPU futures. It is the valuation-and-verification side of compute as collateral and a rival data source for the same lenders. No valuation was published, so it cannot be a ceiling."
+    },
+    {
+      "name": "Raritan (DCIM software spun off as Sunbird)",
+      "outcome": "small_exit: Legrand agreed to buy Raritan's power-distribution and KVM businesses; terms not disclosed; the DCIM software was spun off rather than bought",
+      "amountUSD": null,
+      "date": "2015-06-16",
+      "url": "https://datacenterknowledge.com/data-center-infrastructure-management/legrand-acquires-raritan-dcim-business-spun-off",
+      "why": "A hardware incumbent bought the hardware and left the DCIM software out. With Nlyte, Power Assure and Device42, it supports the view that DCIM software alone has produced small outcomes, which bears on Aravolta's larger product line."
+    },
+    {
+      "name": "Bright Computing",
+      "outcome": "small_exit: acquired by NVIDIA; terms not disclosed",
+      "amountUSD": null,
+      "date": "2022-01-10",
+      "url": "https://blogs.nvidia.com/blog/bright-computing-hpc/",
+      "why": "Cluster-management software for GPU and HPC systems used by more than 700 organisations, folded into NVIDIA's stack. Shows NVIDIA buys infrastructure-management software at undisclosed prices and ships it as part of its platform, the same route that could turn a GPU telemetry feed into a feature."
+    }
+  ],
+  "blind": {
+    "writtenBefore": "bets/aravolta.json was opened",
+    "ceilingId": "k3",
+    "ceilingWhy": "If the bet on the theme works, Aravolta becomes the independent collateral-data layer for GPU lenders: it proves the servers exist, run and wear as expected, and turns that into per-asset depreciation curves. Rouse did the same job (equipment value and utilization data) for the same buyer (asset-backed lenders and fleet owners) in one asset class and sold for about USD 275M. AlsoEnergy (USD 695M) is the stretch case: it needs Aravolta's data-centre monitoring product, not the lender line, to become the standard for AI data centres, and DCIM software on its own has produced small outcomes (Nlyte undisclosed, Power Assure shut, Raritan's DCIM spun off, Device42 USD 230M). Run:ai and SF Compute do different jobs. At 10% ownership either case is a small outcome against a USD 625M fund.",
+    "path": "acquisition",
+    "likelyAcquirers": ["Moody's", "Ritchie Bros.", "Carrier", "NVIDIA"],
+    "caps": [
+      "The lender line has one customer, a crypto-native lender whose deal score ignores telemetry.",
+      "Lenders to strong offtakers price on contract credit, so the feed verifies collateral rather than prices loans, which limits what lenders will pay.",
+      "Reading BMCs over Redfish and IPMI is easy to copy: Hydra Host already offers lenders the same data, and NVIDIA ships a fleet agent.",
+      "The data-centre side competes with DCIM features that Schneider, Vertiv and other incumbents bundle."
+    ],
+    "proof": {
+      "technical": {
+        "rating": 2,
+        "why": "USD.AI, a third party, documents Aravolta as the hardware monitor for all collateralised GPU assets in its portfolio (c2). That is a deployment outside the team.",
+        "claimIds": ["c2", "c1"]
+      },
+      "commercial": {
+        "rating": 1,
+        "why": "USD.AI independently confirms that it uses Aravolta, but no source confirms payment: the lead says it is not public whether USD.AI or its borrowers pay (c3). The data-centre customers (c7), and a new 21 Dec 2026 American Tower release with a quote from an American Tower architect, come from Aravolta's own channels. No revenue figure is public. This is a strong 1 that does not meet the 2 anchor (a named paying customer, or revenue confirmed independently).",
+        "claimIds": ["c2", "c3", "c7"]
+      }
+    },
+    "decidingRisk": {
+      "type": "market",
+      "severity": "slowing",
+      "risk": "GPU lenders underwrite on offtaker credit and contracts, so hardware telemetry stays a low-priced monitoring checkbox. Aravolta's only lender customer is a crypto-native protocol that moved away from hardware-based scoring. If no mainstream lender pays for the feed, the lender thesis fails and the company reverts to DCIM software, a category with small outcomes. That ends the bet on the theme, though not necessarily the company.",
+      "retiredBy": "A second, mainstream lender (a bank, private-credit fund or insurer) pays for the feed and writes it into a facility's covenant, advance rate or pricing.",
+      "claimIds": ["c3", "c6", "c14", "c11"]
+    },
+    "milestone": "Three or more paying lenders, servicers or insurers besides USD.AI, at least one a mainstream private-credit fund or bank; at least one facility whose terms reference the telemetry; and lender-line recurring revenue that can be shown on its own."
+  },
+  "review": [
+    {
+      "field": "outcome.ceilingId",
+      "theirs": "k1 AlsoEnergy (USD 695M), as the case where both lines work; Rouse named only as the lender-only case.",
+      "yours": "k3 Rouse Services (USD 275M), with AlsoEnergy as the stretch case.",
+      "evidence": "The bet's own oneLine says it is a bet on the lender collateral feed, and Rouse is the comparable for that job and buyer: the Ritchie Bros. 8-K exhibit says Rouse deepens ties with 'fleet owners and asset-backed lenders'. AlsoEnergy did a different job for a different buyer: the Stem 8-K exhibit lists its customers as developers, asset owners, O&M contractors, commercial customers and utilities, with no lenders. When sold, it was the category leader (32.5 GW under management, more than 50 countries, about USD 49M of 2020 revenue, founded 2007). Getting there needs Aravolta's DCIM line to become the standard for AI data centres, and the bet's own fourth cap says DCIM has ended in undisclosed tuck-ins or shutdowns (Nlyte, Power Assure; also Raritan, whose DCIM software was spun off rather than bought). AlsoEnergy is a fair outcome for a broader monitoring company, not for this one if the bet works. The tier does not change: at the default 10% ownership, 0.11x (theirs) and 0.044x (mine) of the USD 625M fund are both a small outcome. The AlsoEnergy facts in ceilingWhy (USD 49M revenue, fourteen years, USD 695M) were checked against the 8-K and are correct."
+    },
+    {
+      "field": "oneLine",
+      "theirs": "'...it most likely ends as a few-hundred-million-dollar acquisition like AlsoEnergy.'",
+      "yours": "'...it ends like Rouse Services, a data business for asset-backed lenders sold for about USD 275M.'",
+      "evidence": "Follows from the ceiling change. Also, USD 695M is closer to USD 0.7B than to 'a few hundred million'."
+    },
+    {
+      "field": "proof.commercial.rating",
+      "theirs": "2, 'held at 2 with a caveat' that who pays, and how much, is not public.",
+      "yours": "1",
+      "evidence": "The 2 anchor requires a named paying customer, or revenue in a filing or an independent source. USD.AI's docs (src6) independently confirm use on every loan, but not payment, and the lead says payment is not public (c3). The nine data-centre customers (c7) come only from the company, and company-reported evidence earns 1. A new release dated 21 Dec 2026 (PR Newswire, issued by Aravolta) reports a deployment at American Tower's Raleigh Edge Data Center and quotes an American Tower architect, but it is the company's release and gives no payment or contract terms. Under PROTOCOL's reconciliation rule, a one-point difference resolves to the lower rating unless the higher rating cites evidence that meets its anchor. None is cited, so 1 should stand. The bet's own researchNotes concede that 'a reviewer could fairly hold it at 1'."
+    },
+    {
+      "field": "risks[0].severity",
+      "theirs": "fatal (dependency on USD.AI)",
+      "yours": "slowing",
+      "evidence": "BETS.md defines fatal as a risk that ends the company. The bet's researchNotes say the DCIM business could survive losing USD.AI as a smaller company, and the company has named data-centre customers (c7, plus the Dec 2026 American Tower release). Losing USD.AI would end the bet on the theme, not the company. Either relabel it slowing or say in the risk text that it is fatal to the thesis only."
+    },
+    {
+      "field": "risks (deciding risk)",
+      "theirs": "Dependency on USD.AI first; market risk (data ticks a box, does not price loans) third, marked slowing.",
+      "yours": "Market risk decides: lenders price GPU debt on offtaker credit, so telemetry stays a low-priced checkbox, and the single-lender dependency is a symptom of that.",
+      "evidence": "This is a judgment difference, not an error. Both risks are in the bet, specific and supported: c3, c4 and c14 for the dependency; c6, c11, c15 and b2 for the market risk. The competition risk was checked against b1: Hydra Host's page (10 Apr 2026) describes serial-level verification, connection status from the IPMI/BMC layer, health and utilization for servers on its own platform. Barker's USD 3.5M raise (b2, 21 Nov 2025) for insurer-backed valuations covering GPUs was also confirmed. The retiredBy conditions are concrete."
+    },
+    {
+      "field": "milestone.signs / researchNotes",
+      "theirs": "'No Aravolta news after the lead record was found (searched December 2026).'",
+      "yours": "A company release on 21 Dec 2026 announced a deployment at American Tower's Raleigh Edge Data Center: more than 150 assets brought onto the platform in three days, with a quote from an American Tower data-centre architect.",
+      "evidence": "https://www.prnewswire.com/news-releases/aravolta-enables-american-tower-to-achieve-full-data-center-visibility-in-just-three-days-302972368.html. This is data-centre-side evidence, not lender-side, so it does not change the milestone, and the finding of no second lender still holds. The milestone itself (three or more paying lenders, servicers or insurers beyond USD.AI, lender revenue in the low millions, one deal where the data changed terms) matches my blind milestone."
+    },
+    {
+      "field": "outcomes/p2-8.json comparables (not a bet field; recorded for the theme owner)",
+      "theirs": "Ten comparables; Hydra Host appears only as a competitor in the bet (b1).",
+      "yours": "Add Hydra Host (USD 100M Series A, June 2026, valuation reported close to USD 800M, a mark) and Silicon Data (USD 30.5M Series A, 11 Aug 2026, valuation not disclosed).",
+      "evidence": "See missedComparables. Hydra Host is the best-funded company offering lenders a BMC-level collateral feed. It is broader than Aravolta, so it should not be the ceiling, but it belongs in the theme file. The ten listed comparables all passed their source checks."
+    }
+  ],
+  "verdict": "dispute"
+}

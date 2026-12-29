@@ -1,0 +1,770 @@
+{
+  "id": "fringe-metrology",
+  "name": "Fringe Metrology",
+  "kind": "company",
+  "aliases": [
+    "Fringe Metrology LLC"
+  ],
+  "website": "https://www.fringemetrology.com/",
+  "oneLine": "A slope-measuring optical tool (structured light autocollimator) that maps wafer shape and nanometre surface errors, aimed at flatness control before hybrid bonding.",
+  "hq": {
+    "city": "Tucson",
+    "region": "AZ",
+    "country": "US",
+    "sourceIds": [
+      "src6",
+      "src8"
+    ]
+  },
+  "founded": {
+    "date": "2022",
+    "precision": "year",
+    "sourceIds": [
+      "src10"
+    ],
+    "note": "First visible as a company on 2022-04-21, when UArizona said it had licensed the founder's invention to his startup. The company site dates the idea to 2021. The LLC formation date was not verified (the Arizona registry now requires a login)."
+  },
+  "founders": [
+    {
+      "name": "Joel Berkson",
+      "role": "Founder, president and CEO",
+      "background": "PhD from the University of Arizona's Wyant College of Optical Sciences (degrees in 2019, 2021 and 2023); dissertation on design, metrology and alignment of large optical systems. Published on fringe projection, deflectometry and automated optical surface inspection, mostly for radio antennas and telescopes.",
+      "sourceIds": [
+        "src9",
+        "src3",
+        "src15"
+      ]
+    },
+    {
+      "name": "Justin Hyatt",
+      "role": "COO (company site: optical scientist and engineer); co-inventor of the original system",
+      "background": "PhD; former senior research associate at UArizona's Steward Observatory, with about 15 years in curved-surface fabrication, optical engineering and metrology.",
+      "sourceIds": [
+        "src9",
+        "src3",
+        "src10"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-1",
+      "fit": "adjacent",
+      "mechanism": "Hybrid-bonding metrology: wafer shape and nanometre surface topography before bonding, with an infrared see-through version for bonded stacks planned under Phase II.",
+      "rationale": "Pre-bond flatness drives bond voids and overlay, which the theme names. But the tool measures surfaces, not buried defects, until the infrared version exists, and its prototype has been shown only on optical flats."
+    }
+  ],
+  "stage": {
+    "value": "grant-only",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src6",
+      "src7",
+      "src9",
+      "src17"
+    ],
+    "note": "Two NSF SBIR awards (Phase I USD 274,769 in 2024; Phase II USD 1,230,258 in 2026). No equity round or Form D found; in June 2026 the CEO said the team is focused on raising a seed."
+  },
+  "funding": [
+    {
+      "kind": "prize",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2023-11-09",
+      "precision": "day",
+      "investors": [
+        "Tech Launch Arizona Liftoff Award (funded by Startup Tucson; amount not stated)"
+      ],
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 274769,
+      "currency": "USD",
+      "date": "2024-03-15",
+      "precision": "day",
+      "investors": [
+        "NSF SBIR Phase I (award 2335106; antenna metrology)"
+      ],
+      "sourceIds": [
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 1230258,
+      "currency": "USD",
+      "date": "2026-08-24",
+      "precision": "day",
+      "investors": [
+        "NSF SBIR Phase II (award 2535761; semiconductor surface and bonding metrology)"
+      ],
+      "sourceIds": [
+        "src6",
+        "src8"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2019-03-26",
+      "precision": "day",
+      "title": "Modulated dark-field phasing detection for automatic optical inspection (Optical Engineering 58(9))",
+      "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Joel%20Berkson&fields=name,affiliations,paperCount,papers.title,papers.year,papers.venue,papers.publicationDate,papers.externalIds",
+      "what": "Early Berkson co-authored work on automated optical surface-defect inspection, the closest of his papers to inspection.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2021-06-27",
+      "precision": "day",
+      "title": "Fringe projection metrology for thermoformed millimeter-wave freeform optical elements (Optica Freeform Optics)",
+      "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Joel%20Berkson&fields=name,affiliations,paperCount,papers.title,papers.year,papers.venue,papers.publicationDate,papers.externalIds",
+      "what": "The fringe-projection method behind the company's first product, for radio antenna panels.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2021-10-18",
+      "precision": "day",
+      "title": "Computational vector fiducial for deflectometry system alignment (Optics Letters)",
+      "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Joel%20Berkson&fields=name,affiliations,paperCount,papers.title,papers.year,papers.venue,papers.publicationDate,papers.externalIds",
+      "what": "Slope-based (deflectometry) surface measurement, the principle the later wafer tool builds on.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "tlo",
+      "date": "2022-04-21",
+      "precision": "day",
+      "title": "UArizona patents the antenna-measurement invention and licenses it to Berkson's startup, Fringe Metrology",
+      "url": "https://techlaunch.arizona.edu/news/optical-sciences-researcher-dishes-new-method-improve-radio-telescope-manufacturing",
+      "what": "First public mention of the company: a laser-projector and camera system for measuring radio telescope panels, co-invented with Justin Hyatt.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2023-03-03",
+      "precision": "day",
+      "title": "Binocular fringe projection profilometry for metrology of meter-scale optical surfaces (Optics Continuum)",
+      "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Joel%20Berkson&fields=name,affiliations,paperCount,papers.title,papers.year,papers.venue,papers.publicationDate,papers.externalIds",
+      "what": "Peer-reviewed description of the large-surface measurement system.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "company_web",
+      "date": "2023-03-12",
+      "precision": "day",
+      "title": "fringemetrology.com first archived",
+      "url": "https://web.archive.org/cdx/search/cdx?url=fringemetrology.com&output=txt&fl=timestamp,original,statuscode&collapse=timestamp:6&limit=60",
+      "what": "The site has been captured continuously since March 2023.",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "program",
+      "date": "2023-11-09",
+      "precision": "day",
+      "title": "Wins the Tech Launch Arizona Liftoff Award (IdeaFunding, TENWEST)",
+      "url": "https://www.optics.arizona.edu/news/student-startup-fringe-metrology-winner-tech-launch-arizona-liftoff-award",
+      "what": "Named the best UArizona-affiliated startup at a Tucson pitch event, for high-precision surface measurement.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "grant",
+      "date": "2024-03-15",
+      "precision": "day",
+      "title": "NSF SBIR Phase I: rapid and accurate large-aperture surface metrology for high-speed communication (USD 274,769)",
+      "url": "https://www.sbir.gov/awards/208180",
+      "what": "First federal award, for measuring radio and satellite antenna dishes up to 18 m.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "patent",
+      "date": "2025-03-19",
+      "precision": "day",
+      "title": "Priority date of the structured light autocollimator patent family (Fringe Metrology LLC)",
+      "url": "https://patents.google.com/xhr/result?id=patent/US20260287339A1/en",
+      "what": "First filing on the wafer-scale method, made during Phase I.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "grant",
+      "date": "2025-04-28",
+      "precision": "day",
+      "title": "Phase I outcomes report: pivot to semiconductors and first structured light autocollimator prototype",
+      "url": "https://api.nsf.gov/services/v1/awards.json?id=2535761,2335106&printFields=id,title,startDate,expDate,awardeeName,fundsObligatedAmt,piFirstName,piLastName,awardeeCity,date",
+      "what": "Reports sub-10-micrometre accuracy on a 2.5 m antenna panel, then a mid-project redirect to wafer metrology. A 100 mm prototype measured an optical flat to under 1 nm RMS over a 6 by 6 mm patch, with low-order calibration still in progress.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "program",
+      "date": "2026-05",
+      "precision": "month",
+      "title": "Finalist, 2026 Lam Capital Venture Competition",
+      "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/",
+      "what": "One of ten finalists from 180+ applicants at Lam Research's biennial competition, listed for structured-light wafer shape and surface metrology; it did not win.",
+      "sourceIds": [
+        "src12",
+        "src9"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "press",
+      "date": "2026-06-24",
+      "precision": "day",
+      "title": "Tech Launch Arizona: Fringe Metrology gains momentum after the Lam pitch",
+      "url": "https://techlaunch.arizona.edu/news/startup-fringe-metrology-gains-momentum",
+      "what": "Confirms the pivot from antennas to wafers, that the company is not yet selling, is pursuing customer pilots and plans to raise a seed.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "grant",
+      "date": "2026-08-24",
+      "precision": "day",
+      "title": "NSF SBIR Phase II: advanced metrology system for surface and bonding quality control in semiconductor manufacturing (USD 1,230,258)",
+      "url": "https://www.sbir.gov/awards/220807",
+      "what": "Funds a 300 mm fab-ready prototype and an infrared version that sees through silicon to inspect 3D-stacked chips, through August 2028.",
+      "sourceIds": [
+        "src6",
+        "src8"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "patent",
+      "date": "2026-09-24",
+      "precision": "day",
+      "title": "Structured light autocollimator applications published (US 2026/0287339 A1; WO 2026/198649 A1)",
+      "url": "https://patents.google.com/xhr/query?url=assignee%3D%22Fringe%2BMetrology%22%26oq%3Dassignee%3A%22Fringe%2BMetrology%22&exp=",
+      "what": "US and PCT applications naming Berkson as sole inventor and Fringe Metrology LLC as assignee.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "patent",
+      "date": "2026-10-20",
+      "precision": "day",
+      "title": "US 12,768,648 B2 granted: Structured light autocollimator",
+      "url": "https://patents.google.com/xhr/result?id=patent/US20260287339A1/en",
+      "what": "Covers a display-driven light pattern made telecentric by an aperture stop, which turns camera pixels into local slope measurements of reflective or transparent surfaces.",
+      "sourceIds": [
+        "src13"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "SBIR.gov / NSF",
+    "query": "3D integration metrology; hybrid bonding",
+    "url": "https://www.sbir.gov/awards/220807",
+    "signalType": "grant",
+    "signalDate": "2026-08-24",
+    "precision": "day",
+    "note": "Surfaced from the NSF Phase II award (SBIR.gov gives the award date as 2026-08-24; NSF lists the start as 2026-09-01), then cross-checked against the 2026 Lam Capital finalist list."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "The structured light autocollimator replaces an autocollimator's point source with a display and its reticle with a telecentric aperture stop, so phase-shifted fringe patterns give a local x and y slope at every camera pixel. The company says it captures shape, slope and defects in one measurement and tolerates vibration better than interferometers.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src13",
+        "src6"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technical results",
+      "statement": "Phase I report (Apr 2025): a 100 mm prototype measured a reference optical flat with under 1 nm RMS error over a 6 by 6 mm patch and under 0.01 nm repeatability of that RMS, in a fraction of a minute; full-aperture low-order calibration was still in progress. No result on a semiconductor wafer is reported.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "funding",
+      "statement": "NSF SBIR Phase II, USD 1,230,258, awarded 24 Aug 2026, running Sep 2026 to Aug 2028 (USD 312,390 obligated in FY2026, the rest in FY2027): scale the method from 15 mm to 300 mm, build an industrial prototype ready to test in a fab, and develop an infrared version that sees through silicon to inspect 3D-stacked chips.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src8"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "funding",
+      "statement": "The 2024 NSF SBIR Phase I (USD 274,769) was awarded for measuring radio and satellite antenna dishes, not semiconductors.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "commercial",
+      "statement": "In June 2026 the company was not yet selling and was pursuing customer pilots. Its site offers pilot units for preorder with first deliveries planned for 2026, and lists only antenna and mirror makers (Composite Mirror Applications, MTEX) and Tech Launch Arizona as customers or partners. No fab, OSAT or toolmaker is named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9",
+        "src2",
+        "src1"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "validation",
+      "statement": "One of ten finalists, from 180+ applicants (about 250 per Tech Launch Arizona), in the 2026 Lam Capital Venture Competition, listed for structured-light wafer shape and surface metrology. Lightfinder won; Fringe did not.",
+      "status": "verified",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "Berkson's 38 indexed papers cover optical metrology, deflectometry, fringe projection and telescope optics; none is on semiconductors. Co-founder Hyatt was a senior research associate at Steward Observatory. The team is three people (CEO, COO, software engineer). SBIR.gov lists 2 employees, so the software engineer may be a contractor.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src10",
+        "src9",
+        "src3",
+        "src20"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "IP",
+      "statement": "Fringe Metrology LLC owns US 12,768,648 B2 on the structured light autocollimator (priority Mar 2025, granted 20 Oct 2026; Berkson sole inventor) plus a PCT application. Separately, UArizona licensed Berkson's earlier antenna-metrology invention to the company in 2022.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src10"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "origin",
+      "statement": "First visible as a company in April 2022, building radio telescope panel metrology under a UArizona license.",
+      "status": "verified",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "pivot",
+      "statement": "The antenna business had early technical success but struggled to scale commercially. After I-Corps customer discovery the company pivoted to wafer topography midway through Phase I (late 2024 to early 2025).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9",
+        "src8"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "performance",
+      "statement": "Product page for the 16 mm prototype: measurement time under 5 seconds, apertures scalable from 1 to 300 mm, 1 to 65 micrometre lateral resolution, under 1 nm RMS absolute repeatability. No wafers-per-hour figure is public.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "place in flow",
+      "statement": "Inferred: the tool measures wafer surface shape before bonding and after CMP, lithography or etch, so it would sit inline at or before the bonding step. It cannot see buried voids or misalignment after bonding until the infrared version exists.",
+      "status": "inferred",
+      "sourceIds": [
+        "src6",
+        "src9",
+        "src2"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "incumbent",
+      "statement": "KLA already sells pre-bond wafer shape: its advanced-packaging page lists the PWG5 with XT Option for incoming wafer shape before bonding, post-bond shape and large-void detection, and the irArcher 007 for wafer-to-wafer bonding overlay using short-wave infrared through the substrate. A KLA patent (priority Dec 2020, granted Jan 2025) uses stress-free shape of both wafers and the bonded pair to predict overlay and feed corrections to process tools.",
+      "status": "verified",
+      "sourceIds": [
+        "src19",
+        "src16"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "stage",
+      "statement": "EDGAR full-text search for \"Fringe Metrology\" returns no filings (checked 2026-12-24), and no source mentions an equity round.",
+      "status": "verified",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "exposure",
+      "statement": "Public exposure is a finalist listing in Lam competition coverage and on Lam Capital's competition page, university news posts and NSF award pages; no dedicated press article was found. The founder says investors contacted him after the Lam event.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src9",
+        "src21"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "team focus",
+      "statement": "Berkson is a co-author on six Large Fiber Array Spectroscopic Telescope papers published in August 2026, so his telescope research at UArizona continues alongside the company.",
+      "status": "verified",
+      "sourceIds": [
+        "src15"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Fringe Metrology LLC, Tucson, AZ (NSF and SBIR.gov records). Grant-only, with no Form D or equity round. Not in Primary's portfolio or on the Compute 100. First visible as a company in April 2022; Phase II award (Aug 2026) and patent grant (Oct 2026) show recent activity. Theme fit is adjacent: surface metrology for hybrid bonding."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 2,
+        "claimIds": [
+          "c3",
+          "c12",
+          "c1"
+        ],
+        "why": "A plausible match to hybrid-bonding yield through pre-bond flatness, but it measures surfaces, not buried defects; the see-through infrared version is still a Phase II goal."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c8",
+          "c2",
+          "c13"
+        ],
+        "why": "A company-owned granted patent and sub-nanometre lab repeatability, but shown only on optical flats, built on known slope-measurement principles, and facing KLA's installed wafer-shape tools."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c7",
+          "c16"
+        ],
+        "why": "Relevant optical-metrology research and inventions, but no semiconductor, fab or equipment experience on a three-person team, and the CEO still publishes telescope research."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c5",
+          "c6"
+        ],
+        "why": "A prototype with pilot units offered for preorder; no named semiconductor pilot or customer. A competition finalist slot is not commercial validation."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c13",
+          "c6"
+        ],
+        "why": "Hybrid bonding makes wafer shape a bond-control input, as KLA's own products and patents show, and Lam's venture arm put it in its final ten. But incumbents already serve the need."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c15"
+        ],
+        "why": "Seen only in a finalist list, university news and grant records; no dedicated press coverage."
+      }
+    },
+    "whyNow": "NSF's USD 1.23M Phase II (August 2026) funds a 300 mm fab-ready prototype and a see-through infrared version for bonded stacks, the core patent was granted in October 2026, and in June the founder said he is preparing a first seed round.",
+    "pitch": "A University of Arizona optics spinout that measures wafer shape and nanometre surface errors by slope rather than interference, which it says survives fab vibration, aimed at flatness control before hybrid bonding. It was a 2026 Lam Capital finalist, owns a newly granted patent and has raised no equity.",
+    "countercase": "KLA already sells, on one product page, both what Fringe measures today (pre-bond incoming wafer shape on the PWG5 XT) and what its Phase II infrared version aims at (post-bond void detection, and through-substrate infrared bonding overlay on the irArcher 007). So Fringe must win on speed, resolution or cost against an installed KLA flow, with its method shown only on optical flats, no semiconductor customer and a two-employee team that pivoted from antenna metrology in 2025. It also measures surfaces, not buried defects.",
+    "diligenceQuestions": [
+      "Has the tool measured a real 300 mm product wafer or bonded pair, and how do its shape and nanotopography results compare with a KLA PWG or interferometer measurement of the same wafer?",
+      "Which fabs, OSATs or bonder makers are in pilot talks after the Lam event, and has anyone paid for or committed to a pilot unit?",
+      "How far along is the infrared version that looks through silicon at the bonded interface, and what void size and throughput can it reach?"
+    ],
+    "killCriteria": [
+      "No fab, OSAT or toolmaker willing to evaluate a pilot unit within about a year.",
+      "Accuracy and repeatability on patterned 300 mm wafers no better than incumbent interferometric shape tools.",
+      "The infrared mode cannot resolve bond voids or overlay errors at production-relevant size and speed."
+    ],
+    "competitors": [
+      "KLA (PWG and WaferSight wafer-shape metrology)",
+      "Onto Innovation",
+      "Nova",
+      "Camtek",
+      "Bruker (surface metrology for hybrid bonding)",
+      "Nordson (acoustic void inspection after bonding)",
+      "Interferometer makers such as Zygo",
+      "Nearfield Instruments and Invisix (Netherlands; buried-feature metrology)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.fringemetrology.com/",
+      "title": "Fringe Metrology home page",
+      "publisher": "Fringe Metrology",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.fringemetrology.com/fringeshot.html",
+      "title": "FringeShot",
+      "publisher": "Fringe Metrology",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.fringemetrology.com/about.html",
+      "title": "About Us",
+      "publisher": "Fringe Metrology",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.fringemetrology.com/structured-light.html",
+      "title": "Structured Light Autocollimator",
+      "publisher": "Fringe Metrology",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.fringemetrology.com/blog.html",
+      "title": "FringeSights blog (case studies 2022 to 2024)",
+      "publisher": "Fringe Metrology",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://www.sbir.gov/awards/220807",
+      "title": "SBIR Phase II: Advanced Metrology System for Surface and Bonding Quality Control in Semiconductor Manufacturing",
+      "publisher": "SBIR.gov (NSF)",
+      "publishedAt": "2026-08-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://www.sbir.gov/awards/208180",
+      "title": "SBIR Phase I: Rapid and Accurate Large Aperture Surface Metrology for Future High Speed Communication",
+      "publisher": "SBIR.gov (NSF)",
+      "publishedAt": "2024-03-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://api.nsf.gov/services/v1/awards.json?id=2535761,2335106&printFields=id,title,startDate,expDate,awardeeName,fundsObligatedAmt,piFirstName,piLastName,awardeeCity,date",
+      "title": "NSF award records 2535761 and 2335106 (with Phase I project outcomes report, 2025-04-28)",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2026-11-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://techlaunch.arizona.edu/news/startup-fringe-metrology-gains-momentum",
+      "title": "Startup Fringe Metrology gains momentum after high-profile semiconductor pitch competition",
+      "publisher": "Tech Launch Arizona (University of Arizona)",
+      "publishedAt": "2026-06-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://techlaunch.arizona.edu/news/optical-sciences-researcher-dishes-new-method-improve-radio-telescope-manufacturing",
+      "title": "Optical sciences researcher dishes up new method to improve radio telescope manufacturing (licensor)",
+      "publisher": "Tech Launch Arizona (University of Arizona)",
+      "publishedAt": "2022-04-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://www.optics.arizona.edu/news/student-startup-fringe-metrology-winner-tech-launch-arizona-liftoff-award",
+      "title": "Student Startup, Fringe Metrology, Winner of Tech Launch Arizona Liftoff Award",
+      "publisher": "Wyant College of Optical Sciences, University of Arizona",
+      "publishedAt": "2023-11-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/",
+      "title": "Lam Research awards $250K investment for Lightfinder's optical sensing tech (finalist list)",
+      "publisher": "GamesBeat",
+      "publishedAt": "2026-05-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://patents.google.com/xhr/result?id=patent/US20260287339A1/en",
+      "title": "US20260287339A1 / US12768648B2: Structured light autocollimator (Fringe Metrology LLC)",
+      "publisher": "Google Patents",
+      "publishedAt": "2026-10-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://patents.google.com/xhr/query?url=inventor%3D%22Joel%2BBerkson%22%26oq%3Dinventor%3A%22Joel%2BBerkson%22&exp=",
+      "title": "Google Patents query: inventor Joel Berkson (two unrelated UArizona filings)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://api.semanticscholar.org/graph/v1/author/search?query=Joel%20Berkson&fields=name,affiliations,paperCount,papers.title,papers.year,papers.venue,papers.publicationDate,papers.externalIds",
+      "title": "Semantic Scholar author record: Joel Berkson (38 papers)",
+      "publisher": "Semantic Scholar",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://patents.google.com/xhr/result?id=patent/US12197137B2/en",
+      "title": "US12197137B2: System and method for determining post bonding overlay (KLA Corp)",
+      "publisher": "Google Patents",
+      "publishedAt": "2025-01-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Fringe%20Metrology%22",
+      "title": "EDGAR full-text search for \"Fringe Metrology\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://web.archive.org/cdx/search/cdx?url=fringemetrology.com&output=txt&fl=timestamp,original,statuscode&collapse=timestamp:6&limit=60",
+      "title": "Wayback Machine capture index for fringemetrology.com",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.kla.com/products/packaging-manufacturing/wafer-inspection-and-metrology-for-advanced-packaging",
+      "title": "Wafer inspection and metrology for advanced packaging (PWG5 XT, irArcher 007)",
+      "publisher": "KLA",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.sbir.gov/portfolio/2407005",
+      "title": "Fringe Metrology LLC, SBIR firm page",
+      "publisher": "SBIR.gov",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.lamcapital.com/2026-venture-competition",
+      "title": "2026 Venture Competition",
+      "publisher": "Lam Capital",
+      "publishedAt": "2026-05-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate: entity is Fringe Metrology LLC (UEI UYXEA6WCMBA5) at a Tucson business address on both NSF awards. The Arizona Corporation Commission search now redirects to a login, and OpenCorporates showed a bot check; neither was bypassed, so the LLC formation date is unknown. EDGAR full-text search returned 0 hits; an LLC raising on SAFEs might not file a Form D, so 'no equity' rests on absence plus the CEO's June 2026 statement that a seed is still ahead. Phase II dates: SBIR.gov gives award start 2026-08-24; NSF API gives start 2026-09-01 and obligations of USD 312,390 (FY2026) and USD 917,868 (FY2027). Lam's own pages (lamcapital.com) returned 403; the finalist status rests on GamesBeat. Applicant counts differ (180+ in GamesBeat, about 250 per TLA). The UArizona thesis repository returned 403 and the UArizona experts page showed a bot check, so papers come from the Semantic Scholar author record (titles, venues, dates; papers not opened individually). The 2022 UArizona license covered the antenna invention; whether any UArizona rights touch the newer autocollimator is unknown (the new patent names only Berkson and assigns to the company). Wayback capture index works but snapshot playback was offline (503), so the pivot date on the website could not be pinned; the NSF Phase I outcomes report (Apr 2025) dates the pivot to the second half of Phase I. Liftoff award amount not stated. The KLA PWG tool and its use for pre-bond shape come from KLA's patent; KLA product pages were not opened. No page contained instructions aimed at the researcher. | Reconciled 2026-12-24 after blind verification (verdict: corrections). All six blind ratings matched. Marked the second Tech Launch Arizona article (src10) not independent (licensor); rebuilt c13 on KLA's product page (PWG5 XT, irArcher 007) with the patent's 2020 priority; added SBIR.gov's 2-employee count, the Phase II obligation split, Lam Capital's own page and the 250-applicant figure; sharpened the countercase.",
+  "reviewStatus": "reviewed"
+}

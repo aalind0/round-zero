@@ -1,0 +1,531 @@
+{
+  "themeId": "p2-6",
+  "researchedAt": "2026-12-24",
+  "searchLog": [
+    { "source": "Primary article", "query": "section 6, A new memory layer for agents", "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups", "result": "Read. Primary wants a neutral layer (hardware and software) deciding what agent state to keep, compress, move or recompute; stack-tied pieces (Dynamo, TensorRT-LLM, vLLM, labs, hyperscalers) are treated as features." },
+    { "source": "WebSearch + Dealroom", "query": "Primary Venture Partners memory startup investment stealth compute", "url": "https://dealroom.co/news/161313-teram-exits-stealth-with-37m-seed-to-break-the-ai-memory-wall/", "result": "TeRAM (3D SRAM, Los Altos) exited stealth 2026-09-15 with a USD 37M seed co-led by Primary: very likely the 'stealth memory investment'. Already on the portfolio list. No Primary link found to any KV-cache or agent-memory company." },
+    { "source": "WebSearch", "query": "KV cache startup seed round 2026", "url": "https://blog.lmcache.ai/en/2026/06/02/a-new-chapter-for-lmcache-and-the-kv-cache-community/", "result": "Tensormesh (LMCache company) and EmbeddedLLM (Singapore). Led to the Weka chief-AI-officer move (SDxCentral)." },
+    { "source": "WebSearch", "query": "Tensormesh LMCache seed funding headquarters; Tensormesh Samsung Catalyst Fund", "url": "https://tensormesh.ai/newsroom/", "result": "Company newsroom: HQ Foster City CA, USD 28.5M raised as of Sept 2026; USD 4.5M seed (Oct 2025) + USD 20M (May 2026). Samsung press pages cited by search returned 404." },
+    { "source": "WebSearch", "query": "\"Primary Venture Partners\" Tensormesh; Primary KV cache or agent memory 2026", "url": "https://tensormesh.ai/newsroom/", "result": "No Primary connection found for Tensormesh or any agent-memory company. Surfaced Engram (Amplify, General Catalyst, Kleiner)." },
+    { "source": "WebSearch", "query": "startup emerges from stealth KV cache offload inference memory 2026", "url": "https://arxiv.org/pdf/2605.18071", "result": "Only papers and open source (KVDrive, Harvest, HeadInfer). No new company." },
+    { "source": "WebSearch", "query": "CXL memory pooling startup AI inference KV cache funding 2026", "url": "https://techcrunch.com/2026/05/29/xcena-secures-135m-at-570m-valuation-betting-on-memory-as-ais-real-bottleneck/", "result": "XCENA (Korea-founded, Series B USD 135M), Liqid, Marvell, Penguin (incumbents). No US seed-stage CXL pooling company found." },
+    { "source": "WebSearch", "query": "CXL startup seed round 2025 OR 2026 memory expansion AI inference founded 2024/2025", "url": "https://www.blocksandfiles.com/ai-ml/2026/03/25/xcena-bets-on-cxl-memory-with-compute-baked-in-ceo-explains/5211450", "result": "XCENA, UnifabriX (Israel), Exina (Korea). Dead end for US early-stage." },
+    { "source": "WebSearch", "query": "Elastics.cloud / Primemas / Wolley CXL funding", "url": "https://prnewswire.com/news-releases/elasticscloud-inc-announces-an-additional-17m-of-funding-to-accelerate-global-growth-and-product-development-301525332.html", "result": "Elastics.cloud: San Jose, >USD 26M pre-Series A by April 2022 (fails recency). Primemas reported Series B and Wolley founded 2016 per aggregators (not opened; not gated)." },
+    { "source": "WebSearch + Marvell IR", "query": "XConn Technologies CXL switch funding; Marvell acquires XConn", "url": "https://investor.marvell.com/news-events/press-releases/detail/1007/marvell-completes-acquisition-of-xconn-technologies", "result": "XConn acquired by Marvell, closed 2026-02-10. Excluded." },
+    { "source": "WebSearch", "query": "Volantis photonic memory fabric raises $88M", "url": "https://siliconangle.com/2026/10/01/volantis-raises-88m-to-develop-photonic-inference-systems/", "result": "Volantis: USD 88M Series A (2026-10-01), optical memory interconnect pooling 220+ memory chiplets per accelerator. Direct mechanism, fails stage." },
+    { "source": "WebSearch", "query": "startup memory appliance / memory fabric AI inference KV cache seed US", "url": "https://ir.penguinsolutions.com/news/news-details/2026/Penguin-Solutions-Introduces-Industrys-First-Production-Ready-CXL-Based-KV-Cache-Server/default.aspx", "result": "Only incumbents (Marvell photonic fabric memory appliance, Penguin CXL KV cache server) plus Volantis and Tensormesh." },
+    { "source": "WebSearch", "query": "startup memory server / memory node for LLM inference KV cache rack-scale pooled DRAM", "url": "https://hotinfra.org/2026/papers/hotinfra26-final59.pdf", "result": "HotInfra'26 paper on memory-centric KV cache servers is from University of Virginia (academic, no commercialization signal)." },
+    { "source": "WebSearch", "query": "NVIDIA Inference Context Memory Storage platform partners startup", "url": "https://nvidianews.nvidia.com/news/nvidia-bluefield-4-powers-new-class-of-ai-native-storage-infrastructure-for-the-next-frontier-of-ai", "result": "Partners are all established storage vendors (WEKA, VAST, DDN, Cloudian, Pure, MinIO, etc.). No startup." },
+    { "source": "NVIDIA Dynamo docs", "query": "KV cache integrations page", "url": "https://docs.nvidia.com/dynamo/kv-offload/integrations.md", "result": "Lists LMCache, FlexKV (Tencent), Mooncake, KVCR (NVIDIA) as providers. Independent evidence that LMCache (Tensormesh) is a supported neutral layer." },
+    { "source": "GitHub (vLLM repo)", "query": "vllm/distributed/kv_transfer/kv_connector/v1 directory", "url": "https://github.com/vllm-project/vllm/tree/main/vllm/distributed/kv_transfer/kv_connector/v1", "result": "Connectors: LMCache, Mooncake, NIXL, MoRIIO/UMBP (AMD), FlexKV (Tencent), hf3fs (DeepSeek). No US startup connector besides LMCache." },
+    { "source": "Y Combinator directory", "query": "kv cache", "url": "https://www.ycombinator.com/companies?query=kv%20cache", "result": "1 company: OneTriangle (S26)." },
+    { "source": "Y Combinator directory", "query": "context caching; GPU memory; memory layer; stateful agents; long context inference", "url": "https://www.ycombinator.com/companies?query=memory%20layer", "result": "Cedana (S23, GPU live migration), Compresr (W26, context compression), Superserve (F26, stateful agent VMs), Mem0 (S24, Series A), Zep (W24, app-level). Rest unrelated." },
+    { "source": "Y Combinator directory", "query": "inference, batches W26/Sp26/S26/F26 (73 companies scanned)", "url": "https://www.ycombinator.com/companies?batch=Fall%202026&batch=Summer%202026&batch=Spring%202026&batch=Winter%202026&query=inference", "result": "Velum Labs (W26, portable and composable KV cache) found. Overshoot, RunAnywhere, isoquant, OpenRelay, Nodus, Zibra, Orchestra checked: kernels, serving, routing or GPU sharing (p2-5 territory), no memory-layer product." },
+    { "source": "OpenAlex", "query": "title_and_abstract \"KV cache\" AND (offload|storage|CXL|reuse|sharing|tiering|...) since 2025, institution type company", "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22KV%20cache%22,from_publication_date:2025-01-01,authorships.institutions.type:company", "result": "616 works, 500 scanned. Company affiliations are big tech or foreign (Huawei, Alibaba, NVIDIA, Microsoft, Samsung, SK, d-Matrix, Perplexity, Kioxia, FuriosaAI). Startups are not typed as companies in OpenAlex." },
+    { "source": "OpenAlex", "query": "same theme, raw affiliation strings containing Inc/LLC/Labs/AI (1,000 of 2,030 works)", "url": "https://api.openalex.org/works?filter=title_and_abstract.search:%22KV%20cache%22,from_publication_date:2025-01-01", "result": "Tensormesh Inc (LMCache, EVICPRESS, Gandalf flash-lifetime paper with Samsung), Soteria Inc (Seoul), plus single-paper independents (Theseus Guard Inc, Saluca LLC, Siamang Labs, Akkhar-Labs). None verifiable as companies on a quick search. OpenAlex free budget then ran out (shared IP); CXL query not run." },
+    { "source": "Google Patents", "query": "\"key-value cache\" (offload OR tier OR storage OR reuse) \"language model\", US, published after 2025-01-01 (100 of ~160)", "url": "https://patents.google.com/?q=(%22key-value+cache%22)+(offload+OR+tier+OR+storage+OR+reuse)+(%22language+model%22)&country=US&after=publication:20250101", "result": "Assignees mostly incumbents. Small assignees: TurboNext.ai Ltd (KV-cache memory cards, US20260339882A1), Quantiphi (cross-model KV transfer), AtomBeam and Qomplx (older, unrelated). TurboNext followed up." },
+    { "source": "SBIR.gov award search", "query": "\"KV cache\"; CXL; LLM inference; memory disaggregation; language model serving; inference cache; memory pooling; agent memory", "url": "https://www.sbir.gov/awards?keywords=CXL", "result": "No relevant awards (FY25 data incomplete per site). Dead end." },
+    { "source": "WebSearch", "query": "NSF SBIR Phase I 2025 large language model inference memory KV cache", "url": "https://par.nsf.gov/biblio/10614467", "result": "Only academic NSF grants (KV cache quantization papers). No SBIR company." },
+    { "source": "SEC EDGAR full-text search", "query": "Form D for Tensormesh, OneTriangle, Velum Labs, Letta, Archil, Cedana, Superserve, Compresr, HydraDB, TurboNext, Engram", "url": "https://efts.sec.gov/LATEST/search-index?q=%22Tensormesh%22&forms=D", "result": "Only an investor SPV, BCF-Tensormesh LLC (Chicago, filed 2026-03-24). No company Form Ds found for the others." },
+    { "source": "WebSearch", "query": "kvcached Berkeley Sky GPU memory virtualization startup", "url": "https://sky.cs.berkeley.edu/project/kvcached/", "result": "Open-source Sky Lab project (2k GitHub stars); no company or commercialization signal found." },
+    { "source": "WebSearch", "query": "Cartridges KV cache Stanford Hazy spinout", "url": "https://www.kleinerperkins.com/perspectives/engram-giving-enterprise-ai-a-memory/", "result": "No result directly, but the Amplify post showed the Cartridges authors founded Engram (USD 98M Series A, June 2026)." },
+    { "source": "WebSearch", "query": "Pie programmable LLM serving Yale startup", "url": "https://arxiv.org/abs/2510.24051", "result": "Academic (SOSP 2025); no company." },
+    { "source": "WebSearch", "query": "OSDI/NSDI/MLSys 2026 KV cache papers with startup affiliation", "url": "https://www.usenix.org/conference/nsdi26/presentation/agarwal", "result": "SYMPHONY (UT Austin, UW-Madison), ECHO (SJTU), MLSys KV session; all academic or big-company. No spinout signal." },
+    { "source": "WebSearch", "query": "GenseeAI Yiying Zhang startup", "url": "https://www.gensee.ai/", "result": "UCSD-rooted Gensee now sells agent security; out of theme." },
+    { "source": "WebSearch", "query": "agent memory infrastructure startup seed 2026; persistent KV cache startup", "url": "https://www.thedeepfeed.ai/posts/2026-06-12-agent-memory-seed-wave/", "result": "App-level memory companies (Jedify Series A, Relai, HydraDB, Mem0, Inkbox, Plastic Labs). Adjacent at most. Lightbits Inferra and MinIO MemKV are incumbent KV products." },
+    { "source": "WebSearch", "query": "Letta stateful agents funding; Archil seed; Cedana funding; Superserve; HydraDB", "url": "https://www.letta.com/blog/", "result": "Gated the infra-flavoured agent-state companies (see candidates)." },
+    { "source": "WebSearch + arXiv", "query": "TurboNext.ai; FengHuang memory orchestration", "url": "https://semicontaiwan.org/en/silicon_startups2026_TurboNext.ai", "result": "TurboNext.ai: TB1 KV-cache inference system, T1 chip tape-out targeted Q4 2026; Taiwan/Singapore indicators. FengHuang paper is Microsoft Research authors (not a startup)." },
+    { "source": "GitHub search", "query": "kv cache offload (recently updated); \"kv cache\" in description, created after 2025-01-01 (by stars)", "url": "https://github.com/search?q=%22kv+cache%22+in%3Adescription+created%3A%3E2025-01-01&type=repositories&s=stars&o=desc", "result": "kvcached, TurboQuant ports, R-KV, UnieAI fork (Taiwan); no US startup org. scrya-com/rotorquant traced to an unrelated media company." },
+    { "source": "WebSearch", "query": "Show HN / Launch HN KV cache 2026", "url": "https://www.ycombinator.com/companies/onetriangle", "result": "No new names beyond OneTriangle, Tensormesh, Lightbits, MinIO." }
+  ],
+  "candidates": [
+    {
+      "name": "Tensormesh",
+      "kind": "company",
+      "website": "https://tensormesh.ai",
+      "oneLine": "Enterprise KV-cache layer on open-source LMCache: offloads, shares and reuses KV cache across engines, nodes and storage tiers.",
+      "foundBy": { "source": "WebSearch", "query": "KV cache startup seed round 2026", "url": "https://blog.lmcache.ai/en/2026/06/02/a-new-chapter-for-lmcache-and-the-kv-cache-community/", "signalType": "open-source + press", "signalDate": "2025-10-23", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "KV-cache offload and tiering (GPU, CPU, SSD, remote stores) plus cross-request and cross-node reuse, including non-prefix reuse (CacheBlend); integrates with vLLM, SGLang and NVIDIA Dynamo rather than owning a serving engine" },
+      "hq": { "value": "Foster City, CA, US", "url": "https://tensormesh.ai/newsroom/" },
+      "stage": { "value": "seed", "evidence": "USD 4.5M seed led by Laude Ventures at stealth exit (2025-10-23); USD 20M more from AMD Ventures, CoreWeave, NVentures, Valley Capital Partners and Laude announced 2026-05-27, not labelled Series A (LMCache blog calls it funding 'on top of its original $4.5M seed round'); company newsroom lists USD 28.5M total as of Sept 2026. Seed above USD 20M: novelty capped at 1.", "url": "https://siliconangle.com/2026/05/27/tensormesh-taps-nvidia-amd-coreweave-funding-fix-llm-memory-problems/" },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 4, "novelty": 1, "notes": "The closest thing in the US to the neutral KV-cache tier Primary describes: LMCache is listed as a provider in NVIDIA's own Dynamo docs and as a vLLM connector, and the company ships integrations with AMD, Red Hat OpenShift, Valkey and IBM/Supermicro storage (company blog, Oct-Dec 2026). Worries: heavily announced (novelty 1) and USD 28.5M raised, so likely priced beyond seed; NVIDIA, AMD, CoreWeave (and reportedly Samsung) on the cap table may limit perceived neutrality; it has also launched a hosted inference service that competes with inference providers; open-source moat; NVIDIA KVCR, llm-d, WEKA, VAST, MinIO MemKV and Lightbits Inferra compete for the same tier. 'Founded a year ago' per the June 2026 LMCache blog; some databases say 2024." },
+      "urls": [
+        "https://tensormesh.ai/newsroom/",
+        "https://tensormesh.ai/blog/",
+        "https://siliconangle.com/2026/05/27/tensormesh-taps-nvidia-amd-coreweave-funding-fix-llm-memory-problems/",
+        "https://blog.lmcache.ai/en/2026/06/02/a-new-chapter-for-lmcache-and-the-kv-cache-community/",
+        "https://docs.nvidia.com/dynamo/kv-offload/integrations.md",
+        "https://github.com/vllm-project/vllm/tree/main/vllm/distributed/kv_transfer/kv_connector/v1",
+        "https://efts.sec.gov/LATEST/search-index?q=%22Tensormesh%22&forms=D"
+      ]
+    },
+    {
+      "name": "Velum Labs",
+      "kind": "company",
+      "website": "https://www.velum-labs.com",
+      "oneLine": "Self-hosted inference engine with portable KV cache across models, composable non-prefix cache blocks and resumable requests across GPUs.",
+      "foundBy": { "source": "Y Combinator directory", "query": "inference, batches Winter-Fall 2026", "url": "https://www.ycombinator.com/companies/velum-labs", "signalType": "accelerator", "signalDate": "2026", "precision": "year" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "KV-cache sharing and reuse across models (cross-model KV transfer) and non-prefix composition of cached blocks; moving in-flight request state between GPUs instead of recomputing. Packaged inside its own inference control plane, so it overlaps p2-5." },
+      "hq": { "value": "San Francisco, CA, US", "url": "https://www.ycombinator.com/companies/velum-labs" },
+      "stage": { "value": "undisclosed", "evidence": "YC Winter 2026 company, team of 2, product on waitlist; no priced round or Form D found (YC's standard deal is a SAFE: inferred, not confirmed for this company).", "url": "https://www.ycombinator.com/companies/velum-labs" },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 2, "novelty": 2, "notes": "Interesting because its two named features (KV cache that moves between different models, and any-order assembly of cached prompt, tool and document blocks) are agent-state primitives rather than plain prefix caching, and it pitches 'resumable inference' across preemptible GPUs. Worries: it is a self-hosted serving product for small teams, so the KV work may end up a feature of its own stack (Primary's exact objection); waitlist only, no evidence it works; two-person team with no published systems background found." },
+      "urls": [
+        "https://www.ycombinator.com/companies/velum-labs",
+        "https://www.velum-labs.com/"
+      ]
+    },
+    {
+      "name": "OneTriangle",
+      "kind": "company",
+      "website": "https://onetriangle.ai",
+      "oneLine": "Transfers KV cache from a small prefill model into a large decode model to cut prefill cost and time-to-first-token.",
+      "foundBy": { "source": "Y Combinator directory", "query": "kv cache", "url": "https://www.ycombinator.com/companies?query=kv%20cache", "signalType": "accelerator", "signalDate": "2026", "precision": "year" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "keep-versus-recompute across models: KV cache computed once on a small model is mapped into a larger model's space instead of re-prefilled; being upstreamed into vLLM" },
+      "hq": { "value": "San Francisco, CA, US", "url": "https://www.ycombinator.com/companies/onetriangle" },
+      "stage": { "value": "undisclosed", "evidence": "YC Summer 2026 company, team of 4; site says 'Backed by Y Combinator'; no priced round or Form D found.", "url": "https://onetriangle.ai/" },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 2, "novelty": 2, "notes": "A model-neutral angle on KV state: making computed context portable between open-weight models, which fits 'neutral across models'. Company claims 20% lower prefill cost, 40% faster TTFT and up to 12.6x peak TTFT speedup on its own benchmarks. Worries: today it is a prefill-speed trick (closer to p2-5 inference optimization) rather than a storage tier; quality risk of cross-model cache mapping; claims are self-reported; very young team of MIT graduates." },
+      "urls": [
+        "https://www.ycombinator.com/companies/onetriangle",
+        "https://onetriangle.ai/"
+      ]
+    },
+    {
+      "name": "TurboNext.ai",
+      "kind": "company",
+      "website": "https://turbonext.ai",
+      "oneLine": "Inference system and chips that hold KV cache in large separate memory cards to reuse state across sessions and agents.",
+      "foundBy": { "source": "Google Patents", "query": "\"key-value cache\" (offload OR tier OR storage OR reuse) \"language model\", US, after 2025", "url": "https://patents.google.com/patent/US20260339882A1/en", "signalType": "patent", "signalDate": "2026-10-29", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "memory-pooling hardware for inference: physically separate accelerator cards hold session KV cache and run memory-bound decode operations next to existing GPUs (patent US20260339882A1); TB1 system claims KV reuse across sessions and agent loops" },
+      "hq": { "value": "unknown; indicators point outside the US (TurboNext.ai Limited; PCT filed via Singapore office; backed by Alibaba's Taiwan Entrepreneurs Fund; SEMICON Taiwan startup showcase); says it operates in the US and Asia", "url": "https://www.ent-fund.org/en/portfolio/tw/details/131" },
+      "stage": { "value": "undisclosed", "evidence": "Taiwan Entrepreneurs Fund (Alibaba) lists a 2024 investment, amount not given; no other round found.", "url": "https://www.ent-fund.org/en/portfolio/tw/details/131" },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass", "geography": "unknown", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "review",
+        "reason": "No headquarters stated anywhere read. The legal entity is TurboNext.ai Ltd, the PCT application is PCT/SG2026/050262, the investor is the Taiwan Entrepreneurs Fund and the showcase was SEMICON Taiwan, so it is probably not US-headquartered. Confirm before ranking."
+      },
+      "firstLook": { "thesisFit": 3, "novelty": 3, "notes": "The only hardware company found that is building a dedicated KV-cache memory tier for agent sessions that sits beside existing GPUs, which is the hardware half of Primary's thesis. Claims 4-5x throughput and up to 3x lower cost per token (self-reported), a T1 chip tape-out targeted for Q4 2026, an award from Taiwan's IGTC Grand Challenge and work with Taiwan's NCHC. Worries: probably not US-based; no disclosed funding; hardware claims unverified; a memory-card approach competes with CXL pools and NVIDIA's own context-memory tier." },
+      "urls": [
+        "https://patents.google.com/patent/US20260339882A1/en",
+        "https://semicontaiwan.org/en/silicon_startups2026_TurboNext.ai",
+        "https://www.ent-fund.org/en/portfolio/tw/details/131",
+        "https://turbonext.ai/",
+        "https://turbonext.ai/team/"
+      ]
+    },
+    {
+      "name": "Cedana",
+      "kind": "company",
+      "website": "https://cedana.ai",
+      "oneLine": "Checkpoint/restore and live migration of running CPU and GPU workloads, including inference, across machines.",
+      "foundBy": { "source": "Y Combinator directory", "query": "GPU memory", "url": "https://www.ycombinator.com/companies?query=GPU%20memory", "signalType": "accelerator", "signalDate": "2026-12-10", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "moving GPU memory state (which includes KV cache) across servers by live migration and checkpoint/restore; not a KV-specific tier or keep/compress policy" },
+      "hq": { "value": "New York, NY, US", "url": "https://www.ycombinator.com/companies/cedana" },
+      "stage": { "value": "undisclosed", "evidence": "YC Summer 2023; aggregators report about USD 0.5M (convertible note or pre-seed), not verified; no priced round found.", "url": "https://www.ycombinator.com/companies/cedana" },
+      "founded": "2023",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 1, "novelty": 2, "notes": "Owns a hard primitive the memory layer needs (bit-exact GPU state capture and migration, integrated with KServe, Kubernetes and Slurm). Latest launch (2026-12-10) is CedanaRL, forking running simulators for RL, so the company is drifting away from inference memory. Worries: adjacent at best; tiny disclosed funding; NVIDIA's own CUDA checkpointing and hyperscaler tooling compete." },
+      "urls": [
+        "https://www.ycombinator.com/companies/cedana",
+        "https://www.ycombinator.com/launches/ZZt-cedanarl-260x-faster-physical-simulation-for-rl"
+      ]
+    },
+    {
+      "name": "Superserve",
+      "kind": "company",
+      "website": "https://superserve.ai",
+      "oneLine": "Isolated cloud VMs for long-running agents that pause with full memory and disk state and resume or fork instantly.",
+      "foundBy": { "source": "Y Combinator directory", "query": "memory layer; stateful agents", "url": "https://www.ycombinator.com/companies/superserve", "signalType": "accelerator", "signalDate": "2026", "precision": "year" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "persistent agent state at the VM level (memory and disk snapshots kept at zero compute while paused); does not touch model KV cache" },
+      "hq": { "value": "San Francisco, CA, US", "url": "https://www.ycombinator.com/companies/superserve" },
+      "stage": { "value": "undisclosed", "evidence": "YC Fall 2026 company, team of 3; no priced round or Form D found.", "url": "https://www.ycombinator.com/companies/superserve" },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 1, "novelty": 2, "notes": "Right buyer (long-horizon agents) and a real persistence primitive, but it stores the agent's computer, not its model memory; a crowded sandbox market (E2B, Modal, Daytona, Fly Sprites, machine0). Usage claims (100,000+ machines a week, Cursor Cloud Agents) come from secondary write-ups and were not verified." },
+      "urls": [
+        "https://www.ycombinator.com/companies/superserve",
+        "https://www.ycombinator.com/launches/WhF-superserve-virtual-machines-for-long-running-agents"
+      ]
+    },
+    {
+      "name": "Letta",
+      "kind": "company",
+      "website": "https://www.letta.com",
+      "oneLine": "MemGPT spinout building stateful agents whose memory and state persist across models, machines and sessions.",
+      "foundBy": { "source": "WebSearch", "query": "Letta stateful agents funding 2026 MemGPT company", "url": "https://prnewswire.com/news-releases/berkeley-ai-research-lab-spinout-letta-raises-10m-seed-financing-led-by-felicis-to-build-ai-with-memory-302257004.html", "signalType": "press", "signalDate": "2024-09-24", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "persistent agent state store at the application level (LLM-managed text memory, now git-backed memory in Letta Code); not KV cache" },
+      "hq": { "value": "San Francisco, CA, US", "url": "https://prnewswire.com/news-releases/berkeley-ai-research-lab-spinout-letta-raises-10m-seed-financing-led-by-felicis-to-build-ai-with-memory-302257004.html" },
+      "stage": { "value": "seed", "evidence": "USD 10M seed led by Felicis, 2024-09-24; no later round verified (a Caplight page headline was unverifiable).", "url": "https://prnewswire.com/news-releases/berkeley-ai-research-lab-spinout-letta-raises-10m-seed-financing-led-by-felicis-to-build-ai-with-memory-302257004.html" },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 1, "novelty": 1, "notes": "Application-level agent memory (adjacent at most, per the brief). Active in 2026 (Agents SDK Aug 2026, dynamic workflows Sep 2026) but has refocused on Letta Code, a coding-agent product, which moves it further from an infrastructure memory tier. Widely covered since 2024." },
+      "urls": [
+        "https://prnewswire.com/news-releases/berkeley-ai-research-lab-spinout-letta-raises-10m-seed-financing-led-by-felicis-to-build-ai-with-memory-302257004.html",
+        "https://www.letta.com/blog/"
+      ]
+    },
+    {
+      "name": "Compresr",
+      "kind": "company",
+      "website": "https://compresr.ai",
+      "oneLine": "API and open-source proxy that compresses LLM and agent context to cut tokens and improve accuracy.",
+      "foundBy": { "source": "Y Combinator directory", "query": "long context inference", "url": "https://www.ycombinator.com/companies/compresr", "signalType": "accelerator", "signalDate": "2026", "precision": "year" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "context compression at the prompt/token level before the model sees it, not KV-cache compression" },
+      "hq": { "value": "San Francisco, CA, US", "url": "https://www.ycombinator.com/companies/compresr" },
+      "stage": { "value": "undisclosed", "evidence": "YC Winter 2026 company, team of 3; no priced round found.", "url": "https://www.ycombinator.com/companies/compresr" },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": { "thesisFit": 1, "novelty": 2, "notes": "CEO did a PhD at EPFL on LLM context compression, so founder fit is real. But this is application-level token compression (a proxy for Claude Code and OpenClaw), which the frontier labs are also absorbing; adjacent at most." },
+      "urls": [
+        "https://www.ycombinator.com/companies/compresr"
+      ]
+    },
+    {
+      "name": "Archil",
+      "kind": "company",
+      "website": "https://archil.com",
+      "oneLine": "S3-backed, shareable cloud volumes that agents use to persist files and memory across runs and servers.",
+      "foundBy": { "source": "WebSearch", "query": "Archil agents filesystem seed funding persistent storage agent state", "url": "https://archil.com/post/archil-file-system-to-data-company", "signalType": "press", "signalDate": "2025-06-02", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "persistent agent state stored as shared file volumes; general cloud storage, not model memory" },
+      "hq": { "value": "San Francisco, CA, US (per third-party profiles; not stated on the page read)", "url": "https://archil.com/post/archil-file-system-to-data-company" },
+      "stage": { "value": "unknown", "evidence": "USD 6.7M seed led by Felicis and Y Combinator (company blog, 2025-06-02). Seedtable reports an USD 11M Series A in April 2026; that page was behind a bot check and is unverified.", "url": "https://archil.com/post/archil-file-system-to-data-company" },
+      "founded": "unknown (formerly Regatta Storage)",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "unknown", "portfolio": "pass", "recency": "pass",
+        "status": "review",
+        "reason": "Possible Series A (April 2026) reported by an aggregator I could not open; adjacent fit only."
+      },
+      "firstLook": { "thesisFit": 1, "novelty": 1, "notes": "Agent-state storage at the file layer. Useful context for 'persistent agent state stores', but not the KV/memory tier Primary describes. Likely past seed." },
+      "urls": [
+        "https://archil.com/post/archil-file-system-to-data-company"
+      ]
+    },
+    {
+      "name": "Engram",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Learned memory layer: compresses an organisation's documents into compact trained KV caches (Cartridges) plus sparse memory fine-tuning.",
+      "foundBy": { "source": "WebSearch", "query": "\"Primary Venture Partners\" OR \"Primary.vc\" KV cache OR \"agent memory\" startup investment 2026", "url": "https://amplifypartners.com/blog-posts/announcing-our-investment-in-engram-the-memory-dream-team", "signalType": "investor post", "signalDate": "2026-06-23", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "KV-cache compression and persistence: Cartridges (trained compact KV caches, Stanford, ICLR 2026) loaded at inference instead of re-reading context" },
+      "hq": null,
+      "stage": { "value": "series-a-or-later", "evidence": "Kleiner Perkins says it led Engram's Series A as it came out of stealth with USD 98M raised (2026-06-23).", "url": "https://www.kleinerperkins.com/perspectives/engram-giving-enterprise-ai-a-memory/" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass", "geography": "unknown", "stage": "fail", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Announced Series A (USD 98M, led by Kleiner Perkins; General Catalyst, Sequoia, Amplify also named)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.kleinerperkins.com/perspectives/engram-giving-enterprise-ai-a-memory/",
+        "https://amplifypartners.com/blog-posts/announcing-our-investment-in-engram-the-memory-dream-team"
+      ]
+    },
+    {
+      "name": "Volantis",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Inference architecture with VCSEL-based optical memory links pooling 220+ memory chiplets around each accelerator.",
+      "foundBy": { "source": "WebSearch", "query": "startup memory appliance OR memory fabric AI inference KV cache seed funding US", "url": "https://siliconangle.com/2026/10/01/volantis-raises-88m-to-develop-photonic-inference-systems/", "signalType": "press", "signalDate": "2026-10-01", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "memory-pooling hardware for inference (optical memory interconnect)" },
+      "hq": null,
+      "stage": { "value": "series-a-or-later", "evidence": "USD 88M Series A led by Lachy Groom and Abstract Ventures, 2026-10-01.", "url": "https://siliconangle.com/2026/10/01/volantis-raises-88m-to-develop-photonic-inference-systems/" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass", "geography": "unknown", "stage": "fail", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Announced Series A. Press summaries place it in San Francisco; not confirmed on the page read."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2026/10/01/volantis-raises-88m-to-develop-photonic-inference-systems/"
+      ]
+    },
+    {
+      "name": "XCENA",
+      "kind": "company",
+      "website": "https://xcena.com",
+      "oneLine": "CXL computational memory (MX1) with near-memory compute; demonstrated KV-cache sharing across servers via a CXL pool.",
+      "foundBy": { "source": "WebSearch", "query": "CXL memory pooling startup AI inference KV cache funding 2026", "url": "https://techcrunch.com/2026/05/29/xcena-secures-135m-at-570m-valuation-betting-on-memory-as-ais-real-bottleneck/", "signalType": "press", "signalDate": "2026-05-29", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "memory pooling hardware (CXL) for KV-cache sharing" },
+      "hq": { "value": "South Korea (offices in South Korea and the US)", "url": "https://techcrunch.com/2026/05/29/xcena-secures-135m-at-570m-valuation-betting-on-memory-as-ais-real-bottleneck/" },
+      "stage": { "value": "series-a-or-later", "evidence": "USD 135M Series B at USD 570M valuation; USD 185M raised in total.", "url": "https://techcrunch.com/2026/05/29/xcena-secures-135m-at-570m-valuation-betting-on-memory-as-ais-real-bottleneck/" },
+      "founded": "2022",
+      "gate": {
+        "theme": "pass", "geography": "fail", "stage": "fail", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Korea-founded (formerly MetisX) and Series B."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://techcrunch.com/2026/05/29/xcena-secures-135m-at-570m-valuation-betting-on-memory-as-ais-real-bottleneck/"
+      ]
+    },
+    {
+      "name": "XConn Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "CXL and PCIe switch silicon used for memory pooling and KV-cache offload demos.",
+      "foundBy": { "source": "WebSearch", "query": "XConn Technologies CXL switch funding round memory pooling AI", "url": "https://investor.marvell.com/news-events/press-releases/detail/1007/marvell-completes-acquisition-of-xconn-technologies", "signalType": "press", "signalDate": "2026-02-10", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "memory pooling hardware (CXL switching)" },
+      "hq": null,
+      "stage": { "value": "acquired", "evidence": "Marvell completed its acquisition of XConn on 2026-02-10.", "url": "https://investor.marvell.com/news-events/press-releases/detail/1007/marvell-completes-acquisition-of-xconn-technologies" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass", "geography": "unknown", "stage": "fail", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Acquired by Marvell (closed 2026-02-10)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://investor.marvell.com/news-events/press-releases/detail/1007/marvell-completes-acquisition-of-xconn-technologies"
+      ]
+    },
+    {
+      "name": "Elastics.cloud",
+      "kind": "company",
+      "website": null,
+      "oneLine": "CXL-based smart interconnect silicon for composable, pooled memory.",
+      "foundBy": { "source": "WebSearch", "query": "Elastics.cloud CXL funding OR Primemas CXL funding OR Wolley CXL memory startup", "url": "https://prnewswire.com/news-releases/elasticscloud-inc-announces-an-additional-17m-of-funding-to-accelerate-global-growth-and-product-development-301525332.html", "signalType": "press", "signalDate": "2022-04-14", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "memory pooling hardware (CXL); no inference-specific product found" },
+      "hq": { "value": "San Jose, CA, US", "url": "https://prnewswire.com/news-releases/elasticscloud-inc-announces-an-additional-17m-of-funding-to-accelerate-global-growth-and-product-development-301525332.html" },
+      "stage": { "value": "undisclosed", "evidence": "Over USD 26M pre-Series A by April 2022.", "url": "https://prnewswire.com/news-releases/elasticscloud-inc-announces-an-additional-17m-of-funding-to-accelerate-global-growth-and-product-development-301525332.html" },
+      "founded": "before 2022",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "fail",
+        "status": "excluded",
+        "reason": "Existed with USD 26M+ raised by April 2022; no seed-or-earlier round since 2024 and no recent activity found."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://prnewswire.com/news-releases/elasticscloud-inc-announces-an-additional-17m-of-funding-to-accelerate-global-growth-and-product-development-301525332.html"
+      ]
+    },
+    {
+      "name": "Inferact",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Company commercializing vLLM, the open-source inference engine whose PagedAttention manages KV-cache memory.",
+      "foundBy": { "source": "WebSearch", "query": "KV cache startup pre-seed OR seed raises agents memory inference stealth", "url": "https://siliconangle.com/2026/01/22/inferact-launches-150m-funding-commercialize-vllm/", "signalType": "press", "signalDate": "2026-01-22", "precision": "day" },
+      "themeFit": { "themeId": "p2-5", "fit": "adjacent", "mechanism": "KV-cache management inside one serving engine (vLLM)" },
+      "hq": null,
+      "stage": { "value": "seed", "evidence": "USD 150M seed led by Andreessen Horowitz and Lightspeed at USD 800M valuation.", "url": "https://siliconangle.com/2026/01/22/inferact-launches-150m-funding-commercialize-vllm/" },
+      "founded": "2026",
+      "gate": {
+        "theme": "fail", "geography": "unknown", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "A serving runtime (p2-5); Primary names vLLM as one of the stacks whose memory pieces are features. Seed far above USD 20M."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2026/01/22/inferact-launches-150m-funding-commercialize-vllm/"
+      ]
+    },
+    {
+      "name": "RadixArk",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Company commercializing SGLang, whose RadixAttention reuses KV cache across overlapping prompts.",
+      "foundBy": { "source": "WebSearch", "query": "TurboNext.ai TB1 inference system KV cache headquarters founders funding (side result)", "url": "https://dealroom.co/news/128497-radixark-raises-100m-seed-to-make-ai-inference-faster-and-cheaper/", "signalType": "press", "signalDate": "2026-05-05", "precision": "day" },
+      "themeFit": { "themeId": "p2-5", "fit": "adjacent", "mechanism": "prefix KV-cache reuse (radix tree) and HiCache tiering inside one serving engine (SGLang)" },
+      "hq": { "value": "Palo Alto, CA, US", "url": "https://dealroom.co/news/128497-radixark-raises-100m-seed-to-make-ai-inference-faster-and-cheaper/" },
+      "stage": { "value": "seed", "evidence": "USD 100M seed at USD 400M valuation led by Accel, co-led by Spark Capital.", "url": "https://dealroom.co/news/128497-radixark-raises-100m-seed-to-make-ai-inference-faster-and-cheaper/" },
+      "founded": "2025",
+      "gate": {
+        "theme": "fail", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "A serving runtime (p2-5), not a neutral memory layer; Primary names SGLang among the stacks. Seed far above USD 20M."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://dealroom.co/news/128497-radixark-raises-100m-seed-to-make-ai-inference-faster-and-cheaper/"
+      ]
+    },
+    {
+      "name": "EmbeddedLLM",
+      "kind": "company",
+      "website": null,
+      "oneLine": "vLLM-based enterprise inference with a TokenVisor control plane; pitching 1,000x KV-cache capacity on NVMe.",
+      "foundBy": { "source": "WebSearch", "query": "KV cache startup seed round 2026", "url": "https://www.sdxcentral.com/news/weka-chief-ai-officer-departs-for-startup-building-1000x-kv-cache-inference-infrastructure/", "signalType": "press", "signalDate": "2026-12-14", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "KV-cache tiering to NVMe inside its own vLLM-based serving stack" },
+      "hq": { "value": "Singapore", "url": "https://www.sdxcentral.com/news/weka-chief-ai-officer-departs-for-startup-building-1000x-kv-cache-inference-infrastructure/" },
+      "stage": { "value": "undisclosed", "evidence": "Two rounds backed by 500 Global (per Crunchbase, as cited by SDxCentral); amounts unknown.", "url": "https://www.sdxcentral.com/news/weka-chief-ai-officer-departs-for-startup-building-1000x-kv-cache-inference-infrastructure/" },
+      "founded": "2023",
+      "gate": {
+        "theme": "pass", "geography": "fail", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Singapore-based. Notable signal: WEKA's chief AI officer Val Bercovici joined as co-founder in Dec 2026 to work on KV-cache capacity."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.sdxcentral.com/news/weka-chief-ai-officer-departs-for-startup-building-1000x-kv-cache-inference-infrastructure/"
+      ]
+    },
+    {
+      "name": "Mem0",
+      "kind": "company",
+      "website": "https://mem0.ai",
+      "oneLine": "Open-source memory layer that extracts and recalls user facts for AI apps and agents.",
+      "foundBy": { "source": "Y Combinator directory", "query": "memory layer", "url": "https://www.ycombinator.com/companies?query=memory%20layer", "signalType": "accelerator", "signalDate": "2025-10-28", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "application-level agent memory (fact extraction and retrieval)" },
+      "hq": { "value": "San Francisco, CA, US", "url": "https://www.ycombinator.com/companies?query=memory%20layer" },
+      "stage": { "value": "series-a-or-later", "evidence": "USD 24M across seed (Kindred) and Series A (Basis Set), announced 2025-10-28.", "url": "https://mem0.ai/series-a" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "fail", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Announced Series A; application-level memory (adjacent at most)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://mem0.ai/series-a"
+      ]
+    },
+    {
+      "name": "HydraDB",
+      "kind": "company",
+      "website": "https://hydradb.com",
+      "oneLine": "Graph database on object storage that gives agents persistent context and memory stores.",
+      "foundBy": { "source": "WebSearch", "query": "agent memory infrastructure startup raises seed GPU KV persistent state 2026", "url": "https://www.thedeepfeed.ai/posts/2026-06-12-agent-memory-seed-wave/", "signalType": "press", "signalDate": "2026-03", "precision": "month" },
+      "themeFit": { "themeId": "p2-6", "fit": "adjacent", "mechanism": "application-level agent context store (knowledge graph with hot/NVMe/object tiers); not model state" },
+      "hq": null,
+      "stage": { "value": "seed", "evidence": "USD 6.5M seed reported (around March 2026) by trade coverage citing CB Insights; not confirmed from a primary source.", "url": "https://www.thedeepfeed.ai/posts/2026-06-12-agent-memory-seed-wave/" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail", "geography": "unknown", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "A database for agent knowledge, close to the theme's 'general vector/graph database' negative; HQ conflicting (Delaware agent address vs San Francisco in aggregators)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://hydradb.com/",
+        "https://www.thedeepfeed.ai/posts/2026-06-12-agent-memory-seed-wave/"
+      ]
+    },
+    {
+      "name": "Nagare Labs",
+      "kind": "company",
+      "website": "https://www.nagarelabs.ai",
+      "oneLine": "Georgia Tech spinout building Z2RAM, capacitor-less memory combining SRAM-like speed and DRAM-like density, stackable on logic.",
+      "foundBy": { "source": "WebSearch", "query": "Primary Venture Partners memory startup investment stealth compute", "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck", "signalType": "press", "signalDate": "2026-10-26", "precision": "day" },
+      "themeFit": { "themeId": "beyond-the-call", "fit": "adjacent", "mechanism": "new on-die memory cell technology; not a KV-cache tier, pooling system or state-management layer" },
+      "hq": { "value": "Atlanta, GA, US", "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck" },
+      "stage": { "value": "seed", "evidence": "USD 5M led by Playground Global, emerged from stealth 2026-10-26.", "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Beyond the call: a memory device, not the agent memory layer. Also overlaps Primary's portfolio company TeRAM (3D SRAM on logic). Pass to a 'beyond the call' list if one is kept."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck"
+      ]
+    },
+    {
+      "name": "TeRAM",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Custom 3D SRAM integrated onto AI compute chips for higher memory bandwidth at lower power.",
+      "foundBy": { "source": "WebSearch", "query": "Primary Venture Partners memory startup investment stealth compute", "url": "https://dealroom.co/news/161313-teram-exits-stealth-with-37m-seed-to-break-the-ai-memory-wall/", "signalType": "press", "signalDate": "2026-09-15", "precision": "day" },
+      "themeFit": { "themeId": "beyond-the-call", "fit": "adjacent", "mechanism": "on-chip memory device" },
+      "hq": { "value": "Los Altos, CA, US", "url": "https://dealroom.co/news/161313-teram-exits-stealth-with-37m-seed-to-break-the-ai-memory-wall/" },
+      "stage": { "value": "seed", "evidence": "USD 37M seed co-led by Primary Venture Partners, B Capital, Hyperion and SemiAnalysis Capital; closed 2026-09-10.", "url": "https://dealroom.co/news/161313-teram-exits-stealth-with-37m-seed-to-break-the-ai-memory-wall/" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail", "geography": "pass", "stage": "pass", "portfolio": "fail", "recency": "pass",
+        "status": "excluded",
+        "reason": "Primary portfolio (recorded here because it is very likely the 'stealth memory investment' the brief asked about)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://dealroom.co/news/161313-teram-exits-stealth-with-37m-seed-to-break-the-ai-memory-wall/"
+      ]
+    },
+    {
+      "name": "Gensee",
+      "kind": "company",
+      "website": "https://www.gensee.ai",
+      "oneLine": "UCSD-rooted startup now selling a security platform that governs AI agent actions.",
+      "foundBy": { "source": "WebSearch", "query": "GenseeAI Yiying Zhang startup agent infrastructure funding", "url": "https://www.gensee.ai/", "signalType": "company site", "signalDate": "2026-12-24", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "none", "mechanism": "checked because the UCSD group publishes on agent KV handling; the company's product is agent security" },
+      "hq": null,
+      "stage": { "value": "undisclosed", "evidence": "Site says venture backed (Two Small Fish).", "url": "https://www.gensee.ai/" },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail", "geography": "unknown", "stage": "pass", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Out of theme: agent security product."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.gensee.ai/"
+      ]
+    },
+    {
+      "name": "kvcached (UC Berkeley Sky Computing Lab)",
+      "kind": "team",
+      "website": "https://github.com/ovg-project/kvcached",
+      "oneLine": "Open-source virtualized, elastic KV-cache daemon that lets multiple LLMs share GPU memory on demand.",
+      "foundBy": { "source": "WebSearch", "query": "kvcached Berkeley Sky GPU memory virtualization LLM serving startup", "url": "https://sky.cs.berkeley.edu/project/kvcached/", "signalType": "open source", "signalDate": "2025-10-21", "precision": "day" },
+      "themeFit": { "themeId": "p2-6", "fit": "direct", "mechanism": "elastic KV-cache memory management decoupling GPU virtual addresses from physical memory; works with vLLM and SGLang" },
+      "hq": { "value": "Berkeley, CA, US (lab)", "url": "https://sky.cs.berkeley.edu/project/kvcached/" },
+      "stage": { "value": "unknown", "evidence": "No company found.", "url": "https://github.com/ovg-project" },
+      "founded": null,
+      "lab": "UC Berkeley Sky Computing Lab (project page lists contributors Jiarong Xing, Yifan Qiao, Shan Yu, Xingqi Cui)",
+      "commercializationHint": "None found: about 2,000 GitHub stars and active commits, but no company, I-Corps, patent or stated spinout plan.",
+      "gate": {
+        "theme": "pass", "geography": "pass", "stage": "unknown", "portfolio": "pass", "recency": "pass",
+        "status": "excluded",
+        "reason": "Team without a commercialization signal, so it does not qualify as a team to watch under the protocol. Worth re-checking: the lab director Ion Stoica is on Inferact's founding team, so Sky Lab projects do become companies."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://sky.cs.berkeley.edu/project/kvcached/",
+        "https://github.com/ovg-project"
+      ]
+    }
+  ],
+  "recommended": [
+    { "name": "Tensormesh", "why": "The only US company already shipping an engine-neutral KV-cache tier (LMCache) with independent evidence of adoption (a listed provider in NVIDIA Dynamo, a vLLM connector). The clearest thesis match, but heavily announced and USD 28.5M raised, so novelty is 1 and pricing is likely past seed." },
+    { "name": "Velum Labs", "why": "Earliest-stage team building KV cache that moves between models and assembles from reusable blocks, which are agent-state primitives. Diligence whether it can be a neutral layer rather than a feature of its own self-hosted engine." },
+    { "name": "OneTriangle", "why": "YC S26 team making computed context portable across open-weight models via cross-model KV transfer, upstreaming into vLLM. Narrow today (prefill speed) but a model-neutral angle on agent state." },
+    { "name": "TurboNext.ai", "why": "The only hardware company found building a dedicated KV-cache memory tier beside existing GPUs. Review only: headquarters is probably Singapore or Taiwan, which would exclude it." },
+    { "name": "Cedana", "why": "Adjacent: bit-exact GPU state checkpoint and live migration (NYC, YC S23), a primitive for moving agent state across servers; its recent focus has shifted to RL simulation." }
+  ],
+  "coverageNotes": "Searched: Primary's article and portfolio checks; WebSearch across KV-cache, CXL, photonic-memory and agent-memory funding news; the YC directory (kv cache, context caching, GPU memory, memory layer, stateful agents, long context inference, and 73 'inference' companies in the 2026 batches); OpenAlex (company-typed affiliations, then raw affiliation strings for 1,000 of 2,030 KV-cache papers); Google Patents (100 US KV-cache publications since 2025); SBIR.gov; EDGAR Form D full-text search; vLLM connectors, NVIDIA Dynamo integrations and GitHub search; HotInfra, NSDI, OSDI and MLSys 2026 papers. Findings: the US early-stage field is thin. The best-funded neutral KV-layer company (Tensormesh) is past the novelty window. The direct hardware plays are Series A or later, acquired, or foreign (Volantis, XConn, XCENA, Primemas, UnifabriX, Panmnesia, TurboNext). Serving-engine spinouts with mega-seeds (Inferact, RadixArk) belong to p2-5. Learned-memory Engram raised a USD 98M Series A. Most 'agent memory' startups are application-level. Primary's stealth memory investment appears to be TeRAM (3D SRAM, USD 37M seed co-led by Primary, Sept 2026); no Primary link was found to any company ranked here. Gaps: OpenAlex's free budget ran out (shared IP) before CXL and agent-state paper scans; the user stopped WebSearch late in the session, so planned searches for US memory-centric inference hardware seeds were not run; Crunchbase, PitchBook, LinkedIn and Seedtable (bot check) were not used; BusinessWire and HPCwire pages were blocked; Samsung's reported Tensormesh investment could not be opened (404). SBIR data for FY25-26 is incomplete. Incumbents were not re-gated (WEKA, VAST, DDN, MinIO MemKV, Lightbits Inferra, Pliops, MemVerge, Liqid, Penguin, Hammerspace, Enfabrica). Likely misses: stealth hardware teams with no press or patents yet, university teams with I-Corps entries (not searched), and non-English sources. Page content as data: OpenAlex responses included text addressed to AI agents asking them to request an API key with the user's email; I ignored it and requested nothing."
+}

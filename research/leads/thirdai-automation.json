@@ -1,0 +1,685 @@
+{
+ "id": "thirdai-automation",
+ "name": "ThirdAI Automation",
+ "kind": "company",
+ "aliases": [
+  "ThirdAI Automation Inc (name in its terms, DPA and SEMI listing)",
+  "ThirdAI (press short name; not ThirdAI Corp. of Houston)"
+ ],
+ "website": "https://www.thirdaiautomation.com/",
+ "oneLine": "Causal-AI software that finds root causes of semiconductor equipment faults from logs, telemetry and service records, deployed on-premise.",
+ "hq": {
+  "city": "San Francisco",
+  "region": "CA",
+  "country": "US",
+  "sourceIds": [
+   "src9",
+   "src12",
+   "src2"
+  ],
+  "note": "Unresolved. AIM says headquartered in San Francisco; the company says dual headquarters in San Francisco and Bengaluru. Its terms name ThirdAI Automation Inc, 'registered in California', at a San Jose suite, and its DPA gives a Spokane, WA suite. No registry record was retrieved."
+ },
+ "founded": {
+  "date": "2024",
+  "precision": "year",
+  "sourceIds": [
+   "src9",
+   "src10",
+   "src11"
+  ]
+ },
+ "founders": [
+  {
+   "name": "Vivek Vishwakarma",
+   "role": "Co-founder and CEO",
+   "background": "Described as a former Intel technologist with 10+ patents and 300+ citations. Intel process-integration applications (backside contacts, 2023-2024 priority) name an inventor Vivek Vishwakarma, which we take to be him (inference). Where he is based is not stated.",
+   "sourceIds": [
+    "src12",
+    "src13",
+    "src15"
+   ]
+  },
+  {
+   "name": "Sainyam Galhotra",
+   "role": "Co-founder and CTO",
+   "background": "Assistant professor of computer science at Cornell, field member in statistics (causal inference, data management); PhD UMass Amherst; earlier a Computing Innovation postdoctoral fellow at the University of Chicago.",
+   "sourceIds": [
+    "src14",
+    "src12"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "themeId": "p2-1",
+   "fit": "adjacent",
+   "mechanism": "AI root-cause software, aimed mainly at equipment faults and field service rather than explaining chip failures from inspection data.",
+   "rationale": "Its core use is diagnosing tool downtime for equipment makers, including packaging, bonding and metrology tools. A defect-feedback module links inspection wafer maps to chambers, but its figures are labelled representative and no deployment of it is named. Nothing is specific to 3D stacks."
+  }
+ ],
+ "stage": {
+  "value": "seed",
+  "asOf": "2026-12-24",
+  "sourceIds": [
+   "src9",
+   "src10",
+   "src11"
+  ],
+  "note": "USD 3M seed co-led by Endiya Partners and Capria Ventures, announced 11 Feb 2026. Instrument not stated; EDGAR has no filer named ThirdAI, so no Form D."
+ },
+ "funding": [
+  {
+   "kind": "unknown",
+   "stage": "seed",
+   "amount": 3000000,
+   "currency": "USD",
+   "date": "2026-02-11",
+   "precision": "day",
+   "investors": [
+    "Endiya Partners (co-lead)",
+    "Capria Ventures (co-lead)"
+   ],
+   "sourceIds": [
+    "src9",
+    "src10",
+    "src11"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "id": "t1",
+   "type": "patent",
+   "date": "2023-04-21",
+   "precision": "day",
+   "title": "Earliest of several Intel process-integration applications naming an inventor Vivek Vishwakarma",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3D%22Vivek%20Vishwakarma%22%26oq%3Dinventor%3A%22Vivek%20Vishwakarma%22&exp=",
+   "what": "Backside source/drain contacts and conductive structures (2023-2024 priority); consistent with the CEO's stated Intel background.",
+   "sourceIds": [
+    "src15"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "company_web",
+   "date": "2024",
+   "precision": "year",
+   "title": "ThirdAI Automation founded by Vishwakarma and Galhotra",
+   "url": "https://entrackr.com/snippets/thirdai-raises-3-mn-led-by-endiya-partners-and-capria-ventures-11095630",
+   "what": "Founding year as reported in seed coverage.",
+   "sourceIds": [
+    "src9",
+    "src10",
+    "src11"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "program",
+   "date": "2025-06-10",
+   "precision": "day",
+   "title": "Joins SEMI as ThirdAI Automation Inc (San Jose address)",
+   "url": "https://www.semi.org/en/resources/member-directory/thirdai-automation-inc",
+   "what": "Industry association membership under the US entity name.",
+   "sourceIds": [
+    "src8"
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "company_web",
+   "date": "2025-10-17",
+   "precision": "day",
+   "title": "Site still sells generic \"AI agents for industrial ops\", without the causal or semiconductor framing",
+   "url": "https://web.archive.org/web/20251017040833/https://www.thirdaiautomation.com/",
+   "what": "Dates the move to semiconductor root cause to between October 2025 and the February 2026 seed.",
+   "sourceIds": [
+    "src21"
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "press",
+   "date": "2026-02-11",
+   "precision": "day",
+   "title": "USD 3M seed co-led by Endiya Partners and Capria Ventures",
+   "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+   "what": "Covered by AIM, Inc42 and Entrackr; funds for product, hiring in India and overseas, and deployments with toolmakers and fabs.",
+   "sourceIds": [
+    "src9",
+    "src10",
+    "src11"
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "press",
+   "date": "2026-05-31",
+   "precision": "day",
+   "title": "SemiWiki CEO interview",
+   "url": "https://semiwiki.com/ceo-interviews/369591-ceo-interview-with-vivek-vishwakarma-of-thirdai-automation/",
+   "what": "Dual headquarters in San Francisco and Bengaluru; pilots with equipment vendors and Fortune 500 manufacturers in the US, Japan, Israel and Taiwan; pilot-to-license model with per-tool OEM licensing.",
+   "sourceIds": [
+    "src12"
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "customer",
+   "date": "2026-06-24",
+   "precision": "day",
+   "title": "Case study: Yield Engineering Systems puts 65+ field-support users on the platform",
+   "url": "https://www.thirdaiautomation.com/case-studies/yes-unify-global-service-operations",
+   "what": "An advanced-packaging equipment maker uses the platform to unify service emails, notes and records across five countries; VP Engineering quoted.",
+   "sourceIds": [
+    "src7"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "customer",
+   "date": "2026-07-21",
+   "precision": "day",
+   "title": "Case study: Jira root-cause plugin for an unnamed semiconductor equipment maker",
+   "url": "https://www.thirdaiautomation.com/case-studies/semiconductor-equipment-rca-in-jira",
+   "what": "Company-reported; field-service tickets, not chip defects.",
+   "sourceIds": [
+    "src22"
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "company_web",
+   "date": "2026-10-14",
+   "precision": "day",
+   "title": "Terms of use updated: ThirdAI Automation Inc, 'registered in California'",
+   "url": "https://www.thirdaiautomation.com/terms-of-use",
+   "what": "California governing law; San Jose suite as company address.",
+   "sourceIds": [
+    "src2"
+   ]
+  }
+ ],
+ "discovery": {
+  "source": "Analytics India Magazine",
+  "query": "semiconductor root cause analysis startup seed",
+  "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+  "signalType": "press",
+  "signalDate": "2026-02-11",
+  "precision": "day",
+  "note": "Surfaced by its seed announcement in the p2-1 screen and held in review on geography. Earlier public signals are the SEMI membership (Jun 2025) and the CEO's Intel patent filings."
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "field": "technology",
+   "statement": "Builds causal-AI agents that link equipment logs, sensor telemetry, images and service records to rank root causes, running on standard CPUs inside air-gapped, on-premise environments; the company says diagnosis falls from about 8 hours of expert time to about 12 minutes.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src12",
+    "src1",
+    "src9"
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "focus",
+   "statement": "Its strongest market is equipment vendors' field service (CMP, lithography, etch, deposition, metrology, inspection, bonding and dicing tools). A Causal Defect Feedback module ties inspection defect signatures to tools and chambers, with impact figures labelled 'representative'.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src12",
+    "src6"
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "customer",
+   "statement": "Yield Engineering Systems, an advanced-packaging equipment maker, is named in a company case study (24 Jun 2026) with 65+ field-support users across five countries, using the platform to unify service knowledge. Other semiconductor customers (a Fortune 500 manufacturer, a Nasdaq-listed metrology provider) are unnamed under NDA, and several named partners are Indian non-semiconductor firms. A second case study (21 July 2026) describes a Jira plugin for an unnamed equipment maker that posts root-cause notes on service tickets; it too is field-service work, not inspection-data failure analysis.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src7",
+    "src1",
+    "src22"
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "pilots",
+   "statement": "Claims active pilots with leading equipment vendors and Fortune 500 manufacturers in the US, Japan, Israel and Taiwan, and up to 80% less diagnostic time and 90% accuracy against expert-led workflows.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src12",
+    "src9"
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "funding",
+   "statement": "Raised a USD 3M seed co-led by Endiya Partners and Capria Ventures, announced 11 Feb 2026; AIM reported the round as raised in Bengaluru.",
+   "status": "verified",
+   "sourceIds": [
+    "src9",
+    "src10",
+    "src11"
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "geography (US)",
+   "statement": "Its terms (updated 14 Oct 2026) say ThirdAI Automation Inc is registered in California, give a San Jose suite as its address and choose California law; SEMI lists the same entity and address since Jun 2025; the DPA gives a Spokane, WA suite as the data importer's address.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src2",
+    "src3",
+    "src8"
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "geography (India)",
+   "statement": "The company describes dual headquarters in San Francisco and Bengaluru; the seed was announced from Bengaluru with funds for hiring in India and overseas; Entrackr calls it India-US based and Inc42 places it in its Indian semiconductor-startup coverage. The site carries an employee grievance-redressal policy and says it is remote-first.",
+   "status": "verified",
+   "sourceIds": [
+    "src12",
+    "src9",
+    "src10",
+    "src11",
+    "src5",
+    "src17"
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "team",
+   "statement": "CTO Sainyam Galhotra is an assistant professor of computer science at Cornell working on causal inference and data management.",
+   "status": "verified",
+   "sourceIds": [
+    "src14"
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "team",
+   "statement": "CEO Vivek Vishwakarma is described as a former Intel technologist with 10+ patents; Intel process-integration applications from 2023 to 2024 name an inventor of that name, the latest (filed December 2024) with a Vancouver, WA location. The identity is matched by name only.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src12",
+    "src13",
+    "src15",
+    "src20"
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "IP",
+   "statement": "Our search found no patent or application assigned to ThirdAI Automation.",
+   "status": "inferred",
+   "sourceIds": [
+    "src18"
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "competition",
+   "statement": "The company names Augury, UptimeAI, Aitomatic, GaussLab/PDF Solutions, Ethon.ai and causaLens as competing AI vendors, alongside legacy SPC and FDC tools.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src12"
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "exposure",
+   "statement": "The seed was covered by AIM, Inc42, Entrackr and other Indian business press, and SemiWiki ran a CEO interview.",
+   "status": "verified",
+   "sourceIds": [
+    "src9",
+    "src10",
+    "src11",
+    "src12"
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "history",
+   "statement": "The semiconductor and causal-AI positioning is recent: in August 2025 the site sold a generic industrial AI framework, and in October 2025 it was \"an army of AI agents for industrial ops\", mentioning semiconductors once and causal AI not at all. By the February 2026 seed it was presented as causal AI for semiconductor fabs.",
+   "status": "verified",
+   "sourceIds": [
+    "src21",
+    "src9"
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "geography",
+   "statement": "Evidence on location points both ways. US: the privacy policy is issued by ThirdAI Automation Inc, the data-processing terms list only US sub-processors and name the CEO as contact, and the CEO's last public inventor location is in Washington state. India: the company claims a Bengaluru headquarters, shows an India Semiconductor Mission partner logo, publishes an Indian grievance-redressal policy, and Venture Intelligence describes it as San Francisco- and India-based.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src19",
+    "src3",
+    "src20",
+    "src6",
+    "src17",
+    "src23"
+   ]
+  }
+ ],
+ "gate": {
+  "theme": "pass",
+  "geography": "review",
+  "stage": "pass",
+  "portfolio": "pass",
+  "recency": "pass",
+  "status": "review",
+  "reason": "Geography unresolved, as with Hoid. The parent, ThirdAI Automation Inc, says it is registered in California, but its two US addresses are a San Jose suite and a Spokane, WA suite, California's registry is behind a bot check, and there is no Form D. The company claims dual headquarters in San Francisco and Bengaluru, announced its seed from Bengaluru, is hiring in India and calls itself remote-first; its CTO is a Cornell professor in New York, and no source says where the CEO and engineers work. Confirm the state of incorporation, any Indian subsidiary and where the team works before ranking. Not ThirdAI Corp. of Houston. Seed USD 3M (Feb 2026); founded 2024; no Primary link."
+ },
+ "assessment": {
+  "ratings": {
+   "thesis": {
+    "rating": 1,
+    "claimIds": [
+     "c1",
+     "c2"
+    ],
+    "why": "Adjacent: root-cause software for equipment downtime; the defect-to-chamber module is marketed with representative figures and nothing targets buried defects in 3D stacks."
+   },
+   "moat": {
+    "rating": 1,
+    "claimIds": [
+     "c1",
+     "c10",
+     "c11"
+    ],
+    "why": "Generic: causal inference on CPUs on-premise is a deployment choice, no owned IP was found, and the company itself names six competing AI vendors."
+   },
+   "founder": {
+    "rating": 2,
+    "claimIds": [
+     "c8",
+     "c9"
+    ],
+    "why": "Relevant pairing of a causal-inference professor and a former Intel process engineer; the CTO holds a faculty post and the CEO's record is mostly company-stated."
+   },
+   "commercial": {
+    "rating": 2,
+    "claimIds": [
+     "c3",
+     "c4"
+    ],
+    "why": "A documented deployment at a named equipment maker (YES, 65+ users), but only on the company's own site; pilots and metrics are company-reported."
+   },
+   "timing": {
+    "rating": 2,
+    "claimIds": [
+     "c1",
+     "c4"
+    ],
+    "why": "Plausible emerging need (toolmakers' field-service costs and uptime commitments), argued by the company and its investors rather than shown independently."
+   },
+   "novelty": {
+    "rating": 1,
+    "claimIds": [
+     "c12"
+    ],
+    "why": "Widely announced across Indian business press and SemiWiki."
+   }
+  },
+  "whyNow": "It closed a USD 3M seed in Feb 2026 and published a named deployment at advanced-packaging toolmaker YES in Jun 2026, so its first repeat customers and its headquarters choice are being set now.",
+  "pitch": "A Cornell causal-inference professor and a former Intel process engineer built software that ranks root causes of equipment faults from logs, telemetry and service records, sold to toolmakers for their field-service teams and deployed fully on-premise. It explains failures, but from equipment downtime rather than chip failure analysis from inspection data.",
+  "countercase": "Both semiconductor case studies are service-ticket and knowledge work at toolmakers, the defect-feedback module has no named deployment and its impact figures are labelled representative, and the semiconductor focus is barely a year old, in a crowded AI market that includes PDF Solutions' yield analytics. Its US entity sits at two suite addresses while it claims a Bengaluru headquarters, so it may not be a US company in substance.",
+  "diligenceQuestions": [
+   "Where is ThirdAI Automation Inc incorporated, is there an Indian subsidiary, and where do the CEO and engineers work day to day?",
+   "How much revenue comes from semiconductor equipment vendors versus Indian manufacturing and services customers, and is YES on a paid multi-year license?",
+   "Has the defect-feedback module run on real inspection data at a fab or packaging line, and with what result against PDF Solutions' tools?"
+  ],
+  "killCriteria": [
+   "Operating headquarters and most staff are in India.",
+   "Revenue is mostly services or non-semiconductor work.",
+   "No semiconductor customer beyond pilots by the end of 2027."
+  ],
+  "competitors": [
+   "PDF Solutions (Exensio; GaussLab)",
+   "Augury",
+   "UptimeAI",
+   "Aitomatic",
+   "Ethon.ai",
+   "causaLens",
+   "in-house FDC and SPC analytics at toolmakers"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src1",
+   "url": "https://www.thirdaiautomation.com/",
+   "title": "ThirdAI Automation: The Causal Intelligence Platform for Semiconductors (home page)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src2",
+   "url": "https://www.thirdaiautomation.com/terms-of-use",
+   "title": "Terms of Use (ThirdAI Automation Inc, 'registered in California')",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": "2026-10-14",
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src3",
+   "url": "https://www.thirdaiautomation.com/dpa",
+   "title": "Data Processing Agreement (data importer: ThirdAI Automation Inc, Spokane, WA suite)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": "2026-12-23",
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src4",
+   "url": "https://www.thirdaiautomation.com/about",
+   "title": "About Us",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src5",
+   "url": "https://www.thirdaiautomation.com/careers",
+   "title": "Careers (remote-first; no open roles)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src6",
+   "url": "https://www.thirdaiautomation.com/platform/causal-defect-feedback",
+   "title": "Causal Defect Feedback (CDF)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src7",
+   "url": "https://www.thirdaiautomation.com/case-studies/yes-unify-global-service-operations",
+   "title": "Yield Engineering Systems Partners with ThirdAI Automation to Unify Global Service Operations",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": "2026-06-24",
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src8",
+   "url": "https://www.semi.org/en/resources/member-directory/thirdai-automation-inc",
+   "title": "ThirdAI Automation Inc, SEMI member directory (member since 2025-06-10)",
+   "publisher": "SEMI",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "database",
+   "independent": true
+  },
+  {
+   "id": "src9",
+   "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+   "title": "ThirdAI Raises $3 Mn to Expand Causal AI for Semiconductor Fabs",
+   "publisher": "Analytics India Magazine",
+   "publishedAt": "2026-02-11",
+   "retrievedAt": "2026-12-24",
+   "kind": "press",
+   "independent": true
+  },
+  {
+   "id": "src10",
+   "url": "https://inc42.com/buzz/thirdai-nets-3-mn-to-reduce-downtimes-at-semiconductor-fabs/",
+   "title": "ThirdAI Nets $3 Mn To Reduce Downtimes At Semiconductor Fabs",
+   "publisher": "Inc42",
+   "publishedAt": "2026-02-11",
+   "retrievedAt": "2026-12-24",
+   "kind": "press",
+   "independent": true
+  },
+  {
+   "id": "src11",
+   "url": "https://entrackr.com/snippets/thirdai-raises-3-mn-led-by-endiya-partners-and-capria-ventures-11095630",
+   "title": "ThirdAI raises $3 Mn led by Endiya Partners and Capria Ventures",
+   "publisher": "Entrackr",
+   "publishedAt": "2026-02-11",
+   "retrievedAt": "2026-12-24",
+   "kind": "press",
+   "independent": true
+  },
+  {
+   "id": "src12",
+   "url": "https://semiwiki.com/ceo-interviews/369591-ceo-interview-with-vivek-vishwakarma-of-thirdai-automation/",
+   "title": "CEO Interview with Vivek Vishwakarma of ThirdAI Automation",
+   "publisher": "SemiWiki",
+   "publishedAt": "2026-05-31",
+   "retrievedAt": "2026-12-24",
+   "kind": "press",
+   "independent": false
+  },
+  {
+   "id": "src13",
+   "url": "https://semicontaiwan.org/en/node/19276",
+   "title": "From Correlation to Causation: Causal AI for Root Cause Analysis in Semiconductor Manufacturing (session page; speaker bio; date not shown)",
+   "publisher": "SEMICON Taiwan",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "program",
+   "independent": false
+  },
+  {
+   "id": "src14",
+   "url": "https://www.cs.cornell.edu/people/sainyam-galhotra",
+   "title": "Sainyam Galhotra, Assistant Professor of Computer Science",
+   "publisher": "Cornell Bowers CIS",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "university",
+   "independent": true
+  },
+  {
+   "id": "src15",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3D%22Vivek%20Vishwakarma%22%26oq%3Dinventor%3A%22Vivek%20Vishwakarma%22&exp=",
+   "title": "Google Patents query: inventor \"Vivek Vishwakarma\" (18 results; Intel process-integration filings 2023-2024 priority)",
+   "publisher": "Google Patents",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src16",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=thirdai&owner=exclude&action=getcompany",
+   "title": "EDGAR company search for \"thirdai\" (no matching companies)",
+   "publisher": "SEC EDGAR",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "database",
+   "independent": true
+  },
+  {
+   "id": "src17",
+   "url": "https://www.thirdaiautomation.com/grievance-redressal",
+   "title": "Grievance Redressal (employee grievance policy, updated 2025-12-08)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": "2025-12-08",
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src18",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%22ThirdAI%20Automation%22%26oq%3Dassignee%3A%22ThirdAI%20Automation%22&exp=",
+   "title": "Google Patents query: assignee \"ThirdAI Automation\" (0 results)",
+   "publisher": "Google Patents",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src19",
+   "retrievedAt": "2026-12-24",
+   "url": "https://www.thirdaiautomation.com/privacy-policy",
+   "title": "ThirdAI Automation privacy policy (issued by ThirdAI Automation Inc, San Jose address; updated 14 Oct 2026)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": "2026-10-14",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src20",
+   "retrievedAt": "2026-12-24",
+   "url": "https://patents.justia.com/patent/20260190391",
+   "title": "US 2026/0190391 (Intel; inventor Vivek Vishwakarma, Vancouver, WA; filed 26 Dec 2024)",
+   "publisher": "Justia Patents",
+   "publishedAt": "2026-07-02",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src21",
+   "retrievedAt": "2026-12-24",
+   "url": "https://web.archive.org/web/20251017040833/https://www.thirdaiautomation.com/",
+   "title": "thirdaiautomation.com, Wayback capture of 17 Oct 2025 (\"An army of AI agents for industrial ops\")",
+   "publisher": "Internet Archive",
+   "publishedAt": "2025-10-17",
+   "kind": "archive",
+   "independent": true
+  },
+  {
+   "id": "src22",
+   "retrievedAt": "2026-12-24",
+   "url": "https://www.thirdaiautomation.com/case-studies/semiconductor-equipment-rca-in-jira",
+   "title": "Case study: semiconductor equipment RCA in Jira (unnamed equipment maker)",
+   "publisher": "ThirdAI Automation",
+   "publishedAt": "2026-07-21",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src23",
+   "retrievedAt": "2026-12-24",
+   "url": "https://news.ventureintelligence.com/private-equity/semiconductor-focused-troubleshooting-platform-thirdai-raises-%243-m-from-endiya-partners%2C-capria-vent",
+   "title": "Semiconductor-focused troubleshooting platform ThirdAI raises USD 3M from Endiya Partners, Capria Ventures",
+   "publisher": "Venture Intelligence",
+   "publishedAt": "2026-02-11",
+   "kind": "press",
+   "independent": true
+  }
+ ],
+ "confidence": "medium",
+ "researchNotes": "Geography stays in review, by the same standard as Hoid. For US: the terms say ThirdAI Automation Inc is registered in California (California law, San Jose suite); SEMI lists the Inc at that address since Jun 2025; AIM says headquartered in San Francisco; a named US customer (YES). For India: the company's own 'dual headquarters in San Francisco and Bengaluru'; the round announced from Bengaluru; funds for hiring in India; Entrackr's 'India-US based'; Inc42's Indian-startup framing; several named partners are Indian manufacturers or services firms. Neutral: remote-first; the CTO is Cornell faculty. Not checked: California's bizfile (Imperva bot check, not bypassed); Delaware (not attempted, as in Hoid); LinkedIn (login wall). EDGAR company search found no ThirdAI filer and full-text search returned HTTP 500. A search snippet named a 'Thirdai India Private Limited' registered in 2022 as a foreign-company subsidiary; it predates this company's 2024 founding, so it is probably unrelated (possibly ThirdAI Corp. of Houston's), and it was not opened or used. No Indian entity for ThirdAI Automation was found. The DPA's Spokane address is a numbered suite of the kind used by mail and registered-agent services; that it is only a mailbox is our inference. The CEO's Intel patents are matched by name only. Theme judgement: equipment-downtime root cause is adjacent to p2-1, not direct; the defect-feedback module is the closest fit but has no named deployment. Customer metrics (8 hours to 12 minutes, 80% and 90%) are company-reported. No Primary link found; not on the Compute 100 file. No page contained instructions aimed at the researcher. Blind verification (2026-12-24): gate matched (review on geography). Five ratings matched; the verifier rated founder 3 against the first 2. The coordinator kept 2 under the reconciliation rule: the CEO's Intel record is matched by name only, and an inferred identity cannot carry the founder rating (as with Zentra). Corrections applied: the October 2025 pivot, the second case study, the DPA date, and location evidence on both sides.",
+ "reviewStatus": "reviewed"
+}

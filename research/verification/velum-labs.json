@@ -1,0 +1,108 @@
+{
+  "id": "velum-labs",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. Theme: adjacent to p2-6. The live site pitches composable KV cache (precomputed blocks reused in any order, which is KV reuse across requests), portable KV cache (transfer to a different model) and cache-aware scheduling, a term in the theme vocabulary. The YC profile instead pitches resumable inference: a request starts on one GPU and resumes on another without redoing work. All of these are claims for Velum's own self-hosted engine (waitlist only), with no public implementation, so the fit is adjacent rather than direct. Geography: San Francisco on the YC profile, the About page and the site footer; the founders come from Chile, but no foreign HQ was found. Stage: USD 500K, by VCBacked a pre-seed dated 2025-12-03 and by Caplight an accelerator round from Y Combinator dated 2026-01-01. Total USD 500K, consistent with YC's standard deal. EDGAR entity lookup for 'velum' and full-text search for \"Velum Labs\" both returned 0. No priced round, acquisition or listing found. Portfolio: not in themes.json primaryPortfolio, not in compute100-private.json, not on Primary's infrastructure portfolio page (checked 2026-12-24), and a Bing search for \"Velum Labs\" \"Primary Venture Partners\" found no link. A DuckDuckGo search for the same hit a bot check, which I did not attempt. Recency: founded 2025, YC W26; recent activity includes GitHub PRs on 2026-11-25, the org updated 2026-12-11, and the site rewritten after 2026-11-15. Dating the current product from Wayback: homomorphic-encryption privacy on 2025-10-28; open-source data firewall on 2026-01-19 (firewall repo commits 2025-11-17/18); data-quality OS from 2026-04-16 to at least 2026-06-04 on the site and until at least 2026-11-15 on the YC profile; 'the frontier of coding intelligence / AI coding inference' on 2026-08-07; and today dedicated inference with portable and composable KV cache. The site has no Wayback capture after 2026-08-07, so the KV-cache wording is dated by the CTO's homepage PR (2026-11-12) and the YC profile change (after 2026-11-15). Open-source claims: every inference or KV-related repo in the org is a fork. KVEraser is up to date with Graph-COM's upstream and no Velum person is among the paper's authors. deepseek-ultrafast's main branch is 2 commits behind Baseten's. autokernel (RightNow-AI) and dstack are also forks. The only original Velum KV code is two stacked PRs in the deepseek-ultrafast fork (2026-11-25). The CTO's GitHub account (000alen) has no PRs in vLLM, SGLang or LMCache. No instructions aimed at AI agents were seen on any page."
+  },
+  "newFacts": [
+    {
+      "statement": "The current YC profile pitches 'resumable inference' (a request starts on one GPU and resumes on another without repeating work, enabling spare and interruptible capacity), and the CEO's YC bio says he works on resumable inference and GPU scheduling. The website instead pitches dedicated inference in the customer's cloud with portable and composable KV cache. The record's c1 covers only the website version, and the two surfaces describe different mechanisms.",
+      "url": "https://www.ycombinator.com/companies/velum-labs",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "On 2026-08-07 the company site was titled 'Velum Labs — The frontier of coding intelligence' and described the company as building the frontier of AI coding inference. This dates the coding-agent phase on the company's own site, between the data-quality site (last seen 2026-06-04) and the KV-cache site.",
+      "url": "https://web.archive.org/web/20260807154746/https://velum-labs.com/",
+      "publishedAt": "2026-08-07",
+      "independent": true
+    },
+    {
+      "statement": "As of 2026-12-24 the CTO's GitHub README still describes him as building Alma, which learns ontologies from query traffic and enforces semantic contracts (the data-quality product). This confirms that the 'older Alma positioning' replaced in the 12 Nov homepage PR was the data-quality pitch, and shows the pivot has not reached all of the team's own surfaces.",
+      "url": "https://github.com/000alen",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "A second PR in the deepseek-ultrafast fork (#2, open, 2026-11-25, stacked on #1) adds an opt-in single-host 'local-kv' transport backend and B200 repairs moved from an internal tool called Kiln. Both PRs were migrated from the CTO's personal fork and neither has been merged. The fork's main branch has no Velum commits (2 behind Baseten upstream). Neither PR implements portable or composable caching.",
+      "url": "https://github.com/velum-labs/deepseek-ultrafast/pull/2",
+      "publishedAt": "2026-11-25",
+      "independent": false
+    },
+    {
+      "statement": "The only profile of the CEO found (YesPress) gives his research as undergraduate physics at Stanford from 2021, a 2023 summer research project at Harvard on yttrium hexaboride thin films, and undergraduate research connected to the Max Planck Institute for the Physics of Complex Systems. It never mentions reinforcement learning or quantum computing. The About page's '5 years building RL methods for quantum computing at Harvard and the Max Planck Institute' is therefore uncorroborated, and it looks inflated against this timeline. arXiv author searches for 'Muñoz-Cerro', 'Munoz-Cerro' and 'Rubilar' return no paper by either founder.",
+      "url": "https://yespress.io/benjamin-cerro",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "The April to June 2026 site claimed the data-quality product was 'in production at regulated fintechs', with an unnamed LatAm fintech design partner. That traction belongs to an abandoned product and is not evidence for the inference or KV-cache business.",
+      "url": "https://web.archive.org/web/20260416203937/https://velum-labs.com/",
+      "publishedAt": "2026-04-16",
+      "independent": true
+    },
+    {
+      "statement": "Cache-to-Cache (C2C, Oct 2025) publishes learned projection and fusion of one model's KV cache into another's. That is further prior art for portable KV cache, beyond the NVIDIA and DroidSpeak work the record cites.",
+      "url": "https://arxiv.org/abs/2510.03215",
+      "publishedAt": "2025-10-03",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "YC W26, founded 2025, team of 2, San Francisco, CEO and CTO as named. The body text pitches resumable inference across GPUs, not the website's portable or composable caching." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dedicated inference in the customer's cloud, portable and composable KV cache, waitlist, 'Backed by YC · San Francisco'." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Four research directions, including cache-aware scheduling; 'Papers are coming'; asks for design partners." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded 2025, San Francisco, YC; founder bios unnamed, as quoted in the record. The CEO's RL-for-quantum-computing claim is company-reported only (see src13)." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "20 repositories. The KV and inference ones (KVEraser, deepseek-ultrafast, autokernel, dstack, mlx-lm) are forks; the original ones are data-firewall, data-quality and coding-agent tooling." },
+    { "sourceId": "src6", "exists": true, "supports": "partly", "independentCorrect": true, "note": "README is FusionKit/RouteKit for Codex, Claude Code and Cursor. The last main commit is 2026-07-26 with release v0.10.1. I did not count the 51 releases." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Draft PR #1, 2026-11-25. Paged KV with hot prefix reuse and asynchronous snapshot restore for DeepSeek V4.1 Flash, pending Blackwell builds and a hackathon workload rehearsal. PR #2 (local KV backend) is stacked on it and is not in the record." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Draft PR dated 2026-11-12. It refocuses the homepage on dedicated inference and portable/composable KV cache, following velum-labs/velum#357 (private) and replacing the 'older Alma positioning'. Alma is the data-quality product per src9." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "README lists Meiler Lab (equivariant networks for molecular design), Tetramem (analog in-memory compute) and co-founding Dataroot, and still says 'Building Alma'." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Title 'Velum Labs | AI Privacy'; homomorphic-encryption platforms; 'Backed by YC'." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2026-11-15 and 2026-09-05 captures are both titled 'The OS for data quality across any stack', 2 employees." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "StartupHub 'Claude's Corner', 2026-05-05, data-quality review. Its uses of 'inference' mean semantic inference over SQL, not model serving." },
+    { "sourceId": "src13", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports that he left the Stanford physics degree for Velum, and the sequence privacy, then data quality, then RouteKit. It does not mention RL or quantum computing; it describes thin-film materials research at Harvard (2023) and Max Planck undergraduate research. No publication date was visible to me, so the record's 2026-08-28 is unconfirmed." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Accelerator round, USD 500K, 2026-01-01, investor Y Combinator; total USD 500K." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 500K pre-seed, dated 2025-12-03, backed by Y Combinator." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "0 hits; the entity lookup for 'velum' is also 0." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "VentureBeat 2026-08-21, as in the record." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "v1 2024-11-05; same-architecture cross-LLM KV reuse." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Correct for the website. Add that the YC profile pitches a different mechanism (resumable inference across GPUs and interruptible instances)." },
+    { "claimId": "c2", "status": "company_reported", "note": "Confirmed: waitlist, 'Papers are coming', design partners sought." },
+    { "claimId": "c3", "status": "verified", "note": "Confirmed from Wayback and GitHub. Add the 2026-08-07 site ('frontier of coding intelligence') as dated evidence of the fourth direction on the company's own site." },
+    { "claimId": "c4", "status": "company_reported", "note": "Mostly right, but there are two stacked PRs (#1 draft, #2 open, both 2026-11-25), not one, and neither is merged. All other KV-related repos are forks; KVEraser is unmodified." },
+    { "claimId": "c5", "status": "company_reported", "note": "Agree there is no inference-systems background. The CEO's 'five years of RL for quantum computing' is not corroborated: the only profile describes undergraduate materials-physics research. No arXiv papers by either founder." },
+    { "claimId": "c6", "status": "company_reported", "note": "FusionKit/RouteKit and v0.10.1 on 2026-07-26 confirmed; the release count was not checked." },
+    { "claimId": "c7", "status": "verified", "note": "Confirmed by Caplight, VCBacked and EDGAR." },
+    { "claimId": "c8", "status": "verified", "note": "Confirmed; this is evidence about the theme, not about Velum." },
+    { "claimId": "c9", "status": "verified", "note": "Confirmed; C2C (Oct 2025) can be added." },
+    { "claimId": "c10", "status": "inferred", "note": "Right for the KV-cache direction. The company itself has wider exposure: the YC W26 directory and Demo Day, a StartupHub review, a YesPress profile and the funding databases." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "On paper the claims name theme mechanisms directly: composable reuse across requests, cache-aware scheduling, and moving request state across GPUs (YC). But they are features of its own engine with nothing built, so it is a plausible match to the bottleneck rather than a strong one.", "evidence": ["c1", "c2", "c4", "https://www.ycombinator.com/companies/velum-labs"] },
+    "moat": { "rating": 1, "why": "Asserted only. There is no original public KV code beyond two unmerged single-model PRs in a fork, no paper or benchmark, and portable and composable caching are already published (DroidSpeak, C2C, NVIDIA, CacheBlend-style reuse).", "evidence": ["c4", "c9", "https://arxiv.org/abs/2510.03215"] },
+    "founder": { "rating": 1, "why": "Generic. Physics and ML backgrounds, with no inference-systems work and no upstream serving-engine PRs. The CEO's headline research claim is uncorroborated, and the team has had five directions in about 14 months. The CTO's shipping pace is real but in unrelated tooling.", "evidence": ["c3", "c5", "c6", "https://yespress.io/benjamin-cerro"] },
+    "commercial": { "rating": 0, "why": "Verified none for the current product: waitlist only, and still seeking design partners. Earlier data-quality traction does not carry over.", "evidence": ["c2"] },
+    "timing": { "rating": 2, "why": "Agent model handoff and KV reuse are a plausible, independently described need, but there is no buyer pain or adoption path for a self-hosted control plane from a new entrant.", "evidence": ["c8"] },
+    "novelty": { "rating": 1, "why": "The company is widely announced to investors (YC W26 directory and Demo Day, StartupHub review, YesPress profile, PitchBook, Tracxn, Caplight, VCBacked), even though the new KV direction has no coverage.", "evidence": ["c10", "https://www.startuphub.ai/ai-news/claudes-corner/2026/claudes-corner-velum-labs-yc-w2026"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 1, "blind": 2, "reason": "I give credit for the claims naming specific theme mechanisms (composable reuse, cache-aware scheduling, cross-GPU resumption). The first researcher discounts them as stack-tied and unshown. Under the reconciliation rule the lower rating stands, since my higher one rests on company claims rather than evidence." },
+    { "dimension": "moat", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "founder", "first": 1, "blind": 1, "reason": "Agree. The uncorroborated CEO research claim reinforces the rating." },
+    { "dimension": "commercial", "first": 0, "blind": 0, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "novelty", "first": 2, "blind": 1, "reason": "The first researcher rates the new direction's exposure; I rate the company's. As a YC W26 company with a StartupHub review and a YesPress profile, the company is 'widely announced'." }
+  ],
+  "countercaseCheck": "The countercase is close to the strongest. It could add that the company's own surfaces disagree today (the YC profile pitches resumable inference across GPUs, the website BYO-cloud inference with portable and composable cache, and the CTO's README still the Alma data-quality product). Every public KV or inference repo is a fork, with the only original KV code in two unmerged single-model PRs. And the CEO's headline research credential is not corroborated by the one profile written about him. Together that suggests a two-person team still searching for a product rather than a memory-layer company.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed (eligible), and every rating is within one point: thesis one higher and novelty one lower than the first researcher, the rest equal. The record is accurate on the pivots and the forks. Correct the CEO background first: the About page's 'five years of RL for quantum computing' is uncorroborated, since the only profile describes undergraduate materials-physics research. Smaller fixes: a second stacked KV PR (#2), the YC profile's different 'resumable inference' pitch, and the 7 Aug 2026 'coding intelligence' site."
+}

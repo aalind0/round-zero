@@ -1,0 +1,121 @@
+{
+  "id": "palanquin-power",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. Theme: the NSF outcomes report puts the hardware between a 400/800 V DC bus (or three-phase AC through a UT-built PFC front end) and a 50 V series stack of servers, which touches the p2-4 mechanism '800 V DC distribution'. It is a rack power-shelf stage, not package conversion. Geography: Colorado SOS shows Palanquin Power, Inc., a Delaware corporation registered as a foreign corporation on 2025-05-22 with its principal office in Golden, CO, in good standing; the NSF award, SAM registration (via HigherGov) and PitchBook all give Golden, CO. Stage: no EDGAR entity named Palanquin; EDGAR full-text search for \"Palanquin\" returns 3 hits, all Strategic Education filings (unrelated), and 0 with forms=D. PitchBook lists the company as 'Accelerator/Incubator Backed', with five accelerator/incubator entries (Aug 2024 to May 2025) and one USD 305K grant, and no VC round. PitchBook also lists Colorado Venture Capital Authority (as Government) among the investors and says USD 250K raised. No equity deal is shown, and that figure matches the company-reported Colorado Advanced Industries grant (USD 250K per the CEO's CV), so I read it as that grant (inferred). Known funding: NSF SBIR Phase I USD 305K (awarded 2025-09-05), DOE LEEP/West Gate (CV: about USD 400K) and the Colorado grant. Grants only. Portfolio: not in themes.json primaryPortfolio and not in compute100-private.json; a search for Palanquin with Primary Venture Partners found no link. Recency: SAM registration (via HigherGov) gives a founding date of 2024-01-04 and Delaware incorporation; the Wayback CDX index first captures palanquinpower.com on 2024-03-27; the CEO's CV has him as founder from July 2024. Activity in the last 12 months: UT patent US12731999B2 granted 2026-09-08, NSF outcomes report modified 2026-10-19, NLR West Gate profile updated 2026-08-03, SAM registration activated 2026-07-20. OpenCorporates and experts.illinois.edu showed bot checks; I did not bypass them. Wayback playback was offline (503); the CDX index worked. No page contained instructions aimed at AI agents."
+  },
+  "newFacts": [
+    {
+      "statement": "SAM registration data (shown by HigherGov): legal name PALANQUIN POWER INC, UEI ZEFRSSYFCU59, for-profit corporation, state of incorporation Delaware, date founded 4 January 2024, HQ Golden, CO, one federal award (NSF 2528149, USD 305K). This pins the founding date that the record leaves at year precision ('Delaware incorporation date was not retrieved').",
+      "url": "https://www.highergov.com/awardee/palanquin-power-inc-811530053/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Dominion Energy Innovation Center's release of 16 July 2025 names Palanquin Power among the six companies in its 2025 Hyperscaled data-center accelerator track. It describes the company as a Golden, CO early-stage hardware startup and a UT Austin spin-out. This confirms the DEIC acceptance that the record lists as company-reported only (t14, 'no cohort list found'), and dates it to July 2025, not August.",
+      "url": "https://dominnovation.com/news/dominion-energy-innovation-center-announces-2025-hyperscaled-program-participants/",
+      "publishedAt": "2025-07-16",
+      "independent": true
+    },
+    {
+      "statement": "PitchBook's public profile: founded 2024, HQ Golden, CO, 'Accelerator/Incubator Backed', deals limited to five accelerator/incubator entries (2024-08-01, 2024-09-16, 2025-01-01, 2025-03-01, 2025-05-15) and a USD 305K grant (2025-09-01). Investors listed include NSF, Colorado Venture Capital Authority (Government), Halliburton Labs, DEIC and the National Laboratory of the Rockies, and it says USD 250K raised. No equity round is shown. The Colorado Venture Capital Authority listing is unexplained and should be squared with the company-reported Colorado Advanced Industries grant before the stage is called grant-only with certainty.",
+      "url": "https://pitchbook.com/profiles/company/756964-09",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Prior art with real servers, not cited in the record: a 2017 UIUC M.S. thesis (Yizhe Zhang, advisor Pilawa-Podgurski) built a series-stacked, server-to-bus DPP system with four 4-to-1 isolated GaN converters powering four 12 V, 120 W Dell servers. It reached 98.99% efficiency under a real data-center computational load. Palanquin's PI-reported 98.5% at 8+ kW is therefore a scale step (about 17x the power), not an efficiency first.",
+      "url": "https://ideals.illinois.edu/items/103649",
+      "publishedAt": "2017-07-21",
+      "independent": true
+    },
+    {
+      "statement": "Princeton (Ping Wang, Yenan Chen, Minjie Chen) already presented series-stacked DPP for rack-level power delivery in an OCP paper in 2019, 'A 99.7% Efficient Series-Stacked Architecture for Rack-Level Power Delivery in HDD Storage Servers', fed from a 50 V DC bus (99.5% peak efficiency in the abstract). The architecture has been visible in the OCP community for six years.",
+      "url": "https://swh.princeton.edu/~minjie/files/ping_ocp19_paper.pdf",
+      "publishedAt": "2019",
+      "independent": true
+    },
+    {
+      "statement": "The OCP paper's 99.5% figure is a worked example (30 kW of servers, converters assumed to be 95% efficient, 3 kW processed), not a measurement. It explicitly abstracts away the front-end converter between the stack and the distribution bus. The paper says the approach had been verified only in small, low-power tests, and that Palanquin is developing 'its own power shelf system' as a drop-in replacement for conventional shelves, using 'patented advances'.",
+      "url": "https://www.opencompute.org/documents/6372-emea25-overall-best-paper/",
+      "publishedAt": "2025-04",
+      "independent": false
+    },
+    {
+      "statement": "US12731999B2 details: three inventors (Hanson, Solomentsev, Molina); assignments to the University of Texas System recorded 2026-07-14 and 2026-09-01 (inventors signed in February 2026); government support under NSF grant EEC2052814; the examiner cited Princeton's US20220045628A1 (the publication of the US11870366B2 family) as prior art. The description is mostly vehicle and solar DPP with a battery-buffered bus; rack servers and a rack UPS appear as embodiments and dependent claims, and claim 1 is a generic buffered DPP. No licence to Palanquin appears in the assignment record, and no UT licensing listing was found.",
+      "url": "https://patents.google.com/patent/US12731999B2/en",
+      "publishedAt": "2026-09-08",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists Solomentsev as Co-Founder & CEO and Prof. Alex Hanson as Co-Founder & Advisor; UT Austin spin-out; '99+%' efficiency; news list includes DEIC (Aug 2025), Colorado Advanced Industries grant (May 2025), OCP FTS best paper, NREL IGF, UT Proof of Concept (Aug 2024), West Gate (Jul 2024). Correctly marked not independent." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Award 2528149, USD 305,000, awarded 2025-09-05, start 2025-10-01, ends 2027-03-31, Golden, CO. The outcomes report (last modified 2026-10-19 by the PI) gives 400/800 V DC to 50 V, a series stack of real servers, 8+ kW, 98.5+%, and UT subawardees building the PFC. Independent for the award facts only; the report is PI-written, and the record handles that correctly in c3." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Last updated 3 Aug 2026; status 'Bench scale'; full-power demonstrator with NLR engineers; '99% or more' efficiency. NLR hosts the company as a West Gate fellow, so the efficiency figure is the company's claim repeated by its host. The maturity statement is fair to treat as verified." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Read in full from the PDF content streams. Supports c1 (99.5+%, 95-97% OCP PSUs) and c2 (drop-in shelf replacement), but the 99.5% is an idealised worked example, not a measurement (see newFacts). The paper describes an AC bus to 50 V shelf; the 400/800 V DC framing comes from the NSF report." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "OCP's 2025 EMEA Summit page lists the paper under the Future Technologies Symposium with 'Best Overall Winner!'. This is a symposium paper award, not a main-summit award." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 4 April 2025: Best Early Venture, Palanquin Power, Golden, CO; investor judges; 52 pitching companies selected from 247 applicants. The release footnotes that Palanquin is in NREL's own West Gate program, so the host is not arm's length, although the judges were investors." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 15 July 2024: West Gate at NREL welcomes six fellows, including Michael Solomentsev (Austin, Texas), 'Efficient Power Processing for Data Centers'." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors Hanson, Solomentsev and Molina; assignee the UT System; priority 2024-05-08 (provisional 63/644,472); filed 2025-05-08; granted 2026-09-08. The 'mostly solar, data-centre UPS as an application' description in t18 is accurate." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "12 papers with Solomentsev: APEC 2021, three at APEC 2022, COMPEL 2022, EPE 2022, IEEE OJPEL, IEEE TPEL, COMPEL 2023 (DPP for on-vehicle PV), APEC 2024, JESTPE, APEC 2025." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'Michael Solomentsev, Ph.D. 2023, then Palanquin Power.'" },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Associate professor; B.E. Dartmouth 2014; S.M. and PhD MIT 2016 and 2019; research in high-frequency magnetics." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CEO/Founder from July 2024; about USD 1M non-dilutive (West Gate about USD 400K, NSF SBIR USD 305K, Colorado ... Development USD 250K); 100+ I-Corps interviews; PhD Aug 2019 to Dec 2023. Correctly marked not independent. The text layer is fragmented; I read the USD 250K figure from the rendered page." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Good standing; foreign corporation; jurisdiction Delaware; formation (Colorado registration) date 05/22/2025; principal office in Golden, CO." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "My own CDX query returns the first captures on 2024-03-27 (about 1.4 KB pages), then 2025-02-27 and 2025-06-12. I could not open the March 2024 capture to confirm it was an 'empty directory' (playback offline)." },
+    { "sourceId": "src15", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The CDX index lists this capture (HTTP 200, about 3.9 KB), but Wayback playback returned 503 'Temporarily Offline', so I could not check its content." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "0 hits with forms=D. Without the form filter: 3 hits, all Strategic Education (unrelated). The EDGAR company search has no entity named Palanquin." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 20 May 2025 (updated 31 July): 800 V feeds into the rack, DC/DC conversion in the rack to 12 V for GPUs (Fig. 3); 54 V shelves would use up to 64U at Kyber scale; full-scale production in 2027. Delta, Flex Power, LiteOn and Megmeet appear in NVIDIA's partner lists, alongside many others." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors Minjie Chen and Robert Pilawa-Podgurski; assignees Princeton University and UC San Diego; provisional 2019-02-22; granted 2024-01-09; ARPA-E DE-AR0000906." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 15 Oct 2025: 'Energy-Efficient Compute' section lists Gallox Semiconductors, SEMRON, Neuralwatt and Palanquin Power." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Section 4 says the rack layer belongs to Vertiv, Schneider and Eaton, and that the company owning high-ratio, high-density conversion at the package becomes the standard part. It also says efficiency can be gained 'across the whole power path'." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 7 Dec 2026: ABB's EleGaNt project steps 1500 V DC (compatible with transitional 800 V) down to a 50 V bus for direct delivery to next-generation GPU trays. Besides being competition, this shows a 50 V rack stage surviving in at least one funded 800 V-era design, which tempers the 'NVIDIA removes the 50 V shelf' risk." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches the OCP paper, NLR and the company site. The 99.5% is an idealised example, and the only measured figure (98.5%+, PI-reported) is below the company's 99%+ claim." },
+    { "claimId": "c2", "status": "company_reported", "note": "Confirmed by the NSF outcomes report (400/800 V DC to 50 V) and the OCP paper (shelf replacement, AC bus in the paper)." },
+    { "claimId": "c3", "status": "company_reported", "note": "Text matches the NSF page. No outside confirmation found: no 2026 paper, talk or third-party test, and the latest NLR page (Aug 2026) still says bench scale. 'Highest-power DPP system' is plausible against published demos (about 0.1 to 0.5 kW), but the 2017 UIUC real-server demo reached higher efficiency (98.99%)." },
+    { "claimId": "c4", "status": "verified", "note": "As stated; the page predates the October 2026 report." },
+    { "claimId": "c5", "status": "verified", "note": "OCP marks it 'Best Overall Winner!' in the FTS list." },
+    { "claimId": "c6", "status": "verified", "note": "As stated; NREL was also the company's host lab." },
+    { "claimId": "c7", "status": "verified", "note": "NSF API and HigherGov both show one federal award: USD 305K, awarded 2025-09-05, start 2025-10-01, end 2027-03-31." },
+    { "claimId": "c8", "status": "company_reported", "note": "The CV confirms all three amounts." },
+    { "claimId": "c9", "status": "verified", "note": "Re-run: 0 Form D hits and no EDGAR entity. PitchBook shows no equity round but lists Colorado Venture Capital Authority as an investor, which should be explained." },
+    { "claimId": "c10", "status": "verified", "note": "As stated." },
+    { "claimId": "c11", "status": "verified", "note": "As stated." },
+    { "claimId": "c12", "status": "verified", "note": "As stated. Assignments recorded July and September 2026; NSF EEC2052814 government interest." },
+    { "claimId": "c13", "status": "inferred", "note": "Agree. No licence in the assignment record and no UT listing found. The site and DEIC call it a UT spin-out, which suggests but does not prove a licence." },
+    { "claimId": "c14", "status": "verified", "note": "Correct but incomplete. Add the 2017 UIUC real-server demo (98.99%) and Princeton's 2019 OCP paper; the examiner also cited the Princeton family against the UT patent." },
+    { "claimId": "c15", "status": "verified", "note": "As stated." },
+    { "claimId": "c16", "status": "verified", "note": "As stated." },
+    { "claimId": "c17", "status": "verified", "note": "Also: a PitchBook profile and DEIC's cohort release exist. Still specialised exposure." },
+    { "claimId": "c18", "status": "inferred", "note": "Agree; I found no customer, pilot, LOI or OEM evaluation either." },
+    { "claimId": "c19", "status": "verified", "note": "As stated; the ABB design delivers a 50 V bus to GPU trays (see sourceChecks src21)." },
+    { "claimId": "c20", "status": "verified", "note": "As stated; SAM adds a founding date of 2024-01-04." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "Touches the theme's 800 V DC mechanism, but it is a rack power-shelf replacement in the layer Primary assigns to Vertiv, Schneider and Eaton, not the package-level, high-ratio conversion Primary says it wants. NVIDIA's Kyber path removes the 50 V shelf it replaces. I read that as a plausible match to the bottleneck, not a strong match to a specific mechanism.", "evidence": ["c2", "c15", "c16", "src20", "src17"] },
+    "moat": { "rating": 2, "why": "Credible approach with early (PI-reported) evidence at 8 kW. The core architecture is a decade of published academic work (UIUC 2014 and 2017, Princeton 2019 to 2021, Princeton/UCSD patent), UT owns the patent and no licence is evidenced, so the differentiation is kilowatt-scale engineering know-how.", "evidence": ["c3", "c12", "c13", "c14", "https://ideals.illinois.edu/items/103649", "https://swh.princeton.edu/~minjie/files/ping_ocp19_paper.pdf"] },
+    "founder": { "rating": 2, "why": "CEO has a directly relevant power-electronics PhD (2023), DPP work and 100+ I-Corps interviews, but no industry or shipping experience. The exceptional technical co-founder (Hanson) is an adviser, not an operator.", "evidence": ["c10", "c11", "c8"] },
+    "commercial": { "rating": 1, "why": "Prototype only. Accelerator places (DEIC Hyperscaled, West Gate), awards and grants are not external evaluation, and no pilot, design partner or LOI was found.", "evidence": ["c3", "c4", "c18", "https://dominnovation.com/news/dominion-energy-innovation-center-announces-2025-hyperscaled-program-participants/"] },
+    "timing": { "rating": 2, "why": "The 800 V transition is a real, independent catalyst with buyer pain, but it cuts both ways for this product: NVIDIA's reference rack does 800 V to 12 V in the tray (removing the 50 V shelf), while ABB's funded design keeps a 50 V tray bus. So the need for Palanquin's specific stage is plausible but not yet clear.", "evidence": ["c15", "c19", "src17", "src21"] },
+    "novelty": { "rating": 2, "why": "Exposure is limited to specialised venues (OCP FTS, NREL IGF, Cleantech 50 to Watch, a DEIC cohort release, a PitchBook profile), with no funding press or mainstream coverage.", "evidence": ["c17", "https://pitchbook.com/profiles/company/756964-09"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 2, "reason": "Same facts, different reading. The first researcher counts the 800 V DC mechanism as a strong match. I weight Primary's own text (rack layer is incumbent territory; the prize is package-level conversion) and NVIDIA removing the 50 V shelf, so I treat it as a plausible match. Within one point." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree. I would add the 2017 UIUC real-server demo (98.99%) and Princeton's 2019 OCP paper to the prior-art basis, which narrows the differentiation to scale and know-how." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 2, "reason": "The catalyst is clear, but for this product it is ambiguous: NVIDIA's 800 V rack removes the shelf stage, while ABB keeps a 50 V bus. The first rating treats 800 V as an opening; I treat it as an open question. Within one point." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Agree." }
+  ],
+  "countercaseCheck": "The record's countercase (hyperscaler acceptance of series-stacked servers, NVIDIA's 800 V to 12 V tray conversion removing the 50 V shelf, and the idea being published) is strong but can be sharpened. The stronger version: (1) The only measured result, 98.5%+ at 8 kW and PI-reported, is below the company's own 99%+ claim and below a 2017 UIUC demo on real Dell servers (98.99%). The edge over 95-97% shelves is therefore about 1.5 to 3.5 points, not the 99.5% headline, and it has to pay for isolating every tray in a stack where each tray sits at a different DC potential. That isolation cost is my inference, not sourced. (2) The architecture has been in front of OCP since Princeton's 2019 paper, and the granted patent belongs to UT with no evidenced licence. If a hyperscaler wants series stacking, it can license from UT, Princeton/UCSD or Illinois-lineage groups, or ask its shelf vendor (Delta, LiteOn, Flex), without Palanquin. (3) Whether any 50 V shelf survives depends on which 800 V topology wins: NVIDIA removes it, ABB keeps it.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: a Delaware corporation in Golden, CO, founded 4 Jan 2024 per SAM, grant-only with no Form D, not Primary or Compute 100, and active in 2026. All six ratings are within one point (I give thesis 2 and timing 2 against the first researcher's 3s), and no cited source fails its claim. Corrections: DEIC Hyperscaled is independently confirmed (16 July 2025 release); add the SAM founding date; explain PitchBook's Colorado Venture Capital Authority listing; and add stronger prior art (the 2017 UIUC real-server demo at 98.99% and Princeton's 2019 OCP paper). Also state that the 99.5% figure is a worked example while the measured 98.5% is PI-reported and unconfirmed by anyone outside the company."
+}

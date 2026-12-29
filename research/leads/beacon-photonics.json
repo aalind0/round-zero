@@ -1,0 +1,1032 @@
+{
+  "id": "beacon-photonics",
+  "name": "Beacon Photonics",
+  "kind": "company",
+  "aliases": [
+    "Beacon Photonics Inc. (Delaware, 2023; name on the Form D, USAspending and patent filings)"
+  ],
+  "website": "https://www.beaconphotonics.com/",
+  "oneLine": "Chip-scale lasers and amplifiers from rare-earth-doped waveguides made in commercial silicon photonics foundries, for quantum, defense and AI optics.",
+  "hq": {
+    "city": "Arlington",
+    "region": "VA",
+    "country": "US",
+    "sourceIds": [
+      "src6",
+      "src1",
+      "src5"
+    ]
+  },
+  "founded": {
+    "date": "2023",
+    "precision": "year",
+    "sourceIds": [
+      "src6",
+      "src4"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Gordon Keeler",
+      "role": "Co-founder and CEO",
+      "background": "Research scientist at Sandia National Laboratories (compound-semiconductor optoelectronics and heterogeneous integration), then program manager in DARPA's Microsystems Technology Office, where he ran LUMOS (high-performance lasers and amplifiers in domestic photonics foundries), PIPES (optical I/O inside ASIC and FPGA packages, with Intel and Xilinx leading teams, a precursor of co-packaged optics), CHIPS, DODOS, MOABB and other programs. Left DARPA about three years before the December 2026 launch. Sole executive officer on the Form D; co-inventor on all three Beacon patent applications.",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src4",
+        "src6",
+        "src13",
+        "src29"
+      ]
+    },
+    {
+      "name": "Christopher (Chris) Poulton",
+      "role": "Co-founder and CTO",
+      "background": "Silicon-photonics researcher from Michael Watts's MIT group (optical phased arrays and LIDAR on chip), co-author of the group's 2018 monolithic erbium-doped tunable laser on a CMOS-compatible silicon photonics platform and its 2019 phased array powered by an on-chip erbium laser. Later vice president of silicon photonics at Analog Photonics (IEEE Spectrum bio, 2023). Lead inventor on all three Beacon patent applications.",
+      "sourceIds": [
+        "src10",
+        "src11",
+        "src12",
+        "src13",
+        "src4"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tr-1",
+      "fit": "adjacent",
+      "mechanism": "Light sources for AI optical interconnect: multi-wavelength laser arrays and low-noise amplifiers for co-packaged optics. No named mechanism (compilers and inference infrastructure, power and cooling, alternative architectures) covers lasers.",
+      "rationale": "AI infrastructure is one of three markets the company names, but its next-12-month pilots are in quantum computing and national security, every visible federal contract is quantum, navigation, sensing or defense work, and erbium gain sits in the C and L bands while the AI laser standard is O-band. Adjacent, not direct."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src2",
+      "src5",
+      "src6"
+    ],
+    "note": "USD 20M seed led by Playground Global with DCVC, announced 8 December 2026. The Form D filed 15 December 2026 reports USD 22,368,565 of equity and options or warrants sold to 15 investors, first sale 1 September 2026, and the funding entry uses that figure; the gap to USD 20M is not explained (possibly earlier notes converting). No earlier equity round found. Non-dilutive government money (company says over USD 25M; public records show about USD 7.9M) is recorded separately."
+  },
+  "funding": [
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 2983720.03,
+      "currency": "USD",
+      "date": "2024-11-14",
+      "precision": "day",
+      "investors": [
+        "Seven smaller DoD R&D contracts, November 2024 to April 2026: four Navy (via Naval Surface Warfare Center, funded by Strategic Systems Programs), two of them SBIR Phase I awards (COWS, N242-100, compact optical wavelength shifter, USD 239,948; HIPPOS, N242-104, optical-switch platform, USD 239,898) and two 2026 follow-ons (N6426726C7454 shows USD 1.2M base and options against USD 0.9M obligated); Army SBIR Phase I BULLPhROG (A244-047, waveguide optical gyroscope, USD 249,775); Army SBIR Phase I (photonic integrated NV-diamond magnetometer); Air Force SBIR Phase I WHOMP (AF244-0006, wideband heterogeneous optical modulator, USD 139,867). Sum of award amounts on USAspending; non-dilutive."
+      ],
+      "sourceIds": [
+        "src22",
+        "src20",
+        "src21",
+        "src28"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 2094978.36,
+      "currency": "USD",
+      "date": "2026-03-19",
+      "precision": "day",
+      "investors": [
+        "US Army contract W5170126CA099: on-chip mode-locked laser combining fiber-laser robustness with photonic integration (non-dilutive R&D)"
+      ],
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 2094977,
+      "currency": "USD",
+      "date": "2026-04-06",
+      "precision": "day",
+      "investors": [
+        "AFRL contract FA875026CB037 funded by OUSD(R&E), BASILICA: narrow-linewidth on-chip 1762 nm laser and amplifier for barium-ion quantum computing (non-dilutive R&D)"
+      ],
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 349960,
+      "currency": "USD",
+      "date": "2026-09-02",
+      "precision": "day",
+      "investors": [
+        "DARPA Embedded Entrepreneur Initiative contract HR001126CE088, CERBERUS: commercializing erbium emitters for ultrafast systems (non-dilutive)"
+      ],
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 22368565,
+      "currency": "USD",
+      "date": "2026-12-08",
+      "precision": "day",
+      "investors": [
+        "Playground Global (lead)",
+        "DCVC",
+        "Announced as USD 20M; the Form D (filed 2026-12-15) reports USD 22,368,565 of equity and options or warrants sold to 15 investors, first sale 2026-09-01; the difference is unexplained"
+      ],
+      "sourceIds": [
+        "src2",
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-12",
+      "precision": "month",
+      "investors": [
+        "DARPA, the Defense Innovation Unit and other US agencies: more than USD 25M of non-dilutive funding over about three years, company-reported and unsupported by any public record. USAspending shows about USD 7.9M, all DoD (the ten itemized contracts above sum to USD 7.52M), SBIR.gov lists USD 0.87M of Phase I SBIR, and no DIU award appears."
+      ],
+      "sourceIds": [
+        "src30",
+        "src4",
+        "src3",
+        "src5",
+        "src22",
+        "src28"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2018-06",
+      "precision": "month",
+      "title": "Monolithically integrated erbium-doped tunable laser on a CMOS-compatible silicon photonics platform (Li et al., MIT, Optics Express 26(13)), with Poulton",
+      "url": "https://dspace.mit.edu/handle/1721.1/126371",
+      "what": "Erbium-doped Al2O3 gain on silicon nitride rings: 1527-1573 nm tuning, 1.6 mW out from 107 mW of 980 nm pump (2.2% slope efficiency), 340 kHz linewidth. The academic root of the approach.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2019",
+      "precision": "year",
+      "title": "CMOS-compatible optical phased array powered by a monolithically-integrated erbium laser (Notaros, Li, Poulton et al., Journal of Lightwave Technology 37(24))",
+      "url": "https://web.mit.edu/notaros/www/publications.html",
+      "what": "MIT and SUNY Poly co-authors integrate an erbium laser with a phased array on one silicon photonics chip.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "program",
+      "date": "2020-03-16",
+      "precision": "day",
+      "title": "DARPA announces PIPES teams; Keeler is the program manager",
+      "url": "https://www.darpa.mil/news/2020/photonic-signaling",
+      "what": "Photonics in the Package for Extreme Scalability: optical I/O inside ASIC and FPGA packages (Intel and Xilinx lead teams), aiming at up to 100 Tbps below 1 pJ/bit; the program-level precursor of co-packaged optics.",
+      "sourceIds": [
+        "src29"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "program",
+      "date": "2020-12-01",
+      "precision": "day",
+      "title": "DARPA announces LUMOS performers; Keeler is the program manager",
+      "url": "https://www.darpa.mil/news/2020/chip-scale-laser",
+      "what": "Program to put high-performance lasers and amplifiers into domestic photonics foundries (Tower, SUNY Poly) and build lasers for microwave and visible uses (Quintessent, Nexus Photonics, Sandia and others).",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "filing",
+      "date": "2023",
+      "precision": "year",
+      "title": "Beacon Photonics Inc. incorporated in Delaware",
+      "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml",
+      "what": "Year of incorporation from the Form D; the CEO says he co-founded Beacon after leaving DARPA three years before the launch.",
+      "sourceIds": [
+        "src6",
+        "src4"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "press",
+      "date": "2023-08-20",
+      "precision": "day",
+      "title": "Poulton writes IEEE Spectrum feature on lidar on a chip, as VP of silicon photonics at Analog Photonics",
+      "url": "https://spectrum.ieee.org/u/christopher-poulton",
+      "what": "Dates his role at Analog Photonics shortly before or around Beacon's founding.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "patent",
+      "date": "2024-04-23",
+      "precision": "day",
+      "title": "Two US provisionals: high-power optical gain waveguides and an integrated laser module",
+      "url": "https://patents.google.com/patent/US20250329989A1/en",
+      "what": "Priority date for Beacon's first two applications (Poulton, Michael Grey Wood, Keeler).",
+      "sourceIds": [
+        "src13",
+        "src14"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "grant",
+      "date": "2024-11-14",
+      "precision": "day",
+      "title": "First federal contract: Navy SBIR Phase I COWS, compact optical wavelength shifter (USD 239,948), via Naval Surface Warfare Center, funded by Strategic Systems Programs",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_N6426725C7027_9700_-NONE-_-NONE-/",
+      "what": "Earliest award on USAspending; a second Navy SBIR Phase I (HIPPOS, optical switches) followed a week later. SBIR.gov lists both under award year 2025.",
+      "sourceIds": [
+        "src21",
+        "src28"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "grant",
+      "date": "2024-12-06",
+      "precision": "day",
+      "title": "Army SBIR Phase I BULLPhROG: multilayer waveguide optical gyroscope (USD 249,775)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_W5170125C0077_9700_-NONE-_-NONE-/",
+      "what": "Navigation-sensing use of the platform.",
+      "sourceIds": [
+        "src20",
+        "src28"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "patent",
+      "date": "2025-03-20",
+      "precision": "day",
+      "title": "US provisional: heterogeneous photonics platform (later WO2026198783A1)",
+      "url": "https://patents.google.com/patent/WO2026198783A1/en",
+      "what": "Two-level waveguide platform with rare-earth-doped gain plus electro-optic, nonlinear or color-center materials.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "patent",
+      "date": "2025-10-23",
+      "precision": "day",
+      "title": "US20250329989A1 and US20250329985A1 published",
+      "url": "https://patents.google.com/patent/US20250329985A1/en",
+      "what": "Gain-saturation-resistant rare-earth amplifiers, and heterogeneous circuits in which a pump module (gain waveguide optionally III-V) drives rare-earth-doped light-generating circuits. Both pending.",
+      "sourceIds": [
+        "src13",
+        "src14"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "grant",
+      "date": "2026-03-19",
+      "precision": "day",
+      "title": "Army contract: on-chip mode-locked laser (USD 2.09M, to April 2028)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_W5170126CA099_9700_-NONE-_-NONE-/",
+      "what": "Largest Army award; applied research under a small-business set-aside.",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "grant",
+      "date": "2026-04-06",
+      "precision": "day",
+      "title": "AFRL BASILICA contract: on-chip 1762 nm laser and amplifier for barium-ion quantum computing (USD 2.09M, to July 2028)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA875026CB037_9700_-NONE-_-NONE-/",
+      "what": "Competed against six other offers; funded by OUSD(R&E). A quantum-computing laser, not a datacom part.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "talk",
+      "date": "2026-06-16",
+      "precision": "day",
+      "title": "Keeler speaks at Optica's 2026 Quantum Industry Summit, Glasgow",
+      "url": "https://www.optica.org/events/industry_events/2026/optica_2026_quantum_industry_summit/speakers/gordon_keeler/",
+      "what": "Speaker bio names communications, computing, defense and quantum as Beacon's markets.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "filing",
+      "date": "2026-09-01",
+      "precision": "day",
+      "title": "First sale in the seed offering",
+      "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml",
+      "what": "Date of first sale reported on the Form D, three months before the public announcement.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "grant",
+      "date": "2026-09-02",
+      "precision": "day",
+      "title": "DARPA Embedded Entrepreneur Initiative: CERBERUS, commercializing erbium emitters (USD 349,960)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_HR001126CE088_9700_-NONE-_-NONE-/",
+      "what": "DARPA commercialization support for the erbium platform, September 2026 to September 2027.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "patent",
+      "date": "2026-09-24",
+      "precision": "day",
+      "title": "WO2026198783A1 published: heterogeneous photonics platform",
+      "url": "https://patents.google.com/patent/WO2026198783A1/en",
+      "what": "PCT filed 19 March 2026; third pending application, none granted.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "press",
+      "date": "2026-12-08",
+      "precision": "day",
+      "title": "Emerges from stealth with a USD 20M seed led by Playground Global, with DCVC",
+      "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+      "what": "Company release plus coverage in SiliconANGLE, Laser Focus World, Compound Semiconductor and Optica OPN; the release names AI infrastructure (laser arrays and low-noise amplifiers for optical links) as one of three markets, and the CEO says it has signed commercial contracts in quantum and defense and is moving into initial production.",
+      "sourceIds": [
+        "src30",
+        "src2",
+        "src4",
+        "src3",
+        "src5"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "filing",
+      "date": "2026-12-15",
+      "precision": "day",
+      "title": "Form D filed: USD 22,368,565 sold to 15 investors",
+      "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml",
+      "what": "Rule 506(b); directors include Playground's Peter Barrett, John Bowers and Sameer Bhalotra.",
+      "sourceIds": [
+        "src6"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch lead, then SiliconANGLE",
+    "query": "lasers on silicon startup funding (exact query not recorded)",
+    "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+    "signalType": "funding",
+    "signalDate": "2026-12-08",
+    "precision": "day",
+    "note": "Found in the December 2026 compute screen (materials and light sources lane) from its seed announcement; profiled for Triatomic against the AI infrastructure theme. Earlier public traces exist: patent applications from April 2024 and DoD contracts from November 2024."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Integrates rare-earth-doped gain into ultra-low-loss silicon photonic waveguides made in commercial silicon foundries, coiling metres of doped waveguide onto millimetre-scale chips and combining gain, passive circuits, wavelength conversion and electro-optic modulation on one die. The site claims sub-kHz linewidths; Beacon has published no device data.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "market focus",
+      "statement": "Beacon names three markets: AI infrastructure (wavelength-spaced laser arrays and low-noise amplifiers for co-packaged optics), quantum computing and defense or sensing. The CEO says the next 12 months go to pilot testing with early customers in quantum computing and national security, and that its signed commercial contracts are with quantum and defense partners.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src30",
+        "src4",
+        "src5",
+        "src2"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "federal work",
+      "statement": "Every federal contract visible on USAspending is quantum, navigation, sensing or defense work: an AFRL contract for an on-chip 1762 nm laser and amplifier for barium-ion quantum computing (USD 2.09M, April 2026), an Army on-chip mode-locked laser (USD 2.09M, March 2026), Army SBIR Phase I awards on a waveguide optical gyroscope and an NV-diamond magnetometer, Navy SBIR Phase I awards on a compact optical wavelength shifter and an optical-switch platform with 2026 follow-ons, an Air Force SBIR Phase I on a wideband optical modulator, and a DARPA commercialization award for erbium emitters. The Phase I awards are generic integrated-photonics parts for defense; none is for datacom.",
+      "status": "verified",
+      "sourceIds": [
+        "src17",
+        "src18",
+        "src19",
+        "src20",
+        "src21",
+        "src22",
+        "src28"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "funding",
+      "statement": "The company says it launched after three years of development backed by more than USD 25M of non-dilutive funding from DARPA, the Defense Innovation Unit and other US agencies. No public record supports the figure: USAspending shows about USD 7.9M, all from DoD, and no DIU award (c5).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src30",
+        "src4",
+        "src3",
+        "src5",
+        "src22"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "funding",
+      "statement": "USAspending lists ten DoD prime contracts to Beacon Photonics Inc between November 2024 and September 2026 with award amounts totalling USD 7,523,635, no grants, no subawards and no DIU award. Its recipient profiles disagree by view: on 28 December 2026 the child profile (all years) showed USD 7.92M of DoD obligations by agency, including USD 749,960 from DARPA against the USD 349,960 itemized here (the blind check read USD 7.9M from 24 transactions), while its headline read USD 6.7M from 16 transactions and the parent profile read USD 7.5M from 22. SBIR.gov records four 2025 Phase I SBIR awards totalling USD 869,488. Nothing public approaches the company's USD 25M figure.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src31",
+        "src28",
+        "src17",
+        "src18",
+        "src19"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "stage",
+      "statement": "Form D (filed 2026-12-15): Beacon Photonics Inc., Delaware, incorporated 2023, principal office in Arlington, VA; USD 22,368,565 of equity and options or warrants sold, first sale 2026-09-01, 15 investors, Rule 506(b). Keeler is the only executive officer; directors are Keeler, Peter Barrett, John Bowers and Sameer Bhalotra.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src7"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "funding",
+      "statement": "Raised a USD 20M seed led by Playground Global with participation from DCVC, announced 8 December 2026; the Form D reports USD 22,368,565 sold to 15 investors, a gap that is not explained. No earlier equity round found.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src5",
+        "src30",
+        "src6"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "IP",
+      "statement": "Beacon is the assignee of three pending applications naming Poulton, Michael Grey Wood and Keeler: rare-earth or transition-metal gain waveguides that vary along their length to resist saturation (US20250329989A1, priority April 2024), heterogeneous circuits with an integrated pump module (US20250329985A1, priority April 2024), and a two-level platform combining rare-earth gain with electro-optic, nonlinear or color-center materials (WO2026198783A1, priority March 2025). None is granted.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src14",
+        "src15",
+        "src16"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "physics",
+      "statement": "Rare-earth gain is optically pumped. Beacon's own application US20250329985A1 describes a pump module whose gain waveguide can be a III-V semiconductor, while the CEO says its lasers use no compound semiconductor materials. The 2018 MIT erbium-on-silicon laser the CTO co-authored needed 107 mW of 980 nm pump for 1.6 mW of output (2.2% slope efficiency).",
+      "status": "verified",
+      "sourceIds": [
+        "src14",
+        "src4",
+        "src12"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "team",
+      "statement": "Keeler was a research scientist at Sandia National Laboratories, then a DARPA Microsystems Technology Office program manager who ran LUMOS, the program to bring high-performance lasers and amplifiers into domestic photonics foundries, and PIPES, which put optical I/O inside ASIC and FPGA packages with Intel and Xilinx leading teams (the precursor of co-packaged optics), plus CHIPS and others.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src29"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "team",
+      "statement": "Poulton co-authored MIT's 2018 monolithic erbium-doped tunable laser on a CMOS-compatible silicon photonics platform and the 2019 phased array powered by an on-chip erbium laser, and was vice president of silicon photonics at Analog Photonics as of August 2023.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src12",
+        "src10"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "team",
+      "statement": "Chief Product Officer John Burke is another DARPA alumnus who recently led the Pentagon's quantum strategy; UCSB's John Bowers sits on the board (also on the Form D); the company lists seven open on-site engineering roles in Arlington and Santa Barbara (laser, integrated photonics, process, electrical, systems integration).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src3",
+        "src27",
+        "src6"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "commercial",
+      "statement": "The CEO says Beacon signed commercial contracts with leading partners in quantum computing and defense before leaving stealth and delivers custom optical engines and multichannel laser arrays per customer program; no customer, contract value or AI-infrastructure customer is named in any source.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src3"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "timing",
+      "statement": "The CW-WDM multi-source agreement standardises continuous-wave WDM laser sources in the O-band with 8, 16 and 32 wavelengths for AI, HPC and co-packaged optics, an independent sign that AI optics needs multi-wavelength laser arrays.",
+      "status": "verified",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "physics",
+      "statement": "Inferred: erbium gain sits in the C and L bands (MIT's laser tuned 1527-1573 nm; EPFL's 2026 lasers span the C and L bands), while the AI laser-source standard is O-band. No source shows Beacon gain or lasers in the O-band; its site offers nonlinear wavelength conversion from visible to short-wave infrared. Serving O-band co-packaged optics would need another dopant or conversion, so the AI product is unproven.",
+      "status": "inferred",
+      "sourceIds": [
+        "src12",
+        "src24",
+        "src23",
+        "src1"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "competition",
+      "statement": "EPFL's Kippenberg group, with Applied Materials' Varian, reported wafer-scale erbium-doped silicon nitride lasers made on 300 mm tools (Nature Communications, March 2026): up to 47.6 mW fiber-coupled, 78.5 Hz intrinsic linewidth and a 91 nm tuning range, aimed at data-center interconnects, sensing and quantum. Foundry-compatible rare-earth lasers are not Beacon's alone.",
+      "status": "verified",
+      "sourceIds": [
+        "src24"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "competition",
+      "statement": "Beacon itself says co-packaged optics for AI relies today on InP laser arrays made with specialized fabrication, and that InP capacity is strained by CPO demand; its pitch is to replace them.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "exposure",
+      "statement": "The launch was covered by SiliconANGLE, Laser Focus World, Compound Semiconductor and Optica's OPN, naming Playground Global as lead and DCVC as co-investor.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src4",
+        "src3",
+        "src5"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Adjacent theme fit only; US (Arlington, VA), seed, incorporated 2023, active in December 2026; no Triatomic link found."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c3",
+          "c14",
+          "c15"
+        ],
+        "why": "Adjacent: lasers for co-packaged optics are infrastructure AI buys, but no named mechanism covers light sources, near-term pilots and all federal work are quantum, sensing and defense, and erbium's C/L-band gain does not match the O-band AI laser standard."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c1",
+          "c8",
+          "c9",
+          "c11",
+          "c16"
+        ],
+        "why": "Credible, hard process (rare-earth gain inserted into commercial foundry flows) with three pending applications and a CTO from the MIT erbium-on-silicon work; no granted patent, no published device data, and EPFL with Applied Materials is industrialising the same idea."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c10",
+          "c11",
+          "c12"
+        ],
+        "why": "Exceptional relevant experience: the CEO ran DARPA's foundry-laser program (LUMOS) and its in-package optical I/O program (PIPES) after Sandia, and the CTO co-authored the MIT erbium lasers and led silicon photonics at Analog Photonics; volume product shipping is not shown."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c13",
+          "c3"
+        ],
+        "why": "Unnamed commercial contracts in quantum and defense (company-reported) and about USD 7.9M of DoD R&D contracts, mostly SBIR Phase I and applied-research awards, which are not commercial validation; no named customer and none in AI."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c14",
+          "c17",
+          "c15",
+          "c2"
+        ],
+        "why": "AI optics needs multi-wavelength laser arrays and quantum systems need many lasers, but the AI standard is O-band, InP incumbents already supply CPO, and the company's own timeline puts quantum and defense first, so the AI adoption path is uncertain."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c18",
+          "c7"
+        ],
+        "why": "Widely announced: a USD 20M seed covered by four trade and tech outlets in December 2026."
+      }
+    },
+    "whyNow": "Beacon came out of stealth on 8 December 2026 with a USD 20M seed (Form D of 15 December: USD 22.37M sold to 15 investors) and says it is moving from R&D into initial commercial production.",
+    "pitch": "Founded by the former DARPA program manager who ran its foundry-laser and in-package optical I/O programs and a former Analog Photonics silicon-photonics VP, Beacon puts rare-earth-doped gain waveguides into commercial silicon foundries so precision lasers and amplifiers are made like chips. AI co-packaged optics is one of three target markets; quantum computing and defense come first, backed by about USD 7.9M of visible DoD contracts and a USD 20M seed (USD 22.37M sold per its Form D).",
+    "countercase": "For AI interconnect the product does not exist yet: erbium gain sits in the C and L bands while the CW-WDM laser standard for AI optics is O-band, InP laser makers already supply co-packaged optics, and the gain must be optically pumped (its own patent application uses a III-V pump chip), so pump-diode losses stack on the gain medium's (2.2% slope efficiency in the CTO's 2018 MIT laser) in a market where laser wall-plug efficiency drives energy per bit and precision linewidth, its strength in quantum, counts for little. The approach is not exclusive either: EPFL with Applied Materials showed wafer-scale erbium lasers on 300 mm tools in March 2026, Beacon has published no device data, and its USD 25M+ government-funding figure is unsupported by public records, which show about USD 7.9M.",
+    "diligenceQuestions": [
+      "Which wavelength bands does Beacon's on-chip gain cover today, and is there an O-band laser array or amplifier that meets the CW-WDM spec, or does the AI plan depend on C-band links or wavelength conversion?",
+      "What output power per channel, linewidth and wall-plug efficiency, pump included, have you measured on foundry-made parts, and where does the pump light come from?",
+      "Who are the signed quantum and defense customers and at what contract values, and what makes up the USD 25M+ of non-dilutive funding when USAspending shows about USD 7.9M and no DIU award?"
+    ],
+    "killCriteria": [
+      "No credible route to O-band or CPO-grade wavelengths at a wall-plug efficiency that competes with InP sources.",
+      "The foundry process is not exclusive and implanted-erbium lasers become a standard foundry option for anyone.",
+      "The 'commercial contracts' turn out to be R&D services rather than product orders."
+    ],
+    "competitors": [
+      "InP laser makers supplying co-packaged optics: Lumentum, Coherent, Sumitomo Electric",
+      "III-V-on-silicon laser platforms: Intel, OpenLight, Scintil Photonics, Quintessent",
+      "Multi-wavelength comb sources for AI optics: Xscape Photonics, Enlightra",
+      "Rare-earth lasers on silicon nitride: EPFL (Kippenberg group) with Applied Materials",
+      "Precision and quantum lasers: Toptica, Vexlum, Nexus Photonics"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.beaconphotonics.com/",
+      "title": "Beacon Photonics website (home, technology, company pages)",
+      "publisher": "Beacon Photonics",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+      "title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://compoundsemiconductor.net/article/126092/DARPA-backed_photonics_spin-out_raises_20m",
+      "title": "DARPA-backed photonics spin-out raises $20m",
+      "publisher": "Compound Semiconductor",
+      "publishedAt": "2026-12-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
+      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers (interview with CEO Gordon Keeler)",
+      "publisher": "Laser Focus World",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.optica-opn.org/home/industry/2026/december/beacon_photonics_raises_us$20_million_to_scale_chip-based_lasers/",
+      "title": "Beacon Photonics Raises US$20 Million to Scale Chip-Based Lasers",
+      "publisher": "Optics & Photonics News (Optica)",
+      "publishedAt": "2026-12-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Beacon Photonics Inc. (CIK 2164417)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2026-12-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Beacon%20Photonics%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Beacon Photonics\" (1 hit)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.optica.org/events/industry_events/2026/optica_2026_quantum_industry_summit/speakers/gordon_keeler/",
+      "title": "Gordon Keeler, speaker bio, Optica 2026 Quantum Industry Summit",
+      "publisher": "Optica",
+      "publishedAt": "2026-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://www.darpa.mil/news/2020/chip-scale-laser",
+      "title": "DARPA Looks to Light up Integrated Photonics with Chip-Scale Laser Development (LUMOS performers)",
+      "publisher": "DARPA",
+      "publishedAt": "2020-12-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://spectrum.ieee.org/u/christopher-poulton",
+      "title": "Christopher Poulton, IEEE Spectrum author page (VP of silicon photonics at Analog Photonics)",
+      "publisher": "IEEE Spectrum",
+      "publishedAt": "2023-08-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://web.mit.edu/notaros/www/publications.html",
+      "title": "Publications list (erbium-laser papers with C. V. Poulton, MIT Watts group)",
+      "publisher": "MIT Photonics and Electronics Research Group",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://dspace.mit.edu/handle/1721.1/126371",
+      "title": "Monolithically integrated erbium-doped tunable laser on a CMOS-compatible silicon photonics platform (Optics Express 26(13), 2018)",
+      "publisher": "DSpace@MIT",
+      "publishedAt": "2018-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://patents.google.com/patent/US20250329989A1/en",
+      "title": "US20250329989A1: High-Power Optical Gain Waveguides (Beacon Photonics Inc)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2025-10-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://patents.google.com/patent/US20250329985A1/en",
+      "title": "US20250329985A1: Heterogeneous Photonic Circuits (Beacon Photonics Inc)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2025-10-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://patents.google.com/patent/WO2026198783A1/en",
+      "title": "WO2026198783A1: Heterogeneous photonics platform (Beacon Photonics Inc)",
+      "publisher": "Google Patents (WIPO)",
+      "publishedAt": "2026-09-24",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://patents.google.com/?assignee=%22Beacon+Photonics%22",
+      "title": "Google Patents search, assignee \"Beacon Photonics\" (3 results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA875026CB037_9700_-NONE-_-NONE-/",
+      "title": "Contract FA875026CB037: BASILICA, on-chip 1762 nm laser for barium-ion computing (AFRL)",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2026-04-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_W5170126CA099_9700_-NONE-_-NONE-/",
+      "title": "Contract W5170126CA099: on-chip mode-locked laser (US Army)",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2026-03-19",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_HR001126CE088_9700_-NONE-_-NONE-/",
+      "title": "Contract HR001126CE088: DARPA Embedded Entrepreneur Initiative, CERBERUS",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2026-09-02",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_W5170125C0077_9700_-NONE-_-NONE-/",
+      "title": "Contract W5170125C0077: SBIR topic A244-047, multilayer waveguide optical gyroscope (US Army)",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2024-12-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_N6426725C7027_9700_-NONE-_-NONE-/",
+      "title": "Contract N6426725C7027: Naval Surface Warfare Center R&D award, funded by Strategic Systems Programs",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2024-11-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.usaspending.gov/recipient/5e25e3ed-4897-a2be-5d0d-cbb6385fd620-C/all",
+      "title": "BEACON PHOTONICS INC (UEI RWY5ZMTPENK5), federal award recipient profile",
+      "publisher": "USAspending.gov",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://cw-wdm.org/",
+      "title": "CW-WDM MSA: Defining laser standards for AI, HPC and high-density optics",
+      "publisher": "CW-WDM Multi-Source Agreement",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://actu.epfl.ch/news/wafer-scale-lasers-bring-fiber-performance-to-ph-3/",
+      "title": "Wafer-scale lasers bring fiber performance to photonic chips",
+      "publisher": "EPFL",
+      "publishedAt": "2026-03-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://www.triatomic.ai/#portfolio",
+      "title": "Triatomic Capital portfolio",
+      "publisher": "Triatomic Capital",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://volantissemi.ai/",
+      "title": "Volantis home page (photonic interconnect inside the accelerator)",
+      "publisher": "Volantis",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src27",
+      "url": "https://www.beaconphotonics.com/careers",
+      "title": "Beacon Photonics careers (open roles)",
+      "publisher": "Beacon Photonics",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src28",
+      "url": "https://www.sbir.gov/awards?keywords=%22Beacon%20Photonics%22",
+      "title": "SBIR.gov award search, \"Beacon Photonics\" (four 2025 Phase I SBIR awards to BEACON PHOTONICS INC: BULLPhROG, WHOMP, COWS, HIPPOS)",
+      "publisher": "SBIR.gov (U.S. Small Business Administration)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://www.darpa.mil/news/2020/photonic-signaling",
+      "title": "Researchers Selected to Pursue Photonic Signaling for Microelectronics System Scalability (PIPES)",
+      "publisher": "DARPA",
+      "publishedAt": "2020-03-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src30",
+      "url": "https://www.beaconphotonics.com/news/beacon-photonics-raises-20-million",
+      "title": "Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon (press release)",
+      "publisher": "Beacon Photonics",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src31",
+      "url": "https://www.usaspending.gov/recipient/5e25e3ed-4897-a2be-5d0d-cbb6385fd620-P/all",
+      "title": "BEACON PHOTONICS INC, parent recipient profile, all fiscal years",
+      "publisher": "USAspending.gov",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Theme decision: adjacent, not direct. The AI use (CPO laser arrays, low-noise amplifiers) is real in the company's framing, but the near-term plan, every visible federal contract and the named commercial contracts are quantum, navigation, sensing and defense; first-look notes from the screen flagged the same worry. Band question: erbium gain is C/L-band and the CW-WDM MSA for AI optics is O-band; whether Beacon has O-band gain (for example another dopant) or relies on its nonlinear conversion is unknown and is the first diligence question. Federal money: the company's figure of over USD 25M could not be reconciled; USAspending shows ten DoD prime contracts (about USD 7.5M in award amounts, USD 6.7M on the recipient profile), no assistance awards, no subawards and no DIU award, so other transactions or subcontracts may hold the rest. Contracts are recorded as non-dilutive R&D money, not sales; the funding list itemises three and aggregates seven, and the company-reported total is recorded as kind unknown with no amount because it overlaps them. Form D shows USD 22.37M sold against a USD 20M announcement; the difference is unexplained. Poulton's CTO title is company-reported (press and interview); the Form D names only Keeler as an executive officer. Keeler says the team includes two former DARPA program managers (he and CPO John Burke); SiliconANGLE's 'ex-DARPA' framing does not make Poulton a DARPA PM, and his DARPA links are as an MIT performer researcher. Sameer Bhalotra's affiliation on the board was not checked. Portfolio check: Beacon is not on Triatomic's portfolio page and a web search for \"Beacon Photonics\" \"Triatomic\" found nothing. Overlap: Triatomic owns iPronics (programmable photonics for AI networking) and Volantis (photonic interconnect inside the accelerator, per its site); Beacon would be a possible laser supplier to companies like these rather than a direct rival, but a third photonics bet would concentrate the portfolio, and the partner should know the overlap. Blocked or unused: optics.org showed a bot check (not bypassed); the company's own news article page did not render its text, so the announcement is cited through press; Dealroom, Craft, Tracxn-style profiles were not opened. No Wayback Machine used. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: the company's USD 25M+ government figure is now stated as company-reported and unsupported (c4, funding, countercase); public records show about USD 7.9M. USAspending views disagree: re-read on 2026-12-28, the child recipient profile (src22, all fiscal years) showed USD 7.92M of DoD obligations by agency (DARPA USD 749,960, about USD 400K more than the CERBERUS award itemized here) under a headline of USD 6.7M from 16 transactions, and the parent profile (src31, all fiscal years, opened 2026-12-28) showed USD 7.5M from 22 transactions; the blind check read USD 7.9M from 24 transactions. The ten itemized contracts still sum to USD 7,523,635, so the extra DARPA obligation is recorded in c5 but not itemized. SBIR.gov (src28, opened 2026-12-28, award pages checked) lists four 2025 Phase I SBIRs totalling USD 869,488; the 2024 Navy awards are the COWS and HIPPOS Phase I SBIRs (t7, c3, funding). The equity entry now uses the Form D's USD 22,368,565 sold rather than the announced USD 20M (c7); the round-fit band does not change. Added DARPA's 2020 PIPES announcement (src29, opened 2026-12-28) naming Keeler as program manager of in-package optical I/O (founder, c10, t19, pitch) and the company's own launch release (src30; its text sits in the page HTML though it does not render) for the three markets and the USD 25M claim. Countercase sharpened on power (pumped rare-earth gain against wall-plug-driven pJ/bit). The blind check also named DCD, Unite.AI, Pulse 2.0 and Tech Funding News as coverage without URLs; not added. Ratings: thesis 1, moat 2, founder 3 and novelty 1 matched. Commercial differs by one point (record 1, blind 2): the lower stands because the blind 2 rests on competitively awarded DoD R&D contracts, which the protocol does not count as commercial validation, and no outside party has evaluated Beacon parts. Timing differs by one point (record 2, blind 3): the lower stands because the CW-WDM standard the blind 3 cites is O-band while Beacon's gain is C/L-band, a catalyst that cuts both ways and caps timing at 2. No rating moved. Firm-specific overlap (iPronics, Volantis) stays in these notes and out of the countercase.",
+  "reviewStatus": "reviewed"
+}

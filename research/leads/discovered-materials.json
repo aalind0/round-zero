@@ -1,0 +1,763 @@
+{
+  "id": "discovered-materials",
+  "name": "Discovered Materials",
+  "kind": "company",
+  "aliases": [
+    "Matforge Inc. (legal name; Delaware corporation operating under the Discovered Materials brand)",
+    "Matforge (name at its YC launch, April 2026)"
+  ],
+  "website": "https://discoveredmaterials.com",
+  "oneLine": "AI agents, physics models and a wet lab searching for thermal and dielectric chip materials to patent and license.",
+  "hq": {
+    "city": "Mountain View",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src4",
+      "src1"
+    ]
+  },
+  "founded": {
+    "date": "2026",
+    "precision": "year",
+    "sourceIds": [
+      "src1",
+      "src8"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Akash Ramdas",
+      "role": "Co-founder",
+      "background": "MS, PhD and postdoc in materials science and engineering at Stanford (per YC; Inc42 confirms the Stanford master's and PhD on computational discovery of materials for nanoelectronics). First author of the VLSI-TSA 2022 paper on a multi-objective screen for post-copper interconnect candidates (with Evan Antoniuk and Evan Reed) and of a 2024 paper in Small that screened over 15,000 materials for post-copper interconnects and validated one candidate (CoPt) by experiment, with Felipe da Jornada, Evan Reed and Christopher Hinkle; as a doctoral student, co-author of the January 2025 Science paper on niobium phosphide films that conduct better than copper when only a few nanometres thick. IIT Madras alumnus.",
+      "sourceIds": [
+        "src1",
+        "src21",
+        "src12",
+        "src11",
+        "src19"
+      ]
+    },
+    {
+      "name": "Advaith Sridhar",
+      "role": "Co-founder; listed as Founder/CTO on YC",
+      "background": "Master's in AI from Carnegie Mellon; IIT Madras alumnus. Founding applied scientist at Persona AI (acquired), building long-horizon autonomous agents, then research engineer at Luma Labs on agent harnesses and video models (company-reported; TechCrunch repeats the Persona AI and Luma Labs agent work).",
+      "sourceIds": [
+        "src1",
+        "src8",
+        "src2",
+        "src3",
+        "src19"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tr-4",
+      "fit": "direct",
+      "mechanism": "AI-driven materials discovery aimed at thermal and dielectric materials for chips: thermal interface materials and thermally conductive back-end dielectrics for 3D-stacked chips.",
+      "rationale": "Agent-driven discovery with physics-model screening and its own synthesis lab is the theme's core mechanism, and its first targets are chip thermal and dielectric materials, a second named mechanism. No material has yet been shown in a chip or package."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src2",
+      "src9",
+      "src10",
+      "src13",
+      "src18"
+    ],
+    "note": "USD 9M seed announced 10 August 2026, led by Lightspeed India Partners. Robinhood Ventures Fund II's 10-Q lists a USD 250,000 SAFE in Matforge, Inc. acquired 1 June 2026, so equity came in on SAFEs before the announcement; whether that SAFE is part of the USD 9M is not stated (if it is, the disclosed total of USD 9.25M counts it twice). No Form D found on EDGAR under either name, and no later round found."
+  },
+  "funding": [
+    {
+      "kind": "safe",
+      "stage": "seed",
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2026-06-01",
+      "precision": "day",
+      "investors": [
+        "Robinhood Ventures Fund II (SAFE in Matforge, Inc.; fair value USD 250,000 at 30 September 2026; may be part of the announced USD 9M seed)"
+      ],
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 9000000,
+      "currency": "USD",
+      "date": "2026-08-10",
+      "precision": "day",
+      "investors": [
+        "Lightspeed India Partners (lead)",
+        "Y Combinator",
+        "Peak XV Partners",
+        "Angels: Paul Graham, Gokul Rajaram, Thariq Shihipar"
+      ],
+      "sourceIds": [
+        "src2",
+        "src9",
+        "src10",
+        "src3"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t9",
+      "type": "paper",
+      "date": "2022-04-18",
+      "precision": "day",
+      "title": "A Multi-Objective Approach for Rapid Identification of Post-Cu Interconnect Candidates (Ramdas, Antoniuk, Reed), VLSI-TSA 2022",
+      "url": "https://api.crossref.org/works?query.author=Akash+Ramdas&rows=25&select=title,author,container-title,issued,DOI",
+      "what": "Conference version of the co-founder's first-author interconnect screen, two years before the Small paper.",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2024-04-09",
+      "precision": "day",
+      "title": "Multi-Objective Optimization for Rapid Identification of Novel Compound Metals for Interconnect Applications (Ramdas et al., Small)",
+      "url": "https://par.nsf.gov/biblio/10512604-multiobjective-optimization-rapid-identification-novel-compound-metals-interconnect-applications",
+      "what": "The co-founder's first-author computational screen of over 15,000 materials for copper replacements, checked by first-principles and experimental transport work on CoPt: the same discover-then-validate loop the company now automates.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2025-01-03",
+      "precision": "day",
+      "title": "Stanford's niobium phosphide ultrathin conductor (Science), with Ramdas as co-author",
+      "url": "https://engineering.stanford.edu/news/new-ultrathin-conductor-nanoelectronics",
+      "what": "Non-crystalline NbP films deposited at 400 C that conduct better than copper at a few nanometres; the company calls this Stanford Engineering's most popular story of 2025.",
+      "sourceIds": [
+        "src11",
+        "src3"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "program",
+      "date": "2026-04-21",
+      "precision": "day",
+      "title": "Launches on YC as Matforge (Spring 2026 batch)",
+      "url": "https://www.ycombinator.com/launches/Pz0-matforge-ai-scientists-to-discover-new-semiconductor-materials",
+      "what": "Asks for introductions to packaging and thermal engineers at NVIDIA, AMD, Groq, Cerebras, Google, Intel, Samsung and TSMC; describes agents that propose, synthesize and test materials.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "filing",
+      "date": "2026-06-01",
+      "precision": "day",
+      "title": "Robinhood Ventures Fund II acquires a USD 250,000 SAFE in Matforge, Inc.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131040/000213104026000013/rvii-20260930.htm",
+      "what": "Disclosed in the fund's 10-Q filed 12 November 2026; an investor the seed announcement does not name.",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "press",
+      "date": "2026-08-10",
+      "precision": "day",
+      "title": "USD 9M seed led by Lightspeed India; renamed Discovered Materials",
+      "url": "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/",
+      "what": "TechCrunch exclusive; also covered by Business Standard and Semiecosystem. The company says it made thermal materials in its YC batch that match incumbents' products.",
+      "sourceIds": [
+        "src2",
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "open_source",
+      "date": "2026-08-10",
+      "precision": "day",
+      "title": "Releases Material Discovery Bench and 500+ model-generated candidate materials",
+      "url": "https://discoveredmaterials.com/benchmark/",
+      "what": "Frontier models search for thermally conductive, low-k back-end dielectrics for 3D chips; acknowledgements name individual reviewers from IMEC, IBM, Micron, Stanford and Cambridge (people, not company agreements). Only one of 500+ candidates had a synthesis recipe experts would attempt.",
+      "sourceIds": [
+        "src5",
+        "src2"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2026-09-16",
+      "precision": "day",
+      "title": "Inc42 feature: in talks with potential customers, mostly in the US; IP-led model still taking shape",
+      "url": "https://inc42.com/startups/semiconductor-chips-have-an-elemental-problem-and-discovered-materials-wants-it-fixed/",
+      "what": "Names no customers; Ramdas calls finding synthesis routes the startup's biggest technical limitation, and India is described as a future market.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "press",
+      "date": "2026-11-05",
+      "precision": "day",
+      "title": "Announces USD 1M prize pool for five materials-science grand challenges",
+      "url": "https://techcrunch.com/2026/11/05/a-yc-startup-is-putting-1m-behind-five-unsolved-materials-science-problems-for-ai/",
+      "what": "Challenges written with an academic advisory group (including Stanford's Felipe Jornada), two of them on semiconductor interfaces and interface heat transport; the co-founder now expects an industrially useful material in under a year.",
+      "sourceIds": [
+        "src7",
+        "src6"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "open_source",
+      "date": "2026-11-09",
+      "precision": "day",
+      "title": "GPU-accelerated Quantum ESPRESSO fork (dm_qe) on GitHub, last updated 9 Nov 2026",
+      "url": "https://github.com/discovered-materials",
+      "what": "Open-source patch the company says speeds phonon (DFPT) calculations 36x and hybrid-functional DFT 9x; the speedups are its own figures.",
+      "sourceIds": [
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "hire",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "Hiring founding organic chemists in Mountain View and Bengaluru",
+      "url": "https://www.ycombinator.com/companies/discovered-materials",
+      "what": "Two open roles listed on YC when checked on 28 December 2026; YC shows a team of four.",
+      "sourceIds": [
+        "src1"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Y Combinator directory",
+    "query": "materials semiconductor",
+    "url": "https://www.ycombinator.com/companies/discovered-materials",
+    "signalType": "funding",
+    "signalDate": "2026-08-10",
+    "precision": "day",
+    "note": "Found in the December 2026 compute screen's YC directory search (the old /companies/matforge page redirects here); the seed round was the dated signal."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Runs agents on commercial frontier models (Anthropic models in a custom harness, per TechCrunch) to propose candidates, screens them with physics models it has trained and DFT, and tests the best in its own lab; it aims at the thermal problems of chip materials.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src5"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technology",
+      "statement": "On its own Material Discovery Bench, seven frontier models found over 500 novel, dynamically stable candidate dielectrics meeting its targets (thermal conductivity above 20 W/m-K, dielectric constant below 10) for 3D-stacked chips, but expert-graded rubrics judged only one candidate to have a synthesis recipe worth attempting; the company says it is trying to make it.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src2"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "lab results",
+      "statement": "Says that during its three-month YC batch it simulated, synthesized and tested thermal interface materials matching products large chemical companies have sold for decades, and that it has found several materials matching those chipmakers use; no data, names or third-party tests are published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src2",
+        "src9"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "business model",
+      "statement": "Plans to patent the use of new materials in GPUs, or the processes for making chips with them, and license them to chipmakers; Inc42 says the IP-led model is still taking shape and that who owns the IP will likely depend on the customer. In August 2026 CTO Advaith Sridhar hoped for patentable materials within a year; in November he said an industrially useful material could come sooner.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src7",
+        "src19"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "IP",
+      "statement": "Google Patents shows no published patent or application with Akash Ramdas as inventor or Matforge as assignee (checked 28 December 2026); applications filed in 2026 would usually not be published yet.",
+      "status": "verified",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "team",
+      "statement": "Ramdas is first author of a VLSI-TSA 2022 paper and a 2024 Small paper on screening materials for post-copper interconnects (the latter screened over 15,000 materials and validated CoPt by first-principles and experimental transport studies), and as a Stanford doctoral student co-authored the January 2025 Science paper on niobium phosphide conductors.",
+      "status": "verified",
+      "sourceIds": [
+        "src21",
+        "src12",
+        "src11"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "YC's page says interconnect materials Ramdas discovered have been adopted into Intel's and TSMC's roadmaps; no Intel or TSMC source was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "Sridhar holds a master's in AI from Carnegie Mellon and built autonomous agents at Persona AI (acquired) and Luma Labs; the two founders met at IIT Madras. YC lists both as active founders and a team of four. Business Standard and citybiz swap the two founders' backgrounds (and citybiz calls Ramdas CEO), so they are not used for founder facts.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src8",
+        "src2",
+        "src3",
+        "src19"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "funding",
+      "statement": "Raised a USD 9M seed led by Lightspeed India Partners (partner Hemant Mohapatra), with Y Combinator, Peak XV Partners and angels Paul Graham, Gokul Rajaram and Thariq Shihipar, announced 10 August 2026. Earlier, on 1 June 2026, Robinhood Ventures Fund II acquired a USD 250,000 SAFE in Matforge, Inc. (its 10-Q, filed 12 November 2026); the seed announcement does not name it.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src9",
+        "src10",
+        "src18"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "corporate",
+      "statement": "The site is operated by Matforge Inc., a Delaware corporation whose stated principal place of business is in Mountain View, CA (terms updated 5 November 2026); YC and the press place it in San Francisco. YC Spring 2026, founded 2026. A founding organic chemist opening in Bengaluru points to a team presence in India, though no Indian entity was found and Inc42 calls India a future market, with potential customers in the US.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src1",
+        "src7",
+        "src19"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "stage",
+      "statement": "EDGAR full-text search found no Form D mentioning \"Discovered Materials\" or \"Matforge\", and EDGAR company search found no filer under either name (28 December 2026). \"Matforge\" appears on EDGAR only in Robinhood Ventures Fund II's schedule of investments.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src18"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "commercial",
+      "statement": "Inferred from absence: no customer, paid pilot, licensee or LOI is named. TechCrunch (November 2026) says only that it partners with chip giants on research projects, unnamed; Inc42 (September 2026) says it is in talks with several potential customers, mostly in the US, without names or commercial status; the benchmark's acknowledgements name individual reviewers (from IMEC, IBM, Micron, Stanford and Cambridge), which is research collaboration, not purchase.",
+      "status": "inferred",
+      "sourceIds": [
+        "src7",
+        "src5",
+        "src8",
+        "src19"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "momentum",
+      "statement": "Since the seed: a USD 1M prize pool for five materials grand challenges (November 2026), an open-source GPU patch of Quantum ESPRESSO (repo updated 9 November 2026; speedup figures are the company's) and open roles for founding organic chemists in Mountain View and Bengaluru.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src6",
+        "src14",
+        "src15",
+        "src1"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "Better-funded AI-materials companies are active: CuspAI raised USD 450M and launched an AI Materials Foundry whose founding members include NVIDIA, Samsung, Henkel, Applied Materials, Tokyo Electron and Lam Research; Orbital Materials raised a USD 50M Series B in May 2026; SandboxAQ, MatNex and CuspAI are named by TechCrunch as running similar efforts.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src2"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "competition",
+      "statement": "General AI-scientist platforms also target materials: Edison Scientific raised USD 70M in December 2025 for autonomous AI scientists whose uses include materials science.",
+      "status": "verified",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "risk",
+      "statement": "The lead investor told TechCrunch he expects predicting new substances to be commoditized and that filtering and synthesis, not candidate generation, are the bottleneck; Ramdas told Inc42 that finding synthesis routes is the startup's biggest technical limitation; TechCrunch notes no AI-discovered material has yet been deployed commercially at scale.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src19"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "timing",
+      "statement": "The company frames the need as AI-chip heat (GPU heat flux of about 140 W/cm2) and 3D stacking of memory on logic, which it says is held back by poorly conducting dielectrics; Lightspeed calls heat dissipation an urgent wedge.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src5",
+        "src9"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "exposure",
+      "statement": "A YC company covered twice by TechCrunch (August and November 2026) and by Business Standard, Semiecosystem, citybiz and Inc42.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src7",
+        "src9",
+        "src10",
+        "src20",
+        "src19",
+        "src1"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "why": "Strong match to AI-driven materials discovery aimed at chip thermal and dielectric materials, two named mechanisms; no material shown working in a chip or package, so not 4."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c5",
+          "c14",
+          "c16"
+        ],
+        "why": "Asserted: agents run on commercial frontier models plus ML potentials and DFT, which its own lead investor expects to commoditize; no published IP, and the edge is founder know-how and a small lab."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c6",
+          "c8",
+          "c7"
+        ],
+        "why": "Ramdas has published exactly this loop (first-author computational screening of interconnect materials, VLSI-TSA 2022 and Small 2024, with experimental validation), paired with an agent engineer; no one on the team has taken a material through fab qualification or licensing."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c3",
+          "c12"
+        ],
+        "why": "Credible early interest only: unnamed research projects with chip companies, unnamed talks with potential customers and self-reported lab-made thermal materials; no named customer, pilot or licensee."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c17",
+          "c16",
+          "c4"
+        ],
+        "why": "Chip heat and 3D stacking make the need plausible and growing, but the case for urgency here is the company's own, and new materials take years to qualify, so the adoption path is unproven."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c18"
+        ],
+        "why": "YC company with a widely covered seed round and launch."
+      }
+    },
+    "whyNow": "On 5 November 2026 the company launched a USD 1M materials grand-challenge prize and its CTO said an industrially useful chip material could come within a year, three months after its USD 9M seed of 10 August 2026.",
+    "pitch": "A YC Spring 2026 team pairing a Stanford materials PhD, whose published work screened 15,000 compounds for copper replacements and validated one in the lab, with an agent engineer, using AI agents, physics models and its own wet lab to find thermal and dielectric materials for hot AI chips and 3D stacks. It plans to patent and license the materials to chipmakers, has USD 9M of seed money and builds visibility through a public benchmark and prize challenges.",
+    "countercase": "Its own benchmark shows that finding candidates is not the hard part (of 500+ materials the agents proposed, one had a synthesis recipe experts would attempt, and its lead investor expects prediction to commoditize), and its one hard result, lab-made thermal interface materials that 'match' incumbent products, is unpublished; matching a commodity material gives a chipmaker no reason to qualify a new supplier. The IP plan rests on research projects with unnamed chip companies whose terms are unknown (Inc42 says ownership will depend on the customer), so the best discoveries may belong to partners, while a four-person team licensing into multi-year fab qualification faces CuspAI (USD 450M, with NVIDIA, Applied, Lam and TEL in its foundry), Orbital Materials, frontier labs and incumbent suppliers.",
+    "diligenceQuestions": [
+      "Which thermal interface or dielectric materials have you made in your lab, what thermal conductivity, dielectric constant and stability did you measure, and against which incumbent products?",
+      "Which chip or packaging companies are your research projects with, are any paid, and who owns IP that comes out of them?",
+      "What patent applications has Matforge filed, and how does licensing pay before a material clears a multi-year fab or OSAT qualification; would you sell materials instead?"
+    ],
+    "killCriteria": [
+      "No lab-made material with measured properties competitive with incumbent thermal or dielectric products within 12 months.",
+      "No chipmaker, OSAT or materials supplier willing to evaluate a material under a joint development agreement.",
+      "IP from partner research projects belongs to the partners."
+    ],
+    "competitors": [
+      "CuspAI and its AI Materials Foundry (UK)",
+      "Orbital Materials",
+      "SandboxAQ",
+      "Periodic Labs",
+      "MatNex",
+      "Citrine Informatics",
+      "Edison Scientific (general AI scientist)",
+      "Incumbent thermal and dielectric suppliers: 3M, Henkel, Ajinomoto"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.ycombinator.com/companies/discovered-materials",
+      "title": "Discovered Materials: AI scientists to discover materials for the semiconductor industry (YC company page, with jobs)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/",
+      "title": "Discovered Materials is playing AI whack-a-mole to hunt cooler chips",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-08-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://discoveredmaterials.com/",
+      "title": "Discovered Materials: Accelerating the lab-to-fab timeline (home page and launch letter)",
+      "publisher": "Discovered Materials",
+      "publishedAt": "2026-08-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://discoveredmaterials.com/terms.html",
+      "title": "Terms of Service (operated by Matforge Inc., a Delaware corporation)",
+      "publisher": "Matforge Inc.",
+      "publishedAt": "2026-11-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://discoveredmaterials.com/benchmark/",
+      "title": "Material Discovery Bench",
+      "publisher": "Discovered Materials",
+      "publishedAt": "2026-08-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://discoveredmaterials.com/grand-challenges/",
+      "title": "Grand Challenges",
+      "publisher": "Discovered Materials",
+      "publishedAt": "2026-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://techcrunch.com/2026/11/05/a-yc-startup-is-putting-1m-behind-five-unsolved-materials-science-problems-for-ai/",
+      "title": "A YC startup is putting $1M behind 5 unsolved materials science problems for AI",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-11-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.ycombinator.com/launches/Pz0-matforge-ai-scientists-to-discover-new-semiconductor-materials",
+      "title": "Launch YC: Matforge - AI Scientists to discover new semiconductor materials",
+      "publisher": "Y Combinator",
+      "publishedAt": "2026-04-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://www.business-standard.com/companies/start-ups/ai-materials-startup-discovered-materials-raises-9-million-seed-round-126081001726_1.html",
+      "title": "AI materials startup Discovered Materials raises $9 million seed round",
+      "publisher": "Business Standard",
+      "publishedAt": "2026-08-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://marklapedus.substack.com/p/ai-materials-discovery-startup-emerges",
+      "title": "AI Materials Discovery Startup Emerges",
+      "publisher": "Semiecosystem (Mark LaPedus)",
+      "publishedAt": "2026-08-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://engineering.stanford.edu/news/new-ultrathin-conductor-nanoelectronics",
+      "title": "A new ultrathin conductor for nanoelectronics",
+      "publisher": "Stanford University School of Engineering",
+      "publishedAt": "2025-01-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://par.nsf.gov/biblio/10512604-multiobjective-optimization-rapid-identification-novel-compound-metals-interconnect-applications",
+      "title": "Multi-Objective Optimization for Rapid Identification of Novel Compound Metals for Interconnect Applications (Small, 2024)",
+      "publisher": "NSF Public Access Repository",
+      "publishedAt": "2024-04-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Discovered%20Materials%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Discovered Materials\" (0 hits); EDGAR company search for Discovered Materials and Matforge (no matches)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://github.com/discovered-materials",
+      "title": "discovered-materials on GitHub (dm_qe, Quantum ESPRESSO mirror)",
+      "publisher": "GitHub",
+      "publishedAt": "2026-11-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://discoveredmaterials.com/research/accelerating-quantum-espresso/",
+      "title": "Accelerating Quantum ESPRESSO by 36x with Claude Fable 5.2",
+      "publisher": "Discovered Materials",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://patents.google.com/?inventor=Akash+Ramdas",
+      "title": "Google Patents searches: inventor Akash Ramdas; assignee Matforge (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://siliconangle.com/2025/12/18/edison-scientific-raises-70m-build-autonomous-ai-scientists-research/",
+      "title": "Edison Scientific raises $70M to build autonomous AI scientists for research",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2025-12-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131040/000213104026000013/rvii-20260930.htm",
+      "title": "Robinhood Ventures Fund II, Form 10-Q for the quarter ended 30 September 2026 (schedule of investments: SAFE in Matforge, Inc.)",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "publishedAt": "2026-11-12",
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://inc42.com/startups/semiconductor-chips-have-an-elemental-problem-and-discovered-materials-wants-it-fixed/",
+      "title": "Semiconductor Chips Have An Elemental Problem And Discovered Materials Wants It Fixed",
+      "publisher": "Inc42",
+      "publishedAt": "2026-09-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.citybiz.co/article/886927/discovered-materials-secures-9m-to-find-new-materials-for-semiconductor-chips/",
+      "title": "Discovered Materials Secures $9M to Find New Materials for Semiconductor Chips",
+      "publisher": "citybiz",
+      "publishedAt": "2026-08-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://api.crossref.org/works?query.author=Akash+Ramdas&rows=25&select=title,author,container-title,issued,DOI",
+      "title": "Crossref works search, author Akash Ramdas (A Multi-Objective Approach for Rapid Identification of Post-Cu Interconnect Candidates, VLSI-TSA 2022, doi:10.1109/vlsi-tsa54299.2022.9770966)",
+      "publisher": "Crossref",
+      "publishedAt": "2022-04-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "HQ: the site's terms (updated 5 November 2026) say Matforge Inc. is a Delaware corporation with its principal place of business in Mountain View, CA, so the record uses Mountain View; YC, TechCrunch and Semiecosystem say San Francisco. Its jobs are in Mountain View and Bengaluru; no Indian entity was looked up. Full-time: YC lists both founders as active and a team of four; Ramdas's Stanford profile page now returns 404, so whether he keeps any Stanford role is unknown. The Intel and TSMC roadmap claim is only on YC's page. Business Standard swaps the two founders' bios (PhD vs Carnegie Mellon); TechCrunch and the company site agree with YC, so the record follows them. The site calls Material Discovery Bench open source, but the company's GitHub organization shows only the Quantum ESPRESSO mirror. HPCwire (bot check), Business Wire (403) and the Economic Times (blocked) were not read; a search snippet saying Business Wire names Sridhar CEO is not used. The CNBC video was not watched. No dissertation record found. Triatomic: not in its exclusions; web searches for \"Discovered Materials\" with \"Triatomic\" and \"Triatomic Capital\" with Matforge found no link. Portfolio overlap (for the coordinator): closest is Edison Scientific, an autonomous AI-scientist platform whose uses include materials science; Radical Numerics (AI for scientific and numerical problems, per a search summary; its pages were not opened) may overlap with its physics-model and DFT-acceleration work; Chemify overlaps on AI design plus automated synthesis, but in molecular chemistry; Lyten (battery and carbon materials) does not overlap. The December screen also noted that its pitch competes with Matterstack, another fund's portfolio company. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: added Robinhood Ventures Fund II's 10-Q (src18, opened 2026-12-28; signed 12 November 2026), which lists a USD 250,000 SAFE in Matforge, Inc. acquired 1 June 2026, as a funding entry, timeline t10 and claims c9 and c11 (Matforge does appear on EDGAR, but not as a filer and with no Form D); whether the SAFE sits inside the USD 9M is not stated, so the build's USD 9.25M total may count it twice (the round-fit band does not change). Removed the unsourced Economic Times and CNBC coverage from c18 and replaced it with sourced outlets (citybiz, src20, and Inc42, src19, both opened 2026-12-28); Entrackr, YourStory and Entrepreneur India, named by the blind check without URLs, were not added. Stopped citing Business Standard (src9) for founder backgrounds because it swaps them, as does citybiz, which also calls Ramdas CEO; both stay only for funding and coverage. Added Ramdas's first-author VLSI-TSA 2022 paper from Crossref (src21, t9, c6); the blind check's two arXiv AI-for-materials co-authorships (2023, 2025) were not in that Crossref listing and no URL was given, so they were not added. From Inc42: unnamed talks with potential customers, mostly US (c12), an IP model still taking shape with ownership depending on the customer (c4), synthesis routes as the biggest limitation (c16), India a future market (c10). Benchmark reviewers recorded as individuals, not company agreements (t5, c12). Countercase sharpened with the unpublished 'match' result and partner-owned IP. The blind check could not re-open Google Patents (src16), so the no-patent finding (c5) rests on the first profile's check plus its Justia and web searches. Firm-specific overlap for the coordinator (fit.json, not edited here): Triatomic's portfolio holds Edison Scientific, Chemify and Radical Numerics. Ratings: the blind check matched all six (thesis 3, moat 1, founder 3, commercial 1, timing 2, novelty 1); none moved.",
+  "reviewStatus": "reviewed"
+}

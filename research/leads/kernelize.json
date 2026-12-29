@@ -1,0 +1,813 @@
+{
+  "id": "kernelize",
+  "name": "Kernelize",
+  "kind": "company",
+  "aliases": [
+    "Kernelize Inc. (name on its Greenhouse job board and Open Core Ventures launch post)"
+  ],
+  "website": "https://kernelize.ai/",
+  "oneLine": "Open-source Triton compiler backends and an agentic platform to bring up, verify and optimize models on non-NVIDIA chips.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src6"
+    ]
+  },
+  "founded": {
+    "date": "2025",
+    "precision": "year",
+    "sourceIds": [
+      "src6",
+      "src3"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Simon Waters",
+      "role": "Founder and CTO",
+      "background": "Led AMD's team on the open-source Triton compiler before Kernelize (per Open Core Ventures); 41 pull requests to upstream Triton since May 2024, including AMD backend work such as the stream pipeliner v2. Earlier, inventor (as Simon Joshua Waters) on Mentor Graphics behavioral-synthesis patents filed 2000 to 2008; OCV says he was one of the original creators of Catapult C. More than two decades of compiler work across GPUs, NPUs and high-level synthesis (Triton conference bio). No CEO has been named; OCV's model recruits one later.",
+      "sourceIds": [
+        "src3",
+        "src14",
+        "src15",
+        "src23",
+        "src18"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-5",
+      "fit": "direct",
+      "mechanism": "Cross-hardware compiler backends (Triton plugins for Tenstorrent and CPU) plus agent-run bring-up, verification and hardware recommendation.",
+      "rationale": "Triton is the portable kernel layer that PyTorch already emits; Kernelize builds the backends that let it reach non-NVIDIA chips and co-builds Triton's out-of-tree extension system. Its newer Navigator product adds verification and tokens-per-dollar hardware choice, which touches the router half of the theme."
+    }
+  ],
+  "stage": {
+    "value": "undisclosed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src3",
+      "src4"
+    ],
+    "note": "Launched and funded by Open Core Ventures (30 April 2025), amount not disclosed. OCV's handbook says its initial funding is a SAFE that converts at the seed round; Kernelize's own instrument and amount are not published. No Form D, priced round or other investor found."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-04-30",
+      "precision": "day",
+      "investors": [
+        "Open Core Ventures"
+      ],
+      "sourceIds": [
+        "src3",
+        "src4"
+      ],
+      "note": "OCV's standard initial funding is a SAFE (handbook example uses USD 2M); whether that applies to Kernelize, and the amount, are not disclosed."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "patent",
+      "date": "2003-08-26",
+      "precision": "day",
+      "title": "US6611952B1, Interactive memory allocation in a behavioral synthesis tool (Mentor Graphics; Waters and Prakash; priority 2000-12-21)",
+      "url": "https://patents.google.com/patent/US6611952B1/en",
+      "what": "One of five Mentor Graphics behavioral-synthesis patents and applications naming the founder (priority 2000 to 2007), from the high-level synthesis work behind Catapult C.",
+      "sourceIds": [
+        "src22",
+        "src23"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "open_source",
+      "date": "2024-07-29",
+      "precision": "day",
+      "title": "Upstream Triton merges '[Backend][AMD] Introduce stream pipeliner v2' (PR 4148, by the founder)",
+      "url": "https://github.com/triton-lang/triton/pull/4148",
+      "what": "AMD-era work: rebuilt the AMD backend's software pipeliner on shared infrastructure that other backends can reuse.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "company_web",
+      "date": "2025-04-24",
+      "precision": "day",
+      "title": "kernelize.ai first archived with content",
+      "url": "https://web.archive.org/cdx/search/cdx?url=kernelize.ai&output=json&fl=timestamp,statuscode&collapse=timestamp:6&limit=40",
+      "what": "Earliest successful Wayback capture of the company site (a March 2025 capture returned 403).",
+      "sourceIds": [
+        "src26"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "press",
+      "date": "2025-04-30",
+      "precision": "day",
+      "title": "Open Core Ventures: Kernelize Inc. launches to bridge the CUDA moat",
+      "url": "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat",
+      "what": "OCV launches the company around Triton, with the founder as CTO; pitch is automated compiler-backend generation for alternative accelerators.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "open_source",
+      "date": "2025-05-19",
+      "precision": "day",
+      "title": "knexus repository created ('Unified AI Runtime', MIT licence)",
+      "url": "https://github.com/kernelize-ai/knexus",
+      "what": "First Kernelize code repository; still active in November 2026.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "open_source",
+      "date": "2025-07-25",
+      "precision": "day",
+      "title": "triton-cpu plugin repository created; upstream PR for backend-provided host compiler flags opened the same day",
+      "url": "https://github.com/kernelize-ai/triton-cpu",
+      "what": "A CPU backend packaged as a Triton plugin; the matching upstream change was merged on 29 July 2025.",
+      "sourceIds": [
+        "src9",
+        "src13"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "open_source",
+      "date": "2025-09-16",
+      "precision": "day",
+      "title": "triton-tenstorrent plugin repository created",
+      "url": "https://github.com/kernelize-ai/triton-tenstorrent",
+      "what": "Triton backend for Tenstorrent's Tensix cores; later featured in Tenstorrent's tt-awesome directory.",
+      "sourceIds": [
+        "src10",
+        "src12"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "open_source",
+      "date": "2025-12-04",
+      "precision": "day",
+      "title": "triton-lang/triton-ext created (official out-of-tree Triton extensions)",
+      "url": "https://github.com/triton-lang/triton-ext",
+      "what": "Kernelize's Andrew Brown and Simon Waters become the second- and fifth-largest contributors, alongside Meta's Puyan Lotfi.",
+      "sourceIds": [
+        "src16",
+        "src17"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "open_source",
+      "date": "2026-03-20",
+      "precision": "day",
+      "title": "Upstream Triton merges 'Allow third party backends to extend AxisInfoAnalysis' (PR 9736, Alex Baden)",
+      "url": "https://github.com/triton-lang/triton/pull/9736",
+      "what": "Another upstream hook that lets out-of-tree backends plug into Triton's analysis passes.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "open_source",
+      "date": "2026-07-15",
+      "precision": "day",
+      "title": "Triton 3.7 ships the plugin extension system (PyTorch blog)",
+      "url": "https://pytorch.org/blog/triton-plugin-extensions-enabling-tlx-and-custom-compiler-passes-out-of-the-box/",
+      "what": "Out-of-tree passes, dialects and backends now load into stock Triton; the post names CPU and other out-of-tree backends as next. Kernelize is not named.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "talk",
+      "date": "2026-10-19",
+      "precision": "day",
+      "title": "Triton Developer Conference: 'Triton Extensions in Practice: Simple to Create, Easy to Use' (Simon Waters, Kernelize; Puyan Lotfi, Meta)",
+      "url": "https://tritonconference2026.splashthat.com/",
+      "what": "Joint talk with Meta on the extension system, in a lightning talk of Triton's annual conference in San Jose.",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "open_source",
+      "date": "2026-12-20",
+      "precision": "day",
+      "title": "Latest push to triton-cpu",
+      "url": "https://github.com/kernelize-ai/triton-cpu",
+      "what": "The CPU backend is still under active development.",
+      "sourceIds": [
+        "src9",
+        "src8"
+      ],
+      "quiet": true
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch then Open Core Ventures",
+    "query": "Kernelize Triton compiler new AI hardware startup",
+    "url": "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat",
+    "signalType": "launch",
+    "signalDate": "2025-04-30",
+    "precision": "day",
+    "note": "Found through its investor's launch post. The technical trail (upstream Triton merges, triton-ext contributions, the October 2026 conference talk with Meta) is the stronger and more recent signal."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Kernelize publishes Triton plugins on GitHub: triton-tenstorrent (created 16 Sep 2025, 14 stars, last push 25 Aug 2026), triton-cpu (created 25 Jul 2025, 10 stars, last push 20 Dec 2026) and a runtime, knexus (created 19 May 2025, 5 stars). Most commits are by Alex Baden, with Simon Waters and Andrew Brown. Public work on the Tenstorrent backend stopped in August 2026 (last commit 14 Aug), and the engineer who wrote most of it shows no public Kernelize activity since.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src11",
+        "src12",
+        "src30",
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "upstream",
+      "statement": "Upstream Triton maintainers merged Kernelize engineers' changes that open the compiler to third-party backends, including backend-provided host compiler flags (merged 29 Jul 2025) and letting third-party backends extend AxisInfoAnalysis (merged 20 Mar 2026); Alex Baden has 8 PRs merged upstream since June 2025.",
+      "status": "verified",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "upstream",
+      "statement": "Andrew Brown (a public member of the kernelize-ai GitHub organization) and Simon Waters are the second- and fifth-largest contributors to triton-lang/triton-ext, the official repository of out-of-tree Triton extensions, whose top contributor is Meta's Puyan Lotfi. Brown alone had 22 pull requests merged into upstream Triton between January and August 2026, including #10775, which replaced the plugin-loading mechanism and was merged by a Meta reviewer on 23 July 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src17",
+        "src27",
+        "src29"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "validation",
+      "statement": "Simon Waters co-presented a lightning talk, 'Triton Extensions in Practice', with Meta's Puyan Lotfi at the Triton Developer Conference on 19 October 2026; the conference bio describes Kernelize as the open software layer that makes any model portable to any hardware.",
+      "status": "verified",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "vendor engagement",
+      "statement": "Tenstorrent's curated tt-awesome directory features triton-tenstorrent as a community project that lets developers write Triton kernels for Tensix cores on Wormhole and Blackhole.",
+      "status": "verified",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "partners",
+      "statement": "Kernelize's site lists Tenstorrent as a partner ('open kernel platform support') and Meta and OpenAI as 'Triton compiler collaboration'. No announcement from Tenstorrent or OpenAI was found; the Meta link is supported by the joint talk and triton-ext work.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "OCV says Waters led AMD's Triton compiler team; the upstream record shows 41 PRs from him to Triton since May 2024, including AMD backend work such as stream pipeliner v2 (merged 29 Jul 2024).",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "Waters (as Simon Joshua Waters) is an inventor on Mentor Graphics behavioral-synthesis patents and applications with priority dates from 2000 to 2007, for example US6611952B1 granted in 2003, consistent with OCV's statement that he co-created Catapult C.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src23",
+        "src3"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "funding",
+      "statement": "Launched by Open Core Ventures on 30 April 2025, amount not disclosed. OCV's handbook says its initial funding is a SAFE, that OCV recruits a CEO once a company has momentum, and that it starts wind-down talks with companies that cannot raise in the expected time. No Form D found on EDGAR. OCV's handbook also says companies usually raise 9 to 12 months after incorporation and that wind-down talks start if there is no traction by month 6; Kernelize is about 20 months in with no announced seed.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src24",
+        "src25",
+        "src3",
+        "src31",
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "team",
+      "statement": "Built In lists 4 employees, founded 2025, headquarters San Francisco; the company is hiring remote compiler and runtime engineers (US preferred). No CEO is named anywhere.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6",
+        "src7"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "product",
+      "statement": "The current site sells Navigator: agents that bring up, optimize and verify models on PyTorch, Triton and vLLM, recommend hardware for more tokens per dollar, and open pull requests only after validating against the vendor stack. The public Navigator page listed no models on 24 December 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src28"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "focus",
+      "statement": "The April 2025 launch pitched automated compiler-backend generation for chip makers; the current site sells a model-portfolio management tool to teams deploying models. Our reading: the buyer has shifted from chip vendors to model deployers, and the product is early.",
+      "status": "inferred",
+      "sourceIds": [
+        "src3",
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "competition",
+      "statement": "Upstream Triton hosts its own experimental CPU backend (triton-lang/triton-cpu, 222 stars, active in December 2026), and NVIDIA is building a CUDA Tile IR backend for Triton (January 2026), so vendors and the core project build backends themselves.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "timing",
+      "statement": "Triton 3.7 (PyTorch blog, 15 July 2026) shipped the plugin extension system that loads out-of-tree passes, dialects and backends into stock Triton, and names dynamically loaded backends for Intel, CPU and other targets as active development.",
+      "status": "verified",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "commercial",
+      "statement": "No named customer, pilot, paid contract or letter of intent was found in any source read; the Tenstorrent link is an open-source listing, not a contract.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src12"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "exposure",
+      "statement": "The public footprint is OCV's launch post, job and startup directories, GitHub and a conference agenda; no press coverage was found.",
+      "status": "inferred",
+      "sourceIds": [
+        "src3",
+        "src6",
+        "src18"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c11"
+        ],
+        "why": "Strong match to the cross-hardware compiler mechanism through Triton, plus verification and hardware choice; no evidence yet that it runs production models well on a non-NVIDIA chip."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c13",
+          "c2",
+          "c3"
+        ],
+        "why": "Credible, upstream-accepted work and a seat in Triton's extension effort; the code is open and permissively licensed, and upstream and vendors build overlapping backends."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c7",
+          "c8",
+          "c2"
+        ],
+        "why": "Exceptional, verified compiler record (AMD's Triton backend, two decades of synthesis and compiler work) with a strong upstream engineer; no commercial co-founder or CEO yet."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c5",
+          "c6",
+          "c15"
+        ],
+        "why": "Vendor interest is an open-source listing by Tenstorrent and logos on the site; no pilot or paying customer found."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c14",
+          "c13"
+        ],
+        "why": "Triton 3.7's plugin system (July 2026) is a dated catalyst for out-of-tree backends, and NVIDIA and AMD are investing in Triton as the common kernel layer."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c16",
+          "c4"
+        ],
+        "why": "The radar first found it through its investor's public launch post; beyond that, its footprint is specialized (GitHub, a conference lightning talk), with no press."
+      }
+    },
+    "whyNow": "On 19 October 2026 its CTO co-presented Triton's new extension system with Meta, after a Kernelize engineer's 22 upstream changes helped build it, and the company has announced no round beyond its investor's launch funding.",
+    "pitch": "A four-person Open Core Ventures company led by AMD's former Triton lead, building open-source Triton backends for Tenstorrent and CPUs and co-building Triton's out-of-tree extension system with Meta. If Triton becomes the portable kernel layer across chips, Kernelize is placed to be the neutral backend and verification layer for the chips NVIDIA and AMD do not cover.",
+    "countercase": "Triton's plugin system makes it cheap for each chip vendor to ship its own backend, and the extension work that gives Kernelize standing is merged upstream for free and now led by Meta. Twenty months in it has no seed, CEO or customer, past its own investor's usual timelines, and public work on its Tenstorrent backend stopped in August 2026.",
+    "diligenceQuestions": [
+      "Who pays today: is any chip vendor (Tenstorrent or another) funding backend work, or are model deployers using Navigator, and what is the first contract?",
+      "Once vendors can ship their own Triton plugins through triton-ext, what does Kernelize own that a vendor's team or upstream will not rebuild: the verification suite, the agents, or cross-backend test coverage?",
+      "What did OCV invest and how much runway is left, when does a CEO join, and how big a seed round is planned?"
+    ],
+    "killCriteria": [
+      "No paying chip vendor or deployer by the time of the seed raise.",
+      "Tenstorrent or other target vendors ship their own Triton backends, making Kernelize's plugins redundant.",
+      "OCV starts a wind-down because the company cannot raise."
+    ],
+    "competitors": [
+      "chip vendors' own Triton backends (NVIDIA CUDA Tile IR, AMD, Intel XPU)",
+      "upstream triton-lang/triton-cpu",
+      "Tenstorrent's own compilers (TT-Forge, tt-mlir)",
+      "Modular (MAX, Mojo)",
+      "NVIDIA (TensorRT-LLM, Dynamo)",
+      "vLLM and SGLang",
+      "Infinity",
+      "Gimlet Labs and Standard Kernel"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://kernelize.ai/",
+      "title": "Kernelize: Hardware-Agnostic AI Inference Platform (home page)",
+      "publisher": "Kernelize",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://kernelize.ai/products",
+      "title": "Kernelize products: Navigator and Charter",
+      "publisher": "Kernelize",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat",
+      "title": "Kernelize Inc. launches to bridge the CUDA moat",
+      "publisher": "Open Core Ventures",
+      "publishedAt": "2025-04-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://handbook.opencoreventures.com/startup-manual/fundraising/fundraising-process",
+      "title": "Fundraising Process (OCV Handbook, startup manual)",
+      "publisher": "Open Core Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://opencoreventures.com/companies/",
+      "title": "OCV companies (lists Project: Triton) and operating model",
+      "publisher": "Open Core Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://builtin.com/company/kernelize",
+      "title": "Kernelize company profile",
+      "publisher": "Built In",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://job-boards.greenhouse.io/kernelize/jobs/5523857004",
+      "title": "Compiler Engineer - Kernelize (job posting)",
+      "publisher": "Kernelize Inc. (Greenhouse)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://github.com/orgs/kernelize-ai/repositories?type=all&sort=updated",
+      "title": "kernelize-ai repositories",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://github.com/kernelize-ai/triton-cpu",
+      "title": "kernelize-ai/triton-cpu: CPU Plugin for Triton (repo metadata and contributors via GitHub API)",
+      "publisher": "GitHub",
+      "publishedAt": "2025-07-25",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://github.com/kernelize-ai/triton-tenstorrent",
+      "title": "kernelize-ai/triton-tenstorrent: Tenstorrent Plugin for Triton (repo metadata and contributors via GitHub API)",
+      "publisher": "GitHub",
+      "publishedAt": "2025-09-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://github.com/kernelize-ai/knexus",
+      "title": "kernelize-ai/knexus: Unified AI Runtime (repo metadata via GitHub API)",
+      "publisher": "GitHub",
+      "publishedAt": "2025-05-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://docs.tenstorrent.com/tt-awesome/entry/triton-tenstorrent/",
+      "title": "triton-tenstorrent, tt-awesome entry (community, featured)",
+      "publisher": "Tenstorrent",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://api.github.com/search/issues?q=repo:triton-lang/triton+is:pr+author:alexbaden+created:%3E2025-04-01&per_page=50",
+      "title": "Pull requests by Alex Baden to triton-lang/triton since April 2025 (8 merged)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://api.github.com/search/issues?q=repo:triton-lang/triton+is:pr+author:sjw36&per_page=50",
+      "title": "Pull requests by Simon Waters (sjw36) to triton-lang/triton (41 since May 2024)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://github.com/triton-lang/triton/pull/4148",
+      "title": "[Backend][AMD] Introduce stream pipeliner v2 (PR 4148)",
+      "publisher": "GitHub (triton-lang/triton)",
+      "publishedAt": "2024-07-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://github.com/triton-lang/triton-ext",
+      "title": "triton-lang/triton-ext: A collection of out-of-tree extensions for the Triton language and compiler",
+      "publisher": "GitHub (triton-lang)",
+      "publishedAt": "2025-12-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://api.github.com/repos/triton-lang/triton-ext/contributors",
+      "title": "triton-ext contributors (plotfi 50, abrown 49, CRobeck 15, sjw36 12 commits)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://tritonconference2026.splashthat.com/",
+      "title": "Triton Developer Conference 2026: agenda, slides and speaker bios",
+      "publisher": "Triton Developer Conference (Meta)",
+      "publishedAt": "2026-10-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://pytorch.org/blog/triton-plugin-extensions-enabling-tlx-and-custom-compiler-passes-out-of-the-box/",
+      "title": "Triton Plugin Extensions: Enabling TLX and Custom Compiler Passes Out of the Box",
+      "publisher": "PyTorch Foundation",
+      "publishedAt": "2026-07-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://github.com/triton-lang/triton-cpu",
+      "title": "triton-lang/triton-cpu: An experimental CPU backend for Triton (repo metadata via GitHub API)",
+      "publisher": "GitHub (triton-lang)",
+      "publishedAt": "2024-05-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://developer.nvidia.com/blog/advancing-GPU-programming-with-the-cuda-tile-ir-backend-for-openai-triton/",
+      "title": "Advancing GPU Programming with the CUDA Tile IR Backend for OpenAI Triton",
+      "publisher": "NVIDIA Technical Blog",
+      "publishedAt": "2026-01-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://patents.google.com/patent/US6611952B1/en",
+      "title": "US6611952B1: Interactive memory allocation in a behavioral synthesis tool",
+      "publisher": "Google Patents",
+      "publishedAt": "2003-08-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://patents.google.com/?inventor=Simon+Waters&assignee=Mentor+Graphics",
+      "title": "Google Patents search: inventor Simon Waters, assignee Mentor Graphics (5 results, priority 2000 to 2007)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=Kernelize",
+      "title": "EDGAR full-text search, Kernelize (0 hits)",
+      "publisher": "U.S. SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=kernelize&type=&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR company search, kernelize (no matching companies)",
+      "publisher": "U.S. SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://web.archive.org/cdx/search/cdx?url=kernelize.ai&output=json&fl=timestamp,statuscode&collapse=timestamp:6&limit=40",
+      "title": "Wayback Machine capture index for kernelize.ai",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://api.github.com/orgs/kernelize-ai/public_members",
+      "title": "kernelize-ai public organization members (abrown)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://navigator.kernelize.ai/",
+      "title": "Navigator | Kernelize (public model view)",
+      "publisher": "Kernelize",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src29",
+      "url": "https://github.com/triton-lang/triton/pull/10775",
+      "title": "triton-lang/triton PR #10775: replace TRITON_PLUGIN_PATHS with .extend_with()",
+      "publisher": "GitHub (triton-lang)",
+      "publishedAt": "2026-07-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src30",
+      "url": "https://github.com/kernelize-ai/triton-tenstorrent",
+      "title": "kernelize-ai/triton-tenstorrent commit history",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src31",
+      "url": "https://handbook.opencoreventures.com/startup-manual/fundraising/fundraising-process",
+      "title": "OCV handbook: fundraising process",
+      "publisher": "Open Core Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "The technical trail is strong and independently checkable (upstream merges, triton-ext contributor list, the Triton conference agenda, Tenstorrent's directory); the business side is thin. Funding: OCV's launch post gives no amount; OCV's handbook describes a SAFE as its standard initial instrument, but Kernelize's terms are not published, so stage is recorded as undisclosed and the funding kind as unknown. A third-party aggregator (Caplight) shows a page headline about a USD 16M Series A that belongs to a different company (Caplight itself) and conflicts with its own funding table; not used. Form D: EDGAR full-text search for Kernelize returned 0 hits (two quoted queries returned server errors) and company search found no entity. Team affiliations: Alex Baden's and Andrew Brown's link to Kernelize rests on their commits to kernelize-ai repos and Brown's public org membership; their GitHub profiles name no employer. Simon Waters' AMD role is OCV's statement, supported by his AMD-backend PRs; Catapult C co-creation is OCV's statement, supported by matching Mentor Graphics synthesis patents under 'Simon Joshua Waters' (same person inferred from name, field and the sjw36 handle). Wayback playback was offline on 2026-12-24, so the site's 2025 pitch could not be compared page by page; the pivot claim relies on OCV's April 2025 post versus the current site. No CEO found; LinkedIn not checked (login wall). No Primary Venture Partners link found. Neither company appears in the Compute 100 file. Reconciled 2026-12-24 with the blind verification (verdict: corrections). Applied: Andrew Brown's 22 merged upstream Triton PRs, including #10775 (c3); the Tenstorrent backend's August 2026 stop (c1); lightning talk, not main stage (c4, t11); OCV's fundraising and wind-down timelines (c9). Novelty lowered to 2 (blind 2) under the reconciliation rule: the radar found it through the investor's launch post, which fits 'specialized publication only', not anchor 3.",
+  "reviewStatus": "reviewed"
+}

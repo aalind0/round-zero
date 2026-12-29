@@ -1,0 +1,10 @@
+{
+  "_about": "Which candidates from the shared compute screen count as screened for each SPC theme. Rules run in order; first match wins. Candidates that match no rule (compute finance, most storage software) were not counted for SPC.",
+  "from": "research/screen/compute-2026-12",
+  "rules": [
+    { "theme": "sp-3", "match": "quantum|qubit|\\bNV\\b|nitrogen-vacancy|superconduct|cryogen" },
+    { "theme": "sp-2", "match": "photon|optical|\\blaser|light|lidar|waveguide|modulator" },
+    { "theme": "sp-1", "from": ["p2-1", "p2-2", "p2-3", "p2-4"] },
+    { "theme": "sp-4", "from": ["p2-5", "p2-6"] }
+  ]
+}

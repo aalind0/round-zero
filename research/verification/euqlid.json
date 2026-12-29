@@ -1,0 +1,150 @@
+{
+  "id": "euqlid",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: non-destructive imaging of buried current paths in powered 2.5D/3D parts (p2-1 'non-destructive buried-defect inspection'), evidenced only in offline failure analysis. Geography: College Park, MD (company release, Semiecosystem, ISTFA author affiliations, Q-Cat). Stage: one USD 3M seed announced 2025-11-04; EDGAR full-text search for \"EuQlid\" returns 0 hits and EDGAR company search returns no match; no later round found in press, the company site or aggregators (Caplight shows total raised USD 3M, last round seed). Not acquired, not public. Portfolio: not in themes.json Primary compute list, no web result linking Primary to EuQlid, not in compute100-private.json. Recency: Q-Cat lists it as founded 2022 (incubated) and spun out 2024; euqlid.io first archived live 2024-08-30; 'EuQlid Inc.' won the QWC pitch prize 2024-09-13; active in the last 12 months (Deep Tech Week NYC talk 2026-04-01, US patent granted 2026-09-01, ISTFA poster with imec 2026-10-07, PCT published 2026-10-15). Incorporation date and state not confirmed (OpenCorporates bot check; not worked around)."
+  },
+  "newFacts": [
+    {
+      "statement": "EuQlid's first-generation microscope is the product launched in Nov 2023 by QDM.IO, a Q-Cat company co-founded by Roger Fu (Harvard) and Ronald Walsworth, with pilot customers Oxford, Washington University in St. Louis, SUNY Buffalo and NYU. qdm.io now states the QDM 'is now a EuQlid product' and links to euqlid.io. So the reported USD 1.5M+ revenue rests on an instrument line that predates the semiconductor push.",
+      "url": "https://q-cat.io/news/qdm-io-quantum-diamond-microscope-launch",
+      "publishedAt": "2023-11-15",
+      "independent": false
+    },
+    {
+      "statement": "qdm.io home page: the Quantum Diamond Microscope is now a EuQlid product.",
+      "url": "https://qdm.io/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "As of 2026-12-24 the company site lists one product, the Quantum Diamond Microscope ('Magnetic imaging in the lab. Available Now.'), sold exclusively through Quantum Design. No semiconductor or Qu-MRI product is listed as available; its news list stops at the Nov 2025 launch.",
+      "url": "https://euqlid.io/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Quantum Design, EuQlid's exclusive distributor, bought the Swiss NV-diamond microscope company Qnami in June 2026 (as reported by TNW, citing Tech Funding News), which brings a competing diamond-microscope line into EuQlid's only sales channel.",
+      "url": "https://thenextweb.com/news/quantumdiamonds-91m-eu-chips-act-inspection",
+      "publishedAt": "2026-07-10",
+      "independent": true
+    },
+    {
+      "statement": "QuantumDiamonds' CEO describes its current QDm.1 as a lab tool for sample-based testing and in-fab, 100% high-throughput testing as a future goal; the company has about 70 staff, systems at Eurofins EAG (Sunnyvale) and in Taiwan, and EUR 15M equity plus EUR 76M state aid. So neither diamond-microscope company has shown production-speed inspection yet.",
+      "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+      "publishedAt": "2026-07-08",
+      "independent": true
+    },
+    {
+      "statement": "Q-Cat lists 19 Harvard and UMD/Harvard patents, including US 11,519,989 (Harvard, 2022) on magnetic-field fingerprinting of IC activity with a QDM, as 'the IP backbone behind QDM.IO, EuQlid' and future Q-Cat companies. No licence terms or exclusivity are stated anywhere found.",
+      "url": "https://q-cat.io/portfolio",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "MITRE offers for commercial licensing US 12,687,595 (issued 2026-07-21), covering IC activity mapping with a quantum diamond microscope via ODMR, so part of the IC-imaging IP sits outside EuQlid.",
+      "url": "https://www.mitre.org/our-impact/intellectual-property/digital-lock-magnetic-imaging-nitrogen-vacancy-centers-diamonds",
+      "publishedAt": "2026-08-17",
+      "independent": true
+    },
+    {
+      "statement": "A third patent document in the EuQlid assignee query is missing from the record: US 2025/0060431 A1, 'Solid State Spin Sensor for Battery Inspection' (priority 2023-08-17, published 2025-02-20, inventor David Glenn).",
+      "url": "https://patents.google.com/xhr/query?url=assignee%3DEuQlid%26oq%3Dassignee%3AEuQlid&exp=",
+      "publishedAt": "2025-02-20",
+      "independent": true
+    },
+    {
+      "statement": "Granted US 12,724,091 B2 lists five inventors (David Glenn, Cole Meisenhelder, Stephen DeVience, Connor Hart, Aakash Ravi), not Glenn alone; Google Patents' event log shows the application filed by Euqlid Inc, while the 2025 A1 publication carries Quantum Catalyzer, LLC as assignee.",
+      "url": "https://patents.google.com/patent/US12724091B2/en",
+      "publishedAt": "2026-09-01",
+      "independent": true
+    },
+    {
+      "statement": "Seed participants beyond QDNL Participations and Quantonation: Deep Tech Week and Caplight both list Audacia; Caplight also lists Ground State Ventures and calls it the lead, which conflicts with the company release (QDNL lead). Caplight gives an employee range of 11.",
+      "url": "https://www.caplight.com/company/euqlid",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The ISTFA 2026 entry is a poster with no abstract published; the conference person pages label all four EuQlid authors 'CTO', which is a template artefact (the company team page lists Glenn as CTO and Hart as Head of Product).",
+      "url": "https://euqlid.io/our-team",
+      "publishedAt": null,
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Distributor line present: 'Available exclusively through our distributor, Quantum Design'. Also shows the only available product is the lab QDM." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Agarwala CEO and co-founder, Glenn CTO and co-founder, Walsworth co-founder, Hart Head of Product." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "EIN Presswire release via HKA Marketing Communications, 2025-11-04: USD 3M (QDNL lead, Quantonation), over USD 1.5M early customer revenue, imec quote, first-gen QDM for geoscience and bioimaging." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Supports c5 (CEO: first product for geoscience, bioimaging, materials; 'in the process of expanding' into semiconductors and batteries), c1 (NV readout described by CEO), Agarwala ex-Cadence IP Group CVP/GM, Glenn CTO. Does not mention TI or Yale." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'100 times faster than X-ray' and 100-150 micrometre depth are CEO quotes; article adds no independent test." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Independent outlet, but content is release-derived; 1 micron resolution and AI software are company statements." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Tom's Hardware says it worked 'by way of an emailed press release'; it repeats the company's inline-production claim. Treat as company-reported content, not independent confirmation." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded 2022 (incubated at Q-Cat), spin-out 2024, College Park. The 'now sold by EuQlid' line is on src9, not this page. The page also claims Harvard/UMD patents as EuQlid's IP backbone, which the record omits." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'Our first product, now sold in our portfolio company EuQlid.'" },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Poster session, 2026-10-07, four imec and four EuQlid authors. No abstract, so results unknown, as c2 says. 'imec's 3D integration lead' for Beyne is not on the page (background knowledge)." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": false, "note": "CALCE is a UMD venue, but the bio and abstract are speaker-supplied, so Glenn's credentials and the 20 mm2 / <1 micrometre figures are company-reported. Year not printed on the page (URL implies 2024). Describes EuQlid as building sensors for IC failure analysis and hardware security." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Abstract by C. Hart repeats release wording: HBM stacking-error detection, power flows in CPUs/GPUs, 'R&D labs and manufacturing environments'." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Deep Tech Week org page: HQ College Park, founded 2022, presented 2026-04-01 at Quantonation Physics Tech, 234 attendees. Profile text is company-style marketing and also lists Audacia as an investor; treat as event-database copy of company data." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "QWC 2024 grand prize USD 25,000, 2024-09-13, 'EuQlid Inc.'." },
+    { "sourceId": "src16", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Paper exists as described, but it is led by MITRE/Harvard authors (Turner ... Walsworth, Levine); no EuQlid staff (Glenn, Hart) are authors. Calling it the 'Walsworth group' chip result overstates EuQlid's own chip track record." },
+    { "sourceId": "src17", "exists": true, "supports": "partly", "independentCorrect": true, "note": "8 nm flip-chip and multilayer-PCB 3D current imaging confirmed; authors are MITRE (Oliver, Martynowych, Turner, Hopper, Levine) with Walsworth; no EuQlid staff." },
+    { "sourceId": "src19", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Grant 2026-09-01 to Euqlid Inc confirmed. Five inventors, not Glenn alone (t6). Event log says 'Application filed by Euqlid Inc'; the A1 publication shows Quantum Catalyzer (src21), so 'moved from incubator to company' is plausible but the filer is ambiguous." },
+    { "sourceId": "src20", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Query returns 3 results: the granted patent, WO2026218004A1 (priority 2025-04-10, published 2026-10-15) and US20250060431A1 on battery inspection, which the record does not mention." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "US20250189603A1, assignee Quantum Catalyzer, LLC, filed 2024-02-17, published 2025-06-12." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Eurofins EAG adds QuantumDiamonds QDm.1 for failure analysis of 2.5D/3D packages. Publication date not visible on the page as retrieved." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": false, "note": "DiaSense/Eurofins MASER ISTFA abstract exists and claims up to 1000x sensitivity; the 'conventional tools cannot see buried current paths' framing is from company authors (a competitor), so it is not independent evidence of buyer pain." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "MIT Lincoln Laboratory with Intel, QDM vs lock-in thermography on 2.5D chiplets, 2026-10-07." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "EUR 76M non-dilutive aid and EUR 15M equity (World Fund lead); lab tools single-digit USD millions; 'no U.S. or Asian company has shipped those tools'; in-fab high-throughput is a goal." },
+    { "sourceId": "src26", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-run: 0 hits." },
+    { "sourceId": "src27", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-run: 'No matching companies.'" },
+    { "sourceId": "src29", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2015 award bio: Senior Fellow and Director of Worldwide Silicon Development, Embedded Processors, TI (read from the rendered PDF)." },
+    { "sourceId": "src30", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Own CDX query: 404/revisit captures 2022-10 to 2024-03; first 200 capture 2024-08-30." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src4 and src3; consistent with the published QDM literature." },
+    { "claimId": "c2", "status": "verified", "note": "Poster and authors confirmed; no abstract. It is a poster, not a full talk, and shows imec collaboration on failure analysis, not results." },
+    { "claimId": "c3", "status": "company_reported", "note": "Quote appears only in the company release and outlets repeating it." },
+    { "claimId": "c4", "status": "company_reported", "note": "Correct. No source splits revenue; the only product on sale (Nov 2025 and still in Dec 2026) is the lab QDM inherited from QDM.IO, so semiconductor revenue is probably small or nil (inferred)." },
+    { "claimId": "c5", "status": "company_reported", "note": "Confirmed in src4." },
+    { "claimId": "c6", "status": "verified", "note": "Correct on amount, date, QDNL lead and Quantonation. Add Audacia as a participant (Deep Tech Week, Caplight); Caplight's 'Ground State Ventures led' conflicts with the release and should be noted, not adopted." },
+    { "claimId": "c7", "status": "verified", "note": "Both EDGAR checks re-run with the same result." },
+    { "claimId": "c8", "status": "company_reported", "note": "Correct. Add the QDM.IO lineage (Nov 2023 launch, co-founded by Roger Fu and Walsworth) as the origin of the product line." },
+    { "claimId": "c9", "status": "verified", "note": "Agarwala verified via src4 and src29; Walsworth via UMD. Glenn's Yale PhD and 10+ years rest on a speaker-supplied CALCE bio, so that part is company_reported." },
+    { "claimId": "c10", "status": "verified", "note": "Papers exist, but the 2020 and 2022 chip papers are MITRE-led with Walsworth as co-author; neither has EuQlid staff. Reword so it does not read as EuQlid's own chip track record." },
+    { "claimId": "c11", "status": "verified", "note": "Correct that no licence was found, but incomplete: add the battery-inspection application US20250060431A1, and that Q-Cat claims 19 Harvard and UMD/Harvard patents (incl. US 11,519,989 on IC fingerprinting) as EuQlid's IP backbone without stating terms; MITRE separately licenses US 12,687,595 on IC imaging with a QDM." },
+    { "claimId": "c12", "status": "company_reported", "note": "Each figure traced to a company statement." },
+    { "claimId": "c13", "status": "inferred", "note": "Agree. Every concrete semiconductor use found (CALCE 2024, ISTFA 2026) is failure analysis on powered devices; inline use appears only as a company goal (src3, src7, src12)." },
+    { "claimId": "c14", "status": "verified", "note": "Confirmed in src25 and src22." },
+    { "claimId": "c15", "status": "verified", "note": "Confirmed for DiaSense and MIT LL/Intel; src18 not reopened." },
+    { "claimId": "c16", "status": "verified", "note": "Coverage confirmed in SiliconANGLE, Tom's Hardware, IEEE Spectrum, Semiecosystem; also The Quantum Insider and others." },
+    { "claimId": "c17", "status": "verified", "note": "TechConnect abstract, patent grant, ISTFA poster and PCT all confirmed." },
+    { "claimId": "c18", "status": "company_reported", "note": "Confirmed; note the distributor acquired rival Qnami in June 2026." },
+    { "claimId": "c19", "status": "verified", "note": "EAG installation and ISTFA sessions confirmed; the 'conventional tools cannot see' wording comes from a competitor's abstract (DiaSense), so it is a vendor framing rather than an independent buyer statement." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "Non-destructive imaging of buried current paths is in the theme's named mechanism class, but the only evidenced semiconductor use is offline failure analysis of powered parts (CALCE 2024, imec ISTFA poster with no published results), the chip product is not yet listed for sale, and the method sees electrical faults only, not voids or overlay before test; production speed is a company goal.", "evidence": ["c2", "c5", "c13", "https://euqlid.io/"] },
+    "moat": { "rating": 2, "why": "Credible approach from the group that built the QDM, one granted patent on a sensor-head mechanism plus a PCT and a battery application; core chip-imaging IP sits with Harvard and MITRE with no confirmed licence, and QuantumDiamonds, DiaSense and MIT LL do the same physics.", "evidence": ["c10", "c11", "c15", "https://q-cat.io/portfolio", "https://www.mitre.org/our-impact/intellectual-property/digital-lock-magnetic-imaging-nitrogen-vacancy-centers-diamonds"] },
+    "founder": { "rating": 3, "why": "Walsworth and Glenn co-developed the QDM; Agarwala ran Cadence's IP Group and TI's embedded silicon development; the team has shipped lab instruments, but no one has sold inspection or metrology tools into fabs.", "evidence": ["c9", "c10", "https://q-cat.io/news/qdm-io-quantum-diamond-microscope-launch"] },
+    "commercial": { "rating": 2, "why": "USD 1.5M+ revenue is company-reported and tied to geoscience and bio instruments; for chips the evidence is an imec co-authored poster, i.e. an external evaluation, with no named paying semiconductor customer.", "evidence": ["c2", "c4", "c5"] },
+    "timing": { "rating": 3, "why": "2.5D/3D and HBM make fault isolation harder, and failure-analysis labs are buying diamond microscopes (EAG, 2026), but that adoption path currently runs through a better-funded competitor and is lab-based, not inline.", "evidence": ["c14", "c19"] },
+    "novelty": { "rating": 1, "why": "Launch covered widely in tech, semiconductor and quantum trade press; pitch-competition winner; on Caplight and Deep Tech Week.", "evidence": ["c16"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 2, "reason": "Both agree the evidence is offline failure analysis, not production speed. I weight that more heavily, because 'at production speed' is the bottleneck the theme names and the semiconductor product is not yet on sale; within one point." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree; I add that Harvard and MITRE hold IC-imaging QDM patents with no confirmed licence to EuQlid." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree, including the gap in inspection-equipment commercialization." },
+    { "dimension": "commercial", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Mostly right but not the strongest. A stronger case: EuQlid is a lab-instrument business (the QDM.IO geoscience microscope, sold through Quantum Design) that has not yet shipped a semiconductor product. Its only sales channel bought a rival diamond-microscope maker (Qnami) in June 2026. Its chip-imaging precedent work and related patents are MITRE-led or Harvard-owned with no confirmed licence. And magnetic current imaging needs powered parts with electrical faults, so it suits failure analysis rather than inline void or overlay inspection. Also, 'about 30 times better funded' counts EUR 76M of state aid; the protocol keeps grants separate from equity, and on equity alone QuantumDiamonds' latest round (EUR 15M) is about five times EuQlid's USD 3M.",
+  "verdict": "corrections",
+  "summary": "The gate holds: US, seed only, no Form D, not Primary's, active in 2026. All six blind ratings are within one point (thesis 2 vs 3). The record needs factual fixes. The 2020 and 2022 chip papers are MITRE-led with no EuQlid authors. It omits the QDM.IO lineage of the revenue-earning product, the Q-Cat IP-backbone claim, MITRE's IC-imaging patent, a third patent application, and Audacia as a seed investor. The countercase should mention that Quantum Design, EuQlid's exclusive distributor, bought rival Qnami, and should not add grant money to equity when comparing funding."
+}

@@ -1,0 +1,1212 @@
+{
+ "themeId": "p2-1",
+ "researchedAt": "2026-12-24",
+ "searchLog": [
+  {
+   "source": "Primary article",
+   "query": "section 1, metrology for 3D systems",
+   "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+   "result": "Read the thesis: see buried defects at production speed; software that turns multimodal inspection data into the reason a chip failed."
+  },
+  {
+   "source": "Lam Capital",
+   "query": "lamcapital.com competition finalists",
+   "url": "https://www.lamcapital.com/",
+   "result": "403 Forbidden. Used press coverage instead."
+  },
+  {
+   "source": "Wayback Machine",
+   "query": "CDX lamcapital.com* for past finalist pages",
+   "url": "https://web.archive.org/cdx/search/cdx?url=lamcapital.com*&output=txt&fl=original&collapse=urlkey&limit=300",
+   "result": "Service 'Temporarily Offline' (503). Gap."
+  },
+  {
+   "source": "GamesBeat",
+   "query": "Lam Capital Venture Competition 2026 winner and finalists",
+   "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/",
+   "result": "2026 winner Lightfinder (MIT spinout, Massachusetts). Lam calls the event biennial; this was the fourth edition, so there was no 2025 edition. Other 2026 finalists identified via Tech Launch Arizona and search results: Fringe Metrology (US, kept), SemiAI (Korea), Flexify.ai and Trener Robotics (off theme)."
+  },
+  {
+   "source": "Tech Launch Arizona",
+   "query": "Fringe Metrology Lam finalist",
+   "url": "https://techlaunch.arizona.edu/news/startup-fringe-metrology-gains-momentum",
+   "result": "Fringe Metrology was one of 10 finalists of the 2026 Lam Capital Venture Competition (dated 2026-06-24)."
+  },
+  {
+   "source": "Blog (techopslabs)",
+   "query": "Lam Capital 2024 competition finalists",
+   "url": "https://techopslabs.blogspot.com/2024/06/crystal-sonic-wins-lam-capital-venture.html",
+   "result": "2024 winner Crystal Sonic (materials/die processing, p2-2). The full 2024 finalist list was not found."
+  },
+  {
+   "source": "Silicon Catalyst",
+   "query": "portfolio page",
+   "url": "https://siliconcatalyst.com/portfolio",
+   "result": "404. Used /portfolio-companies (logo alt text) and /news admission releases instead."
+  },
+  {
+   "source": "Silicon Catalyst",
+   "query": "portfolio companies and admission press releases (Nov 2024, May 2025, Nov 2025, Nov 2026 cohorts)",
+   "url": "https://siliconcatalyst.com/news",
+   "result": "No US early-stage company doing 3D/package metrology, buried-defect inspection or failure root-cause software found in recent cohorts."
+  },
+  {
+   "source": "NSF Awards API",
+   "query": "keywords 'hybrid bonding', '3D integration metrology', 'advanced packaging inspection', 'failure analysis semiconductor', 'acoustic microscopy', 'X-ray metrology'; fundProgramName SBIR/STTR/I-Corps; dateStart 2023+",
+   "url": "https://api.nsf.gov/services/v1/awards.json?keyword=semiconductor&printFields=id",
+   "result": "Keyword search is noisy (OR-like); filtered by program and title. Hits kept: Fringe Metrology #2535761, Quantum Metrology #2507903, Reva X-ray #2400667, ASU I-Corps #2634190. 'acoustic microscopy' returned nothing."
+  },
+  {
+   "source": "NSF Awards API",
+   "query": "award 2634190",
+   "url": "https://api.nsf.gov/services/v1/awards/2634190.json",
+   "result": "ASU I-Corps (PI Farhad Ameri), start 2026-09-01: neurosymbolic root-cause platform for semiconductor manufacturing."
+  },
+  {
+   "source": "NSF Awards API",
+   "query": "awardeeName Reva",
+   "url": "https://api.nsf.gov/services/v1/awards.json?awardeeName=Reva&printFields=id,title,startDate",
+   "result": "Only the 2024 Phase I award; no Phase II found."
+  },
+  {
+   "source": "SBIR.gov",
+   "query": "API keyword 'hybrid bonding'",
+   "url": "https://api.www.sbir.gov/public/api/awards?keyword=hybrid%20bonding&rows=50",
+   "result": "403. Parsed the www.sbir.gov/awards HTML search instead."
+  },
+  {
+   "source": "SBIR.gov",
+   "query": "keywords 'hybrid bonding inspection', 'chiplet', 'semiconductor', 'quantum diamond microscope'; agency NIST, years 2025 and 2026",
+   "url": "https://www.sbir.gov/awards?keywords=hybrid+bonding+inspection",
+   "result": "Kept: Fringe Metrology Phase II (220807), Reva X-ray Phase I (208230), Quantum Metrology Phase I (215049). Screened out: Caspia (219999), TerraVerum (209890), Chiplytics (210184), Laser Thermal Analysis. 'quantum diamond microscope' returned no US startup award."
+  },
+  {
+   "source": "SBIR.gov",
+   "query": "award 220807",
+   "url": "https://www.sbir.gov/awards/220807",
+   "result": "Fringe Metrology LLC, Tucson AZ, NSF SBIR Phase II 'Advanced Metrology System for Surface and Bonding Quality Control in Semiconductor Manufacturing', $1,230,258."
+  },
+  {
+   "source": "SBIR.gov",
+   "query": "award 208230",
+   "url": "https://www.sbir.gov/awards/208230",
+   "result": "Reva X-ray Systems Corporation, Alameda CA, NSF SBIR Phase I, $274,158, high-brightness micro-focus X-ray source for semiconductor packaging and battery metrology."
+  },
+  {
+   "source": "SBIR.gov",
+   "query": "award 215049",
+   "url": "https://www.sbir.gov/awards/215049",
+   "result": "Quantum Metrology, Portland OR, NSF SBIR Phase I 'Quantum Metrology for Subsurface Defect Detection in Semiconductor Manufacturing', $305,000."
+  },
+  {
+   "source": "SBIR.gov",
+   "query": "award 219999",
+   "url": "https://www.sbir.gov/awards/219999",
+   "result": "Caspia Technologies, DARPA SBIR Phase II MATRIX: AI on 3D X-ray CT scans of advanced packages for assurance, $1,798,749 (2025)."
+  },
+  {
+   "source": "NIST CHIPS",
+   "query": "CHIPS Metrology SBIR awards",
+   "url": "https://www.nist.gov/news-events/news/2024/09/biden-harris-administration-awards-nearly-5-million-small-businesses-bring",
+   "result": "17 Phase I awards (Sept 2024), mostly established small instrument makers; no new 3D/package-metrology startup. No Phase II list found."
+  },
+  {
+   "source": "NIST",
+   "query": "FY2025 SBIR Phase I and Phase II award list",
+   "url": "https://www.nist.gov/document/fy2025-phase-i-phase-ii-award-list",
+   "result": "PDF could not be read in the browser. Used SBIR.gov filters (agency NIST, 2025 and 2026) instead; no p2-1 fit."
+  },
+  {
+   "source": "OpenAlex",
+   "query": "title_and_abstract 'hybrid bonding inspection', company affiliations, 2024+",
+   "url": "https://api.openalex.org/works?filter=title_and_abstract.search:hybrid%20bonding%20inspection,from_publication_date:2024-01-01,authorships.institutions.type:company&select=title,publication_date,authorships&per-page=25",
+   "result": "429: daily budget exhausted. Gap."
+  },
+  {
+   "source": "arXiv",
+   "query": "abstract search 'hybrid bonding inspection', 'microbump inspection', 'advanced packaging X-ray'",
+   "url": "https://arxiv.org/search/?query=hybrid+bonding+inspection&searchtype=abstract&order=-announced_date_first&size=50",
+   "result": "Export API returned 429; HTML search worked. Found UF SCAN lab in-line X-ray CoWoS papers (2606.26430; 2611.18713 with NHanced). No commercialization signal for the UF team."
+  },
+  {
+   "source": "Google Patents",
+   "query": "(hybrid bonding) (void) (inspection OR detection), US, priority after 2022-01-01",
+   "url": "https://patents.google.com/?q=(hybrid+bonding)+(void)+(inspection+OR+detection)&country=US&after=priority:20220101&sort=new",
+   "result": "Page DOM was empty; used the /xhr/query JSON endpoint. No startup assignee relevant to p2-1 surfaced."
+  },
+  {
+   "source": "SEC EDGAR",
+   "query": "Form D for EuQlid, Reva X-ray, Caspia",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&company=euqlid&type=D&dateb=&owner=include&count=40",
+   "result": "No Form D found for EuQlid or Reva. EFTS full-text search returned 500 for Caspia."
+  },
+  {
+   "source": "Quantum Catalyzer",
+   "query": "portfolio",
+   "url": "https://q-cat.io/portfolio",
+   "result": "EuQlid: founded 2022 (incubated at Q-Cat), spun out 2024, College Park MD, CEO Sanjive Agarwala, CTO David Glenn."
+  },
+  {
+   "source": "SiliconANGLE",
+   "query": "EuQlid funding",
+   "url": "https://siliconangle.com/2025/11/04/quantum-diamond-microscope-startup-euqlid-launches-3m/",
+   "result": "EuQlid emerged from stealth with $3M led by QDNL Participations with Quantonation."
+  },
+  {
+   "source": "Mark LaPedus newsletter",
+   "query": "EuQlid launch details",
+   "url": "https://marklapedus.substack.com/p/quantum-metrology-startup-emerges",
+   "result": "Based in College Park; over $1.5M early customer revenue (company-reported); first-generation Quantum Diamond Microscope delivered."
+  },
+  {
+   "source": "IEEE Spectrum",
+   "query": "EuQlid quantum sensors chips",
+   "url": "https://spectrum.ieee.org/quantum-sensors-2674296517",
+   "result": "CEO frames the problem as discarded 3D stacks; Qu-MRI images buried currents non-destructively."
+  },
+  {
+   "source": "TechConnect World 2026",
+   "query": "EuQlid abstract",
+   "url": "https://techconnectworld.com/World2026/a.php?i=690",
+   "result": "2026 conference abstract: activity evidence within the last 12 months."
+  },
+  {
+   "source": "Engine (The Engine Ventures)",
+   "query": "resident companies",
+   "url": "https://engine.xyz/resident-companies",
+   "result": "Lightfinder listed as a resident. Others are materials (SiPor, VioNano) and were routed to p2-2."
+  },
+  {
+   "source": "TechCrunch",
+   "query": "Disrupt 2026 Battlefield manufacturing root cause",
+   "url": "https://techcrunch.com/2026/10/13/niobia-takes-the-guesswork-out-of-some-of-techs-most-expensive-mistakes",
+   "result": "Niobia (San Francisco): equipment-mounted AI diagnosing chip and battery production defects."
+  },
+  {
+   "source": "AI Market Watch",
+   "query": "Niobia AI profile",
+   "url": "https://www.ai-market-watch.com/company/niobia-ai",
+   "result": "Founded 2025, San Francisco, 2-10 staff, latest round undisclosed, formerly BatLabs AI."
+  },
+  {
+   "source": "Analytics India Magazine",
+   "query": "ThirdAI Automation seed",
+   "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+   "result": "$3M seed led by Endiya Partners and Capria Ventures (2026-02-11); described as headquartered in San Francisco."
+  },
+  {
+   "source": "SemiWiki",
+   "query": "ThirdAI Automation CEO interview",
+   "url": "https://semiwiki.com/ceo-interviews/369591-ceo-interview-with-vivek-vishwakarma-of-thirdai-automation/",
+   "result": "Dual headquarters in San Francisco and Bengaluru; causal-AI RCA for equipment vendors, including bonding, metrology and packaging tools."
+  },
+  {
+   "source": "Deep Tech Week",
+   "query": "Yield Tools organization page",
+   "url": "https://www.deep-tech-week.com/organizations/yield-tools",
+   "result": "Startup, HQ Palo Alto (also San Francisco): X-ray metrology tools with AI-accelerated physics models for leading-edge fabs."
+  },
+  {
+   "source": "Dealroom",
+   "query": "Yield Tools profile",
+   "url": "https://app.dealroom.co/companies/yield_tools",
+   "result": "Bot check (403). Not bypassed. A search snippet said founded 2024, HQ Capitola CA, but this was not verified."
+  },
+  {
+   "source": "Tech Launch Arizona",
+   "query": "Fringe Metrology origin",
+   "url": "https://techlaunch.arizona.edu/news/optical-sciences-researcher-dishes-new-method-improve-radio-telescope-manufacturing",
+   "result": "2022-04-21 article names 'Startup Fringe Metrology' (Joel Berkson): first visible as a company in 2022."
+  },
+  {
+   "source": "UArizona Wyant College",
+   "query": "Fringe Metrology Liftoff award",
+   "url": "https://www.optics.arizona.edu/news/student-startup-fringe-metrology-winner-tech-launch-arizona-liftoff-award",
+   "result": "2023-11-15: Fringe won TLA Liftoff Award; the system was co-invented with Justin Hyatt."
+  },
+  {
+   "source": "Nasdaq",
+   "query": "Onto Innovation acquires Lumina Instruments",
+   "url": "https://www.nasdaq.com/articles/innovation-acquires-lumina-instruments",
+   "result": "Lumina (glass substrate and packaging inspection) acquired by Onto Innovation; excluded."
+  },
+  {
+   "source": "SemiWiki",
+   "query": "Caspia Technologies company wiki",
+   "url": "https://semiwiki.com/wikis/company-wikis/caspia-technologies-wiki/",
+   "result": "Founded 2020, Gainesville FL; core product is RTL security verification."
+  },
+  {
+   "source": "UVA LVG",
+   "query": "Laser Thermal Analysis venture page",
+   "url": "https://lvg.virginia.edu/ventures/laser-thermal-analysis",
+   "result": "Year founded 2020; recency fails."
+  },
+  {
+   "source": "Lumafield",
+   "query": "Series C",
+   "url": "https://www.lumafield.com/article/lumafield-announces-75-million-series-c-funding-and-bill-cronin-as-head-of-revenue",
+   "result": "$75M Series C (2025-03-13); stage fails."
+  },
+  {
+   "source": "Applied Materials",
+   "query": "Sigray product page",
+   "url": "https://www.appliedmaterials.com/us/en/sigray/apex-hybrid.html",
+   "result": "Sigray products are hosted on appliedmaterials.com. Not gated."
+  },
+  {
+   "source": "YC directory",
+   "query": "industry Semiconductors; 'metrology'; 'semiconductor manufacturing'",
+   "url": "https://www.ycombinator.com/companies?query=metrology",
+   "result": "No p2-1 fit. Verno = P&ID documents; Aerogen Systems = in-tool purification; Archgen Labs = 3D design."
+  },
+  {
+   "source": "SEMI",
+   "query": "Startups for Sustainable Semiconductors finalists 2025 and 2026",
+   "url": "https://www.semi.org/en/blogs/finalists-for-semi-startups-for-sustainable-semiconductors-to-present-live-pitches-at-semicon-west-2026",
+   "result": "No US p2-1 fit among finalists."
+  },
+  {
+   "source": "ASU News",
+   "query": "Natcast pitch competition 2024",
+   "url": "https://news.asu.edu/20241113-science-and-technology-asu-startup-crystal-sonic-wins-natcast-pitch-competition",
+   "result": "Crystal Sonic won; materials and process company routed to p2-2."
+  },
+  {
+   "source": "tech.eu",
+   "query": "Invisix seed",
+   "url": "https://tech.eu/2026/06/01/invisix-closes-eur20m-seed-round-to-transform-chip-metrology/",
+   "result": "Soft X-ray metrology, Eindhoven cleanroom, EUR 20M seed; foreign."
+  },
+  {
+   "source": "TechCrunch",
+   "query": "SixSense funding",
+   "url": "https://techcrunch.com/2025/07/31/female-founded-semiconductor-ai-startup-sixsense-raises-funding/",
+   "result": "Singapore, founded 2018, $8.5M Series A; foreign."
+  },
+  {
+   "source": "Bizfluent",
+   "query": "QuantumDiamonds funding",
+   "url": "https://bizfluent.com/funding-financing/quantumdiamonds-funding-round-tum-spinout-raises-91m-for-chip-inspection",
+   "result": "Munich TUM spinout, EUR 91M package; foreign. Closest analogue to EuQlid."
+  },
+  {
+   "source": "Web search",
+   "query": "Primary Venture Partners with each candidate name",
+   "url": "https://primary.vc/approach",
+   "result": "No link between Primary and any candidate. None of the candidates is in the protocol portfolio list or on the Compute 100."
+  }
+ ],
+ "candidates": [
+  {
+   "name": "EuQlid",
+   "kind": "company",
+   "website": "https://euqlid.io",
+   "oneLine": "Quantum diamond (NV-center) magnetic imaging that maps buried current flow in 3D-stacked chips and packages non-destructively.",
+   "foundBy": {
+    "source": "SiliconANGLE",
+    "query": "quantum diamond microscope semiconductor 3D inspection startup",
+    "url": "https://siliconangle.com/2025/11/04/quantum-diamond-microscope-startup-euqlid-launches-3m/",
+    "signalType": "press",
+    "signalDate": "2025-11-04",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "Non-destructive buried-defect inspection: NV-diamond magnetometry images current paths through stacked dies, backside power and HBM stacks without decapsulation."
+   },
+   "hq": {
+    "value": "College Park, MD, US",
+    "url": "https://q-cat.io/portfolio"
+   },
+   "stage": {
+    "value": "seed",
+    "evidence": "$3M raised, led by QDNL Participations with Quantonation; no priced Series A announced. No Form D found on EDGAR.",
+    "url": "https://siliconangle.com/2025/11/04/quantum-diamond-microscope-startup-euqlid-launches-3m/"
+   },
+   "founded": "2022",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Founded 2022 (Q-Cat incubation), spun out 2024, seed Nov 2025; TechConnect World 2026 abstract shows activity in the last 12 months."
+   },
+   "firstLook": {
+    "thesisFit": 3,
+    "novelty": 1,
+    "notes": "Strongest direct fit found: the CEO frames the problem as whole 3D stacks being thrown away. Founders: Ronald Walsworth (UMD, quantum diamond microscope pioneer), David Glenn (CTO), Sanjive Agarwala (CEO, ex-Cadence). Company reports over $1.5M early customer revenue, but the first QDM product has served geoscience and bio, and the semiconductor product is still being built out. Distributed by Quantum Design. Widely covered at launch (SiliconANGLE, IEEE Spectrum, The Quantum Insider), so novelty is low. Throughput claims (100x faster than X-ray) are company claims. Closest analogue is QuantumDiamonds (Munich, EUR 91M)."
+   },
+   "urls": [
+    "https://euqlid.io",
+    "https://q-cat.io/portfolio",
+    "https://siliconangle.com/2025/11/04/quantum-diamond-microscope-startup-euqlid-launches-3m/",
+    "https://marklapedus.substack.com/p/quantum-metrology-startup-emerges",
+    "https://spectrum.ieee.org/quantum-sensors-2674296517",
+    "https://techconnectworld.com/World2026/a.php?i=690"
+   ]
+  },
+  {
+   "name": "Fringe Metrology",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Structured-light autocollimator measuring full 300 mm wafer shape and surface error for bonding quality control.",
+   "foundBy": {
+    "source": "SBIR.gov / NSF",
+    "query": "3D integration metrology; hybrid bonding",
+    "url": "https://www.sbir.gov/awards/220807",
+    "signalType": "grant",
+    "signalDate": "2026-09-01",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "Hybrid-bonding metrology: pre-bond wafer topography and flatness, which governs bond voids. It measures surfaces, not buried defects."
+   },
+   "hq": {
+    "value": "Tucson, AZ, US",
+    "url": "https://www.sbir.gov/awards/220807"
+   },
+   "stage": {
+    "value": "grant-only",
+    "evidence": "NSF SBIR Phase II #2535761 ($1,230,258, start 2026-09-01) after a 2024 Phase I. No equity round announced; the founder reports follow-up VC conversations after the Lam finalist pitch.",
+    "url": "https://techlaunch.arizona.edu/news/startup-fringe-metrology-gains-momentum"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "First visible as a startup on 2022-04-21 (Tech Launch Arizona). The 2026 Lam finalist slot and the Sept 2026 Phase II show recent activity. Formal founding year not found."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 3,
+    "notes": "UArizona spinout. Founder and CEO Joel Berkson (UArizona optical sciences PhD); system co-invented with Justin Hyatt (Steward Observatory). It pivoted from radio-antenna and mirror metrology to semiconductors; the Phase II title is 'Surface and Bonding Quality Control'. It was a 2026 Lam Capital Venture Competition finalist (did not win). No product sales or customers sourced. Fit depends on whether wafer topography at bonding becomes a gating metrology step; it does not see buried voids."
+   },
+   "urls": [
+    "https://www.sbir.gov/awards/220807",
+    "https://techlaunch.arizona.edu/news/startup-fringe-metrology-gains-momentum",
+    "https://techlaunch.arizona.edu/news/optical-sciences-researcher-dishes-new-method-improve-radio-telescope-manufacturing",
+    "https://www.optics.arizona.edu/news/student-startup-fringe-metrology-winner-tech-launch-arizona-liftoff-award"
+   ]
+  },
+  {
+   "name": "Lightfinder",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Chip-scale silicon-photonics spectrometers for in-situ optical sensing inside process tools; MIT spinout.",
+   "foundBy": {
+    "source": "GamesBeat",
+    "query": "Lam Capital Venture Competition 2026",
+    "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/",
+    "signalType": "program",
+    "signalDate": "2026-05-29",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "In-tool, in-situ sensing (near-infrared spectroscopy on silicon photonics); Lam Capital described sub-surface analysis."
+   },
+   "hq": {
+    "value": "MA, US",
+    "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/"
+   },
+   "stage": {
+    "value": "pre-seed",
+    "evidence": "Raised just under $500K to date (CEO, May 2026); $250K investment offer from Lam Capital as competition winner.",
+    "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/"
+   },
+   "founded": "2024",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Spun out of MIT in Nov 2024; won Lam Capital 2026. The coordinator is profiling it, so it was not researched deeply here."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 1,
+    "notes": "Coordinator is profiling. CEO Diana Mojahed; three people as of May 2026; Engine resident company. Chips are one of several target markets. The fit is in-situ sensing more than buried-defect inspection of stacked dies."
+   },
+   "urls": [
+    "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/",
+    "https://engine.xyz/resident-companies"
+   ]
+  },
+  {
+   "name": "Niobia (Niobia AI, formerly BatLabs AI)",
+   "kind": "company",
+   "website": "https://niobia.ai",
+   "oneLine": "Equipment-mounted AI agents that flag process defects and explain root causes for chip and battery production lines.",
+   "foundBy": {
+    "source": "TechCrunch",
+    "query": "Disrupt 2026 Startup Battlefield manufacturing defects root cause",
+    "url": "https://techcrunch.com/2026/10/13/niobia-takes-the-guesswork-out-of-some-of-techs-most-expensive-mistakes",
+    "signalType": "press",
+    "signalDate": "2026-10-13",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "AI failure analysis and yield root-cause software: unifies process, instrument and batch data to explain defects. Focus is coatings, electroplating and batteries, not 3D packaging inspection."
+   },
+   "hq": {
+    "value": "San Francisco, CA, US",
+    "url": "https://techcrunch.com/2026/10/13/niobia-takes-the-guesswork-out-of-some-of-techs-most-expensive-mistakes"
+   },
+   "stage": {
+    "value": "undisclosed",
+    "evidence": "No round announced; profile lists latest round as undisclosed.",
+    "url": "https://www.ai-market-watch.com/company/niobia-ai"
+   },
+   "founded": "2025",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Founded 2025 (aggregator); TechCrunch Disrupt 2026 Battlefield finalist (Oct 2026)."
+   },
+   "firstLook": {
+    "thesisFit": 1,
+    "novelty": 1,
+    "notes": "Founders Gaurav Jha (ex-Intel logic technology development; UC Irvine PhD) and Harveen Kaur. Weak fit: process root cause for batteries and thin films, not multimodal inspection of stacked dies. Founding year comes from an aggregator, not a primary source."
+   },
+   "urls": [
+    "https://techcrunch.com/2026/10/13/niobia-takes-the-guesswork-out-of-some-of-techs-most-expensive-mistakes",
+    "https://www.ai-market-watch.com/company/niobia-ai"
+   ]
+  },
+  {
+   "name": "ASU neurosymbolic root-cause team (Farhad Ameri)",
+   "kind": "team",
+   "website": "",
+   "oneLine": "Knowledge-graph plus multimodal deep learning platform that explains why manufacturing defects occur and recommends corrective actions.",
+   "foundBy": {
+    "source": "NSF Awards API",
+    "query": "I-Corps semiconductor root cause",
+    "url": "https://api.nsf.gov/services/v1/awards/2634190.json",
+    "signalType": "grant",
+    "signalDate": "2026-09-01",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "Software that turns multimodal inspection data (inspection images, sensor time series, process parameters, test outcomes) into a traceable root cause; packaging and test companies named as users."
+   },
+   "hq": {
+    "value": "Arizona State University, AZ, US",
+    "url": "https://api.nsf.gov/services/v1/awards/2634190.json"
+   },
+   "stage": {
+    "value": "grant-only",
+    "evidence": "NSF I-Corps award #2634190 (customer discovery), start 2026-09-01. No company found.",
+    "url": "https://api.nsf.gov/services/v1/awards/2634190.json"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Team with commercialization signal (NSF I-Corps, Sept 2026)."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 3,
+    "notes": "Lab: Arizona State University. Researcher: Farhad Ameri (PI). Signal: I-Corps award on a neurosymbolic platform for root cause and corrective action in semiconductor manufacturing. Commercialization hint: I-Corps translation; the abstract names EMS providers, semiconductor packaging and test companies, fabs and equipment suppliers as users. The pitch is broad across quality-critical manufacturing, not specific to 3D stacks."
+   },
+   "urls": [
+    "https://api.nsf.gov/services/v1/awards/2634190.json"
+   ]
+  },
+  {
+   "name": "Reva X-ray Systems",
+   "kind": "company",
+   "website": "https://reva.systems",
+   "oneLine": "High-brightness micro-focus X-ray source for metrology 'up to 100x faster' for advanced-packaging HVM process control.",
+   "foundBy": {
+    "source": "SBIR.gov / NSF",
+    "query": "X-ray metrology advanced packaging",
+    "url": "https://www.sbir.gov/awards/208230",
+    "signalType": "grant",
+    "signalDate": "2024-09-15",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "Buried-defect inspection at production speed: a brighter rotating-envelope micro-focus X-ray source to raise X-ray metrology throughput for advanced packaging."
+   },
+   "hq": {
+    "value": "Alameda, CA, US",
+    "url": "https://www.sbir.gov/awards/208230"
+   },
+   "stage": {
+    "value": "unknown",
+    "evidence": "NSF SBIR Phase I #2400667 ($274,158). No equity round, Form D or press found.",
+    "url": "https://www.sbir.gov/awards/208230"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "unknown",
+    "status": "review",
+    "reason": "Founding year not found (first visible with the 2024 SBIR). No dated activity in the last 12 months: Phase I ended 2025-02-28 and the website ('We're hiring') is undated. Stage unverified."
+   },
+   "firstLook": {
+    "thesisFit": 3,
+    "novelty": 3,
+    "notes": "Closest match to 'see buried defects at production speed' among US early-stage companies, but evidence is thin: one Phase I grant and a one-page website. PI David Vine. Throughput claim is the company's own. Worth a direct check of activity and funding."
+   },
+   "urls": [
+    "https://reva.systems",
+    "https://www.sbir.gov/awards/208230"
+   ]
+  },
+  {
+   "name": "Quantum Metrology",
+   "kind": "company",
+   "website": "",
+   "oneLine": "NSF SBIR Phase I awardee developing quantum metrology for subsurface defect detection in semiconductor manufacturing.",
+   "foundBy": {
+    "source": "NSF Awards API / SBIR.gov",
+    "query": "3D integration metrology; subsurface defect",
+    "url": "https://www.sbir.gov/awards/215049",
+    "signalType": "grant",
+    "signalDate": "2025-06-01",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "Non-destructive subsurface (buried) defect detection; the specific sensing modality is not stated in the evidence gathered."
+   },
+   "hq": {
+    "value": "Portland, OR, US",
+    "url": "https://www.sbir.gov/awards/215049"
+   },
+   "stage": {
+    "value": "grant-only",
+    "evidence": "NSF SBIR Phase I #2507903, $305,000. No other funding found.",
+    "url": "https://www.sbir.gov/awards/215049"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Re-gated after profiling (2026-12-24): Oregon LLC registered 28 May 2024 and active; grant-only. Eligible, but evidence is thin (no website, method not stated), so it is held out of the ranking. See leads/quantum-metrology.json."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 3,
+    "notes": "PI Mahmut Sami Kavrik. Only evidence is the award title and record. Needs a website or abstract-level check before any outreach."
+   },
+   "urls": [
+    "https://www.sbir.gov/awards/215049"
+   ]
+  },
+  {
+   "name": "Yield Tools",
+   "kind": "company",
+   "website": "",
+   "oneLine": "X-ray semiconductor metrology tools combining patented hardware with AI-accelerated physics models for leading-edge fabs.",
+   "foundBy": {
+    "source": "Deep Tech Week",
+    "query": "X-ray metrology startup semiconductor",
+    "url": "https://www.deep-tech-week.com/organizations/yield-tools",
+    "signalType": "program",
+    "signalDate": "2026",
+    "precision": "year"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "X-ray metrology with AI physics models for yield ramp; aimed at leading-edge fabs generally, not specifically at stacked dies or bonding."
+   },
+   "hq": {
+    "value": "Palo Alto, CA, US",
+    "url": "https://www.deep-tech-week.com/organizations/yield-tools"
+   },
+   "stage": {
+    "value": "unknown",
+    "evidence": "Dealroom profile blocked by a bot check; no round found on an opened page.",
+    "url": "https://app.dealroom.co/companies/yield_tools"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Re-gated after profiling (2026-12-24): yTools, Inc. (Delaware, 2024, Capitola CA); June 2026 Form D for a USD 3M SAFE offering. Eligible; adjacent fit (front-end X-ray metrology, not stacked dies). See leads/yield-tools.json."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 3,
+    "notes": "No founders, website or press found. The claim of more than 1000x capability is from its own listing. Low visibility makes it a possible early find; verify before relying on it."
+   },
+   "urls": [
+    "https://www.deep-tech-week.com/organizations/yield-tools"
+   ]
+  },
+  {
+   "name": "ThirdAI Automation",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Causal-AI agents that automate root-cause analysis for semiconductor equipment faults from logs, telemetry and service records.",
+   "foundBy": {
+    "source": "Analytics India Magazine",
+    "query": "semiconductor root cause analysis startup seed",
+    "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+    "signalType": "press",
+    "signalDate": "2026-02-11",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "AI root-cause software, aimed at equipment downtime (including bonding, metrology and packaging tools) rather than explaining chip failures from inspection data."
+   },
+   "hq": {
+    "value": "San Francisco, CA, US (dual HQ with Bengaluru)",
+    "url": "https://semiwiki.com/ceo-interviews/369591-ceo-interview-with-vivek-vishwakarma-of-thirdai-automation/"
+   },
+   "stage": {
+    "value": "seed",
+    "evidence": "$3M seed led by Endiya Partners and Capria Ventures.",
+    "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs"
+   },
+   "founded": "2024",
+   "gate": {
+    "theme": "pass",
+    "geography": "unknown",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "review",
+    "reason": "Re-checked after profiling (2026-12-24): geography still unresolved (California registration claimed, Bengaluru HQ also claimed, remote-first). See leads/thirdai-automation.json."
+   },
+   "firstLook": {
+    "thesisFit": 1,
+    "novelty": 1,
+    "notes": "Co-founders Vivek Vishwakarma (CEO, ex-Intel) and Sainyam Galhotra (CTO, Cornell faculty). Reports pilots with equipment vendors. Widely covered seed. Adjacent: equipment-service RCA, not package failure analysis."
+   },
+   "urls": [
+    "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+    "https://semiwiki.com/ceo-interviews/369591-ceo-interview-with-vivek-vishwakarma-of-thirdai-automation/"
+   ]
+  },
+  {
+   "name": "Lumina Instruments",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Optical inspection of glass substrates and advanced-packaging surfaces; acquired by Onto Innovation.",
+   "foundBy": {
+    "source": "Nasdaq",
+    "query": "advanced packaging inspection SBIR awardee status",
+    "url": "https://www.nasdaq.com/articles/innovation-acquires-lumina-instruments",
+    "signalType": "press",
+    "signalDate": "2024-10-31",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "Glass-substrate and surface defect inspection for advanced packaging."
+   },
+   "hq": {
+    "value": "unknown",
+    "url": ""
+   },
+   "stage": {
+    "value": "acquired",
+    "evidence": "Acquired by Onto Innovation.",
+    "url": "https://www.nasdaq.com/articles/innovation-acquires-lumina-instruments"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "unknown",
+    "stage": "fail",
+    "portfolio": "pass",
+    "recency": "unknown",
+    "status": "excluded",
+    "reason": "Acquired by an incumbent (Onto Innovation)."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 0,
+    "notes": "Shows incumbents buying small US packaging-inspection makers early."
+   },
+   "urls": [
+    "https://www.nasdaq.com/articles/innovation-acquires-lumina-instruments"
+   ]
+  },
+  {
+   "name": "Caspia Technologies",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Hardware-security verification company; DARPA SBIR Phase II for AI analysis of 3D X-ray CT scans of advanced packages.",
+   "foundBy": {
+    "source": "SBIR.gov",
+    "query": "advanced packaging X-ray",
+    "url": "https://www.sbir.gov/awards/219999",
+    "signalType": "grant",
+    "signalDate": "2025",
+    "precision": "year"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "AI on 3D X-ray CT of 2.5D/3D packages, but for trust and assurance rather than yield; core business is RTL security verification."
+   },
+   "hq": {
+    "value": "Gainesville, FL, US",
+    "url": "https://semiwiki.com/wikis/company-wikis/caspia-technologies-wiki/"
+   },
+   "stage": {
+    "value": "unknown",
+    "evidence": "Privately held; no round since 2024 found on an opened page.",
+    "url": "https://semiwiki.com/wikis/company-wikis/caspia-technologies-wiki/"
+   },
+   "founded": "2020",
+   "gate": {
+    "theme": "fail",
+    "geography": "pass",
+    "stage": "unknown",
+    "portfolio": "pass",
+    "recency": "review",
+    "status": "excluded",
+    "reason": "Re-checked after profiling (2026-12-24): excluded on theme, not recency. Packaging X-ray CT is one DARPA project, not a product. The earlier recency reason was wrong: four equity Form Ds from Jun 2024 to Feb 2026. See leads/caspia-technologies.json."
+   },
+   "firstLook": {
+    "thesisFit": 1,
+    "novelty": 2,
+    "notes": "The MATRIX award ($1,798,749) is a useful signal that DARPA funds AI on package CT; UF lineage overlaps with the UF SCAN lab."
+   },
+   "urls": [
+    "https://www.sbir.gov/awards/219999",
+    "https://semiwiki.com/wikis/company-wikis/caspia-technologies-wiki/"
+   ]
+  },
+  {
+   "name": "Laser Thermal Analysis",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Thermoreflectance instruments for thermal properties of materials and interfaces; CHIPS and DoD SBIR awardee.",
+   "foundBy": {
+    "source": "SBIR.gov",
+    "query": "2024 DOC Phase I 'Device-scale AFM Thermoreflectance metrology'",
+    "url": "https://www.sbir.gov/awards",
+    "signalType": "grant",
+    "signalDate": "2024",
+    "precision": "year"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "Thermal metrology of interfaces and devices; not buried-defect inspection."
+   },
+   "hq": {
+    "value": "Charlottesville, VA, US",
+    "url": "https://lvg.virginia.edu/ventures/laser-thermal-analysis"
+   },
+   "stage": {
+    "value": "unknown",
+    "evidence": "No seed round since 2024 found.",
+    "url": "https://lvg.virginia.edu/ventures/laser-thermal-analysis"
+   },
+   "founded": "2020",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "unknown",
+    "portfolio": "pass",
+    "recency": "fail",
+    "status": "excluded",
+    "reason": "Founded 2020 (UVA LVG) with no qualifying round since 2024-01."
+   },
+   "firstLook": {
+    "thesisFit": 1,
+    "novelty": 1,
+    "notes": "Founded by Patrick Hopkins (UVA)."
+   },
+   "urls": [
+    "https://lvg.virginia.edu/ventures/laser-thermal-analysis"
+   ]
+  },
+  {
+   "name": "Lumafield",
+   "kind": "company",
+   "website": "https://www.lumafield.com",
+   "oneLine": "Industrial X-ray CT scanners and software for manufacturing inspection.",
+   "foundBy": {
+    "source": "Lumafield",
+    "query": "X-ray CT inspection startup funding",
+    "url": "https://www.lumafield.com/article/lumafield-announces-75-million-series-c-funding-and-bill-cronin-as-head-of-revenue",
+    "signalType": "press",
+    "signalDate": "2025-03-13",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "X-ray CT inspection, general industrial rather than wafer-level 3D packaging."
+   },
+   "hq": {
+    "value": "Cambridge, MA, US",
+    "url": "https://www.lumafield.com/article/lumafield-announces-75-million-series-c-funding-and-bill-cronin-as-head-of-revenue"
+   },
+   "stage": {
+    "value": "series-a-or-later",
+    "evidence": "$75M Series C led by IVP.",
+    "url": "https://www.lumafield.com/article/lumafield-announces-75-million-series-c-funding-and-bill-cronin-as-head-of-revenue"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "fail",
+    "portfolio": "pass",
+    "recency": "unknown",
+    "status": "excluded",
+    "reason": "Series C."
+   },
+   "firstLook": {
+    "thesisFit": 1,
+    "novelty": 0,
+    "notes": "Context only."
+   },
+   "urls": [
+    "https://www.lumafield.com/article/lumafield-announces-75-million-series-c-funding-and-bill-cronin-as-head-of-revenue"
+   ]
+  },
+  {
+   "name": "Invisix",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Soft X-ray metrology for buried 3D structures in advanced chips; ASML alumni founders.",
+   "foundBy": {
+    "source": "tech.eu",
+    "query": "X-ray metrology seed 2026",
+    "url": "https://tech.eu/2026/06/01/invisix-closes-eur20m-seed-round-to-transform-chip-metrology/",
+    "signalType": "press",
+    "signalDate": "2026-06-01",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "Non-destructive soft X-ray measurement of buried features at HVM throughput."
+   },
+   "hq": {
+    "value": "Eindhoven, Netherlands",
+    "url": "https://tech.eu/2026/06/01/invisix-closes-eur20m-seed-round-to-transform-chip-metrology/"
+   },
+   "stage": {
+    "value": "seed",
+    "evidence": "EUR 20M seed.",
+    "url": "https://tech.eu/2026/06/01/invisix-closes-eur20m-seed-round-to-transform-chip-metrology/"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "fail",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "excluded",
+    "reason": "Foreign HQ (Eindhoven cleanroom; Dutch ASML spinout)."
+   },
+   "firstLook": {
+    "thesisFit": 3,
+    "novelty": 1,
+    "notes": "Context: strong European comparable."
+   },
+   "urls": [
+    "https://tech.eu/2026/06/01/invisix-closes-eur20m-seed-round-to-transform-chip-metrology/"
+   ]
+  },
+  {
+   "name": "SixSense",
+   "kind": "company",
+   "website": "",
+   "oneLine": "AI platform predicting and detecting chip defects from defect images and equipment signals.",
+   "foundBy": {
+    "source": "TechCrunch",
+    "query": "semiconductor defect AI startup funding",
+    "url": "https://techcrunch.com/2025/07/31/female-founded-semiconductor-ai-startup-sixsense-raises-funding/",
+    "signalType": "press",
+    "signalDate": "2025-07-31",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "AI yield and defect software on inspection images and equipment data."
+   },
+   "hq": {
+    "value": "Singapore",
+    "url": "https://techcrunch.com/2025/07/31/female-founded-semiconductor-ai-startup-sixsense-raises-funding/"
+   },
+   "stage": {
+    "value": "series-a-or-later",
+    "evidence": "$8.5M Series A.",
+    "url": "https://techcrunch.com/2025/07/31/female-founded-semiconductor-ai-startup-sixsense-raises-funding/"
+   },
+   "founded": "2018",
+   "gate": {
+    "theme": "pass",
+    "geography": "fail",
+    "stage": "fail",
+    "portfolio": "pass",
+    "recency": "fail",
+    "status": "excluded",
+    "reason": "Singapore HQ; Series A; founded 2018."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 0,
+    "notes": "Context only."
+   },
+   "urls": [
+    "https://techcrunch.com/2025/07/31/female-founded-semiconductor-ai-startup-sixsense-raises-funding/"
+   ]
+  },
+  {
+   "name": "QuantumDiamonds",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Quantum diamond microscopy for non-destructive chip and package inspection; TUM spinout.",
+   "foundBy": {
+    "source": "Bizfluent",
+    "query": "quantum diamond chip inspection funding",
+    "url": "https://bizfluent.com/funding-financing/quantumdiamonds-funding-round-tum-spinout-raises-91m-for-chip-inspection",
+    "signalType": "press",
+    "signalDate": "2026-07-09",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "NV-diamond magnetic imaging of buried current paths."
+   },
+   "hq": {
+    "value": "Munich, Germany",
+    "url": "https://bizfluent.com/funding-financing/quantumdiamonds-funding-round-tum-spinout-raises-91m-for-chip-inspection"
+   },
+   "stage": {
+    "value": "unknown",
+    "evidence": "EUR 91M funding package, of which EUR 15M disclosed as equity (led by World Fund).",
+    "url": "https://bizfluent.com/funding-financing/quantumdiamonds-funding-round-tum-spinout-raises-91m-for-chip-inspection"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "fail",
+    "stage": "unknown",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "excluded",
+    "reason": "Foreign HQ (Munich)."
+   },
+   "firstLook": {
+    "thesisFit": 3,
+    "novelty": 0,
+    "notes": "Context: the funded European peer of EuQlid; validates the modality."
+   },
+   "urls": [
+    "https://bizfluent.com/funding-financing/quantumdiamonds-funding-round-tum-spinout-raises-91m-for-chip-inspection"
+   ]
+  },
+  {
+   "name": "TerraVerum",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Automated multimodal (optical plus X-ray CT) reverse engineering of PCB assemblies for defense.",
+   "foundBy": {
+    "source": "SBIR.gov",
+    "query": "X-ray CT multimodal electronics",
+    "url": "https://www.sbir.gov/awards/209890",
+    "signalType": "grant",
+    "signalDate": "2024-01-26",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "PCB-assembly reverse engineering; listed as a negative (PCB or general electronics) in the theme plan."
+   },
+   "hq": {
+    "value": "Austin, TX, US",
+    "url": "https://www.sbir.gov/awards/209890"
+   },
+   "stage": {
+    "value": "grant-only",
+    "evidence": "DMEA STTR Phase I, $98,576.",
+    "url": "https://www.sbir.gov/awards/209890"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "fail",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "unknown",
+    "status": "excluded",
+    "reason": "Theme negative: PCB-level reverse engineering, not chip or package metrology."
+   },
+   "firstLook": {
+    "thesisFit": 0,
+    "novelty": 2,
+    "notes": "UF research partner."
+   },
+   "urls": [
+    "https://www.sbir.gov/awards/209890"
+   ]
+  },
+  {
+   "name": "Chiplytics",
+   "kind": "company",
+   "website": "",
+   "oneLine": "Supply-chain assurance and counterfeit-chip detection for mission-critical microelectronics.",
+   "foundBy": {
+    "source": "SBIR.gov",
+    "query": "microelectronics assurance",
+    "url": "https://www.sbir.gov/awards/210184",
+    "signalType": "grant",
+    "signalDate": "2024",
+    "precision": "year"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "adjacent",
+    "mechanism": "Counterfeit and assurance screening; not 3D-stack or bonding metrology."
+   },
+   "hq": {
+    "value": "Seattle, WA, US",
+    "url": "https://www.sbir.gov/awards/210184"
+   },
+   "stage": {
+    "value": "grant-only",
+    "evidence": "USAF STTR Phase II, $1,782,392.",
+    "url": "https://www.sbir.gov/awards/210184"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "fail",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "unknown",
+    "status": "excluded",
+    "reason": "Off theme: counterfeit detection rather than buried-defect or yield metrology."
+   },
+   "firstLook": {
+    "thesisFit": 0,
+    "novelty": 2,
+    "notes": ""
+   },
+   "urls": [
+    "https://www.sbir.gov/awards/210184"
+   ]
+  },
+  {
+   "name": "Pivector Labs",
+   "kind": "company",
+   "website": "https://www.pivectorlabs.com/",
+   "oneLine": "Parallel miniaturized atomic force microscopes for pre-bond surface metrology in hybrid bonding, CMP and HBM.",
+   "foundBy": {
+    "source": "Named by the project owner after this screen missed it",
+    "query": "(none: not found by the systematic screen)",
+    "url": "https://www.pivectorlabs.com/",
+    "signalType": "program",
+    "signalDate": "2026-10-13",
+    "precision": "day"
+   },
+   "themeFit": {
+    "themeId": "p2-1",
+    "fit": "direct",
+    "mechanism": "Multi-head AFM measurement of pre-bond recess and roughness at production speed."
+   },
+   "hq": {
+    "value": "San Francisco, CA, US (Mumbai team; unresolved)",
+    "url": "https://www.pivectorlabs.com/"
+   },
+   "stage": {
+    "value": "pre-seed",
+    "evidence": "USD 150K from Founders, Inc. (Blueprint II); no priced round.",
+    "url": "https://www.pivectorlabs.com/"
+   },
+   "founded": "unknown",
+   "gate": {
+    "theme": "pass",
+    "geography": "review",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "review",
+    "reason": "Added 2026-12-24 after the screen missed it. Geography unresolved. See leads/pivector-labs.json."
+   },
+   "firstLook": {
+    "thesisFit": 2,
+    "novelty": 1,
+    "notes": "Missed because it became a metrology company only in Oct to Nov 2026 and was visible mainly through an accelerator demo day, podcast and social posts, a channel this screen did not cover."
+   },
+   "urls": [
+    "https://www.pivectorlabs.com/"
+   ]
+  }
+ ],
+ "recommended": [
+  {
+   "name": "EuQlid",
+   "why": "Most direct US fit: NV-diamond imaging of buried currents in 3D stacks; seed-stage with early revenue. Check how far the semiconductor product has come, since early sales were geoscience and bio."
+  },
+  {
+   "name": "Reva X-ray Systems",
+   "why": "Directly targets 'X-ray metrology is too slow' for advanced packaging HVM. Low visibility (one NSF grant, one-page site); needs a check of activity and funding before outreach (review)."
+  },
+  {
+   "name": "Fringe Metrology",
+   "why": "Pre-bond wafer topography for bonding quality control; NSF Phase II plus a 2026 Lam finalist slot; grant-only and reportedly preparing to raise a seed."
+  },
+  {
+   "name": "ASU neurosymbolic root-cause team (Farhad Ameri)",
+   "why": "The only US signal found for software that explains failures from multimodal inspection data with packaging/test users in mind; I-Corps stage, so very early."
+  },
+  {
+   "name": "Lightfinder",
+   "why": "Lam Capital 2026 winner for in-situ silicon-photonics sensing; the coordinator is profiling it."
+  }
+ ],
+ "coverageNotes": "Screened about 60 names; 18 are gated above. Not gated (screened only): Nearfield Instruments (Netherlands; on the Compute 100; context only). Other foreign p2-1 names seen in search results, not opened, all excluded on geography: SemiAI (Korea, Lam 2026 finalist), Makr Microsystems (India), UNISERS (Switzerland), icspi (Canada), Lynceus (France), TDS Innovation (Korea), NSC/New Silicon (Singapore), Vertical Compute (Belgium, memory not metrology). Absorbed by incumbents per search results or product pages, not gated: Sigray (products hosted on appliedmaterials.com), SVXR (X200 appears under Bruker URLs; ownership not confirmed on an opened page), Tignis (acquired by Cohu per search results). Pre-2022 or off-theme, not gated: Geegah (NSF SBIR 2018 ultrasonic imagers), Cambridge Terahertz (security imaging), CHIPS Metrology SBIR 2024 awardees PrimeNano, Tiptek, Photothermal Spectroscopy, Steam Instruments, Direct Electron, Hummingbird (established instrument makers). Lam 2026 finalists Flexify.ai and Trener Robotics are off theme. Materials, routed to p2-2: Crystal Sonic (Phoenix; Lam 2024 and Natcast 2024 winner), HEXAspec (Houston; NSF Fast-Track 2026 hBN packaging composite), K1 Semiconductor, SiPor and VioNano (Engine residents), Arieca, LuxNour (die transfer), Texas Microsintering, Meukron (India), Amazing Cool (Taiwan). Cooling, routed to p2-3: CHIPADD (Binghamton), Actasys, a Villanova direct-to-chip cold-plate I-Corps team, a UMD evaporative-cooling I-Corps team, KoolMicro (Korea). Hybrid-bonding equipment, not metrology: Sangtera (Lowell, MA; NSF STTR Phase II precision stage), which may matter to another theme. Teams watched but not listed for lack of a commercialization signal: UF SCAN lab (Navid Asadizanjani), in-line X-ray inspection of CoWoS (arXiv 2606.26430; 2611.18713 with NHanced). Program facts: the Lam Capital Venture Competition is biennial (2019, 2022, 2024, 2026), so there was no 2025 edition; the 2024 finalist list was not found. Silicon Catalyst cohorts (Nov 2024 to Nov 2026), YC, SEMI S3 2025 and 2026 and Engine yielded no further US p2-1 fits. Gaps: lamcapital.com 403; Wayback CDX offline; OpenAlex daily budget exhausted; arXiv export API 429; SBIR.gov API 403 (HTML used instead); NIST FY2025 SBIR PDF unreadable; Dealroom bot check (not bypassed); Crunchbase, PitchBook and LinkedIn not used; EDGAR EFTS returned 500 for Caspia. Software root-cause startups found (ThirdAI, Niobia, SixSense) target equipment downtime or process lines rather than failures in 3D stacks or packages; US-native software for multimodal package failure analysis appears thin. No page contained instructions aimed at the researcher. Coordinator follow-up (2026-12-24): the four candidates left at review or excluded were re-gated with full profiles, and Pivector Labs, missed by this screen, was added after the project owner named it. Gap: accelerator demo days and their media (Founders, Inc. and similar) were not searched."
+}

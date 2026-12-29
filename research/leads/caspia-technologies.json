@@ -1,0 +1,507 @@
+{
+  "id": "caspia-technologies",
+  "name": "Caspia Technologies",
+  "kind": "company",
+  "aliases": [
+    "Caspia Technologies Inc (Florida corporation, EDGAR CIK 2028130)",
+    "Caspia Technologies LLC (filings through June 2024)",
+    "caspia.ai (formerly caspiatechnologies.com)"
+  ],
+  "website": "https://caspia.ai/",
+  "oneLine": "Security-verification software for chip designs (RTL analysis agents), with government R&D on AI inspection of packages.",
+  "hq": {
+    "city": "Gainesville",
+    "region": "FL",
+    "country": "US",
+    "sourceIds": [
+      "src2",
+      "src4"
+    ]
+  },
+  "founded": {
+    "date": "2020",
+    "precision": "year",
+    "sourceIds": [
+      "src2",
+      "src5"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Waleed Khalil",
+      "role": "Co-founder and CEO",
+      "background": "Not researched beyond role (gate failure).",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "name": "Farimah Farahmandi",
+      "role": "Co-founder and CTO",
+      "background": "Not researched beyond role (gate failure).",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "name": "Mark Tehranipoor",
+      "role": "Co-founder; director",
+      "background": "Not researched beyond role (gate failure).",
+      "sourceIds": [
+        "src2",
+        "src8"
+      ]
+    },
+    {
+      "name": "Navid Asadi",
+      "role": "Co-founder",
+      "background": "The company page says his research covers IC counterfeit detection, anti-reverse engineering, 3D imaging and physical assurance.",
+      "sourceIds": [
+        "src2"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-1",
+      "fit": "adjacent",
+      "mechanism": "AI analysis of X-ray CT scans of 2.5D/3D packages, for trust and counterfeit assurance rather than yield.",
+      "rationale": "The link is one government R&D project (DARPA MATRIX), not a product; the company sells RTL security-verification software, which fits none of the eight themes. Recorded as adjacent only to describe the project; the theme gate fails."
+    }
+  ],
+  "stage": {
+    "value": "undisclosed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src4",
+      "src8"
+    ],
+    "note": "Four equity Form Ds since June 2024 total about USD 12.15M. None states a round label, and neither the company's news list nor any press opened announces a priced round."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": null,
+      "amount": 600000,
+      "currency": "USD",
+      "date": "2024-06-04",
+      "precision": "day",
+      "investors": [
+        "1 investor, not named (Form D, Rule 504; filed as Caspia Technologies LLC; USD 1M offered)"
+      ],
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 1798749,
+      "currency": "USD",
+      "date": "2025-03-07",
+      "precision": "day",
+      "investors": [
+        "DARPA SBIR Phase II (MATRIX), to Mar 2027"
+      ],
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": null,
+      "amount": 3777952,
+      "currency": "USD",
+      "date": "2025-03-11",
+      "precision": "day",
+      "investors": [
+        "19 investors, not named (Form D; USD 4M offered)"
+      ],
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": null,
+      "amount": 2775014,
+      "currency": "USD",
+      "date": "2025-06-25",
+      "precision": "day",
+      "investors": [
+        "8 investors, not named (Form D; USD 3,722,047 offered)"
+      ],
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": null,
+      "amount": 5000000,
+      "currency": "USD",
+      "date": "2026-02-11",
+      "precision": "day",
+      "investors": [
+        "2 investors, not named (Form D; USD 9M offered)"
+      ],
+      "sourceIds": [
+        "src8"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "company_web",
+      "date": "2020",
+      "precision": "year",
+      "title": "Founded in Gainesville, FL",
+      "url": "https://caspia.ai/about-us/",
+      "what": "Year of organization also given on the Form Ds.",
+      "sourceIds": [
+        "src2",
+        "src5"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "grant",
+      "date": "2022",
+      "precision": "year",
+      "title": "DHS SBIR Phase I: FACT, fast and accurate detection of counterfeit microelectronics",
+      "url": "https://www.sbir.gov/awards?keywords=Caspia",
+      "what": "Start of the inspection line; MATRIX says its Phase I work was optical-image inspection.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "grant",
+      "date": "2023",
+      "precision": "year",
+      "title": "DHS SBIR Phase II: FACT",
+      "url": "https://www.sbir.gov/awards?keywords=Caspia",
+      "what": "Counterfeit-detection Phase II under the same DHS topic later used for MATRIX.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "filing",
+      "date": "2024-06-04",
+      "precision": "day",
+      "title": "First sale of USD 600,000 of equity (Form D filed 2024-06-28)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813024000001/xslFormDX01/primary_doc.xml",
+      "what": "First of four equity offerings since 2024; the company named Wally Rhines chairman the same day.",
+      "sourceIds": [
+        "src5",
+        "src3"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "grant",
+      "date": "2025-03-07",
+      "precision": "day",
+      "title": "DARPA SBIR Phase II: MATRIX, Microelectronics Assurance through X-Ray Imaging of Advanced Packaging (USD 1,798,749)",
+      "url": "https://www.sbir.gov/awards/219999",
+      "what": "AI to segment and check 3D X-ray CT scans of 2.5D/3D packages for trust and assurance, from standard CT equipment; runs to Mar 2027.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "filing",
+      "date": "2025-03-11",
+      "precision": "day",
+      "title": "First sale of USD 3,777,952 of equity (Form D filed 2025-03-21)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813025000003/xslFormDX01/primary_doc.xml",
+      "what": "19 investors.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "filing",
+      "date": "2025-06-25",
+      "precision": "day",
+      "title": "First sale of USD 2,775,014 of equity (Form D filed 2025-07-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813025000006/xslFormDX01/primary_doc.xml",
+      "what": "8 investors.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "filing",
+      "date": "2026-02-11",
+      "precision": "day",
+      "title": "First sale of USD 5,000,000 of a USD 9M equity offering (Form D filed 2026-02-18)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813026000001/xslFormDX01/primary_doc.xml",
+      "what": "2 investors.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "product",
+      "date": "2026-02-24",
+      "precision": "day",
+      "title": "Launches an RTL security analyzer for agentic security verification",
+      "url": "https://caspia.ai/news/",
+      "what": "Recent product news is all RTL security; none concerns packaging or X-ray.",
+      "sourceIds": [
+        "src3"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "SBIR.gov",
+    "query": "advanced packaging X-ray",
+    "url": "https://www.sbir.gov/awards/219999",
+    "signalType": "grant",
+    "signalDate": "2025-03-07",
+    "precision": "day",
+    "note": "Surfaced by the MATRIX award in the p2-1 screen and excluded on recency. This gate check found the recency reason wrong (there are equity rounds since 2024) but the theme link too thin."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "funding",
+      "statement": "EDGAR shows four equity Form Ds since 2024: USD 600,000 (first sale 4 Jun 2024, one investor, as an LLC), USD 3,777,952 (11 Mar 2025, 19 investors), USD 2,775,014 (25 Jun 2025, 8 investors) and USD 5,000,000 of a USD 9M offering (11 Feb 2026, 2 investors), about USD 12.15M in all. None is labelled seed or Series A, and the company's news list has no funding announcement.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src6",
+        "src7",
+        "src8",
+        "src3"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "founding",
+      "statement": "Organized in Florida in 2020 (Form D) and described by the company as founded in 2020 in Gainesville.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src2"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "product",
+      "statement": "Its products are RTL security-verification tools and agents (CODAx, CODAx-FPGA, SVx, Caspia.AI); the product pages, news list and about page do not mention X-ray, CT or package inspection.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src3"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "packaging X-ray CT",
+      "statement": "Packaging X-ray CT work is one DARPA SBIR Phase II (MATRIX, USD 1,798,749, Mar 2025 to Mar 2027) applying AI to 3D X-ray CT of 2.5D/3D packages for trust and assurance. It continues a DHS counterfeit-detection SBIR line (FACT, Phase I 2022, Phase II 2023) whose Phase I used optical images. SBIR.gov lists five Caspia awards; the other two are for hardware cyberattack detection.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "leadership",
+      "statement": "The Form Ds list Rick Hegberg as CEO through Feb 2026; the company's about page now lists co-founder Waleed Khalil as CEO and Wally Rhines as chairman.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src2"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "fail",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "review",
+    "status": "excluded",
+    "reason": "Theme: packaging X-ray CT is a single government R&D project (DARPA MATRIX, AI on package CT for counterfeit and trust assurance, to Mar 2027), continuing a DHS counterfeit-inspection SBIR line; it is not on the product site, and the company sells RTL security-verification software, which fits none of the eight themes. Recency: the earlier reason ('no round since 2024-01') is wrong, because EDGAR shows four equity Form Ds from Jun 2024 to Feb 2026 (about USD 12.15M); none is labelled seed or earlier and the company was founded in 2020, so recency alone would be review. Stage: no announced priced round. HQ Gainesville, FL (Form D). No Primary link found (search hits for 'Caspian', a different trade-compliance company, are unrelated); not on the Compute 100. Research stopped after the gate."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the theme gate, so research stopped after the gate."
+      },
+      "moat": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the theme gate."
+      },
+      "founder": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the theme gate."
+      },
+      "commercial": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the theme gate."
+      },
+      "timing": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the theme gate."
+      },
+      "novelty": {
+        "rating": null,
+        "claimIds": [],
+        "why": "Not rated: failed the theme gate."
+      }
+    },
+    "whyNow": "Not ranked: its packaging X-ray CT work is a single DARPA R&D contract running to Mar 2027; kept as context on who is funded for AI analysis of package CT.",
+    "pitch": "A Gainesville hardware-security company that sells RTL security-verification tools and holds a DARPA Phase II applying AI to 3D X-ray CT of 2.5D/3D packages for counterfeit and trust assurance. It is context for government-funded package CT analytics, not a lead for this thesis.",
+    "countercase": "The package CT work is a contract deliverable aimed at assurance, not yield, inside a company whose commercial product is design-security software; with about USD 12M of equity raised since 2024 in unlabelled rounds, it may also be past seed.",
+    "diligenceQuestions": [
+      "Will MATRIX become a product, and for whom: government assurance labs or commercial packaging lines?",
+      "What round labels and terms apply to the 2025 and 2026 equity raises?",
+      "Does MATRIX's option phase (anomaly detection and metrology validation) work on production CT data, and for which package types?"
+    ],
+    "killCriteria": [
+      "MATRIX stays a government deliverable with no commercial product."
+    ],
+    "competitors": [
+      "Zeiss (X-ray)",
+      "Nordson",
+      "Thermo Fisher (failure analysis)",
+      "KLA"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://caspia.ai/",
+      "title": "Caspia Technologies: Agentic Hardware Security Verification (home page)",
+      "publisher": "Caspia Technologies",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://caspia.ai/about-us/",
+      "title": "About Us (founded 2020, Gainesville; leadership, founders, chairman)",
+      "publisher": "Caspia Technologies",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://caspia.ai/news/",
+      "title": "News & Insights (33 items, Oct 2023 to Oct 2026)",
+      "publisher": "Caspia Technologies",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002028130&type=&dateb=&owner=include&count=40",
+      "title": "EDGAR filings: Caspia Technologies Inc (CIK 2028130; four Form Ds)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813024000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Caspia Technologies LLC (USD 600,000 equity sold; first sale 2024-06-04)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2024-06-28",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813025000003/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Caspia Technologies Inc (USD 3,777,952 equity sold; first sale 2025-03-11)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2025-03-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813025000006/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Caspia Technologies Inc (USD 2,775,014 equity sold; first sale 2025-06-25)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2025-07-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028130/000202813026000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Caspia Technologies Inc (USD 5,000,000 of USD 9,000,000 equity sold; first sale 2026-02-11)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-02-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://www.sbir.gov/awards/219999",
+      "title": "MATRIX: Microelectronics Assurance through X-Ray Imaging of Advanced Packaging (DARPA SBIR Phase II)",
+      "publisher": "SBIR.gov",
+      "publishedAt": "2025-03-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://www.sbir.gov/awards?keywords=Caspia",
+      "title": "SBIR.gov award search for \"Caspia\" (5 awards: MATRIX, CySense I and II, FACT I and II)",
+      "publisher": "SBIR.gov",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.usaspending.gov/keyword_search/KQ5NC4NMB591",
+      "title": "USAspending keyword search for UEI KQ5NC4NMB591 (DHS, DCSA and DARPA-via-Interior contracts, 2021-2026)",
+      "publisher": "USAspending.gov",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate first, per the brief; research stopped after the gate, so the six ratings are null. Recency is overturned as written: EDGAR's company record (CIK 2028130) lists four equity Form Ds since June 2024 that the discovery pass missed. EDGAR full-text search returned HTTP 500 for every query, so filings were found through the company-name search. Round labels are unknown: aggregator snippets (CB Insights, VCBacked) describe the 2026 round as an unattributed or unknown-series venture round; they were not opened and are not used. The first raise (USD 600,000, one investor, Rule 504) coincides with Wally Rhines joining as chairman on 4 Jun 2024; any link between the two is not established. The packaging line in federal records: DHS FACT Phase I (2022) and Phase II (2023) for counterfeit detection, then DARPA MATRIX (Mar 2025, topic DHS221-003, contract through the Interior Business Center). Its product site and news list contain nothing on X-ray, CT or packaging. Searches for Caspia also return 'Caspian', a different trade-compliance company that appears alongside Primary's name in search results; it was not confused with Caspia. Street addresses and phone numbers in the filings were not recorded. No page contained instructions aimed at the researcher.",
+  "reviewStatus": "agent_draft"
+}

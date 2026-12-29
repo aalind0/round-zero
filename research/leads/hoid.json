@@ -1,0 +1,734 @@
+{
+  "id": "hoid",
+  "name": "Hoid",
+  "kind": "company",
+  "aliases": [
+    "Hoid Inc. (as named by SiliconANGLE; 'HOID Inc.' in the Serbian registry)",
+    "Hoid d.o.o. (Belgrade subsidiary, 100% owned by HOID Inc.)",
+    "runhoid"
+  ],
+  "website": "https://runhoid.com",
+  "oneLine": "An agentic AI compiler that profiles a model on a target chip, rewrites slow kernels, checks numerics and keeps what is faster.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src6",
+      "src10",
+      "src9"
+    ],
+    "note": "Unresolved. The company's boilerplate and its a16z speedrun profile say San Francisco; independent press says 'Belgrade and San Francisco'. The only registered operating entity found is Hoid d.o.o. in Belgrade (founded 2026-08-04), wholly owned by HOID Inc., with all three founders as its directors. No US address, Delaware record or Form D found."
+  },
+  "founded": {
+    "date": "2026-06",
+    "precision": "month",
+    "sourceIds": [
+      "src5",
+      "src6"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Momčilo Mrkaić",
+      "role": "Co-founder and CEO",
+      "background": "Software engineer at Databricks on the performance of a low-latency data-ingestion pipeline; earlier ML intern at Microsoft; BSc from City University of Hong Kong.",
+      "sourceIds": [
+        "src4",
+        "src10"
+      ]
+    },
+    {
+      "name": "Pavle Pađin",
+      "role": "Co-founder and CTO",
+      "background": "AI compiler engineer at Tenstorrent; public pull requests to Tenstorrent's tt-xla front end from Oct 2025 to Jun 2026 (SDXL and Wan video pipelines, fusion and graph-break tooling); MSc in AI from the University of Cambridge per his speedrun profile.",
+      "sourceIds": [
+        "src11",
+        "src10",
+        "src4"
+      ]
+    },
+    {
+      "name": "Vladimir Zeljković",
+      "role": "Co-founder (CPO in press; CRO on speedrun profile)",
+      "background": "AI compiler engineer at Tenstorrent; public pull requests to tt-xla from Aug 2025 to Jun 2026 (JAX tensor-parallel and multi-chip test infrastructure, model bring-up, nightly CI); BSc from the University of Belgrade per his speedrun profile.",
+      "sourceIds": [
+        "src12",
+        "src10",
+        "src4"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-5",
+      "fit": "direct",
+      "mechanism": "Cross-hardware compilation with agent-generated kernels and a numerical check on every rewrite.",
+      "rationale": "It takes a model and a target chip, lets an agent rewrite graph regions into new CUDA, Triton or CuTe kernels, keeps only numerically equivalent and faster rewrites, and runs them on its own runtime. It names non-NVIDIA chips as the goal, but supports only NVIDIA and AMD today and has published results only on an NVIDIA B200."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src4",
+      "src5"
+    ],
+    "note": "USD 7.8M (EUR 6.7M) total seed led by Inovo.vc, announced 2026-12-07. Instrument not stated. No Form D found."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "seed",
+      "amount": 7800000,
+      "currency": "USD",
+      "date": "2026-12-07",
+      "precision": "day",
+      "investors": [
+        "Inovo.vc (lead)",
+        "Triatomic Capital",
+        "a16z speedrun",
+        "angels from OpenAI, NVIDIA, Google DeepMind and Palantir"
+      ],
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src7"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "open_source",
+      "date": "2025-08-13",
+      "precision": "day",
+      "title": "Vladimir Zeljković's first public pull request to Tenstorrent's tt-xla (27 PRs to Jun 2026)",
+      "url": "https://github.com/tenstorrent/tt-xla/pulls?q=is%3Apr+author%3AvzeljkovicTT",
+      "what": "Work on getting JAX and PyTorch models onto Tenstorrent chips: tensor-parallel support via EasyDel, multi-chip test infrastructure, Qwen and Whisper bring-up, and accuracy thresholds in nightly CI.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "open_source",
+      "date": "2025-10-21",
+      "precision": "day",
+      "title": "Pavle Pađin's first public pull request to tt-xla (17 PRs to Jun 2026)",
+      "url": "https://github.com/tenstorrent/tt-xla/pulls?q=is%3Apr+author%3AppadjinTT",
+      "what": "Brought up the SDXL pipeline and Wan video-model tests on Tenstorrent hardware, and added agent 'skills' for finding missed fusions and graph breaks, a precursor of Hoid's approach.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "press",
+      "date": "2026-05-26",
+      "precision": "day",
+      "title": "SemiAnalysis: AMD took 26 days and 31 PRs to raise DeepSeek-V4-Pro throughput 110x on MI355X",
+      "url": "https://inferencex.semianalysis.com/blog/mi355x-deepseek-v4-pro-sglang-110x-in-26-days",
+      "what": "The independent data point Hoid cites for the problem: new models arrive faster than vendors can hand-tune them for non-NVIDIA chips.",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "company_web",
+      "date": "2026-06",
+      "precision": "month",
+      "title": "Hoid founded",
+      "url": "https://therecursive.com/serbian-founded-ai-startup-hoid-raises-eur6-7m-seed-led-by-inovo-vc",
+      "what": "Founded in June 2026 by the three co-founders; both Tenstorrent engineers' last tt-xla pull requests date from early-to-mid June 2026.",
+      "sourceIds": [
+        "src5",
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "program",
+      "date": "2026-07-27",
+      "precision": "day",
+      "title": "a16z speedrun Residency 007 begins at a16z's San Francisco office (to 11 Oct 2026)",
+      "url": "https://a16z.com/applications-for-a16z-speedrun-sr007-are-now-open/",
+      "what": "Twelve-week residency; Hoid is listed in the cohort.",
+      "sourceIds": [
+        "src21",
+        "src10"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "filing",
+      "date": "2026-08-04",
+      "precision": "day",
+      "title": "Hoid d.o.o. registered in Belgrade (Stari Grad), 100% owned by HOID Inc.",
+      "url": "https://www.companywall.rs/firma/hoid-doo/MMxIyLqHD",
+      "what": "Serbian operating subsidiary; directors are Zeljković, Pađin and Mrkaić; registry contact is the CEO's company email.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "company_web",
+      "date": "2026-08-20",
+      "precision": "day",
+      "title": "Blog: Rethinking the AI Compiler",
+      "url": "https://runhoid.com/posts/rethinking-the-ai-compiler",
+      "what": "Describes the design (an agent-readable graph IR, an agent that proposes kernel rewrites, a numerical check and an end-to-end speed check) and reports results on one NVIDIA B200 against stock PyTorch configurations for Qwen3, Llama-3.1-8B, SDXL, Whisper and BGE-M3.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "company_web",
+      "date": "2026-10-03",
+      "precision": "day",
+      "title": "Blog: Megakernels",
+      "url": "https://runhoid.com/blog",
+      "what": "Technical post by the CTO on fusing whole layers into single kernels and how Hoid approaches it.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "program",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "a16z speedrun Residency 007 profile",
+      "url": "https://speedrun.a16z.com/companies/hoid",
+      "what": "Lists Hoid as located in San Francisco with 3 employees, and claims a USD 196K contracted run rate in one month plus pilots with an audio model lab, inference providers and an autonomous-driving company. Profile is undated; retrieved Dec 2026.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2026-12-07",
+      "precision": "day",
+      "title": "USD 7.8M seed led by Inovo.vc (SiliconANGLE, TNW, Tech Funding News)",
+      "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "what": "Announces the round and the product; Tech Funding News notes no customers, revenue or team size were disclosed.",
+      "sourceIds": [
+        "src4",
+        "src6",
+        "src7"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2026-12-08",
+      "precision": "day",
+      "title": "The Recursive: 'Serbian-founded' Hoid raises EUR 6.7M; Forbes-attributed enterprise deals",
+      "url": "https://therecursive.com/serbian-founded-ai-startup-hoid-raises-eur6-7m-seed-led-by-inovo-vc",
+      "what": "Calls it Belgrade and San Francisco-based; citing Forbes, says it signed deals with three very large enterprises and expects seven-figure revenue in Q1 2027.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "open_source",
+      "date": "2026-12-14",
+      "precision": "day",
+      "title": "flopsmaxx: FLUX 3 Klein engine on B300 GPUs",
+      "url": "https://github.com/hoid-ai/flopsmaxx",
+      "what": "Second NVIDIA platform; the CTO says the compiler found the fastest configuration (company-reported).",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "open_source",
+      "date": "2026-12-24",
+      "precision": "day",
+      "title": "glm-5.4-mi355x: GLM-5.4 engine on AMD MI355X, self-run comparison with vLLM and SGLang",
+      "url": "https://github.com/hoid-ai/glm-5.4-mi355x",
+      "what": "First public Hoid result on non-NVIDIA hardware; labelled experimental and unofficial.",
+      "sourceIds": [
+        "src19"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch, then SiliconANGLE",
+    "query": "startup compiler run any model on any accelerator AMD NVIDIA TPU raises seed 2026",
+    "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+    "signalType": "funding",
+    "signalDate": "2026-12-07",
+    "precision": "day",
+    "note": "Surfaced by its seed announcement during the p2-5 sweep. The earlier technical trail is the founders' public tt-xla pull requests at Tenstorrent (Aug 2025 to Jun 2026) and the company blog from Aug 2026."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "An agent reads a profile of the model graph, proposes rewrites of graph regions into new CUDA, Triton or CuTe DSL kernels, and keeps a rewrite only if it matches the original numerically and makes the whole model faster; a custom low-latency runtime executes the result.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src1"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "hardware support",
+      "statement": "Supports NVIDIA and AMD today and plans to add other hardware. Its public results are all self-run: a B200 compiler blog against stock PyTorch (Aug 2026), a FLUX 3 Klein engine on B300 (Dec 2026) and a GLM-5.4 engine on eight AMD MI355X GPUs compared with vLLM, SGLang and TokenSpeed (24 Dec 2026). None has been independently reproduced.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src5",
+        "src19",
+        "src20"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "benchmark",
+      "statement": "The speedrun profile claims Hoid beats expert-tuned engines such as vLLM and SGLang by 30%. The only backing is a self-run MI355X comparison its repository labels experimental and unofficial (15-minute runs on 78 of 393 sessions, simulated draft acceptance, mostly single runs, the same traces for tuning and measurement). The 110x and 26-day figures on Hoid's site are AMD's results, not Hoid's.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src10",
+        "src1",
+        "src14",
+        "src19"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "team",
+      "statement": "Pađin and Zeljković worked on Tenstorrent's tt-xla compiler front end until June 2026, mainly model bring-up, multi-chip and tensor-parallel test infrastructure and performance tests (17 and 27 public pull requests).",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "team",
+      "statement": "The CEO worked at Databricks on low-latency ingestion performance; CTO holds a Cambridge MSc; the founders describe themselves as performance engineers who hand-tuned models for non-NVIDIA chips.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src10"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "commercial",
+      "statement": "Claims a USD 196K contracted run rate within one month with live customers, pilots with an audio model lab, several inference providers and a global autonomous-driving company, and (per Forbes via The Recursive) deals with three very large enterprises and expected seven-figure revenue in Q1 2027. No customer is named; Tech Funding News says none were disclosed. The company also says it worked with Oruk Labs and OpenWhispr on fast on-device transcription (Sep 2026); OpenWhispr's own docs do not mention Hoid.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src10",
+        "src5",
+        "src7",
+        "src23"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "funding",
+      "statement": "Raised USD 7.8M (EUR 6.7M) in total seed funding led by Inovo.vc with Triatomic Capital, a16z speedrun and angels, announced 7 Dec 2026. By a16z speedrun's standard terms its part is a SAFE (inferred).",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src7",
+        "src21"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "geography",
+      "statement": "Hoid d.o.o., registered in Belgrade on 4 Aug 2026, is 100% owned by HOID Inc. and has all three founders as directors; Serbian press calls Hoid a Belgrade startup and The Recursive says it operates from San Francisco and Belgrade. One funding database (descubre.vc) lists its HQ as Serbia.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src8",
+        "src5",
+        "src22"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "geography",
+      "statement": "The company's own boilerplate says it is based in San Francisco, and its a16z speedrun profile lists it in Residency 007, a twelve-week program at a16z's San Francisco office from 27 Jul to 11 Oct 2026. That places the team in San Francisco for part of 2026, but no source says where it works now.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6",
+        "src10",
+        "src21"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "market",
+      "statement": "AMD needed 26 days and 31 performance pull requests to raise DeepSeek-V4-Pro throughput about 110x on MI355X after the model's April 2026 release, showing how slow per-chip tuning is.",
+      "status": "verified",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "competition",
+      "statement": "AMD documents its own agentic code optimizer (Hyperloom, v1.2, Nov 2026) that runs an LLM-driven kernel and framework optimization loop on its GPUs; inference providers run the same kind of loop in-house (OpenRelay tuned Gemma 4 on MI355X with two agents in one evening); The Recursive says Together AI has launched a similar product.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src18",
+        "src5"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "strategy",
+      "statement": "Plans to build a full-stack inference platform, which could move it from neutral compiler toward inference provider.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "exposure",
+      "statement": "The seed was announced 7 Dec 2026 and covered by SiliconANGLE, TNW, Tech Funding News, The Recursive and Serbian business press.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src7",
+        "src8"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "review",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "review",
+    "reason": "Geography unresolved. The parent is HOID Inc. (state of incorporation not confirmed; no Form D). The company says San Francisco and was in a16z speedrun's San Francisco residency from July to October 2026, but the only operating entity found is Hoid d.o.o. in Belgrade, wholly owned by the parent, with all three founders as directors, and press describes a Belgrade and San Francisco company. Confirm where leadership and engineers work today before ranking."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2"
+        ],
+        "why": "Strong match to cross-hardware compilation and AI-generated kernels with a numerical check; not 4 because every result, including the first on AMD MI355X, is self-run and unofficial."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c3",
+          "c11",
+          "c2"
+        ],
+        "why": "The agent-plus-verifier loop is now generic: AMD ships one, providers run one in-house, and Together has one. Its new public engines are self-run and caveated, and they do not show what the agent rather than the founders built; no owned IP found."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c4",
+          "c5"
+        ],
+        "why": "Two engineers with about a year of verified Tenstorrent compiler front-end and model bring-up work plus a Databricks performance engineer; relevant but early-career, with no prior company built."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c6"
+        ],
+        "why": "Credible early interest only: a USD 196K run rate, pilots and enterprise deals are all company- or investor-reported and unnamed, so no documented pilot or external evaluation is evidenced."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c10",
+          "c11"
+        ],
+        "why": "Independent evidence that per-chip tuning of new models takes weeks; the buyer pain is clear, but chip vendors are automating it themselves."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c13"
+        ],
+        "why": "Widely announced across tech and funding press on 7-8 Dec 2026."
+      }
+    },
+    "whyNow": "It announced a USD 7.8M Inovo-led seed on 7 Dec 2026, six months after founding, with company-reported early contracts, so its first enterprise deployments and its HQ choice are being set now.",
+    "pitch": "Two former Tenstorrent compiler engineers and a Databricks performance engineer built an agent that rewrites a model's slow kernels for a target chip, keeping only numerically equivalent, faster rewrites. It aims at the gap SemiAnalysis documented, where AMD needed 26 days to tune one new model for MI355X.",
+    "countercase": "The agentic tuning loop is becoming a feature, not a company: AMD ships its own (Hyperloom), inference providers run one in-house, and Together, Infinity and Kernelize chase the same buyers. Hoid's public output is a series of bespoke per-model engines (a Qwen megakernel, Flux on B300, GLM-5.4 on MI355X), and its fast early revenue fits paid optimization services, so it may be selling the hand-tuning it says it automates, with no evidence the agent rather than the founders built the engines. Its operating company is in Belgrade under an unverified parent, and the plan for a full-stack inference platform points toward becoming a provider.",
+    "diligenceQuestions": [
+      "Where do the three founders and the engineers work day to day, which entity employs them, and in which state is HOID Inc. incorporated?",
+      "Show one model end to end on AMD or another non-NVIDIA chip: the starting point, hours of agent time, speedup against tuned vLLM or SGLang on the same hardware, and the numerical tolerance used.",
+      "What are the three enterprise deals and the USD 196K of contracts: one-off optimization services, a software license, or hosted inference on Hoid's runtime?"
+    ],
+    "killCriteria": [
+      "Operating headquarters and leadership are in Serbia, which fails the geography gate.",
+      "No measurable gain over vendor tooling (AMD Hyperloom, Tenstorrent's compilers) or tuned vLLM/SGLang on non-NVIDIA hardware.",
+      "Revenue is mostly services or hosted inference rather than a repeatable compiler product."
+    ],
+    "competitors": [
+      "Chip vendors' own tooling: AMD Hyperloom and ROCm/AITER, Tenstorrent tt-mlir/tt-forge, NVIDIA TensorRT-LLM",
+      "Modular (MAX/Mojo)",
+      "Together AI (similar product, per The Recursive)",
+      "Infinity and Kernelize (same theme)",
+      "Standard Kernel, Makora, Wafer",
+      "In-house agentic tuning at inference providers"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://runhoid.com/",
+      "title": "Hoid: Run any model on any hardware (home page and FAQ)",
+      "publisher": "Hoid",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://runhoid.com/posts/rethinking-the-ai-compiler",
+      "title": "Rethinking the AI Compiler",
+      "publisher": "Hoid",
+      "publishedAt": "2026-08-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://runhoid.com/blog",
+      "title": "Hoid blog index (Megakernels, 2026-10-03)",
+      "publisher": "Hoid",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips (states AMD's gain as 10x; SemiAnalysis gives 110.5x)",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2026-12-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://therecursive.com/serbian-founded-ai-startup-hoid-raises-eur6-7m-seed-led-by-inovo-vc",
+      "title": "Serbian-Founded AI Startup Hoid Raises EUR 6.7M Seed Led by Inovo.vc",
+      "publisher": "The Recursive",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo",
+      "title": "Hoid raises $7.8M to tackle the software bottleneck in the AI chip race (contributed article)",
+      "publisher": "TNW",
+      "publishedAt": "2026-12-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://techfundingnews.com/hoid-raises-7-8m-ai-agent-chip-tuning/",
+      "title": "Inovo leads $7.8M seed for Hoid, an AI compiler that tunes models for NVIDIA and AMD chips",
+      "publisher": "Tech Funding News",
+      "publishedAt": "2026-12-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://biznis.rs/vesti/srbija/beogradski-ai-startap-hoid-prikupio-78-miliona-dolara/",
+      "title": "Beogradski AI startap Hoid prikupio 7,8 miliona dolara",
+      "publisher": "Biznis.rs",
+      "publishedAt": "2026-12-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://www.companywall.rs/firma/hoid-doo/MMxIyLqHD",
+      "title": "Hoid d.o.o. (company record from Serbian registry data: founded 2026-08-04, owner HOID Inc. 100%)",
+      "publisher": "CompanyWall Serbia",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://speedrun.a16z.com/companies/hoid",
+      "title": "Hoid, speedrun Residency 007 company profile",
+      "publisher": "a16z speedrun",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://github.com/tenstorrent/tt-xla/pulls?q=is%3Apr+author%3AppadjinTT",
+      "title": "tenstorrent/tt-xla pull requests by ppadjinTT (Pavle Padjin), 2025-10 to 2026-06",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://github.com/tenstorrent/tt-xla/pulls?q=is%3Apr+author%3AvzeljkovicTT",
+      "title": "tenstorrent/tt-xla pull requests by vzeljkovicTT (Vladimir Zeljkovic), 2025-08 to 2026-06",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://github.com/ppadjin",
+      "title": "Pavle Pađin GitHub profile ('Cofounder & CTO @ Hoid')",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://inferencex.semianalysis.com/blog/mi355x-deepseek-v4-pro-sglang-110x-in-26-days",
+      "title": "MI355X DeepSeek-V4-Pro on SGLang: 110.5x Throughput per GPU in 26 Days",
+      "publisher": "SemiAnalysis InferenceX",
+      "publishedAt": "2026-05-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://rocm.docs.amd.com/projects/hyperloom/en/latest/conceptual/optimization-loop.html",
+      "title": "Hyperloom optimization loop (Hyperloom 1.2.0 documentation)",
+      "publisher": "AMD ROCm documentation",
+      "publishedAt": "2026-11-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Hoid%22&forms=D",
+      "title": "EDGAR full-text search for \"Hoid\" and \"Hoid Inc\" in Form D filings",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=hoid&owner=exclude&action=getcompany",
+      "title": "EDGAR company-name search for \"hoid\"",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://openrelay.inc/blog/gemma-4-agentic-kernel-engineering",
+      "title": "Gemma 4 Optimization with Agentic Kernel Engineering",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-09-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://github.com/hoid-ai/glm-5.4-mi355x",
+      "title": "hoid-ai/glm-5.4-mi355x: GLM-5.4 inference engine for 8x AMD MI355X (unofficial benchmark)",
+      "publisher": "GitHub (Hoid)",
+      "publishedAt": "2026-12-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src20",
+      "url": "https://github.com/hoid-ai/flopsmaxx",
+      "title": "hoid-ai/flopsmaxx: FLUX 3 Klein on Modal B300 GPUs",
+      "publisher": "GitHub (Hoid)",
+      "publishedAt": "2026-12-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src21",
+      "url": "https://a16z.com/applications-for-a16z-speedrun-sr007-are-now-open/",
+      "title": "Applications for a16z speedrun SR007 are now open (programme terms and dates)",
+      "publisher": "a16z",
+      "publishedAt": "2026-04-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.descubre.vc/en/news/hoid-raises-usd-7-8-million-in-total-in-seed-funding-2026-12-08",
+      "title": "Hoid raises USD 7.8 million in total in seed funding",
+      "publisher": "descubre.vc",
+      "publishedAt": "2026-12-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://x.com/hoid_ai",
+      "title": "Hoid on X (posts of 11 Sep and 14 Dec 2026)",
+      "publisher": "X (Hoid)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Geography is the open question (gate set to review). For US: company boilerplate (TNW contributed piece) and the a16z speedrun profile say San Francisco; SiliconANGLE names the company Hoid Inc.; the Serbian registry lists the owner as HOID Inc., so a non-Serbian parent exists. For Serbia: Hoid d.o.o. (Belgrade, Stari Grad; registered 2026-08-04) is wholly owned by HOID Inc. and all three founders are its directors; The Recursive, Tech Funding News and Biznis.rs describe a Belgrade and San Francisco company, Biznis.rs headlines it a Belgrade startup; the lead investor backs Central and Eastern European founders. No source says where the founders live or names a US office address. Not checked: the parent's state of incorporation (Delaware's entity search and OpenCorporates both put up bot checks, which we did not bypass); LinkedIn (login wall); X profiles. Serbian registry data came via CompanyWall, an aggregator of the official APR register; APR itself was not queried. Form D: EDGAR full-text search for 'Hoid' (forms=D) returned only an unrelated 2016 Osterhout Group filing; 'Hoid Inc' returned nothing; plain 'Hoid' full-text search errored (HTTP 500); company-name search found only individuals. Founding: June 2026 per The Recursive and TNW. Commercial claims (USD 196K run rate, three enterprise deals, seven-figure Q1 2027 revenue) come from the speedrun profile and from Forbes via The Recursive; the Forbes article itself was not found or opened. FourWeekMBA's Axios summary was behind a bot check and not used. The speedrun profile calls Zeljković CRO; press calls him CPO. Hoid's site cites AMD's 26-day, 110x DeepSeek result as motivation; that is AMD's work, not Hoid's. Wayback Machine: first capture of runhoid.com is 2026-10-03 and shows the same 'any model on any hardware' agentic-compiler pitch as today, so no pivot is visible. No Primary link found (search, themes.json exclusions, Compute 100 file). No page contained instructions aimed at the researcher. | Reconciled 2026-12-24 after blind verification (verdict: corrections). Gate stays in review (geography): the verifier also found only the Belgrade operating entity and could not confirm HOID Inc.'s jurisdiction; added the a16z San Francisco residency (Jul-Oct 2026). Commercial 2 -> 1 under the reconciliation rule (all claims company- or investor-sourced and unnamed, so anchor 2 is not met). Moat stays 1: the blind 2 cites new self-run, caveated benchmark repos, which show the product runs but not that the loop is differentiated or that the agent built the engines, so anchor 2 is not clearly met. Updated c2 and c3 for the B300 and MI355X repos, fixed t1's date (13 Aug 2025), added the OpenWhispr claim, the speedrun SAFE terms and descubre.vc's Serbia HQ, and flagged SiliconANGLE's 10x error.",
+  "reviewStatus": "reviewed"
+}

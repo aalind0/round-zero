@@ -1,0 +1,134 @@
+{
+  "id": "tensormesh",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. Theme: LMCache is named in p2-6's vocabulary, and the product does KV-cache offload and tiering, cross-server sharing and load-versus-recompute (CacheBlend). Geography: company site, newsroom and Caplight all give Foster City, CA (releases are datelined San Francisco). Stage: USD 4.5M seed led by Laude Ventures (TechCrunch, 2025-10-23) and USD 20M on 2026-05-27, labelled a seed extension by citybiz, pulse2 and The SaaS News and recorded as Seed by Caplight (total USD 24.5M). No priced Series A, acquisition or listing found; the Caplight 'Series A' banner refers to Caplight itself. The company states USD 28.5M in total (newsroom 'Sept 2026'; the 14 Oct 2026 platform release also says 28.5M without naming Samsung), so about USD 4M arrived before the withdrawn 10 Dec release, whose only named new investor was Samsung Catalyst Fund. EDGAR full-text search returns only BCF-Tensormesh LLC, a Chicago investor SPV (Form D filed 2026-03-24; USD 1.5M from six investors; first sale 2026-02-24); I found no Form D by Tensormesh, Inc. The cumulative seed is above USD 20M, so novelty is capped at 1. Portfolio: not in themes.json primaryPortfolio, not in compute100-private.json; a search for '\"Tensormesh\" \"Primary Venture Partners\"' found no link. Recency: the domain was first captured by the Wayback Machine on 2025-03-16; the company came out of stealth in Oct 2025; activity in the last 12 months includes Red Hat catalog listings (operator v1.1.1, platform bundle 1.1.0, GA), blog posts on 16 and 22 Dec 2026, and Caplight's count of 25 to 33 employees (Nov 2026)."
+  },
+  "newFacts": [
+    {
+      "statement": "Microsoft Research characterised June 2026 GitHub Copilot production traces (3.2M users, 761M LLM calls). Agentic coding sessions get KV cache hit rates of about 90% within a turn, falling to 55% across turn boundaries, and the cache is largely invalidated after model switches or context compaction. Users sit idle for minutes between turns. This is independent evidence of the agent-state bottleneck p2-6 describes. It is not evidence for Tensormesh's own solution.",
+      "url": "https://www.microsoft.com/en-us/research/publication/agentic-coding-in-the-wild-characterizing-github-copilot-at-production-scale/",
+      "publishedAt": "2026-07",
+      "independent": true
+    },
+    {
+      "statement": "NVIDIA Dynamo v1.8.0's KV Cache Management Overview says KVBM was removed and tells users to migrate to the engine's native offloading or KVCR (NVIDIA's own KV Cache Runner). It gives KVCR as the example external manager for cross-worker sharing and lists LMCache as one of several external managers. The integrations page, by contrast, names engine-native offloading, LMCache or FlexKV as the KVBM replacements, so NVIDIA's own docs disagree with each other.",
+      "url": "https://docs.nvidia.com/dynamo/latest/kv-offload.md",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "On Dynamo's integrations page, LMCache plugs in through the vLLM KV connector, and the KV router sees only blocks the connector reports as local; events for shared or remote pools are dropped. Blocks in KVCR tiers are fully visible to the router, and KVCR is marked 'Recommended' while LMCache is marked 'Documented'. In NVIDIA deployments, cache-aware routing therefore favours NVIDIA's own manager for exactly the shared, persistent tier that agent memory needs.",
+      "url": "https://docs.nvidia.com/dynamo/kv-offload/integrations.md",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Caplight records both rounds as Seed (23 Oct 2025 and 27 May 2026; last round USD 20M; total USD 24.5M). It gives the HQ as Foster City, CA and the founding year as 2025, reports headcount growth from 25 to 33 (Nov 2026) and a Red Hat OpenShift certification (30 Nov 2026), and does not list Samsung among the investors.",
+      "url": "https://www.caplight.com/company/tensormesh",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The company's own copy of the May 2026 release does not describe the USD 20M as a seed extension, and it names Valley Capital Partners' Steve O'Hara as a Tensormesh board member. The 'seed extension' label comes from rewrites of the release (citybiz, pulse2, The SaaS News) and from Caplight.",
+      "url": "https://tensormesh.ai/newsroom/tensormesh-raises-20m/",
+      "publishedAt": "2026-05-27",
+      "independent": false
+    },
+    {
+      "statement": "The 14 Oct 2026 Tensormesh Platform release already states USD 28.5M in total funding, with investors listed as Valley, NVentures, AMD Ventures, CoreWeave, Laude 'and more'. The roughly USD 4M above the two announced rounds therefore predates the withdrawn 10 Dec release.",
+      "url": "https://tensormesh.ai/newsroom/tensormesh-platform-launch-llm-inference-kv-cache/",
+      "publishedAt": "2026-10-14",
+      "independent": false
+    },
+    {
+      "statement": "Red Hat's Ecosystem Catalog lists a generally available tensormesh-operator image (v1.1.1-ubi). It reconciles LMCacheEngine, LMCacheCoordinator and CacheBlendEngine resources for vLLM pods and requires a Tensormesh Platform subscription.",
+      "url": "https://catalog.redhat.com/en/software/containers/tensormesh-production/images/tensormesh-operator/6ace5ec42235c93fa68df604",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The withdrawn 10 Dec 2026 release also claimed that 'NVIDIA Dynamo 1.7 uses LMCache for caching' and quoted an IDC analyst. Because Business Wire killed the release as 'issued in error' with no replacement, none of its content (Samsung, the certifications, the Dynamo line) should be used as a dated signal. Both SDxCentral stories on the Samsung investment and the Dealroom story now return 404, SDxCentral's tag page no longer lists them, and the Wayback Machine has no capture of them.",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-tensormesh-expands-its-platform-with-enhanced-kv-cache-features-integrations-with-red-hat-openshift-suse-rancher-prime-and-datadog",
+      "publishedAt": "2026-12-10",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Company facts show HQ Foster City and 'Funding $28.5M, Sept 2026'. The newsroom lists no 10 Dec release." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms USD 4.5M seed led by Laude, Michael Franklin as angel, and Cheng launching and maintaining LMCache." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms USD 20M, the investors and the USD 24.5M total. It does not use the word 'seed', and it names Steve O'Hara (Valley) as a board member." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms USD 20M, USD 24.5M total, use of funds for AMD/NVIDIA/CoreWeave integrations, and that 'some customers' see hit rates above 70% (company quote). It does not call the round a seed extension." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": false, "note": "States that the funding extends the seed. citybiz rewrites the release, so this is closer to company_reported than independent." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Labels the round 'Seed Extension', but its stated source is the citybiz article (src6), so it is not independent of the release." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Quotes from Nebius (P2P transfer and resiliency benchmarks) and SUSE; 'works with any LLM, inference orchestration software, and storage vendor'; USD 28.5M total, with no mention of Samsung." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The 01net mirror of the 10 Dec release still carries the Samsung Catalyst Fund investment, the v1.1 features and USD 28.5M." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Kill notice: 'issued in error by Tensormesh', with no replacement release. Published 10 Dec 2026, 11:48 PM EST." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One hit only: BCF-Tensormesh LLC." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Delaware LLC formed 2026; pooled VC fund under 506(b) and 3(c)(1); USD 1.5M sold to six investors; first sale 2026-02-24; signed 2026-03-24 by John Peter Foley (BCF Venture Partners)." },
+    { "sourceId": "src15", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports c4 as written: KVCR is 'Recommended', LMCache is 'Documented', and the KVBM replacements are given as engine-native, LMCache or FlexKV. But the v1.8.0 overview page (kv-offload.md) says to migrate to engine-native offloading or KVCR, and the router drops events from LMCache's shared or remote pools. Using this page alone overstates LMCache's place in Dynamo." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "lmcache_connector.py, lmcache_mp_connector.py and lmcache_integration are present, alongside offloading, simple_cpu_offload, mooncake, mooncake_store, nixl, flexkv, moriio, umbp, hf3fs and hisparse." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Created 2024-05-28; 12,689 stars and 2,343 forks; Apache-2.0; last pushed 2026-12-24. I did not recount contributors or releases." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "v1 submitted 8 Oct 2025 and v2 on 5 Dec 2025; the abstract matches c1. I did not check the Tensormesh affiliation in the PDF." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 22 May 2025: EuroSys 2025 best paper for CacheBlend; LMCache originated in Jiang's lab and became community-driven." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Bios match the founders' entries and c20: Barcet ex-Red Hat Field CTO head, Mazziotta built the Red Hat OpenStack telco business, Thomas led sales at four acquired companies. Jiang is listed as Associate Professor at UChicago." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 7 Nov 2025, author from Google; 8x H100 mega, Llama-3.3-70B; TTFT down 68% and 79% at 50k and 100k-token prompts; no gain when the cache fits in HBM. A collaboration that names Du, Yao and Cheng 'from Tensormesh', so it is independent of the company but joint work." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Authors are from Cohere, CoreWeave and Tensormesh. Labelled a benchmark, with no mention of a contract or production deployment. CoreWeave is an investor." },
+    { "sourceId": "src28", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Six open models; up to 3.65x faster first token at 98% of full-recompute accuracy; Tensormesh Team, 16 Dec 2026." },
+    { "sourceId": "src30", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Bylined 'By Momento in collaboration with Tensormesh' (two Momento authors), hosted on Tensormesh's site. About 825 GB for 60 developers x 5 agents; 85% lower median TTFT. Its paraphrase of the Microsoft Research study ('near-total cache loss after a ten-minute idle gap') is stronger than that study's abstract." },
+    { "sourceId": "src31", "exists": true, "supports": "yes", "independentCorrect": true, "note": "GA operator bundle 1.1.0 manages LMCache engines and CacheBlend and requires a subscription. The listing is Red Hat's; the description text is vendor-supplied." },
+    { "sourceId": "src32", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Assignee:Tensormesh returns 'No results found'. I did not rerun the inventor and UChicago queries." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "verified", "note": "src16 and src19 confirm it." },
+    { "claimId": "c2", "status": "verified", "note": "Stars, forks and creation date match. I did not recount contributors (492) or releases (275)." },
+    { "claimId": "c3", "status": "verified", "note": "" },
+    { "claimId": "c4", "status": "company_reported", "note": "Accurate to src15, but incomplete. The v1.8.0 overview says to migrate from KVBM to engine-native offloading or KVCR, and the router does not credit LMCache's shared or remote pool blocks. Add both points." },
+    { "claimId": "c5", "status": "verified", "note": "" },
+    { "claimId": "c6", "status": "company_reported", "note": "Correct. The Red Hat certification can rest on src31 or the operator listing rather than the withdrawn release (src10). The SUSE quote is in src9; SUSE certification appears only in the withdrawn release." },
+    { "claimId": "c7", "status": "verified", "note": "Also see the operator image listing (v1.1.1-ubi, GA)." },
+    { "claimId": "c8", "status": "company_reported", "note": "" },
+    { "claimId": "c9", "status": "verified", "note": "" },
+    { "claimId": "c10", "status": "verified", "note": "The amount, investors and total are verified. The 'seed extension' label comes from release rewrites (src6, src7) and Caplight; the company's own copy does not use it. The board seat is company-reported (src4 names O'Hara)." },
+    { "claimId": "c11", "status": "company_reported", "note": "Confirmed. Add that the 14 Oct release (src9) already gave USD 28.5M, so the gap predates the Samsung release. Samsung remains unconfirmed." },
+    { "claimId": "c12", "status": "verified", "note": "" },
+    { "claimId": "c13", "status": "verified", "note": "" },
+    { "claimId": "c14", "status": "company_reported", "note": "Not reopened." },
+    { "claimId": "c15", "status": "company_reported", "note": "" },
+    { "claimId": "c16", "status": "company_reported", "note": "" },
+    { "claimId": "c17", "status": "inferred", "note": "I agree. The Microsoft Research Copilot study now gives independent evidence of the problem (cross-turn KV loss over minutes-long idle gaps), but still none that Tensormesh solves it in production." },
+    { "claimId": "c18", "status": "verified", "note": "" },
+    { "claimId": "c19", "status": "verified", "note": "" },
+    { "claimId": "c20", "status": "company_reported", "note": "Matches src23." },
+    { "claimId": "c21", "status": "verified", "note": "Assignee search reconfirmed." },
+    { "claimId": "c22", "status": "verified", "note": "Also hf3fs and simple_cpu_offload connectors." },
+    { "claimId": "c23", "status": "inferred", "note": "Not rechecked: the Wayback Machine went offline during this review. The pivot rests on a single capture; verified if the capture holds." },
+    { "claimId": "c24", "status": "verified", "note": "" },
+    { "claimId": "c25", "status": "inferred", "note": "Needs correcting. Dynamo did not drop its block manager 'in favour of pluggable providers': it replaced KVBM with its own KVCR, which it marks Recommended and makes visible to its router, while LMCache's shared tier is invisible to that router. The timing reading still holds on vLLM's open connector directory, Google's tests and the independent Microsoft Research traces." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 4, "why": "Direct match. LMCache is named in the theme vocabulary, the product implements offload, tiering, cross-server sharing and keep-versus-recompute, and Google's independent GKE tests show the tiering works once KV cache outgrows HBM. The gaps in agent-specific and neutrality evidence belong in the countercase rather than lowering the fit.", "evidence": ["c1", "c3", "c5", "c15", "c16", "c18"] },
+    "moat": { "rating": 2, "why": "The capability is validated and widely adopted, but the core is Apache-2.0 with no patents. vLLM ships native and third-party tiers, and Dynamo v1.8 recommends NVIDIA's own KVCR and does not route on LMCache's shared tier, so protection rests on maintainer position and know-how.", "evidence": ["c2", "c3", "c18", "c21", "c22", "newFacts: Dynamo kv-offload.md and integrations.md"] },
+    "founder": { "rating": 4, "why": "Verified and complementary. The founders authored CacheGen and CacheBlend (EuroSys best paper) and created and shipped LMCache (12.7k stars, inside vLLM); Google names them as collaborators; ex-Red Hat engineering, product and GTM leaders are on board. The CEO's faculty post is a diligence question, not a missing capability.", "evidence": ["c18", "c19", "c20", "c2"] },
+    "commercial": { "rating": 2, "why": "External evaluations (Google GKE; benchmarks with Cohere, Nebius and Momento) and a GA paid product in Red Hat's catalog, but no named paying customer, contract or revenue; a third party names users only of the free library.", "evidence": ["c5", "c6", "c7", "c8"] },
+    "timing": { "rating": 4, "why": "Independent evidence of an urgent bottleneck: Microsoft Research's Copilot production traces show cross-turn KV hit rates falling to 55% over minutes-long idle gaps, and Google's tests show gains growing with context length. vLLM's open connector directory and Red Hat certification give an adoption path, contested by NVIDIA's KVCR.", "evidence": ["c5", "c3", "c7", "newFacts: Microsoft Research Copilot traces"] },
+    "novelty": { "rating": 1, "why": "Seed above USD 20M caps novelty at 1. Both rounds were covered by TechCrunch and SiliconANGLE.", "evidence": ["c9", "c10", "c24"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 4, "reason": "Both read the mechanism match the same way. I treat Google's independent tiering results as evidence the layer works on the theme's core problem (KV cache beyond HBM) and leave the agent-specific and neutrality gaps to the countercase. The first pass held those gaps against the fit. Within one point." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "founder", "first": 3, "blind": 4, "reason": "The shipping record is verified (LMCache in vLLM, the GitHub numbers, Google naming the team), so I did not mark it down for the CEO's faculty post or for company-reported commercial hires. Within one point." },
+    { "dimension": "commercial", "first": 2, "blind": 2, "reason": "Agree. No third party names a paying Tensormesh customer." },
+    { "dimension": "timing", "first": 3, "blind": 4, "reason": "The first pass withheld 4 because the urgency signals came from NVIDIA, an investor. The Microsoft Research Copilot production-trace study (Jul 2026) is independent evidence of the exact agent-state bottleneck. Within one point." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree. The cap applies." }
+  ],
+  "countercaseCheck": "It is close to the strongest. It can be made sharper with the router point. The value of a shared, persistent agent-state tier depends on cache-aware routing sending requests to wherever the state lives. In Dynamo v1.8, the router credits blocks held by NVIDIA's own KVCR but drops events from LMCache's shared or remote pools. So in the stack of Tensormesh's most important strategic investor, the agent-memory use case favours NVIDIA's own component by design, while vLLM ships a native offloader, and Tensormesh's hosted inference service competes with CoreWeave, its investor and channel. On that reading, the defensible business shrinks to enterprise management features (policy, multi-tenancy, observability) on top of a free library, and the valuation is already set by strategic money.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: US (Foster City), seed-only (USD 4.5M plus a USD 20M extension; the company states USD 28.5M with about USD 4M unitemised and in hand by 14 Oct 2026; Samsung unconfirmed after the release was killed), not Primary's, active. Every rating is within one point; I am higher on thesis, founder and timing, the last because an independent Microsoft Research study of Copilot traces shows cross-turn KV cache loss in agent workloads. Corrections: c25 and whyNow overstate Dynamo's move to 'pluggable providers' when v1.8 recommends NVIDIA's own KVCR and does not route on LMCache's shared tier; whyNow should not rest on the withdrawn 10 Dec release; and src6 and src7 are release rewrites, so they should be marked not independent."
+}

@@ -1,0 +1,105 @@
+{
+  "id": "yield-tools",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: adjacent only. The company site speaks of transistors growing in 3D complexity at leading-edge fabs, and the US counterpart of its SAXS application (US 2026/0092883 A1) names gate-all-around and forksheet transistors as the targets; nothing mentions stacked dies, hybrid bonding, TSVs or packages. It passes as adjacent because Primary's section on this theme also names node-level yield variables (backside power, new materials, more steps), but the article's ask is buried defects in 3D stacks, and front-end wafer process control is the KLA roadmap the article describes. Borderline between adjacent and 'beyond the call'. Geography: the Form D and the EDGAR company record give a California principal place of business (Capitola) and Delaware incorporation; Deep Tech Week lists Palo Alto. Stage: EDGAR full-text search for \"yTools\" works and returns exactly one filing, a Form D filed 2026-06-15 (signed 2026-05-04): Rule 506(b), S.A.F.E., USD 3,000,000 offered, USD 50,000 sold, 14 investors, first sale 2026-04-03, minimum investment USD 10,000, no sales commissions. The EDGAR company page lists no other filing. EFTS for \"Yield Tools\" returns HTTP 500 when the space is encoded as %20 and 0 hits when it is encoded as +. No priced round, acquisition or listing found in search or on the site; Dealroom ('seed') is behind a bot check and was not opened. Portfolio: not in themes.json's Primary compute list, not in compute100-private.json, and no search result links Primary to the company. Recency: incorporated 2024 (Form D); patent applications published 2026-04-02 and 2026-08-13; Form D 2026; site live by 2026-07-31 with a co-founder added since."
+  },
+  "newFacts": [
+    {
+      "statement": "The Form D ticks the USD 1 to USD 1,000,000 revenue range, not 'No Revenues' or 'Decline to Disclose'. So yTools reported some revenue at filing; the source (services, a contract, a grant) is not stated. The record's commercial claim (no customer found) is still true, but this is a diligence question.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2139284/000213928426000003/xslFormDX01/primary_doc.xml",
+      "publishedAt": "2026-06-15",
+      "independent": true
+    },
+    {
+      "statement": "The US counterpart of the SAXS application, US 2026/0092883 A1 (application 19/207,274, filed 2025-05-13), was published on 2026-04-02. So the first public technical description of the company's approach is 2 Apr 2026, not 13 Aug 2026 as the record's timeline and whyNow say. It names gate-all-around and forksheet transistors as the target devices and an external accelerator-based soft X-ray source.",
+      "url": "https://patents.google.com/patent/US20260092883A1/en",
+      "publishedAt": "2026-04-02",
+      "independent": false
+    },
+    {
+      "statement": "Schumaker has three KLA families, not two. Two are granted US patents: US 11,259,394 B2 (laser-produced plasma illuminator with liquid sheet jet target, granted 2022-02-22) and US 11,272,607 B2 (low atomic number cryogenic target, granted 2022-03-08), both with 2019-11-01 priority. Their stated technical field is X-ray metrology systems, using a soft X-ray LPP source for reflective small-angle X-ray scatterometry. This independently backs the company's claim of soft X-ray metrology source work at KLA, beyond 'light-source work'.",
+      "url": "https://patents.google.com/patent/US11259394B2/en",
+      "publishedAt": "2022-02-22",
+      "independent": true
+    },
+    {
+      "statement": "Berkeley Lab's 2012 R&D 100 release names Osman Sorkhabi, 'now with the LAM Research Corporation', in the LAMIS development team. This independently verifies the R&D 100 claim and shows he was at Lam by June 2012; with a Lam filing of 2025-05-29 priority, that is about 13 years or more, consistent with the company's 'nearly 15 years'.",
+      "url": "https://newscenter.lbl.gov/2012/06/20/berkeley-lab-wins-four-2012-rd-100-awards/",
+      "publishedAt": "2012-06-20",
+      "independent": true
+    },
+    {
+      "statement": "The University of Michigan High Field Science group profile describes Will Schumaker as a PhD student in Nuclear Engineering and Radiological Sciences, researching laser wakefield acceleration and laser-based X-ray sources. It supports the Michigan PhD research; it does not show the degree date.",
+      "url": "https://cuos.engin.umich.edu/researchgroups/hfs/profiles/will-schumaker/",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "xLight's free-electron laser is still a prototype. In Dec 2025 Commerce and NIST signed a non-binding LOI for up to USD 150M to build and demonstrate an FEL prototype as an EUV lithography source. The out-coupling application picks off harmonics while the fundamental continues on, which reads as sharing a lithography FEL. If so, Yield Tools' throughput case depends on a source class that no fab hosts today.",
+      "url": "https://www.nist.gov/news-events/news/2025/12/department-commerce-and-nist-announce-chips-research-and-development-letter",
+      "publishedAt": "2025-12-01",
+      "independent": true
+    },
+    {
+      "statement": "xLight's April 2024 team page (Wayback) and its current About page list neither Schumaker nor any co-founder; the only evidence of his xLight role is his inventorship on two xLight patents (2022 and 2023 priority). The 'founded xLight' claim stays company-reported.",
+      "url": "https://web.archive.org/web/20240412183526/https://www.xlight.com/team",
+      "publishedAt": "2024-04-12",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists Schumaker (founder and CEO) and Sorkhabi (co-founder and CTO) with the backgrounds as recorded; says 'developing' tools for leading-edge fabs and that transistors grow in 3D complexity." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Raw capture of 2026-07-31 has the 'Home | Yield Tools' title, names Schumaker as Founder & CEO and does not contain Sorkhabi." },
+    { "sourceId": "src3", "exists": true, "supports": "partly", "independentCorrect": true, "note": "CDX from 2024 shows 2024-07-21, 2024-08-07, 2025-07-14 and 2026-07-31. The 2024-08-07 and 2025-07-14 captures both redirect to an unrelated parked lander, so the 'parked' period runs into 2025, not only 2024. First company capture 2026-07-31 is right." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Startup listing, HQ Palo Alto and San Francisco, the >1000x and 'patented hardware' self-description. Rightly not independent." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CIK 2139284, state of incorporation DE, state location CA, one filing (Form D, 2026-06-15)." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "All figures match. Schumaker is ticked as both executive officer and director. Also ticks revenue range USD 1-1,000,000 (see newFacts), Rule 506(b), industry 'Other Technology'." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "WO 2026/169270 A2, PCT/US2025/029212 filed 2025-05-13, published 2026-08-13, pending. The same text was already public on 2026-04-02 as US 2026/0092883 A1." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "US 2026/0235966 A1, filed 2025-07-09 (search listing gives 2025-02-07 priority), published 2026-08-13, pending. Harmonic pick-off from an accelerator EUV/SXR source." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Query returns two xLight Inc. patents (US 12,022,599 B2; US 12,733,087 B1) and the two Ytools filings, all with Schumaker as inventor." },
+    { "sourceId": "src10", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Returns the two KLA WO filings, but the exact-name query misses US 11,272,607 B2 (listed under 'Will Schumaker') and does not show that the liquid-sheet-jet family was granted in the US. Their technical field is X-ray metrology, which is stronger than 'light-source work'." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Applied Spectra, two Lam patents, the UC Regents LAMIS filing (2010 priority) and a Lam in-situ reflectometry filing (2025-05-29 priority, published 2026-12-03)." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Co-inventors include NIST's Kline, Sunday and Wu; assignees Lam Research and the US Secretary of Commerce (NIST). Granted 2021-11-23." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Current About page lists Kelez (CEO and CTO) and others; no Schumaker. The April 2024 team page also omits him." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Techzine, 2026-06-01: EUR 20M seed, HHG source, licensed ASML soft X-ray package of over a decade, 2023 GAA measurements with Intel and imec, anonymous tier-1 chipmaker, earlier reports pointing to Samsung and 2 nm yields." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches the PCT and its US counterpart; the counterpart was public from 2026-04-02." },
+    { "claimId": "c2", "status": "company_reported", "note": "Matches src8, the site and Deep Tech Week. Note the listing says 'patented hardware' while both applications are still pending and no granted patent is assigned to yTools." },
+    { "claimId": "c3", "status": "verified", "note": "Confirmed on the Form D and the EDGAR company page. Add the ticked USD 1-1M revenue range." },
+    { "claimId": "c4", "status": "verified", "note": "Confirmed. Correction: the KLA work spans three families, two of them granted US patents, and their field is X-ray metrology, not only light sources." },
+    { "claimId": "c5", "status": "verified", "note": "Confirmed; the NIST co-inventors and co-assignee are on the patent." },
+    { "claimId": "c6", "status": "company_reported", "note": "Partly verified now: the LAMIS R&D 100 and Lam tenure from 2012 (LBNL release), the KLA soft X-ray metrology source work (granted KLA patents) and the Michigan PhD research (UMich profile). 'First laser-based SXR metrology tool at KLA', 'founded xLight', 'Director of Engineering' and the degrees remain company-stated." },
+    { "claimId": "c7", "status": "inferred", "note": "Still no named customer, pilot or demonstration, but the Form D reports revenue of USD 1 to 1M; the claim should mention that and ask its source." },
+    { "claimId": "c8", "status": "verified", "note": "Confirmed by Techzine and TNW (both 2026-06-01)." },
+    { "claimId": "c9", "status": "verified", "note": "Confirmed; the Samsung link is attributed by Techzine to earlier reports." },
+    { "claimId": "c10", "status": "inferred", "note": "Agree; I found no press either." },
+    { "claimId": "c11", "status": "inferred", "note": "Reasonable and slightly understated: the out-coupling filing is about taking harmonics off a beam whose fundamental continues, which fits sharing an EUV lithography FEL; xLight's FEL is a government-backed prototype (NIST LOI, Dec 2025)." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 1, "why": "Adjacent: X-ray dimensional metrology of subsurface features in gate-all-around and forksheet transistors, i.e. front-end wafer process control, not buried defects in stacked dies, bonds or TSVs that Primary names.", "evidence": ["c1", "c11", "https://patents.google.com/patent/US20260092883A1/en", "https://www.primary.vc/articles/primarys-call-for-compute-startups"] },
+    "moat": { "rating": 1, "why": "Asserted: two pending applications (the 'patented hardware' claim is ahead of the record), no measurement or prototype shown, and the speed edge rests on an accelerator source the company does not own; Invisix holds a decade of licensed ASML technology with GAA results.", "evidence": ["c1", "c2", "c8", "c11"] },
+    "founder": { "rating": 3, "why": "Exceptional, complementary and verified technical depth: KLA soft X-ray metrology source patents (two granted), xLight accelerator light-source patents, Michigan laser-plasma X-ray research; Sorkhabi at Lam since at least 2012 with a NIST CD-SAXS co-invention and an R&D 100. Shipped products are company-stated, so not 4.", "evidence": ["c4", "c5", "c6", "https://newscenter.lbl.gov/2012/06/20/berkeley-lab-wins-four-2012-rd-100-awards/", "https://patents.google.com/patent/US11259394B2/en"] },
+    "commercial": { "rating": null, "why": "No prototype, pilot, design partner or customer found; the Form D's USD 1-1M revenue box shows some revenue of unknown source, so 'verified none' (0) is wrong and anything higher is unsupported.", "evidence": ["c7", "https://www.sec.gov/Archives/edgar/data/2139284/000213928426000003/xslFormDX01/primary_doc.xml"] },
+    "timing": { "rating": 3, "why": "Clear catalyst with buyer pain in its market: independent press ties soft X-ray metrology to 2 nm yields with a tier-1 chipmaker investing. Not 4, because Yield Tools' own adoption path depends on an accelerator source that is still a prototype.", "evidence": ["c9", "c8", "c11"] },
+    "novelty": { "rating": 3, "why": "Early signal from the technical ecosystem: a Form D, patent publications and a directory listing, with no press found.", "evidence": ["c10", "c3"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 1, "blind": 1, "reason": "Same reading: front-end transistor metrology, adjacent to the 3D-stack bottleneck by analogy only." },
+    { "dimension": "moat", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Same rating; I add independent support (LBNL R&D 100 release, granted KLA X-ray metrology patents, UMich profile) that narrows what is only company-stated." },
+    { "dimension": "commercial", "first": null, "blind": null, "reason": "Same, but the Form D revenue box (USD 1-1M) should be recorded and asked about." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Same; earned on independent press about buyer pain, capped at 3 by the source dependency." },
+    { "dimension": "novelty", "first": 3, "blind": 3, "reason": "Same; earned, since nothing beyond a filing, patents and directory listings is public." }
+  ],
+  "countercaseCheck": "Close to the strongest. A sharper version adds the source problem: both filings are written around an accelerator light source, and the out-coupling filing takes harmonics off a beam whose fundamental continues on, which fits sharing a lithography FEL like xLight's. That FEL is still a government-backed prototype (NIST LOI, Dec 2025). So the tool's throughput case rests on fabs hosting a source class none host today, while Invisix ships a self-contained high-harmonic source with a tier-1 chipmaker behind it. And even if it works, it is front-end CD metrology on KLA's home turf, not the 3D-stack buried-defect problem Primary asks for.",
+  "verdict": "corrections",
+  "summary": "Gate and all six ratings match the first researcher exactly (1, 1, 3, null, 3, 3); timing 3 and novelty 3 are earned. Corrections: the Form D ticks a USD 1-1M revenue range that the record omits; the first patent publication is US 2026/0092883 A1 on 2 Apr 2026, not 13 Aug; Schumaker's KLA work is three families (two granted) in X-ray metrology. EDGAR full-text search works for \"yTools\"; only one Form D exists."
+}

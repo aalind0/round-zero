@@ -1,0 +1,96 @@
+{
+  "_about": "Coordinator choices for SPC.",
+  "phase": "final",
+  "snapshot": "2026-12-28",
+  "ready": [
+    "gallox-semiconductors",
+    "euqlid",
+    "lightfinder",
+    "archgen-labs",
+    "kernelize",
+    "hexaspec",
+    "fringe-metrology",
+    "deepsim",
+    "great-sky",
+    "quantum-metrology",
+    "brightlight-photonics",
+    "epitactic",
+    "topolight"
+  ],
+  "themes": {},
+  "excludedAfterProfile": {},
+  "raising": {
+    "gallox-semiconductors": {
+      "label": "Raising now",
+      "note": "Confirmed by the founder on 28 Dec 2026."
+    }
+  },
+  "checkSize": {
+    "text": "The SPC Founder Fellowship invests USD 400K for 7% upfront plus USD 600K guaranteed in the next round; SPC also writes larger seed checks, almost always after founders join as members.",
+    "url": "https://www.southparkcommons.com/news/f26-founder-fellowship",
+    "rule": "SPC can back (fellowship stage): under USD 1.5M of equity disclosed. Seed, member first: USD 1.5–8M. Past SPC's stage: more. Grants are not counted.",
+    "range": "Founder Fellowship check",
+    "bands": [
+      {
+        "below": 1500000,
+        "key": "open",
+        "note": "{total} raised so far, so a {range} (USD 400K for 7%) still fits."
+      },
+      {
+        "below": 8000000,
+        "key": "closed",
+        "label": "Seed, member first",
+        "note": "{total} raised: past the Fellowship, so SPC would come in at seed, which it prefers after founders join as members."
+      },
+      {
+        "below": null,
+        "key": "past",
+        "label": "Past SPC's stage",
+        "note": "{total} raised, past where SPC usually starts."
+      }
+    ]
+  },
+  "fundMath": null,
+  "betsReady": [],
+  "build": {
+    "about": "Lab teams SPC could bring in before they form a company, found by the same screen as the companies.",
+    "opportunities": [
+      {
+        "themeId": "sp-4",
+        "team": "UW SyFI Lab (Systems for Future Intelligence)",
+        "gap": "Checking correctness across chips is still almost all academic, and kernel startups keep turning into inference providers.",
+        "why": "AI-generated kernels that run across NVIDIA, AMD and AWS Trainium, plus diagnosis of silent numerical errors in LLM inference; picked in October 2026 for an NSF efficiency program.",
+        "watch": "A neutral layer only works if it stays neutral to every chip vendor."
+      },
+      {
+        "themeId": "sp-2",
+        "team": "Zhong Lab, University of Chicago PME (defect-engineered optical memory)",
+        "gap": "No eligible US company makes glass, ceramic or optical archive media; the startups are in Europe or past seed.",
+        "why": "Terabytes in a millimetre-scale crystal (2025 paper), and NSF I-Corps in 2026, the usual step before a company forms.",
+        "watch": "Lab stage: density shown in a paper, not in a product."
+      },
+      {
+        "themeId": "sp-1",
+        "team": "Berkeley power electronics group (Pilawa-Podgurski)",
+        "gap": "Power conversion at the package is mostly spoken for by startups past seed or outside the US.",
+        "why": "A 48 V to about 1 V regulator under the chip, with a UC patent application and a 2025 commercialization award.",
+        "watch": "Later-stage startups and incumbents already sell package-level power."
+      },
+      {
+        "themeId": "sp-1",
+        "team": "UCLA Yongjie Hu lab (boron arsenide)",
+        "gap": "Licensable new semiconductor materials for heat are rare.",
+        "why": "Boron arsenide, a semiconductor with very high thermal conductivity, patented and listed for licensing by UC.",
+        "watch": "Growing the crystal at scale is unsolved."
+      },
+      {
+        "themeId": "sp-4",
+        "team": "kvcached (UC Berkeley Sky Computing Lab)",
+        "gap": "Serving many models on the same GPUs still wastes memory.",
+        "why": "An open-source daemon that lets several LLMs share GPU memory on demand; it works with vLLM and SGLang.",
+        "watch": "Open source only; no company or commercialization step found."
+      }
+    ],
+    "openGaps": []
+  }
+}

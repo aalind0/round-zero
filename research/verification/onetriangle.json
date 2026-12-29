@@ -1,0 +1,118 @@
+{
+  "id": "onetriangle",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. Theme: adjacent to p2-6. Cross-model KV-cache transfer (small-model prefill, learned translation into a larger model's cache, decode on the large model) is a variant of KV-cache reuse and of the move-versus-recompute decision, and the vision page frames it as a communication layer between models. But the product is a per-request prefill accelerator, not a store or tier for agent state, so adjacent rather than direct. Geography: San Francisco on the YC profile, the archived TrustAI YC profile (2026-08-11) and CB Insights. Stage: USD 500K total. VCBacked calls it pre-seed (Sep 2026); CB Insights says 'Seed VC' and lists Rock Yard Ventures alongside Y Combinator. That matches YC's standard deal. EDGAR full-text search for \"OneTriangle\" restricted to Form D returned 0 hits, and EDGAR entity lookups for 'onetriangle' and 'trustai' returned 0. No priced round, acquisition or listing found. Dealroom was behind a bot check and not used. Portfolio: not in themes.json primaryPortfolio, not in compute100-private.json, not on Primary's infrastructure portfolio page (checked 2026-12-24), and a search for \"OneTriangle\" \"Primary Venture Partners\" returned nothing. Recency: YC S26, founded 2026; research notes run through Nov 2026. Dating the current product: the company was renamed from TrustAI, and YC's /companies/trustai now redirects. On 2026-07-13 trytrust.ai sold browser workflow automation. On 2026-07-22 TrustAI launched continuous compliance and governance for AI agents on SAP, Oracle and NetSuite (Founderland), and the YC profile still described that product on 2026-08-11 (Wayback). The company's own notes date the first cache-transfer experiment to 2026-08-09 (note 001). The first public, third-party-dated description is the Launch YC post of 2026-08-20. onetriangle.ai was first captured by the Wayback Machine on 2026-09-26. Open-source claims: the launch says the method is being upstreamed into vLLM and YC tags the company 'Open Source'. But there is no OneTriangle GitHub org or repository, the SDK is a wheel served from a Lambda Spaces URL behind an API key, and vLLM PR searches (titles with 'cross-model', and 'kv cache transfer' since May 2026) show nothing from the company. Team: the About page lists only the CEO. A search-result snippet from the CTO's personal site says she is returning to MIT after a year on OneTriangle. I could not open that page (Vercel deployment paused; no Wayback capture after 2026-07-13), so this is an unverified lead, not a fact. No instructions aimed at AI agents were seen on any page."
+  },
+  "newFacts": [
+    {
+      "statement": "On 2026-08-11 the YC profile at /companies/trustai was titled 'TrustAI: Continuous compliance and governance for agents on sensitive systems'. It described evals and pentests across six domains (data privacy, hallucinations, permission compliance, robustness, accountability, security), founded 2026 by Hannah Chung and Medha Venkatapathy, 3 employees, San Francisco. So the company's last product before KV-cache transfer was agent compliance, not workflow automation, and it was still the public description nine days before the KV-cache launch.",
+      "url": "https://web.archive.org/web/20260811230818/https://www.ycombinator.com/companies/trustai",
+      "publishedAt": "2026-08-11",
+      "independent": true
+    },
+    {
+      "statement": "Founderland reported that YC S26 startup TrustAI announced on 22 July 2026 a continuous compliance platform for AI agents on SAP S/4HANA, SAP ECC, Oracle and NetSuite. It had six risk domains, 51 tests, policy mapping to SOX, the EU AI Act, SOC 2 and ISO 42001, and an MCP gateway. Taken with the 13 July workflow-automation site, the company described three different products between mid-July and 20 August 2026.",
+      "url": "https://www.founderland.ai/articles/yc-backed-trustai-launches-ai-agent-governance-platform-for--mrvsmxy7",
+      "publishedAt": "2026-07-22",
+      "independent": true
+    },
+    {
+      "statement": "Research note 001, dated 2026-08-09, is the earliest cache-transfer note (Qwen3 0.6B to 1.7B on one H100; 85.1% chance-normalised task quality retained, 61% next-token agreement). It sits at /research/, not /blog/, so it predates the note 002 the record calls earliest.",
+      "url": "https://onetriangle.ai/research/kv-cache-transfer-v0",
+      "publishedAt": "2026-08-09",
+      "independent": false
+    },
+    {
+      "statement": "The company's About page lists only Hannah Chung (CEO); the CTO named on YC is not shown. The 4 Nov 2026 technical note is credited to Lily Sun and Medha Venkatapathy.",
+      "url": "https://onetriangle.ai/about",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "CB Insights: founded 2026, San Francisco, total raised USD 500K, stage 'Seed VC', investors Rock Yard Ventures and Y Combinator. It lists a 10 Sep 2026 news item headed 'OneTriangle launches inference cloud, cuts costs 20%'.",
+      "url": "https://www.cbinsights.com/company/onetriangle",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Cache-to-Cache (C2C), first posted 3 Oct 2025, uses a neural network to project and fuse a source model's KV cache into a target model's cache for direct communication between LLMs. That is published prior art for learned cross-model cache translation, ten months before OneTriangle's first note, and it also weakens the launch claim that this 'has never been done'. The record cites NVIDIA and DroidSpeak but not C2C.",
+      "url": "https://arxiv.org/abs/2510.03215",
+      "publishedAt": "2025-10-03",
+      "independent": true
+    },
+    {
+      "statement": "DroidSpeak's author list includes Yihua Cheng and Junchen Jiang of the UChicago group behind LMCache (Tensormesh, another p2-6 lead), so a funded p2-6 player already has published work on cross-LLM KV reuse.",
+      "url": "https://arxiv.org/abs/2411.02820",
+      "publishedAt": "2024-11-05",
+      "independent": true
+    },
+    {
+      "statement": "There is no public code. The SDK installs from a wheel hosted on a lambdaspaces.com URL and needs an API key supplied by the company. GitHub has no OneTriangle organisation (github.com/onetriangle returns 404), although YC tags the company 'Open Source'.",
+      "url": "https://onetriangle.ai/prefill-sdk",
+      "publishedAt": null,
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "YC profile: S26, founded 2026, team of 4, San Francisco, founders and roles as stated, the '10x' TTFT line, the five MIT engineers and Robert Shaw as adviser." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Launch post time stamp 2026-08-20. It has the 20% and 40% figures, the claim of beating NVIDIA's paper on KL divergence in two weeks, and the vLLM upstreaming line." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page shows a 12.6x peak speed-up at 32K, Ministral 3 3B to Mistral Medium 3.5 128B, labelled as measured." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Published 11/4/2026 by Lily Sun and Medha Venkatapathy. Supports the RoPE removal, ridge then KL training, rank-16 residuals, first token plus last k tokens computed natively, fragile strings and numbers, O(100) documents, tens of minutes to hours, and same or nearby GPU." },
+    { "sourceId": "src5", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Note 002 is dated August 10, 2026 and contains the 91.2% and 65% figures. But it is not the earliest note: note 001 (/research/kv-cache-transfer-v0) is dated August 9, 2026, so t3 needs correcting." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Note 015 is dated September 25, 2026. It has 187/192, an 82.6M-parameter translator, a 13.6 MB serialised cache, a separate receiver process, synthetic records and a 92-token prefix." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SDK 0.1.0 with aliases qwen3-8b and qwen3.8-27b; streaming only on 8B; API access on request." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Nine model pairs listed, plus dedicated endpoints, cloud GPUs or on-premises deployment, and a playground. No pricing shown." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Vision: 'communication layer between models'. Applications include sub-agent and inter-prompt routing. Nothing about storing state across sessions." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The 2026-07-13 capture shows TrustAI browser workflow automation (HubSpot, Gmail, Sheets). It is accurate for that date, but the company's next product, agent compliance (22 July to at least 11 August), is missing from the record." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Live /companies/trustai opens the OneTriangle profile." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SuperUROP 2025-2026, 'Optimizing the Muon Optimizer', supervisor Jacob Andreas, Physics and EECS." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 500K pre-seed, Sep 2026 (dated 10 Sep 2026), backed by Y Combinator. CB Insights adds Rock Yard Ventures as an investor." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "I ran \"OneTriangle\" with forms=D and EDGAR entity lookups for 'onetriangle' and 'trustai': all 0." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "VentureBeat, Ben Dickson, 2026-08-21. Reports 2.7 to 25 times faster than recomputing and up to 98% of target accuracy, on same-family pairs (Qwen3, Llama 3.1, Ministral 3, 3B to 70B). Frames the agentic model-handoff recompute as a major bottleneck." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "v1 submitted 5 Nov 2024. Same-architecture cross-LLM KV reuse. UChicago and Microsoft authors, including the LMCache group." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Four closed PRs (#19675 to #20168), all from 2025, before the company existed. My own 2026 'kv cache transfer' PR search found nothing from OneTriangle either." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Three unrelated 'OneTriangle' graphics repositories; github.com/onetriangle is 404." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "200 on 2026-07-13 and 2026-08-11, then 301 from 2026-09-26." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src2 and src4." },
+    { "claimId": "c2", "status": "company_reported", "note": "All three figures found as stated. The CEO's launch post on X (seen only in a search snippet, not opened) adds a fourth: 10.8x at 1M context." },
+    { "claimId": "c3", "status": "company_reported", "note": "Matches src6." },
+    { "claimId": "c4", "status": "company_reported", "note": "Matches src7 and src8." },
+    { "claimId": "c5", "status": "company_reported", "note": "Matches src4." },
+    { "claimId": "c6", "status": "verified", "note": "True but incomplete, and the countercase wording that follows from it is wrong. After the 13 July workflow-automation site, TrustAI launched continuous compliance and governance for AI agents on ERP systems (22 July). The YC profile still showed that product on 11 August. The KV-cache product first appears in company notes dated 9 August and publicly on 20 August. So the switch was from agent-compliance software, in August, and it was the second pivot in about five weeks." },
+    { "claimId": "c7", "status": "verified", "note": "SuperUROP page confirms it. But the CTO no longer appears on the company's About page, and an unverified search snippet says she is returning to MIT. The team claim needs re-checking." },
+    { "claimId": "c8", "status": "company_reported", "note": "Matches src1." },
+    { "claimId": "c9", "status": "inferred", "note": "Agree. Also, YC tags the company 'Open Source' yet the only distribution is a hosted wheel behind an API key." },
+    { "claimId": "c10", "status": "verified", "note": "Agree on USD 500K and no Form D. CB Insights names Rock Yard Ventures as a second investor, so 'no other investor found' should be updated." },
+    { "claimId": "c11", "status": "verified", "note": "Agree. Add C2C (arXiv 2510.03215, Oct 2025): learned cross-model KV projection, closer to OneTriangle's method than DroidSpeak." },
+    { "claimId": "c12", "status": "verified", "note": "VentureBeat's framing, written about NVIDIA's work, not about OneTriangle." },
+    { "claimId": "c13", "status": "inferred", "note": "Mostly right. There is a little more exposure: CB Insights and VCBacked profiles, a CB Insights news item (10 Sep 2026), Founderland coverage under the TrustAI name, and the CEO's launch post on X. Still no mainstream press." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 1, "why": "Adjacent. It reuses computed KV state across models instead of recomputing, but it is a per-request prefill accelerator with no storage, tiering or persistence of agent state. The agent-handoff use is a vision-page application, not shown.", "evidence": ["c1", "c3", "c4", "src9"] },
+    "moat": { "rating": 1, "why": "The method (layer correspondence, ridge or linear maps, KL distillation) closely tracks published work: NVIDIA's linear maps, C2C's learned projection and DroidSpeak. The claimed edge over NVIDIA is self-measured, and there is no public code or IP. Detailed notes show the approach works in small settings but not that it is differentiated.", "evidence": ["c1", "c2", "c3", "c11", "https://arxiv.org/abs/2510.03215"] },
+    "founder": { "rating": 1, "why": "Strong academic pedigree (MIT; CTO in an LLM post-training research programme), but no prior inference-systems or KV-cache work before August 2026. Two product pivots in about five weeks, and the CTO is absent from the About page (possible departure, unverified).", "evidence": ["c7", "c8", "https://web.archive.org/web/20260811230818/https://www.ycombinator.com/companies/trustai", "https://onetriangle.ai/about"] },
+    "commercial": { "rating": 1, "why": "Prototype only: hosted SDK 0.1.0, playground, API access on request. No named customer, pilot or design partner.", "evidence": ["c4", "c2"] },
+    "timing": { "rating": 2, "why": "Independent coverage of NVIDIA's research frames model-handoff recompute in multi-LLM agent workflows as a real cost. That is a plausible emerging need, but there is no buyer pain or adoption path shown for cross-model transfer specifically.", "evidence": ["c12", "c11"] },
+    "novelty": { "rating": 1, "why": "A YC batch company with a Launch YC post, Demo Day exposure, CB Insights and VCBacked profiles, Founderland coverage (as TrustAI) and an X launch. Widely announced to the investor audience, though not in mainstream press.", "evidence": ["c13", "https://www.cbinsights.com/company/onetriangle"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "moat", "first": 2, "blind": 1, "reason": "The first rating credits the 20+ notes as early evidence. I rate lower because C2C (Oct 2025), which the record does not cite, already does learned cross-family KV projection, and NVIDIA published linear maps. The approach is credible but not shown to be differentiated, and all numbers are self-reported." },
+    { "dimension": "founder", "first": 2, "blind": 1, "reason": "The first rating counts five months of focused cache-transfer work. The company actually moved through workflow automation (July) and agent compliance (22 July to at least 11 August) before KV transfer, so the focused work is about four months. The CTO, who wrote the technical note, no longer appears on the About page." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "novelty", "first": 2, "blind": 1, "reason": "YC S26 companies are seen by most seed investors through the directory and Demo Day. CB Insights, VCBacked and Founderland also cover it, which meets 'widely announced' rather than 'specialised publication only'." }
+  ],
+  "countercaseCheck": "The countercase is close but rests on a wrong fact: the team did not switch from TrustAI workflow software in July. A stronger version: the team described three products in about five weeks (browser workflow automation on 13 July; ERP agent compliance launched 22 July and still on the YC profile on 11 August; KV-cache transfer from 9 to 20 August). The CTO who co-wrote the technical work is no longer on the About page. And the core idea is published three times over (DroidSpeak by the LMCache group, C2C in October 2025, NVIDIA in August 2026), so the company holds neither a long-held thesis nor a defensible technique, and serving stacks can absorb the feature.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed (eligible), and every rating is within one point: moat, founder and novelty one lower, the rest equal. Correct the pivot history first: after the July workflow-automation site, TrustAI launched an agent-compliance product (22 July) and kept it on the YC profile until at least 11 August, so the KV-cache product dates from August, not July. Smaller fixes: note 001 (9 Aug) is the earliest cache-transfer note, CB Insights adds Rock Yard Ventures as an investor, C2C (Oct 2025) is uncited prior art, and the CTO's status needs re-checking."
+}

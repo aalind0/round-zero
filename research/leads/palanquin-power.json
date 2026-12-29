@@ -1,0 +1,920 @@
+{
+  "id": "palanquin-power",
+  "name": "Palanquin Power",
+  "kind": "company",
+  "aliases": [
+    "Palanquin Power, Inc. (Delaware corporation; registered in Colorado as a foreign corporation)"
+  ],
+  "website": "https://palanquinpower.com/",
+  "oneLine": "Rack power shelves that wire servers in series so converters only handle the mismatch, targeting 99%+ conversion efficiency.",
+  "hq": {
+    "city": "Golden",
+    "region": "CO",
+    "country": "US",
+    "sourceIds": [
+      "src2",
+      "src13",
+      "src1"
+    ]
+  },
+  "founded": {
+    "date": "2024-01-04",
+    "precision": "day",
+    "sourceIds": [
+      "src22",
+      "src14"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Michael Solomentsev",
+      "role": "Co-founder and CEO",
+      "background": "PhD in electrical and computer engineering, UT Austin (2023), in Alex Hanson's Power Electronics and Magnetics Group; dissertation on design and optimization of magnetic components for high-frequency power electronics. First-author papers at APEC, COMPEL, IEEE Transactions on Power Electronics and IEEE Open Journal of Power Electronics (2021 to 2023), including a 2023 differential power processing architecture for on-vehicle solar. UT Austin postdoc (January to July 2024) and NSF I-Corps national cohort; B.S. in ECE, Cornell (2019). DOE Lab-Embedded Entrepreneurship Program fellow at NREL West Gate from July 2024.",
+      "sourceIds": [
+        "src10",
+        "src9",
+        "src12",
+        "src7"
+      ]
+    },
+    {
+      "name": "Alex J. Hanson",
+      "role": "Co-founder and advisor",
+      "background": "Associate professor of electrical and computer engineering at UT Austin; B.E. Dartmouth (2014), S.M. and PhD MIT (2016, 2019). Research on high-frequency magnetics and component- and system-level power electronics. Co-inventor with Solomentsev on UT's granted differential power processing patent.",
+      "sourceIds": [
+        "src11",
+        "src1",
+        "src8"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-4",
+      "fit": "direct",
+      "mechanism": "Rack-stage conversion from a 400/800 V DC bus (or three-phase AC through a PFC front end) to the roughly 50 V server input, using differential power processing.",
+      "rationale": "Its NSF work targets the converter between 800 V DC distribution and the servers, a stage the theme names. It is a power shelf, not board or package conversion, and sits in the rack layer Primary says Vertiv, Schneider and Eaton own."
+    }
+  ],
+  "stage": {
+    "value": "grant-only",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src2",
+      "src16",
+      "src12"
+    ],
+    "note": "Non-dilutive only: NSF SBIR Phase I (USD 305K), DOE LEEP support through NREL West Gate and a Colorado Advanced Industries grant (the last two company-reported). No Form D and no equity round found. PitchBook lists the Colorado Venture Capital Authority as an investor with USD 250K raised; read as the Colorado grant (inferred) and listed as a diligence question."
+  },
+  "funding": [
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2024-07",
+      "precision": "month",
+      "investors": [
+        "DOE Lab-Embedded Entrepreneurship Program (NREL, now NLR, West Gate); the CEO's CV puts it at about USD 400K, not independently confirmed"
+      ],
+      "sourceIds": [
+        "src7",
+        "src12"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 250000,
+      "currency": "USD",
+      "date": "2025-05",
+      "precision": "month",
+      "investors": [
+        "Colorado Office of Economic Development, Advanced Industries grant (company-reported)"
+      ],
+      "sourceIds": [
+        "src1",
+        "src12"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 305000,
+      "currency": "USD",
+      "date": "2025-09-05",
+      "precision": "day",
+      "investors": [
+        "NSF SBIR Phase I, award 2528149"
+      ],
+      "sourceIds": [
+        "src2"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2014",
+      "precision": "year",
+      "title": "Series-stacked power delivery with isolated differential power conversion for data centers (Candan, Shenoy, Pilawa-Podgurski, INTELEC 2014)",
+      "url": "https://www.opencompute.org/documents/6372-emea25-overall-best-paper/",
+      "what": "Prior art that Palanquin's own OCP paper cites: series-stacked servers with differential converters were proposed for data centers a decade before the company. Founders are not authors.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "patent",
+      "date": "2019-02-22",
+      "precision": "day",
+      "title": "Princeton/UCSD provisional for converters serving series-stacked voltage domains (later US11870366B2, Chen and Pilawa-Podgurski)",
+      "url": "https://patents.google.com/patent/US11870366B2/en",
+      "what": "ARPA-E-funded academic patent family on power conversion for series-stacked domains, granted 2024-01-09. A neighbouring claim set Palanquin will have to design around or license.",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2021",
+      "precision": "year",
+      "title": "First APEC paper: current distribution in high-frequency transformers (Solomentsev and Hanson)",
+      "url": "https://sites.utexas.edu/hanson/publications/",
+      "what": "Start of the CEO's publication record in high-frequency magnetics, followed by APEC 2022 papers and a 2022 IEEE Open Journal of Power Electronics article.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2023",
+      "precision": "year",
+      "title": "Highly-Scalable Differential Power Processing Architecture for On-Vehicle Photovoltaics (Solomentsev and Hanson, COMPEL 2023)",
+      "url": "https://sites.utexas.edu/hanson/publications/",
+      "what": "The founders' differential power processing work, applied to solar cells rather than servers; the same year the CEO published on air-core magnetics in IEEE Transactions on Power Electronics.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "thesis",
+      "date": "2023-12",
+      "precision": "month",
+      "title": "PhD, UT Austin: Design and Optimization of Magnetic Components for High-Frequency Power Electronics (advisor Alex Hanson)",
+      "url": "https://sites.utexas.edu/hanson/alumni/",
+      "what": "CEO completes his doctorate; the lab's alumni page lists him as PhD 2023, then Palanquin Power.",
+      "sourceIds": [
+        "src10",
+        "src12"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "company_web",
+      "date": "2024-03-27",
+      "precision": "day",
+      "title": "palanquinpower.com first captured by the Wayback Machine (empty directory)",
+      "url": "https://web.archive.org/web/20240327230641/https://palanquinpower.com/",
+      "what": "Earliest trace of the company name. By February 2025 the site carried today's text: rack-level conversion, UT Austin spinout, NREL support.",
+      "sourceIds": [
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "patent",
+      "date": "2024-05-08",
+      "precision": "day",
+      "title": "UT provisional for a scalable, buffered differential power processing architecture (Hanson, Solomentsev, Molina)",
+      "url": "https://patents.google.com/patent/US12731999B2/en",
+      "what": "Priority date of the patent later granted as US12731999B2, assigned to the University of Texas System.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "program",
+      "date": "2024-07-15",
+      "precision": "day",
+      "title": "DOE Lab-Embedded Entrepreneurship Program: Solomentsev joins NREL West Gate (Efficient Power Processing for Data Centers)",
+      "url": "https://swicorps.org/2024/07/palanquin-power-recognized-by-u-s-department-of-energys-lab-embedded-entrepreneurship-program/",
+      "what": "First public company-formation signal: one of six West Gate fellows, listed from Austin, Texas, for data-center power processing.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "grant",
+      "date": "2024-08",
+      "precision": "month",
+      "title": "UT Proof of Concept award to the Hanson lab for Palanquin's technology (company-reported)",
+      "url": "https://palanquinpower.com/",
+      "what": "University money to the lab, not the company, per the company's news list.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "program",
+      "date": "2025-04-04",
+      "precision": "day",
+      "title": "Best Early Venture, 2025 NREL Industry Growth Forum",
+      "url": "https://www.nlr.gov/news/detail/press/2025/news-release-2025-nrel-industry-growth-forum-celebrates-30-years-unlocks-value-for-attendees",
+      "what": "An investor panel picked it from 52 pitching companies (247 applicants).",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "talk",
+      "date": "2025-04-29",
+      "precision": "day",
+      "title": "Best Overall paper, Future Technologies Symposium, 2025 OCP EMEA Summit (Dublin, 29-30 April)",
+      "url": "https://www.opencompute.org/events/past-events/2025-ocp-emea-summit",
+      "what": "OCP lists the CEO's paper on differential power processing for rack-level conversion as the symposium's overall winner. The paper pitches a drop-in replacement for ORv3 power shelves.",
+      "sourceIds": [
+        "src5",
+        "src4"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "grant",
+      "date": "2025-05",
+      "precision": "month",
+      "title": "Colorado Advanced Industries grant (company-reported, USD 250K per the CEO's CV)",
+      "url": "https://palanquinpower.com/",
+      "what": "State non-dilutive funding.",
+      "sourceIds": [
+        "src1",
+        "src12"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "filing",
+      "date": "2025-05-22",
+      "precision": "day",
+      "title": "Palanquin Power, Inc. (Delaware) registers in Colorado as a foreign corporation",
+      "url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&nameTyp=ENT&masterFileId=20251245765&entityId2=20251245765&fileId=20251566399&srchTyp=ENTITY",
+      "what": "State record confirms a Delaware corporation with its principal office in Golden, CO, in good standing.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "program",
+      "date": "2025-07-16",
+      "precision": "day",
+      "title": "Named to DEIC Hyperscaled, a data-center accelerator",
+      "url": "https://dominnovation.com/news/dominion-energy-innovation-center-announces-2025-hyperscaled-program-participants/",
+      "what": "Dominion Energy Innovation Center's 2025 data-center track, six companies.",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "grant",
+      "date": "2025-09-05",
+      "precision": "day",
+      "title": "NSF SBIR Phase I: Ultra-Efficient Data Center Power Conversion (USD 305,000)",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2528149",
+      "what": "Two thrusts: a three-phase AC PFC front end and fault-tolerant converters for high-voltage DC buses. The abstract says differential power processing had never been deployed at kilowatt scale.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "press",
+      "date": "2025-10-15",
+      "precision": "day",
+      "title": "Named in Cleantech Group's 2025 50 to Watch (energy-efficient compute)",
+      "url": "https://cleantech.com/release/despite-global-headwinds-innovation-thrives-in-the-2025-cleantech-50-to-watch/",
+      "what": "Listed with Gallox, SEMRON and Neuralwatt as examples of compute-efficiency companies.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "program",
+      "date": "2026-08-03",
+      "precision": "day",
+      "title": "NLR West Gate profile updated: bench scale, building a full-power demonstrator",
+      "url": "https://www.nlr.gov/west-gate/michael-solomentsev-data-center-power-conversion",
+      "what": "Status listed as bench scale; seeking industry mentors, funding and strategic partnerships; markets named are hyperscale and containerized data centers.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "patent",
+      "date": "2026-09-08",
+      "precision": "day",
+      "title": "US12731999B2 granted to the University of Texas System (Scalable, buffered differential power processing architecture)",
+      "url": "https://patents.google.com/patent/US12731999B2/en",
+      "what": "Granted patent naming both co-founders. Its examples are mostly solar strings, with data-center UPS named as an application.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "product",
+      "date": "2026-10-19",
+      "precision": "day",
+      "title": "NSF project outcomes report: 8+ kW, 98.5%+ efficient DPP testbed with real servers",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2528149",
+      "what": "PI-submitted report: hardware converts a 400/800 V DC bus to 50 V for a series stack of real servers, ran stably under dynamic load, and is, to the company's knowledge, the highest-power DPP system built; UT built a new PFC topology as subawardee.",
+      "sourceIds": [
+        "src2"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "NSF SBIR (Awards API)",
+    "query": "\"data center\" AND \"power conversion\" (awards since 2024)",
+    "url": "https://api.nsf.gov/services/v1/awards/2528149.json",
+    "signalType": "grant",
+    "signalDate": "2025-09-05",
+    "precision": "day",
+    "note": "Surfaced by the NSF award keyword scan in the p2-4 discovery pass. The earliest public signal came 14 months earlier: the DOE LEEP cohort announcement of 15 July 2024, which listed Solomentsev (Austin, Texas) for data-center power processing."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Connects servers in series and gives each a small differential converter that processes only the power difference between servers, so most power reaches loads without conversion. The company claims 99%+ rack conversion efficiency against 95-97% for OCP-standard power supplies, using silicon parts; the paper's 99.5% is a worked example (converters assumed 95% efficient), not a measurement.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src3",
+        "src1"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "position in the power chain",
+      "statement": "Sits at the rack stage: its hardware converts a 400/800 V DC distribution bus (or three-phase AC through a new PFC front end) to the roughly 50 V server input, as a drop-in replacement for ORv3 power shelves. It does not address board-level or in-package conversion.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src4"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "prototype",
+      "statement": "The PI's NSF outcomes report (October 2026) describes an experimental testbed with real servers that delivered 8+ kW at 98.5%+ efficiency and stayed stable under dynamic server loads; the company calls it the highest-power DPP system built. No one outside the company has confirmed it: no paper, talk or third-party test was found, and NLR's August 2026 page still says bench scale. The measured 98.5% is below the company's own 99%+ claim.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src12"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "maturity",
+      "statement": "NLR's West Gate profile (updated August 2026) lists the technology as bench scale, with a full-power demonstrator under development with NLR power electronics engineers.",
+      "status": "verified",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "recognition",
+      "statement": "OCP lists the CEO's paper as Best Overall winner of the Future Technologies Symposium at the 2025 OCP EMEA Summit (29-30 April 2025).",
+      "status": "verified",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "recognition",
+      "statement": "Won Best Early Venture at the 2025 NREL Industry Growth Forum, judged by investors from 52 pitching companies.",
+      "status": "verified",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "funding",
+      "statement": "Holds NSF SBIR Phase I award 2528149 (USD 305,000, awarded 5 September 2025, running to March 2027), the only federal award found in NSF and USAspending records.",
+      "status": "verified",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "funding",
+      "statement": "The CEO reports about USD 1M of non-dilutive funding in total: DOE LEEP/West Gate (about USD 400K), NSF SBIR (USD 305K) and a Colorado Advanced Industries grant (USD 250K).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src12",
+        "src1"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "stage",
+      "statement": "EDGAR full-text search for Form D filings mentioning \"Palanquin\" returned no results on 24 December 2026, and no equity round was found in any source. PitchBook shows only accelerator entries and a grant, but lists the Colorado Venture Capital Authority among its investors with USD 250K raised; that matches the company-reported USD 250K Colorado Advanced Industries grant, so we read it as the grant (inferred).",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src24"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "team",
+      "statement": "The CEO earned his UT Austin PhD in 2023 in Hanson's power electronics and magnetics group, with first-author papers in APEC, COMPEL, IEEE Transactions on Power Electronics and IEEE Open Journal of Power Electronics, including a 2023 DPP architecture for solar.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "team",
+      "statement": "Co-founder Alex Hanson is a UT Austin associate professor (MIT PhD 2019) working on high-frequency magnetics; the company lists him as co-founder and advisor, not as an operator.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src1"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "IP",
+      "statement": "US12731999B2 (Scalable, buffered differential power processing architecture; priority 2024-05-08; granted 2026-09-08) names Hanson, Solomentsev and Molina as inventors and is assigned to the University of Texas System.",
+      "status": "verified",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "IP",
+      "statement": "Inferred: the OCP paper refers to Palanquin's patented advances to DPP, and the UT patent names both founders, so a UT license is likely; no license record or tech-transfer listing was found to confirm it or its exclusivity.",
+      "status": "inferred",
+      "sourceIds": [
+        "src4",
+        "src8"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "prior art",
+      "statement": "Differential power processing for series-stacked data-center loads predates the company. Pilawa-Podgurski's group published it in 2014, and a 2017 Illinois M.S. thesis in that group reached 98.99% on four real Dell servers (about 480 W), above Palanquin's measured 98.5%, which makes the 8 kW testbed a scale step rather than an efficiency first. Princeton presented series-stacked rack power delivery at OCP in 2019, and Princeton and UCSD hold a granted 2024 patent on converters for series-stacked voltage domains, which the examiner cited against UT's patent.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src18",
+        "src25",
+        "src26",
+        "src8"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "timing",
+      "statement": "NVIDIA announced (May 2025) an 800 VDC architecture for 1 MW racks from 2027, with Delta, Flex, LiteOn and Megmeet as power-system partners; its reference rack takes 800 V directly and does DC/DC conversion inside the rack down to 12 V for GPUs.",
+      "status": "verified",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "thesis",
+      "statement": "Primary's theme text says the rack layer belongs to Vertiv, Schneider and Eaton, and singles out high-ratio, high-density conversion at the package as the prize.",
+      "status": "verified",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "exposure",
+      "statement": "Public exposure is limited to specialized venues: OCP's symposium award, NREL's investor forum, Cleantech Group's 2025 50 to Watch list, Dominion Energy's accelerator cohort release and a PitchBook profile. No funding press or mainstream coverage found.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src6",
+        "src19",
+        "src23",
+        "src24"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "commercial",
+      "statement": "Inferred from absence: no named customer, pilot, hyperscaler or OEM evaluation, design partner or LOI appears in any source read; NLR lists the company as seeking funding and strategic partnerships, and the CEO reports 100+ I-Corps customer interviews in the data-center market.",
+      "status": "inferred",
+      "sourceIds": [
+        "src3",
+        "src12"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "competition",
+      "statement": "Incumbents are funded for the same stage: a December 2026 PowerAmerica/DOE award backs ABB's modular DC-DC power supplies that step 1500 V (800 V-compatible) facility DC down for AI data-center racks.",
+      "status": "verified",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "registration",
+      "statement": "Palanquin Power, Inc. is a Delaware corporation founded 4 January 2024 (SAM registration) and registered in Colorado on 22 May 2025, with its principal office in Golden, CO; NSF lists the same Golden address as the award's place of performance.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src2",
+        "src22"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "program",
+      "statement": "Dominion Energy Innovation Center named Palanquin Power among six companies in its 2025 Hyperscaled data-center accelerator track (16 July 2025), describing it as a UT Austin spin-out.",
+      "status": "verified",
+      "sourceIds": [
+        "src23"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 2,
+        "claimIds": [
+          "c2",
+          "c3",
+          "c15",
+          "c16"
+        ],
+        "why": "Plausible match to the theme's bottleneck (energy lost at each conversion step on the way from an 800 V bus): it replaces the rack power shelf, the layer Primary's own text calls incumbent territory, rather than the package-level conversion it names as the prize, and NVIDIA's 800 V reference rack drops the 50 V shelf stage."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c3",
+          "c12",
+          "c13",
+          "c14"
+        ],
+        "why": "Credible architecture with an 8 kW prototype (company-reported) and a granted UT patent naming both founders; the license is unconfirmed, the idea has been public since 2014 (Illinois) and 2019 (Princeton at OCP), and a 2017 Illinois demo on real servers already beat its measured efficiency."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c10",
+          "c11"
+        ],
+        "why": "Directly relevant PhD and papers in high-frequency magnetics and DPP, plus a strong faculty co-founder; no product-shipping or data-center industry experience on the team."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c3",
+          "c4",
+          "c18"
+        ],
+        "why": "A working bench prototype on real servers; no pilot, hyperscaler or OEM evaluation, design partner or LOI. Awards and grants are not commercial validation."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c15",
+          "c19"
+        ],
+        "why": "Plausible emerging need: 800 VDC racks from 2027 reopen rack power design, but whether a 50 V shelf survives depends on the topology (NVIDIA converts to 12 V in the rack, ABB keeps a 50 V bus), and incumbents are already funded for the same stage."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c17"
+        ],
+        "why": "Known only through specialized venues (OCP, NREL's forum, Cleantech 50 to Watch); no funding press."
+      }
+    },
+    "whyNow": "Its NSF outcomes report (19 October 2026) claims an 8 kW, 98.5%-efficient series-stacked server testbed, a month after UT's patent on the architecture was granted, as 800 VDC racks arrive from 2027.",
+    "pitch": "A UT Austin spinout that wires servers in series so the rack's converters only handle the mismatch between them, aiming for 99%+ conversion efficiency from an 800 V DC bus to the server using cheap silicon. It is grant-funded and at bench scale, won OCP's 2025 best paper and reports an 8 kW, 98.5% prototype on real servers.",
+    "countercase": "The only measured result, 98.5%+ at 8 kW and reported by the PI, is below the company's own 99%+ claim and below a 2017 Illinois demo on real Dell servers (98.99%), so the edge over 95-97% shelves is 1.5 to 3.5 points, not the 99.5% headline. The architecture has been in front of OCP since Princeton's 2019 paper and the granted patent belongs to UT with no evidenced license, so a hyperscaler wanting series stacking could license it or ask its shelf vendor (Delta, LiteOn, Flex) without Palanquin. And whether any 50 V shelf survives depends on which 800 V topology wins: NVIDIA removes it, ABB keeps it.",
+    "diligenceQuestions": [
+      "What happens to the series stack when one server faults, is hot-swapped or idles while its neighbours run flat out, and what did the 8 kW testbed show on that?",
+      "Does Palanquin hold an exclusive license to UT's patent US12731999B2, has it checked freedom to operate against Princeton and UCSD's series-stacked converter patent, and what is the Colorado Venture Capital Authority's role on its cap table?",
+      "Is the first product an ORv3 50 V shelf replacement or a stage inside 800 VDC racks, and which hyperscaler, ODM or shelf maker has seen the hardware?"
+    ],
+    "killCriteria": [
+      "No hyperscaler, ODM or shelf maker will evaluate series-stacked servers on safety or serviceability grounds.",
+      "800 VDC reference designs settle on tray-level conversion, leaving no shelf stage to replace.",
+      "The company has no rights to the UT patent, or the Princeton/UCSD patent blocks the approach."
+    ],
+    "competitors": [
+      "Delta, LiteOn, Flex and Megmeet (rack power shelves; NVIDIA 800 VDC power partners)",
+      "Vertiv, Schneider Electric and Eaton (rack and row power systems)",
+      "ABB (modular DC-DC power-supply racks for 1500/800 V DC)",
+      "Infineon, Navitas and Texas Instruments (silicon and reference designs for 800 V-to-rack conversion)",
+      "Vicor (high-ratio DC-DC modules)",
+      "Princeton and Berkeley DPP groups, which could license or spin out the same idea"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://palanquinpower.com/",
+      "title": "Palanquin Power home page (mission, team, news)",
+      "publisher": "Palanquin Power",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2528149",
+      "title": "SBIR Phase I: Ultra-Efficient Data Center Power Conversion (award 2528149, with PI project outcomes report)",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2025-09-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://www.nlr.gov/west-gate/michael-solomentsev-data-center-power-conversion",
+      "title": "Michael Solomentsev: Efficient Power Conversion for Data Centers (West Gate profile)",
+      "publisher": "National Laboratory of the Rockies (formerly NREL)",
+      "publishedAt": "2026-08-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://www.opencompute.org/documents/6372-emea25-overall-best-paper/",
+      "title": "Differential Power Processing for Ultra-Efficient Rack Level Power Conversion (Solomentsev, OCP EMEA 2025 FTS paper)",
+      "publisher": "Open Compute Project (author: Palanquin Power)",
+      "publishedAt": "2025-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.opencompute.org/events/past-events/2025-ocp-emea-summit",
+      "title": "2025 OCP EMEA Summit: Future Technologies Symposium papers and winners",
+      "publisher": "Open Compute Project",
+      "publishedAt": "2025-04-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://www.nlr.gov/news/detail/press/2025/news-release-2025-nrel-industry-growth-forum-celebrates-30-years-unlocks-value-for-attendees",
+      "title": "2025 NREL Industry Growth Forum Celebrates 30 Years, Unlocks Value for Attendees",
+      "publisher": "NREL (now NLR)",
+      "publishedAt": "2025-04-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://swicorps.org/2024/07/palanquin-power-recognized-by-u-s-department-of-energys-lab-embedded-entrepreneurship-program/",
+      "title": "Palanquin Power Recognized by U.S. Department of Energy's Lab-Embedded Entrepreneurship Program",
+      "publisher": "Southwest I-Corps (reposting the DOE LEEP cohort announcement)",
+      "publishedAt": "2024-07-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://patents.google.com/patent/US12731999B2/en",
+      "title": "US12731999B2: Scalable, buffered differential power processing architecture",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2026-09-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://sites.utexas.edu/hanson/publications/",
+      "title": "Publications, Power Electronics and Magnetics Group",
+      "publisher": "University of Texas at Austin",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://sites.utexas.edu/hanson/alumni/",
+      "title": "Alumni, Power Electronics and Magnetics Group",
+      "publisher": "University of Texas at Austin",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://ece.utexas.edu/people/faculty/alex-j-hanson",
+      "title": "Alex J. Hanson, faculty profile",
+      "publisher": "UT Austin Electrical and Computer Engineering",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://www.msolomentsev.com/MSolomentsevCV_2026.pdf",
+      "title": "Michael Solomentsev CV (2026)",
+      "publisher": "Michael Solomentsev",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://www.coloradosos.gov/biz/BusinessEntityDetail.do?quitButtonDestination=BusinessEntityResults&nameTyp=ENT&masterFileId=20251245765&entityId2=20251245765&fileId=20251566399&srchTyp=ENTITY",
+      "title": "Palanquin Power, Inc., business entity record 20251245765",
+      "publisher": "Colorado Secretary of State",
+      "publishedAt": "2025-05-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://web.archive.org/cdx/search/cdx?url=palanquinpower.com&output=json&limit=10&fl=timestamp,original,statuscode",
+      "title": "Wayback Machine capture index for palanquinpower.com",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://web.archive.org/web/20250227140927/https://palanquinpower.com/",
+      "title": "palanquinpower.com, Wayback capture of 27 February 2025",
+      "publisher": "Internet Archive",
+      "publishedAt": "2025-02-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Palanquin%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Palanquin\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/",
+      "title": "NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories",
+      "publisher": "NVIDIA Technical Blog",
+      "publishedAt": "2025-05-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://patents.google.com/patent/US11870366B2/en",
+      "title": "US11870366B2: System and method for power converter interfacing with multiple series-stacked voltage domains (Princeton, UCSD)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2024-01-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://cleantech.com/release/despite-global-headwinds-innovation-thrives-in-the-2025-cleantech-50-to-watch/",
+      "title": "Despite Global Headwinds, Innovation Thrives in the 2025 Cleantech 50 to Watch",
+      "publisher": "Cleantech Group",
+      "publishedAt": "2025-10-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+      "title": "Primary's Call for Compute Startups (section 4: power delivery, from the grid to a transistor)",
+      "publisher": "Primary Venture Partners",
+      "publishedAt": "2026-11-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+      "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2026-12-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.highergov.com/awardee/palanquin-power-inc-811530053/",
+      "title": "Palanquin Power Inc, SAM registration data",
+      "publisher": "HigherGov (from SAM.gov)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://dominnovation.com/news/dominion-energy-innovation-center-announces-2025-hyperscaled-program-participants/",
+      "title": "Dominion Energy Innovation Center announces 2025 Hyperscaled program participants",
+      "publisher": "Dominion Energy Innovation Center",
+      "publishedAt": "2025-07-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://pitchbook.com/profiles/company/756964-09",
+      "title": "Palanquin Power company profile",
+      "publisher": "PitchBook",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://ideals.illinois.edu/items/103649",
+      "title": "Series-stacked differential power processing for data-center servers (M.S. thesis, Yizhe Zhang)",
+      "publisher": "University of Illinois (IDEALS)",
+      "publishedAt": "2017-07-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://swh.princeton.edu/~minjie/files/ping_ocp19_paper.pdf",
+      "title": "A 99.7% efficient series-stacked architecture for rack-level power delivery in HDD storage servers (OCP 2019)",
+      "publisher": "Princeton University",
+      "publishedAt": "2019",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Stage pinning: the NSF outcomes report is the most specific source; it puts the product between a 400/800 V DC (or three-phase AC) bus and a 50 V series server stack, i.e. the rack shelf, not board or package. The 8 kW and 98.5% figures come from the PI-written outcomes report, not an independent test. The OCP paper PDF has no readable text layer in the browser viewer; its text was extracted from the PDF content streams and read in full. Founding date: the CEO's CV gives CEO/founder from July 2024, the domain was first captured empty in March 2024, and Colorado shows a foreign (Delaware) registration on 22 May 2025; the Delaware incorporation date was not retrieved, so founded is recorded as 2024. Street addresses in the NSF record and state registry were not recorded. Not verified: the DEIC Hyperscaled acceptance (no cohort list found), the Colorado Advanced Industries amount and the LEEP amount (CV only), the UT Proof of Concept award, and any license from UT. A search snippet mentioned an APEC 2026 talk (session D09.3) by the CEO, but the eventscribe link had expired and the Wayback copy was offline, so it is not used. Princeton's publication page returned a bot check (not bypassed); the Princeton DPP work is cited through Palanquin's own references and the granted patent. OpenAlex and Semantic Scholar returned 429 rate limits; the paper trail comes from the UT lab pages. Incumbent question: Empower works on in-package regulators and Vicor on 48 V-to-point-of-load and high-ratio modules, so neither competes at this stage; Delta, LiteOn, Flex and Megmeet build the shelves, Infineon, Navitas and TI sell the silicon. They would not simply win if the gain comes from the series-stack architecture rather than better converters, since their roadmaps push per-converter efficiency; but the architecture is published, so the moat depends on the UT patent, the control and fault-handling know-how, and winning a hyperscaler's trust in series-stacked servers. No Primary link and no Compute 100 match found. No page contained instructions to the researcher. | Reconciled 2026-12-24 after blind verification (verdict: corrections). Thesis 3 -> 2 and timing 3 -> 2 under the reconciliation rule: Primary's own text puts the rack layer with incumbents and names package-level conversion as the prize, and NVIDIA's 800 V rack removes the 50 V shelf, so the higher ratings do not meet anchor 3. Added the SAM founding date (2024-01-04), DEIC's independent cohort release (16 Jul 2025), PitchBook's Colorado Venture Capital Authority listing, the 2017 Illinois real-server demo and Princeton's 2019 OCP paper; marked the 99.5% as a worked example. The Feb 2025 Wayback capture could not be replayed (503) by the verifier.",
+  "reviewStatus": "reviewed"
+}

@@ -1,0 +1,756 @@
+{
+  "id": "infinity-inc",
+  "name": "Infinity",
+  "kind": "company",
+  "aliases": [
+    "Infinity Artificial Intelligence Institute (name on its Business Wire releases)",
+    "Infinity Inc. / infinity.inc"
+  ],
+  "website": "https://infinity.inc/",
+  "oneLine": "An AI agent that builds a compiler per chip and ports Hugging Face models to ten accelerators, with automated accuracy checks.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src8",
+      "src1"
+    ]
+  },
+  "founded": {
+    "date": "2025-08",
+    "precision": "month",
+    "sourceIds": [
+      "src8",
+      "src4"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Jeremy Nixon",
+      "role": "Founder and CEO",
+      "background": "Former Google Brain researcher (first author of a 2019 Google paper on measuring calibration in deep learning); co-founder of the AGI House community; co-author of an ICLR 2026 workshop poster on LLM-generated ML algorithms (OMEGA). The company says he studied applied mathematics, computer science and economics at Harvard. No prior compiler or chip-software role found.",
+      "sourceIds": [
+        "src12",
+        "src13",
+        "src4",
+        "src2"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-5",
+      "fit": "direct",
+      "mechanism": "Cross-hardware compiler from model to any accelerator, with AI-generated kernels and numerical verification on each chip.",
+      "rationale": "Ignition claims one system that maps a new chip in hours and then lowers any Hugging Face model onto it, with determinism, numerical-fidelity and token-parity checks before results count. That is the most literal version of a neutral compiler from any model to any chip; it does not yet route requests across hardware."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src4",
+      "src5"
+    ],
+    "note": "USD 15M seed at a USD 100M post-money valuation, announced 2026-07-20. Below the USD 20M cap, so novelty is not capped by rule. No priced Series A found. No Form D found on EDGAR under Infinity Artificial Intelligence Institute or Infinity Inc."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 15000000,
+      "currency": "USD",
+      "date": "2026-07-20",
+      "precision": "day",
+      "investors": [
+        "Touring Capital (described by SiliconANGLE as the main participant)",
+        "Principal Venture Partners (Palo Alto; not Primary Venture Partners)",
+        "unnamed angels from OpenAI, Anthropic and chip companies",
+        "Jeremy Nixon"
+      ],
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src8"
+      ],
+      "note": "Valuation USD 100M; SiliconANGLE and the release call it post-money, TechCrunch gives only the valuation. Lead not stated in plain terms."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2019-04-02",
+      "precision": "day",
+      "title": "Measuring Calibration in Deep Learning (Nixon et al., Google Brain; arXiv 1904.01685, CVPR 2019 workshop)",
+      "url": "https://arxiv.org/abs/1904.01685",
+      "what": "The founder's best-known research paper, on uncertainty metrics for classifiers. Shows ML research depth, not compiler work.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "company_web",
+      "date": "2025-08",
+      "precision": "month",
+      "title": "Company founded in San Francisco (per its own releases)",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-22-infinity-unveils-ignition-the-first-universal-model-compiler-bringing-any-ai-model-to-any-ai-chip-from-day-zero",
+      "what": "Infinity's boilerplate gives August 2025 as the founding date; TechCrunch says it launched in 2025.",
+      "sourceIds": [
+        "src8",
+        "src4"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "product",
+      "date": "2026-03",
+      "precision": "month",
+      "title": "Case study: generated inference engine beats vLLM on Qwen3-8B (reached the Hacker News front page)",
+      "url": "https://infinity.inc/research/qwen3-optimization",
+      "what": "An agent-written engine ran Qwen3-8B in FP8 on one H100 up to 34.3% faster than vLLM 0.13 on a decode-heavy load. Commenters asked for correctness evidence; the team said third-party verification was planned and the code was not open.",
+      "sourceIds": [
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "product",
+      "date": "2026-04",
+      "precision": "month",
+      "title": "Igniting d-Matrix: matmuls at 90%+ of peak in 10 hours, Qwen3 end to end in 10 days",
+      "url": "https://infinity.inc/",
+      "what": "First non-GPU bring-up, on d-Matrix's in-memory-compute Corsair card (company-reported timing).",
+      "sourceIds": [
+        "src1",
+        "src5"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2026-04-29",
+      "precision": "day",
+      "title": "OMEGA: Optimizing Machine learning by Evaluating Generated Algorithms (Singh and Nixon; ICLR 2026 Workshop on AI with Recursive Self-Improvement)",
+      "url": "https://iclr.cc/virtual/2026/10018740",
+      "what": "Workshop poster on LLM-generated classifiers; the company site lists it as an ICLR 2026 paper. Shows the founder's 'automated invention' thread, not compiler results.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "press",
+      "date": "2026-07-20",
+      "precision": "day",
+      "title": "USD 15M seed at USD 100M post-money (TechCrunch, SiliconANGLE)",
+      "url": "https://techcrunch.com/2026/07/20/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers/",
+      "what": "Names d-Matrix as a customer, 26 staff, gain-share pricing, and company-reported ARR in the millions.",
+      "sourceIds": [
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "customer",
+      "date": "2026-07-22",
+      "precision": "day",
+      "title": "d-Matrix blog: Advancing Full-Model AI Inference on Corsair with Infinity",
+      "url": "https://www.d-matrix.ai/advancing-full-model-ai-inference-on-corsair-with-infinity/",
+      "what": "The chip vendor confirms the joint work that took Qwen3 to complete, stateful inference on Corsair.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "press",
+      "date": "2026-08-13",
+      "precision": "day",
+      "title": "Business Wire: Infinity's agentic tools get AI chips inference-ready in days",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-8-13-infinitys-agentic-tools-get-ai-chips-inference-ready-in-days",
+      "what": "Describes the Corsair mapping (pipeline, tensor, head and batch parallelism), its memory compiler and sanitizer, and quotes d-Matrix's CEO.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "product",
+      "date": "2026-10",
+      "precision": "month",
+      "title": "Autoresearch result with HP: twice the concurrent agents for Nemotron 3 Super on HP ZGX Fury",
+      "url": "https://infinity.inc/autoresearch",
+      "what": "First result on a third party's workstation, with a quote from an HP division president on Infinity's page.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "hire",
+      "date": "2026-10-23",
+      "precision": "day",
+      "title": "Hires an inference engineer from Meta Superintelligence Labs and a CUDA educator",
+      "url": "https://www.financialcontent.com/article/publisher/Infinity%20Artificial%20Intelligence%20Institute",
+      "what": "Adds custom-AI-chip systems and GPU-kernel experience to the team.",
+      "sourceIds": [
+        "src14",
+        "src2"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2026-12-02",
+      "precision": "day",
+      "title": "Up to 3.9x faster Nemotron 3.5 Super VL on NVIDIA DGX Station for Windows (GTC Washington)",
+      "url": "https://www.financialcontent.com/article/publisher/Infinity%20Artificial%20Intelligence%20Institute",
+      "what": "Company-measured speedup over vLLM with speculative decoding; an NVIDIA senior director is quoted on Infinity's page.",
+      "sourceIds": [
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "press",
+      "date": "2026-12-17",
+      "precision": "day",
+      "title": "SiliconANGLE: Infinity announces Ignition, a universal model compiler (9 chips)",
+      "url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+      "what": "Lists nine chips and per-chip model counts, all company-reported.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "product",
+      "date": "2026-12-22",
+      "precision": "day",
+      "title": "Launches Ignition compiler across 10 chips, 1,100+ model-chip deployments (company figures)",
+      "url": "https://infinity.inc/research/universal-compiler",
+      "what": "Claims chip bring-up in 1.6 to 3.2 hours, new models in minutes, and a verification gate (determinism, numerical fidelity, negative controls, token parity). Site now calls the compiler patented.",
+      "sourceIds": [
+        "src8",
+        "src3"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch then SiliconANGLE",
+    "query": "startup compiler run any model on any accelerator AMD NVIDIA TPU raises seed 2026",
+    "url": "https://siliconangle.com/2026/07/20/infinity-raises-15m-run-ai-inference-chipset/",
+    "signalType": "funding",
+    "signalDate": "2026-07-20",
+    "precision": "day",
+    "note": "Surfaced through funding press, not the technical trail. The earliest public technical signal found is the March 2026 vLLM case study that reached the Hacker News front page."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Ignition profiles a chip, builds a bare-metal compiler, kernels and runtime for it, then lowers Hugging Face models onto it. The company claims 10 chips (B300, H100, MI300X, Trainium2, TPU v6e, d-Matrix Corsair, Tenstorrent Blackhole, Axelera Metis, Qualcomm Snapdragon, Kneron KL730), chip bring-up in 1.6 to 3.2 hours and more than 1,100 cumulative model-chip deployments.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src8",
+        "src6"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "validation",
+      "statement": "d-Matrix's own blog (22 July 2026) confirms that the two teams took Qwen3 from tensor-parallel matrix operations to complete, stateful inference on Corsair; it attributes the hours-and-days timing to Infinity. d-Matrix's CEO is quoted in Infinity's August release saying models ran on Corsair in days.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src7"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "correctness",
+      "statement": "Infinity says it builds bit-for-bit checkers and memory-clobber detectors, and counts a model as enabled only after full-depth runs on silicon pass determinism, numerical-fidelity checks against a full-precision reference, corrupted-model negative controls and token-level parity; it reports bit-exact LLMs on Corsair. No third-party audit of these checks found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src8"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "performance",
+      "statement": "Its generated engine ran Qwen3-8B in FP8 on one H100 up to 34.3% faster than vLLM 0.13 (decode-heavy) and 15.9% faster (prefill-heavy). Nixon told SiliconANGLE this was not independently validated; the code is closed, and Hacker News commenters asked for correctness evidence, to which the team replied with MMLU and HellaSwag checks and a planned third-party review. The seed release's '1,400 to 20,000 tok/s, 14x' line puts the absolute figure from the prefill-heavy run next to the percentage from the decode-heavy run, and the independent audit promised in March was still marked pending in December.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src10",
+        "src5",
+        "src11"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "funding",
+      "statement": "Announced a USD 15M seed at a USD 100M valuation on 20 July 2026 (SiliconANGLE and the release call it post-money; TechCrunch gives only the valuation), from Touring Capital, Principal Venture Partners and unnamed angels from AI labs and chip companies. No later round or Form D found.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "commercial",
+      "statement": "Says it already earns millions of dollars in annual recurring revenue from chip design partnerships, charges no upfront license and takes about 20% of the compute savings against an agreed baseline; 26 staff in July 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src4"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "Jeremy Nixon was first author of a 2019 Google Brain paper on calibration metrics, co-authored an ICLR 2026 workshop poster on LLM-generated ML algorithms with an Infinity researcher, and co-founded AGI House.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src13",
+        "src4"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "The team page lists a head of engineering from HPC and ML infrastructure at Adobe and Cloudera, an engineer who built transport stacks for Meta's custom AI chips and worked on Lightmatter's Envise, and a CUDA author who created KernelBench.com. None is described as a former lead of a production ML compiler or a chip vendor's SDK.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src14"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "IP",
+      "statement": "The site calls the universal compiler patented, but Google Patents shows no published patent or application for inventor Jeremy Nixon (priority 2024 or later) or assignee Infinity Artificial Intelligence. Our reading: any filing is likely still unpublished, so its scope is unknown.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src17",
+        "src18"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "commercial",
+      "statement": "Infinity's site carries endorsement quotes from an NVIDIA senior director (DGX Station for Windows, December 2026) and an HP division president (ZGX Fury, October 2026) about its optimization results; the speedups themselves are Infinity's measurements. The HP collaboration itself (a custom Nemotron quantization for HP's GB300 workstation) is independently reported by a MindStudio review; the speedups remain Infinity's own.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src14",
+        "src15",
+        "src24"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "neutrality",
+      "statement": "Revenue comes from chip vendors (design partnerships and gain share); the compiler bypasses vendors' serving stacks; it sells precompiled model packages per chip in an online store; and its August release says Corsair serves inference through an Infinity d-Matrix Cloud. Its store also sells to chip owners, and lists 408 models that merely run on a chip against 2 that beat the open-source version; there is no routing product.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src16",
+        "src25",
+        "src5",
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "exposure",
+      "statement": "The seed and the Ignition launch were covered by TechCrunch and twice by SiliconANGLE, and the company issued four Business Wire releases between August and December 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src6",
+        "src14"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "timing",
+      "statement": "Investors and chip makers are paying for multi-chip software: Gimlet Labs raised an USD 80M Series A in March 2026 for a multi-silicon inference cloud, and d-Matrix says Corsair is in full production for hyperscalers, neoclouds and labs and presents fast model enablement as the gap Infinity fills.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src9"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "consistency",
+      "statement": "Infinity's own figures shift between documents: 9 chips (SiliconANGLE, 17 December) versus 10 (release, 22 December); 174, 167 and 149 models compiled on B300 in three documents; and 1,100 versus 1,180 deployments and 238 versus 325 end-to-end verified models within the same release. Our reading: the counts are moving fast or loosely defined. Within five days the per-chip counts moved (MI300X 190 to 138, Trainium2 173 to 129, TPU v6e 81 to 111), the release body claims 10 chips while its FAQ names nine and the store lists 12, and chip bring-up is given as 1.6 to 3.2 hours in one place and under 8 to 24 hours in another.",
+      "status": "inferred",
+      "sourceIds": [
+        "src6",
+        "src8",
+        "src3"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "portfolio",
+      "statement": "The co-investor Principal Venture Partners is a Palo Alto AI fund (principalvc.com), a different firm from Primary Venture Partners; no Primary involvement found.",
+      "status": "verified",
+      "sourceIds": [
+        "src21",
+        "src4"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "why": "Strong match to the cross-hardware compiler, generated-kernel and verification mechanisms; only the Corsair bring-up is confirmed by a third party, so not 4."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c2",
+          "c4",
+          "c9"
+        ],
+        "why": "Credible approach with one vendor-confirmed result; performance and correctness are unaudited, the code is closed and the claimed patent is not public."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c7",
+          "c8"
+        ],
+        "why": "Relevant ML research and automated-research work; no founder with compiler or chip-SDK shipping experience, though recent hires add kernel and custom-chip skills."
+      },
+      "commercial": {
+        "rating": 3,
+        "claimIds": [
+          "c2",
+          "c6",
+          "c10"
+        ],
+        "why": "d-Matrix publicly confirms a strong named design partnership; ARR and the NVIDIA and HP work are company-reported, so not repeatable traction yet."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c13",
+          "c2"
+        ],
+        "why": "New accelerators in production need day-zero model support, and investors are funding multi-chip software; independent proof of urgent buyer pain is thin."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c12"
+        ],
+        "why": "Widely announced: TechCrunch, SiliconANGLE and four wire releases."
+      }
+    },
+    "whyNow": "On 17 and 22 December 2026 it launched Ignition as a universal compiler claiming 10 chips and more than 1,100 model-chip deployments, five months after a USD 15M seed, so its claims are now specific enough to test.",
+    "pitch": "Infinity's agent profiles a new chip, writes a compiler for it in hours, then ports Hugging Face models with automated accuracy checks; it claims ten chips from NVIDIA B300 to d-Matrix Corsair, Trainium2 and Snapdragon. It is the most literal version of a neutral compiler from any model to any chip, and d-Matrix has publicly confirmed the Corsair bring-up.",
+    "countercase": "It looks more like a vendor-funded porting service than a neutral layer: chip vendors pay for ports, only d-Matrix has confirmed anything, its store lists 408 models that merely run against 2 that beat open source, and its own figures shift between releases. Gimlet Labs, with an USD 80M Series A, is chasing the multi-chip routing layer itself, and vendors can bring the same agent-driven kernel methods in-house.",
+    "diligenceQuestions": [
+      "For which of the 10 chips did the vendor cooperate or pay, and will d-Matrix or another vendor share its own accuracy and throughput measurements against its SDK?",
+      "How much of the reported ARR is recurring gain share versus one-off bring-up fees, and how many paying chip vendors are there today?",
+      "What does 'patented' mean (application number, filing date, claims), and how does Infinity stay neutral when vendors fund the ports and it runs a d-Matrix cloud?"
+    ],
+    "killCriteria": [
+      "An independent test shows accuracy failures or speeds below the vendor's own stack on the claimed chips.",
+      "Revenue is one-off porting fees from one or two vendors with no repeat or gain-share income.",
+      "The seed price (USD 100M post) leaves no room for a new seed investor."
+    ],
+    "competitors": [
+      "NVIDIA (TensorRT-LLM, Dynamo, CUDA)",
+      "chip vendors' own stacks (AMD ROCm, AWS Neuron, Google XLA, Tenstorrent TT-Forge)",
+      "Modular (MAX, Mojo)",
+      "vLLM and SGLang",
+      "Gimlet Labs and Standard Kernel",
+      "Kernelize"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://infinity.inc/",
+      "title": "Infinity home page",
+      "publisher": "Infinity",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://infinity.inc/team",
+      "title": "Team: Meet the Founding Team",
+      "publisher": "Infinity",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://infinity.inc/research/universal-compiler",
+      "title": "The Universal Compiler for AI Silicon",
+      "publisher": "Infinity",
+      "publishedAt": "2026-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://techcrunch.com/2026/07/20/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers/",
+      "title": "Inference startup Infinity raises $15M from Touring Capital, OpenAI and Anthropic researchers",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-07-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://siliconangle.com/2026/07/20/infinity-raises-15m-run-ai-inference-chipset/",
+      "title": "Infinity raises $15M to run AI inference on any chipset",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2026-07-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+      "title": "Infinity announces Ignition: a universal model compiler for any AI chip",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2026-12-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-8-13-infinitys-agentic-tools-get-ai-chips-inference-ready-in-days",
+      "title": "Infinity's Agentic Tools Get AI Chips Inference-Ready in Days (Business Wire release)",
+      "publisher": "Infinity Artificial Intelligence Institute via Business Wire (FinancialContent mirror)",
+      "publishedAt": "2026-08-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-22-infinity-unveils-ignition-the-first-universal-model-compiler-bringing-any-ai-model-to-any-ai-chip-from-day-zero",
+      "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero (Business Wire release)",
+      "publisher": "Infinity Artificial Intelligence Institute via Business Wire (FinancialContent mirror)",
+      "publishedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://www.d-matrix.ai/advancing-full-model-ai-inference-on-corsair-with-infinity/",
+      "title": "Advancing Full-Model AI Inference on Corsair with Infinity",
+      "publisher": "d-Matrix",
+      "publishedAt": "2026-07-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://infinity.inc/research/qwen3-optimization",
+      "title": "Surpassing vLLM With a Generated Inference Stack",
+      "publisher": "Infinity",
+      "publishedAt": "2026-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://news.ycombinator.com/item?id=47324364",
+      "title": "Surpassing vLLM with a Generated Inference Stack (Hacker News discussion)",
+      "publisher": "Hacker News",
+      "publishedAt": "2026-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://arxiv.org/abs/1904.01685",
+      "title": "Measuring Calibration in Deep Learning",
+      "publisher": "arXiv",
+      "publishedAt": "2019-04-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://iclr.cc/virtual/2026/10018740",
+      "title": "OMEGA: Optimizing Machine learning by Evaluating Generated Algorithms (ICLR 2026 Workshop on AI with Recursive Self-Improvement, poster)",
+      "publisher": "ICLR",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://www.financialcontent.com/article/publisher/Infinity%20Artificial%20Intelligence%20Institute",
+      "title": "Articles from Infinity Artificial Intelligence Institute (Business Wire releases of 23 Oct, 2 Dec and 22 Dec 2026)",
+      "publisher": "FinancialContent",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://infinity.inc/autoresearch",
+      "title": "Autoresearch: How it works, partner quotes and results",
+      "publisher": "Infinity",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://infinity.inc/store/",
+      "title": "The Infinity Store: frontier models, ready for your chips",
+      "publisher": "Infinity",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src17",
+      "url": "https://patents.google.com/?inventor=Jeremy+Nixon&after=priority:20240101",
+      "title": "Google Patents search: inventor Jeremy Nixon, priority after 2024-01-01 (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://patents.google.com/?assignee=Infinity+Artificial+Intelligence",
+      "title": "Google Patents search: assignee Infinity Artificial Intelligence (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=infinity&type=D&dateb=&owner=include&count=100&action=getcompany",
+      "title": "EDGAR company search, 'Infinity', Form D (no Infinity AI or Infinity Artificial Intelligence entity)",
+      "publisher": "U.S. SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Infinity%20Artificial%20Intelligence%20Institute%22",
+      "title": "EDGAR full-text search, \"Infinity Artificial Intelligence Institute\" (0 hits)",
+      "publisher": "U.S. SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.principalvc.com/",
+      "title": "Principal Venture Partners home page (Palo Alto)",
+      "publisher": "Principal Venture Partners",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src22",
+      "url": "https://techcrunch.com/2026/03/23/startup-gimlet-labs-is-solving-the-ai-inference-bottleneck-in-a-surprisingly-elegant-way/",
+      "title": "Startup Gimlet Labs is solving the AI inference bottleneck in a surprisingly elegant way",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-03-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://web.archive.org/cdx/search/cdx?url=infinity.inc&output=json&fl=timestamp,statuscode&collapse=timestamp:6&limit=40",
+      "title": "Wayback Machine capture index for infinity.inc",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://www.mindstudio.ai/blog/hp-zgx-fury-dgx-station/",
+      "title": "HP ZGX Fury review: GB300 workstation",
+      "publisher": "MindStudio",
+      "publishedAt": "2026-10-31",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://infinity.inc/store/",
+      "title": "Infinity Store catalogue",
+      "publisher": "Infinity",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Id is infinity-inc because 'Infinity' is ambiguous (unrelated Infinity Ventures, Infinity AI crypto token, Infinity Labs Israel). Funding and the d-Matrix work are well sourced; almost every technical and revenue claim is the company's. Form D: none found in EDGAR company search ('infinity', Form D: no Infinity AI or Infinity Artificial Intelligence entity) or full-text search for the legal name; EDGAR full-text search for 'Jeremy Nixon' returned only unrelated filings, and a forms=D filtered query returned a server error. The seed may have been filed under another name or not at all. Business Wire pages returned 403, so the FinancialContent mirrors were used. Patent: the site says 'patented'; nothing published on Google Patents under the founder or the legal name, which is consistent with an unpublished application. Wayback playback was offline on 2026-12-24; the capture index shows infinity.inc captures in 2020 and 2023 (before the company, likely a previous domain use) and from March 2026 on, so the site's earlier positioning could not be checked. One aggregator (vcnewsdaily) shows USD 115M, contradicted by TechCrunch and SiliconANGLE (USD 15M); not used. A search result says Principal Venture Partners is affiliated with AGI House, the founder's community; not confirmed from a primary page, so not recorded as a claim. The OMEGA paper is a workshop poster, though the company site lists it as an ICLR 2026 paper. Not checked: whether d-Matrix or any other vendor pays Infinity, and the details of the Infinity d-Matrix Cloud. Reconciled 2026-12-24 with the blind verification (verdict: corrections; all six ratings identical). Applied: more internal count conflicts (c14), the mixed benchmark workloads and the still-pending vLLM audit (c4), 'post-money' attributed to SiliconANGLE and the release (c5), MindStudio's independent report of the HP work (c10), the store's 408 enablements versus 2 optimizations (c11), and a sharper countercase naming Gimlet Labs.",
+  "reviewStatus": "reviewed"
+}

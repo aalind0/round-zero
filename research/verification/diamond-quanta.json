@@ -1,0 +1,113 @@
+{
+  "id": "diamond-quanta",
+  "firm": "true",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: Adamantine Thermal (diamond heat-spreading layers and a diamond-coated glass interposer for AI processors, shown at CES 2027 per the 2026-12-17 release) matches two named tv-1 mechanisms, 'chip and package cooling and thermal materials' and 'diamond ... for heat'; the other product line (display and optical coatings) is outside the theme. Geography: HQ Mountain View, CA (company About page; Press Democrat 2026-10-07; Empire State Development 2026-03-18 lists 'Mountain View, Calif.'); pilot site in Petaluma, CA; commercialization desk at HAX, Newark, NJ. Launched as Palo Alto in May 2024; both are California. Stage: EDGAR full-text search for \"Diamond Quanta\" with forms=D returned 0 hits, all forms returned one unrelated 2015 Quanta Services 8-K, and the EDGAR entity typeahead returned nothing. Equity seen: Heller Industries and CoreLabs Capital (2025-09-30, amounts undisclosed), Luminate NY initial USD 100,000 (cohort announced 2026-03-18; not among the 2026-09-30 finals winners), SOSV/HAX more than USD 1M that the CEO says closed the pre-seed (Press Democrat), Omni Ventures (quoted as investor 2026-12-17). Seed planned for Q1 2027. No priced round, not acquired, not public. Portfolio: Bing search for \"Diamond Quanta\" \"True Ventures\" returned nothing linking them; the full list on trueventures.com/companies (All companies view, which does show Conifer and HyCom) has no Diamond Quanta. Recency: founded January 2024 (About page; Semiconductor Today 2024-05-21); activity in the last 12 months includes the LLNL CRADA (llnl.gov, 2026-11-09), the Petaluma site (2026-10-07) and the CES 2027 release (2026-12-17)."
+  },
+  "newFacts": [
+    {
+      "statement": "AKHAN's 2011-priority n-type family (US20240071763A1, 'Diamond Semiconductor System and Method', inventor Khan) shows status Abandoned on Google Patents, current assignee still listed as AKHAN Semiconductor, and has family members in CN, EP, JP, KR, TW and the US. Its method (minimal acceptor dopant to create ion tracks, then substitutional donors, then anneal) is close to the acceptor-plus-donor co-doping in Diamond Quanta's pending US20250230578A1, so the one application the company owns faces the founder's own earlier filings as prior art, and any live members of that family sit with Diamond Technologies Inc. after the June 2025 asset sale. The overlap is my inference from the two abstracts and claims; I did not check the legal status of each family member.",
+      "url": "https://patents.google.com/patent/US20240071763A1/en",
+      "publishedAt": "2024-02-29",
+      "independent": true
+    },
+    {
+      "statement": "In the SemiWiki interview the CEO says 'independent labs and partners validated' electron mobility above 555 cm2/Vs and cites the MRS Advances paper, but Crossref lists only Adam Hasan Khan and Tae Sung Kim (both Diamond Quanta) as its authors. The mobility figure is therefore the company's own published result, not outside validation.",
+      "url": "https://api.crossref.org/works/10.1557/s43580-025-01206-x",
+      "publishedAt": "2025-02-24",
+      "independent": true
+    },
+    {
+      "statement": "Becker v. Akhan Technologies, Inc. (N.D. Ill., 1:23-cv-04191, filed 2023-06-29): a shareholder sued Akhan Technologies and Adam Khan alleging breach of fiduciary duty through dilution and decisions taken without notice. On 2024-10-23 the court granted the defendants' motions to dismiss for lack of subject-matter jurisdiction, without prejudice and with no ruling on the merits; the case closed 2025-01-21. These are allegations only, but they add to the AKHAN governance history.",
+      "url": "https://www.courtlistener.com/docket/67539689/becker-v-akhan-technologies-inc/",
+      "publishedAt": "2025-01-21",
+      "independent": true
+    },
+    {
+      "statement": "LLNL's own article on the CRADA (same text as the Newswise copy) quotes Khan that 'our earlier work with LLNL established' the scientific basis and states LLNL will optimize the method for the company's application. It says nothing about who owns inventions made under the CRADA or about any licence.",
+      "url": "https://www.llnl.gov/article/55211/llnl-partners-diamond-quanta-break-barriers-semiconductor-manufacturing",
+      "publishedAt": "2026-11-09",
+      "independent": true
+    },
+    {
+      "statement": "Luminate NY round nine finals (2026-09-30): Gekko Photonics won the USD 1M top award and Diamond Quanta is not named among the winners, so the only Luminate money on record is the USD 100,000 initial investment.",
+      "url": "https://luminate.org/governor-hochul-announces-round-nine-winners-of-luminate-ny-startup-accelerator-and-competition/",
+      "publishedAt": "2026-09-30",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Opened /about (the .html path redirects). Lists HQ Mountain View, founded January 2024, an executive team of Khan and Pierantozzi only, and a board seat for Paul Pickering on behalf of Silicon Catalyst." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "States 'up to 5x copper' effective thermal conductivity and >40 GPa hardness under a 'measured, not assumed' heading, with no method, thickness or data. Supports c1 and the basis of c20." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Newsroom lists every release cited, including the MRS Advances paper and the Luminate entry." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Trade-press rewrite of the launch release, and it says the company 'claims' the breakthrough; for the n- and p-type claims it is company-sourced. Fine for the launch date and Palo Alto location." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "StreetInsider copy opened (also read on TMCnet): Heller strategic investment and exclusive-ODM MoU for the Diamond Optics tools, CoreLabs investment and observers, Pierantozzi to COO." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Read the same Business Wire release on FinancialContent: diamond-glass interposer demo at CES 2027, Omni Ventures GP quoted as an investor, licensing and royalty model." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The page title at this URL is 'Diamond Quanta brings high-tech diamond production to Sonoma County' (Press Democrat), not the North Bay Business Journal headline in the record. Same reporting (Jeff Quackenbush) is syndicated on siliconvalley.com. It supports SOSV >USD 1M closing the pre-seed, seed planned for Q1 2027, AKHAN raising over USD 30M and ceasing operations in 2024, DTI buying the assets, the 10 jobs and the ISO 5 cleanroom, and active microelectronics as longer-term research." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Newswise copy exists. The primary is llnl.gov/article/55211 (2026-11-09), with identical CRADA text." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Seven authors, three of them from the company (Khan, Kim, Piracha). The LLNL co-authors give partial independence. Single-crystal CVD diamond, ~4-6.5 nm densification, strain relaxation to ~2-3 um." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Crossref: Carbon Trends, issued 2026-09, same seven authors." },
+    { "sourceId": "src12", "exists": true, "supports": "partly", "independentCorrect": false, "note": "The record exists, but its only authors are Khan and Kim, both of the company. As evidence for the doping result it is company-authored, which matters because the CEO presents it as independent validation." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirmed: 5.047e18 cm-3, 347.47 cm2/Vs (van der Pauw), donors 0.15-0.3 eV and >800 cm2/Vs stated as possible; filed by an individual 2024-08-18, assigned to Diamond Quanta 2026-01-28, pending." },
+    { "sourceId": "src14", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The search page stayed on its loading spinner, so the count of about 19 could not be confirmed. US20240071763A1, opened directly, has a 2011-07-30 priority and the >770 cm2/Vs claim, but it is Abandoned and Google still shows AKHAN, not DTI, as its assignee. The record should say so." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Current assignee Diamond Technologies Inc (AKHAN also listed). Granted 2025-07-22, active, adjusted expiry 2037-12-03; nanocrystalline CVD diamond on optical-grade substrates." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Tom Lacey adds interim CEO to his chairman role, during a capital raise. Reads as a rewrite of a company release." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "DTI (Hudson, MA) acquired all AKHAN patents, trade secrets, machinery and materials, and targets substrates and spreaders for chips plus coatings for optics and displays." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Display coatings named as the beachhead with Tier-1 glass suppliers; Schottky and PiN diodes then FETs; 20+ MNDAs, 2 MoUs and a JTEA/SOW; founders full-time with their own capital. The interview is the company's word, correctly flagged as not independent." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2026-02-19, Abhishek Jadhav: no public wafer specs or products, everything appears to be R&D, competing with SiC/GaN power devices likely at least a decade away." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Pinault et al. 2007: phosphorus donor at Ec-0.6 eV, very low conductivity at 300 K. Old but still the standard reference point." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Round nine, 10 of 138 applicants, initial USD 100,000 investment, Diamond Quanta (Mountain View, Calif.)." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2025-11-05 admission list includes Diamond Quanta. The Mountain View location was not seen in the excerpt I read." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Release text: low-temperature CMOS-compatible growth, laser densification, W2W/C2W bonding, glass interposers, 'entering partner evaluation programs'." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Kara: USD 8.2M seed led by Initialized, YC, shipping samples with pilot agreements and purchase orders; describes chip cooling as one of the most stubborn and expensive bottlenecks." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-ran it: one unrelated Quanta Services 8-K (2015). With forms=D, 0 hits." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src2, src23 and src7." },
+    { "claimId": "c2", "status": "verified", "note": "Press Democrat: optical surfaces and thermal interfaces first, active microelectronics longer term." },
+    { "claimId": "c3", "status": "verified", "note": "Launch (src4), SemiWiki (src18) and Press Democrat (src8) show the shift." },
+    { "claimId": "c4", "status": "company_reported", "note": "Figures confirmed in src13. Add that the MRS Advances paper the CEO calls independent validation is authored only by Khan and Kim, and that the acceptor-plus-donor concept dates to the AKHAN 2011 family." },
+    { "claimId": "c5", "status": "verified", "note": "src19 and src20 say what the claim says." },
+    { "claimId": "c6", "status": "verified", "note": "arXiv and Crossref match; three of seven authors are company staff." },
+    { "claimId": "c7", "status": "verified", "note": "llnl.gov primary page matches. No IP or licence terms are stated." },
+    { "claimId": "c8", "status": "verified", "note": "Google Patents assignee search shows only US20250230578A1." },
+    { "claimId": "c9", "status": "verified", "note": "src17 and src15 confirmed. The 'about 19' count (src14) could not be reloaded, and the 2011 continuation is Abandoned." },
+    { "claimId": "c10", "status": "verified", "note": "src16, src8 and src17 confirmed. The Becker shareholder suit (dismissed on jurisdiction) is extra context." },
+    { "claimId": "c11", "status": "verified", "note": "Press Democrat names Piracha as CTO (Oct 2026); the About page (Dec 2026) lists only Khan and Pierantozzi. Piracha's current status is unknown." },
+    { "claimId": "c12", "status": "company_reported", "note": "About page and SemiWiki match." },
+    { "claimId": "c13", "status": "verified", "note": "All five investors are sourced. The Omni Ventures date is the quote date, not the investment date." },
+    { "claimId": "c14", "status": "verified", "note": "Re-ran EDGAR FTS (all forms and forms=D) and the entity typeahead; no Form D." },
+    { "claimId": "c15", "status": "company_reported", "note": "No named customer found anywhere." },
+    { "claimId": "c16", "status": "verified", "note": "Press Democrat." },
+    { "claimId": "c17", "status": "verified", "note": "TechCrunch and Semiconductor Today." },
+    { "claimId": "c18", "status": "verified", "note": "TechCrunch quote; the glass interposer adoption point comes from the company release." },
+    { "claimId": "c19", "status": "verified", "note": "Newsroom and program pages." },
+    { "claimId": "c20", "status": "inferred", "note": "The inference is reasonable. The Adamantine page gives the 5x figure under 'measured, not assumed' with no data." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Adamantine Thermal targets a mechanism tv-1 names: diamond heat-spreading layers and a diamond-glass interposer for AI processors. It is not rated 4 because there is no evidence it works in a package, and the display-coating line dilutes the focus.", "evidence": ["c1", "c2", "c18"] },
+    "moat": { "rating": 2, "why": "A credible process (low-temperature diamond, laser densification, bonding) with early peer-reviewed evidence for the laser step (Carbon Trends, with LLNL) and a CRADA. It is not 3: the owned IP is one pending application that overlaps the founder's DTI-held AKHAN family, and the product figures are asserted.", "evidence": ["c6", "c7", "c8", "c9", "c20"] },
+    "founder": { "rating": 3, "why": "Khan has spent about 15 years on diamond thin films (inventor on the AKHAN families), and a CTO with published diamond photonics and diamond-on-GaN thermal work was named in October 2026. The prior company closed without volume product, and the CTO is absent from the current team page.", "evidence": ["c10", "c11", "c12"] },
+    "commercial": { "rating": 1, "why": "Prototypes and CES demos only. NDAs and MoUs are claimed, with no named customer or documented pilot; the one named MoU is with an investor.", "evidence": ["c15", "c16"] },
+    "timing": { "rating": 3, "why": "Heat in AI chip packages is an independently reported and costly bottleneck, and rivals raising and sampling show buyer pull. It is not 4 because the glass interposer insertion point is not yet in volume.", "evidence": ["c18", "c17"] },
+    "novelty": { "rating": 1, "why": "Newswire releases since 2024, two CES booths, five programs and regional and trade press.", "evidence": ["c19"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 2, "blind": 3, "reason": "I give full credit for a named-mechanism match on the thermal line; the first check discounted it for the second product line and the lack of data. One point apart, so the lower stands unless an independent thermal result appears." },
+    { "dimension": "moat", "first": 1, "blind": 2, "reason": "I count the peer-reviewed laser result and the LLNL CRADA as early evidence for the approach; the first check counts the product claims as asserted. Within one point. The prior-art overlap with the AKHAN family supports keeping 1." },
+    { "dimension": "founder", "first": 2, "blind": 3, "reason": "I weight the 15-year diamond record and the CTO's verified publications more; the first check weights AKHAN's outcome and the CTO's absence from the team page. Within one point." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "timing", "first": 2, "blind": 3, "reason": "I read rival sampling as evidence of pull; the first check read it as competition and an uncertain adoption path. Within one point." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Same." }
+  ],
+  "countercaseCheck": "Strong, and close to the strongest. It can be sharpened. The co-doping concept the company was founded on (an acceptor-assisted substitutional donor) dates to the founder's 2011 AKHAN family, now with DTI. That makes the company's only owned application vulnerable to the founder's own prior art. The 'independent validation' of mobility the CEO cites is the founders' own MRS Advances paper. The laser-processing improvements are being developed by LLNL staff under a CRADA whose IP terms are not public. So the company may own less of its process than its licensing model needs.",
+  "verdict": "corrections",
+  "summary": "The gate holds: a Mountain View pre-seed, founded January 2024, no Form D, not a True company. All six blind ratings are within one point of the first (my thesis, moat, founder and timing are each one higher). The fixes: US20240071763A1 is Abandoned and still lists AKHAN as assignee; src12 is company-authored although the CEO presents it as independent validation; src4 should be independent=false; src8's title is wrong. The record should also note the AKHAN 2011 family as prior art against the company's one pending application."
+}

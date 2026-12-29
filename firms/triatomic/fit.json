@@ -1,0 +1,207 @@
+{
+ "great-sky": {
+  "themes": [
+   {
+    "themeId": "tr-1",
+    "fit": "adjacent",
+    "mechanism": "A new kind of AI chip: superconducting neurons linked by single photons, aimed at cheaper inference."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28). Triatomic backs AI-chip companies (d-Matrix, MatX, Efficient Computer); Great Sky uses a different physics but would compete for the same inference budget."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c4",
+    "c6"
+   ],
+   "why": "Next-gen compute in the broad sense Triatomic invests in, but a new chip architecture rather than the infrastructure the theme names, so 2."
+  }
+ },
+ "tensormesh": {
+  "themes": [
+   {
+    "themeId": "tr-2",
+    "fit": "direct",
+    "mechanism": "A storage tier for LLM working state: KV cache kept, moved and reused across GPUs, CPU memory and disk."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c3",
+    "c4",
+    "c15",
+    "c16",
+    "c17"
+   ],
+   "why": "Strong match to the memory and storage tier the theme names; production use is open source, not yet paid at scale, so not 4."
+  }
+ },
+ "vertical-semiconductor": {
+  "themes": [
+   {
+    "themeId": "tr-5",
+    "fit": "direct",
+    "mechanism": "Vertical GaN power transistors for the converters that feed AI racks."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28). Arete Power, in the portfolio, builds high-voltage DC systems for AI data centers; Vertical makes devices such systems could use."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c10",
+    "c7"
+   ],
+   "why": "Strong match to power delivered with less waste; no device has shipped into a data-center converter yet, so not 4."
+  }
+ },
+ "novolinc": {
+  "themes": [
+   {
+    "themeId": "tr-4",
+    "fit": "adjacent",
+    "mechanism": "A copper-nanowire composite thermal interface material for AI chips."
+   },
+   {
+    "themeId": "tr-5",
+    "fit": "adjacent",
+    "mechanism": "Less heat resistance between chip and cold plate means less cooling energy."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c9"
+   ],
+   "why": "A new material for AI hardware, but not discovered or made with AI, which is what the theme emphasises, so 2."
+  }
+ },
+ "infinity-inc": {
+  "themes": [
+   {
+    "themeId": "tr-1",
+    "fit": "direct",
+    "mechanism": "An AI agent that builds a compiler per chip, so models move across accelerators."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28). Gimlet Labs, in the portfolio, runs inference across mixed hardware; possible overlap in the software layer."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Strong match to compilers that move models across chips; customer use is company-reported, so not 4."
+  }
+ },
+ "kernelize": {
+  "themes": [
+   {
+    "themeId": "tr-1",
+    "fit": "direct",
+    "mechanism": "Open-source Triton backends and agents that bring new chips up to speed."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28). Gimlet Labs, in the portfolio, runs inference across mixed hardware; possible overlap."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c11"
+   ],
+   "why": "Strong match to the compiler layer every new chip needs; adoption evidence is early, so not 4."
+  }
+ },
+ "deepsim": {
+  "themes": [
+   {
+    "themeId": "tr-3",
+    "fit": "direct",
+    "mechanism": "GPU- and AI-accelerated thermal simulation for chip and package design."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c7"
+   ],
+   "why": "Strong match to AI that simulates chips faster than today's design tools; no published head-to-head on a customer design, so not 4."
+  }
+ },
+ "gallox-semiconductors": {
+  "themes": [
+   {
+    "themeId": "tr-5",
+    "fit": "direct",
+    "mechanism": "Gallium oxide power devices for the converters between the grid and AI racks."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c4",
+    "c18"
+   ],
+   "why": "Strong match to power for AI with less waste; no device has run in a data-center converter yet, so not 4."
+  }
+ },
+ "hexaspec": {
+  "themes": [
+   {
+    "themeId": "tr-4",
+    "fit": "adjacent",
+    "mechanism": "Boron-nitride nanosheet fillers that carry heat out of chip packages."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Triatomic's portfolio (triatomic.ai, checked 2026-12-28)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c2",
+    "c12"
+   ],
+   "why": "A new material for AI hardware, but not discovered or made with AI, so 2."
+  }
+ }
+}

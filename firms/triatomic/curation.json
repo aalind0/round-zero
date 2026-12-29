@@ -1,0 +1,58 @@
+{
+ "_about": "Coordinator choices for Triatomic.",
+ "phase": "final",
+ "snapshot": "2026-12-28",
+ "ready": [
+  "great-sky",
+  "tensormesh",
+  "vertical-semiconductor",
+  "novolinc",
+  "infinity-inc",
+  "kernelize",
+  "deepsim",
+  "gallox-semiconductors",
+  "hexaspec",
+  "systalyze",
+  "nagare-labs",
+  "discovered-materials",
+  "kara-labs",
+  "beacon-photonics"
+ ],
+ "themes": {},
+ "excludedAfterProfile": {
+  "liquid-compute": "Left out after the blind check: its own terms of service make it the seller of GPU capacity it buys from operators, which is GPU reselling, excluded by the theme. Its CFTC exchange applications are still pending (coordinator decision, 2026-12-28)."
+ },
+ "raising": {
+  "gallox-semiconductors": {
+   "label": "Raising now",
+   "note": "Confirmed by the founder on 28 Dec 2026."
+  }
+ },
+ "checkSize": {
+  "text": "Triatomic writes USD 10–20M initial checks in early-stage companies, leading or following (triatomic.ai).",
+  "url": "https://www.triatomic.ai/",
+  "rule": "Too early: under USD 3M of equity disclosed. Triatomic can lead: USD 3–60M disclosed, so the next round is the size a USD 10–20M check leads or joins. Past early stage: more. Grants are not counted.",
+  "range": "USD 10–20M initial check",
+  "bands": [
+   {
+    "below": 3000000,
+    "key": "past",
+    "label": "Too early",
+    "note": "{total} disclosed so far: too early for a {range} today; one to track toward its first large round."
+   },
+   {
+    "below": 60000000,
+    "key": "open",
+    "note": "{total} disclosed so far, so the next round is one a {range} can lead or join."
+   },
+   {
+    "below": null,
+    "key": "past",
+    "label": "Past early stage",
+    "note": "{total} disclosed, past the stage Triatomic first invests in."
+   }
+  ]
+ },
+ "fundMath": null,
+ "betsReady": []
+}

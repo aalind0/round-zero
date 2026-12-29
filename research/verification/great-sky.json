@@ -1,0 +1,127 @@
+{
+  "id": "great-sky",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. THEME: fits the supplemental lane p1-supplemental (beyond the call), not one of the eight call themes; the lane names alternative computing (neuromorphic, optical, superconducting, analog) and Great Sky is all four. Eligible for the separate, unranked beyond-the-call list only. GEOGRAPHY: Great Sky Inc., Delaware corporation, principal place of business Boulder, CO (all seven EDGAR filings; the July 2026 Form D gives 5755 Central Ave, Boulder). STAGE: EDGAR full-text search (efts.sec.gov, forms=D, \"Great Sky\") returns 7 filings by CIK 0002041183 and the company filing index shows nothing else. The 23 July 2026 Form D (first sale 10 July 2026; Rule 506(b); equity plus options/rights) reports USD 30,720,000 offered and USD 25,907,182 sold to 17 investors, with the clarification: Series Seed offered USD 20,720,000, sold USD 20,122,678.24; SAFE offered USD 10,000,000, sold USD 5,784,503.84. There is no later amendment, so sales after 23 July 2026 are unreported. The company's own releases and Dealroom (6 Aug 2026) call it a seed; I found no company, investor or press announcement of a Series A. One public source does call it Series A: CB Insights' profile labels the 23 July 2026 round 'Series A' for USD 25.9M (one source, evidently the Form D) and gives USD 39.9M raised in total. That is a database classification that contradicts the filing's own Series Seed label, not an announcement, so under the label-based protocol the stage gate passes; the coordinator should know the label exists. The priced Series Seed alone exceeds USD 20M, so novelty is capped at 1. No acquisition or listing found. PORTFOLIO: pass. Searched: '\"Great Sky\" \"Primary Venture Partners\"', 'site:primary.vc \"Great Sky\"', Great Sky plus Schechter/Lorenzi/Primary, and Primary plus superconducting/neuromorphic/stealth; opened Primary's portfolio pages (spotlight, by specialization, Infrastructure specialization, Brian Schechter investor page), the 10 Feb 2026 thesis and the 9 Nov 2026 call: none mentions Great Sky and none lists a Boulder company. Great Sky's own investor lists omit Primary: Bison Ventures (lead), Matchstick, Range and angels Mark Leslie, Adam Pritzker, Ivan Vendrov (13 Mar 2026); Bison, Olive Tree Capital, Matchstick, Range, Access Venture Partners (19 Oct 2026); imec.ventures (1 Dec 2026). Form D related persons are Shainline, Biegala (Bison) and Wade (Ayar Labs); the board is Biegala and Wade. CB Insights names Bison, Ivan Vendrov, Access, Mark Leslie, Matchstick and hides the rest behind a paywall. Not on thecompute100.com/private (live check) or compute100-private.json. The only case for a link is generic: Primary's Feb 2026 thesis mentions stealth investments in memory and alternative computing, and Great Sky had not launched publicly by then. That is not a specific signal. Against it: Great Sky was not invisible before March 2026 (NIST named it in a public licence notice on 3 Feb 2025, DARPA listed it as a Spark Tank 2025 awardee, and its 2025 Form Ds name its CEO and Bison's partner); its debut and later releases named institutional investors without Primary; and Primary's Infrastructure page now lists seed investments that fit the two categories it described, TeRAM (custom 3D SRAM memory, invested 2026) and The Biological Computing Company (neuron-powered compute, invested 2025). That last point is my inference about which investments the thesis meant, not something Primary states. The residual gap (17 investors in the July 2026 filing, about 9 named publicly) is a generic 'it could be', which the brief says is not grounds for review. RECENCY: incorporated 2024 (Form D), first Wayback capture of greatsky.ai on 2024-08-13, first Form D sale 2024-10-08; active this month (SEEQC foundry agreement 16 Dec 2026, blog post 21 Dec 2026)."
+  },
+  "newFacts": [
+    {
+      "statement": "CB Insights labels Great Sky's latest round a Series A: USD 25.9M on 23 July 2026 (the Form D filing date, one source), total raised USD 39.9M over 5 rounds, 12 investors, with Bison Ventures shown in the Series A. The Form D itself labels the priced part 'Series Seed'. The USD 39.9M total appears to add the announced USD 14M seed to the July filing's USD 25.9M, which may double-count if earlier SAFEs converted into the Series Seed. No company, investor or press announcement of a Series A was found.",
+      "url": "https://www.cbinsights.com/company/great-sky/financials",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "NIST's exclusive-licence notices naming Great Sky are SAM.gov special notices linked from NIST TPO's 'Notices of Proposed Exclusive Licenses' page (SN-25-07, 3 Feb 2025; SN-26-08, 12 Jun 2026), not Federal Register documents. A federalregister.gov search for \"Great Sky\" and for \"Great Sky Inc\" returns no documents, and the newest NIST exclusive-licence notice in the Federal Register is from 2018. A 2025 NIST SAM notice cites 83 FR 43849 as the basis for publishing this way. Any text that calls these Federal Register notices should be corrected.",
+      "url": "https://www.nist.gov/tpo/patents-licensing/license-notices",
+      "publishedAt": "2026-09-08",
+      "independent": true
+    },
+    {
+      "statement": "Primary's Infrastructure portfolio page lists TeRAM (custom 3D SRAM and packaging for AI chips; Los Altos, CA; invested 2026; seed) and The Biological Computing Company (biological, neuron-powered compute; San Francisco; invested 2025; seed), both with Brian Schechter as investor. These match the 'memory' and 'alternative computing' categories in which Primary's 10 Feb 2026 thesis said it had stealth investments. The page lists no Great Sky and no Boulder company.",
+      "url": "https://www.primary.vc/portfolio-specialization/infrastructure-6229v",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Great Sky's own fusion release says the team 'will demonstrate their next-generation chip with a 10x larger neural network in December' (2026), while Brookhaven's release gives early 2027 at BNL, then DIII-D deployment later that year. I found no report of a December 2026 demonstration as of 24 Dec 2026.",
+      "url": "https://www.greatsky.ai/news/fusion-plasmas",
+      "publishedAt": "2026-10-19",
+      "independent": false
+    },
+    {
+      "statement": "The goals of Great Sky's nine-month DOE Genesis Phase I project with Brookhaven include advancing on-chip photonic distribution and demonstrating chip-to-chip optical communication. Inference: the optical-communication half of the SOEN architecture has not yet been demonstrated at network or chip-to-chip scale. Brookhaven's fusion release describes the demo chip only as superconducting circuitry.",
+      "url": "https://www.greatsky.ai/news/genesis-mission",
+      "publishedAt": "2026-07-22",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: SOEN pitch, NIST origin, 'first chips are now running inference'." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "22 staff listed; board Biegala and Wade; advisors McInerney, Noonen, Chipperfield." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Tech page states 300x lower LLM token cost ($3 vs $0.01 per 1M output tokens), 60M frames/s and 4,500x video energy; 'all figures derived from experimental data and published research'. The 300x claim is the company's own." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Company copy of the Business Wire release (businesswire.com returned 403). Names Bison lead, Matchstick, Range, three angels; no Primary." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 1 Sept 2025; says 'just closed a $14M Seed round', $400k DARPA, and NIST supported the team 'through to licensing our IP'. The 19 Feb 2026 Wayback capture of the site has no news section, so the public posting date may be later than the byline date (inference)." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Genesis Phase I with BNL; four tape-outs in 15 months for under $4M; project goals include on-chip photonic distribution and chip-to-chip optical links." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists Bison, Olive Tree, Matchstick, Range, Access. Says the 10x larger chip demo is due 'in December', unlike BNL's early 2027." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "imec page dated 1 Dec 2026 under 'Partner related news'; imec.ventures strategic investment, amount not given. Correctly marked not independent." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SEEQC release, Elmsford NY, 16 Dec 2026. Independent of Great Sky but SEEQC is the paid supplier and has its own promotional interest (it filed for an IPO in June 2026 per The Quantum Insider). Great Sky is SEEQC's customer, not the reverse." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "BNL release, 19 Oct 2026. Independent of the company, but BNL led the project, supplied the algorithms and is Great Sky's Genesis partner, so it is a collaborator's report, not an arm's-length evaluation. No accuracy, power or network size given; paper in preparation." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "BNL list dated 27 July 2026: Great Sky Inc., 'Highly connected superconducting optoelectronic neuromorphic systems for scalable AI', PI Jeffrey Shainline." },
+    { "sourceId": "src14", "exists": true, "supports": "partly", "independentCorrect": true, "note": "DOE release of 22 July 2026 announces 278 projects but does not name Great Sky; supports program context only." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Great Sky Inc. listed among 19 awardees; awards were $400,000 (8 months) or $200,000 (4 months)." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "9 hits; 7 belong to Great Sky Inc. (CIK 0002041183); EDGAR company index confirms 7 filings, the latest dated 2026-07-23." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "D/A signed 2024-11-05: $1M offered, $630K sold, 3 investors, first sale 2024-10-08, incorporated 2024." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "$7.5M offered of a security acquired on exercise of a right, $1.76M sold, 4 investors, first sale 2025-06-25." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Equity, $6,514,991 offered, $3,007,500 sold, 14 investors, first sale 2025-09-12; Shainline and Biegala related persons." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "All amounts, the Series Seed and SAFE split, 17 investors, and directors Shainline, Biegala and Wade confirmed exactly." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dealroom, 6 Aug 2026: 'filed to raise $30,720,000 in a seed round'; type Seed." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SN-25-07, published 3 Feb 2025; 15 items (a to o); worldwide, AI field of use combined with Great Sky's technology. It is a notice of a prospective licence on SAM.gov, not a Federal Register notice and not proof of execution." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SN-26-08, published 12 Jun 2026, comments by 26 Jun 2026; 18/203,845, US 12,639,563 (issued 26 May 2026), continuation 19/662,522; same AI field of use; royalty-bearing." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors Shainline, Nam, Buckley; assignee US Department of Commerce; granted 2022-02-22; NIST docket 17-001US1; priority to provisional 62/450,266 (25 Jan 2017)." },
+    { "sourceId": "src28", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Google Patents shows 'No results found' for assignee Great Sky Inc." },
+    { "sourceId": "src29", "exists": true, "supports": "yes", "independentCorrect": true, "note": "arXiv v1 30 Sep 2016; Shainline, Buckley, Mirin, Nam." },
+    { "sourceId": "src30", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Published 6 Oct 2022; first monolithic SNSPD plus Josephson-junction integration; >10 MHz; about 33 aJ per synapse event before cooling. The founders' own peer-reviewed work: independent of the company only through peer review." },
+    { "sourceId": "src31", "exists": true, "supports": "yes", "independentCorrect": true, "note": ">400 memory states and 0.4 fJ programming energy including cooling power. The CEO's article cites a published version in APL Machine Learning 2(2), 2024; I could not open the journal record (bot check), so 'preprint' may be out of date." },
+    { "sourceId": "src32", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Says energy per spike 'may be quite similar in both platforms once cooling is accounted for' and assumes 1,000 W/W refrigeration at 4.2 K. Date fix: received 29 Jun, accepted 9 Aug, published 6 Sep 2021, so publishedAt should be 2021-09-06, not 2021-08-09." },
+    { "sourceId": "src34", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Wayback capture confirms PhD Physics Brown 2010, BS Physics CU Boulder 2005, Quantum Nanophotonics Group. I did not see the NRC-postdoc-2013 or staff-2017 dates in the captured page text." },
+    { "sourceId": "src38", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Three wafers in the past year (10M frames/s image classifier; >1M spoken words/min; reprogrammable chip with 1,008 configurable parameters). The 300x token figure is 'projected ... through 2027'. 4 K operation; about $6M refrigeration for a 10T-parameter system." },
+    { "sourceId": "src39", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First capture 2024-08-13 (www.greatsky.ai, HTTP 200)." },
+    { "sourceId": "src41", "exists": true, "supports": "yes", "independentCorrect": true, "note": "19 Feb 2026 capture: tagline page with only a Contact link; no team, investors or news." },
+    { "sourceId": "src42", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Names Etched, Atero and Haiqu, plus 'several more in stealth across memory, alternative computing, and other layers of the stack'." },
+    { "sourceId": "src43", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The page shows only its default specialization tab, so it is a weak check on its own; the Infrastructure specialization page is the fuller check and also omits Great Sky." },
+    { "sourceId": "src44", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No Great Sky; HQs listed are Boston, Tel Aviv, New York, San Francisco and Los Altos." },
+    { "sourceId": "src45", "exists": true, "supports": "yes", "independentCorrect": true, "note": "$23M seed led by Playground Global; Gelsinger joined the board; two co-founders were previously scientific directors at imec." },
+    { "sourceId": "src46", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Project file has 50 names, no Great Sky. The live thecompute100.com/private page also omits Great Sky and lists a superconducting AI compute chip company (Snowcap)." },
+    { "sourceId": "src47", "exists": true, "supports": "yes", "independentCorrect": true, "note": "News index lists the Lex Fridman episode (21 Sept 2021) and the 2026 releases, the latest on 21 Dec 2026." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src3 and src38." },
+    { "claimId": "c2", "status": "company_reported", "note": "The 300x token claim is made by the company itself (tech page) and by its CEO (IEEE-HKN article, as a projection through 2027). HPCwire's coverage attributes the million-tokens-per-penny figure to Great Sky, but I could not open it (bot check). No third party has measured it." },
+    { "claimId": "c3", "status": "company_reported", "note": "Matches src38 and src6. The 1,008-parameter chip is the third of three wafers described in May 2026. A fourth tape-out existed by July 2026, and the BNL fusion chip is called the 'largest chip to date' with no size given, so 1,008 is the only published parameter count, not necessarily the largest chip." },
+    { "claimId": "c4", "status": "verified", "note": "BNL's own release supports every element. Caveat: BNL is the project lead and Great Sky's grant partner, so this is a collaborator's report rather than an independent benchmark. Great Sky's page promised the 10x chip in December 2026; BNL says early 2027." },
+    { "claimId": "c5", "status": "verified", "note": "arXiv 1610.00053 confirmed." },
+    { "claimId": "c6", "status": "verified", "note": "Numbers confirmed. The 2023 synapse preprint was later published (APL Machine Learning 2(2), 2024, per the CEO's reference list)." },
+    { "claimId": "c7", "status": "verified", "note": "US11258415B2 assignee US Department of Commerce, Shainline lead inventor; no patents assigned to Great Sky." },
+    { "claimId": "c8", "status": "verified", "note": "Both notices name Great Sky Inc. They are SAM.gov special notices listed on NIST TPO's page, not Federal Register documents (no FR document names Great Sky). Execution is confirmed only by the CEO's blog wording." },
+    { "claimId": "c9", "status": "verified", "note": "Shainline's degrees and group confirmed; author lists of the 2022 and 2023 papers confirm the four founders' roles." },
+    { "claimId": "c10", "status": "company_reported", "note": "Matches src2 and the Form D related persons." },
+    { "claimId": "c11", "status": "verified", "note": "All four offerings and amounts confirmed on EDGAR." },
+    { "claimId": "c12", "status": "company_reported", "note": "Confirmed on src4, src7 and src9. Primary is absent from every list." },
+    { "claimId": "c13", "status": "inferred", "note": "Agree that it passes on label. Add that CB Insights labels the July 2026 round 'Series A' ($25.9M, total $39.9M), a database label that contradicts the filing; no announcement uses Series A." },
+    { "claimId": "c14", "status": "inferred", "note": "The facts check out, but the conclusion is too cautious. The cited signals are generic. Great Sky was publicly named in 2025 (NIST notice, DARPA list, Form Ds), launched with a named investor list without Primary, and Primary's portfolio now names seed investments in memory (TeRAM) and biological alternative compute (The Biological Computing Company). The evidence supports pass, not review." },
+    { "claimId": "c15", "status": "verified", "note": "DARPA and BNL pages confirm; the DOE release does not name Great Sky." },
+    { "claimId": "c16", "status": "verified", "note": "SEEQC's own release and imec's page confirm; Great Sky is the foundry customer." },
+    { "claimId": "c17", "status": "inferred", "note": "Agree; no customer, revenue or LOI found." },
+    { "claimId": "c18", "status": "verified", "note": "Frontiers text confirms the 1,000 W/W assumption and the energy-per-spike parity finding." },
+    { "claimId": "c19", "status": "company_reported", "note": "Matches src38." },
+    { "claimId": "c20", "status": "verified", "note": "SiliconANGLE and the live Compute 100 page confirm." },
+    { "claimId": "c21", "status": "verified", "note": "Confirmed across src4, src12, src22, src9, src10 and src47." },
+    { "claimId": "c22", "status": "company_reported", "note": "Morgan Stanley figure appears in the company release only." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Direct match to the lane's named alternative-computing mechanisms (superconducting, optical, neuromorphic, analog). There is evidence a chip works on a narrow real-time task (BNL), but none for the step-function efficiency the lane asks for, and the founders' own analysis finds parity once cooling is counted, so not 4.", "evidence": ["c1", "c4", "c6", "c18"] },
+    "moat": { "rating": 3, "why": "Peer-reviewed first monolithic SNSPD plus Josephson integration, 12 years of know-how held by the inventors, and two NIST notices of worldwide exclusive AI-field licences. Not 4: the patents are government-owned, licence execution is only company-asserted, the network-scale optical links are still a Genesis Phase I goal, and imec's superconducting process is offered to others.", "evidence": ["c6", "c7", "c8", "c4"] },
+    "founder": { "rating": 3, "why": "The four founders invented and built the platform across architecture, photonics, circuits and fabrication (verified papers and patents). None has shipped commercial silicon; that sits with the board (Ayar Labs CEO) and advisors.", "evidence": ["c9", "c10", "c5"] },
+    "commercial": { "rating": 2, "why": "External evaluation exists: BNL, PPPL and DIII-D ran the chip on real tokamak data, and DIII-D plans to integrate it. No paying customer or LOI; imec is an investor and partner, SEEQC is a supplier, and DARPA and DOE money is grants.", "evidence": ["c4", "c16", "c17", "c15"] },
+    "timing": { "rating": 2, "why": "The AI power bottleneck is real and DOE funds a fusion-control niche, but by the CEO's roadmap revenue-relevant scale (about 100M parameters) is about three years out and LLM-scale much later; the adoption path for 4 K hardware is unproven.", "evidence": ["c3", "c15", "c18", "c22"] },
+    "novelty": { "rating": 1, "why": "Capped at 1 by the USD 20.72M priced Series Seed (USD 30.7M filing). Widely announced in any case (Business Wire, Dealroom, BNL, imec, SEEQC, Lex Fridman 2021) and already in CB Insights.", "evidence": ["c13", "c21", "c11"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Same rating and reasoning." },
+    { "dimension": "moat", "first": 3, "blind": 3, "reason": "Same rating. I add that the optical half of the architecture is still a Genesis goal and that imec's NbTiN process is shared with other companies." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Same rating and reasoning." },
+    { "dimension": "commercial", "first": 2, "blind": 2, "reason": "Same rating; BNL is a collaborator, so the demo is an external evaluation but not an arm's-length benchmark." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Same rating and reasoning." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Same; capped by the seed above USD 20M." }
+  ],
+  "countercaseCheck": "Close, but one sentence is wrong and it misses the sharpest point. Wrong: 'the largest chip described publicly has 1,008 parameters'. 1,008 is the only published parameter count, from the third of three wafers described in May 2026. A fourth tape-out followed by July 2026, and the BNL fusion chip is the 'largest chip to date' with its size undisclosed. Stronger countercase: Great Sky's claimed edge rests on the optical half of SOENs (single-photon links with fan-out above 1,000), but the founders' own 2021 analysis rates light sources the most speculative part and finds energy parity with room-temperature designs once 4 K cooling is counted. On-chip photonic distribution and chip-to-chip optical links are still goals of its 2026 Genesis Phase I project, and BNL describes the demo chip only as superconducting circuitry. Until the optics work at scale, Great Sky is a superconducting analog-neural chip about five orders of magnitude short of its first revenue scale. It is built in imec and SEEQC processes that are open to rivals such as Snowcap, whose founders came from imec's superconducting program. Its 300x and 4,500x figures are company projections with no wall-plug measurement.",
+  "verdict": "dispute",
+  "summary": "All six blind ratings match the first researcher's (3/3/3/2/2/1), and the key sources check out. The dispute is the portfolio gate: the first researcher's 'review' rests on generic signals (Primary's stealth alternative-compute remark, Great Sky's launch timing, unnamed investors). A fuller search found no specific link and some counter-evidence, so I rate portfolio pass and the lead eligible for the beyond-the-call list; per the change log this goes to the coordinator. Corrections: CB Insights labels the July 2026 round 'Series A' (the filing says Series Seed); the NIST notices are on SAM.gov, not in the Federal Register; 1,008 parameters is not the largest chip; the Frontiers paper's publication date is 2021-09-06."
+}

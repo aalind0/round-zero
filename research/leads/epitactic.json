@@ -1,0 +1,769 @@
+{
+  "id": "epitactic",
+  "name": "Epitactic",
+  "kind": "company",
+  "aliases": [
+    "Epitactic Inc. (Delaware corporation; name on the Massachusetts foreign-corporation registration and in the founder's arXiv competing-interest statements)"
+  ],
+  "website": "https://epitactic.com/",
+  "oneLine": "Aims to supply thin-film barium titanate, a strong electro-optic material, to silicon photonics makers for faster, lower-power modulators.",
+  "hq": {
+    "city": "Cambridge",
+    "region": "MA",
+    "country": "US",
+    "sourceIds": [
+      "src3"
+    ]
+  },
+  "founded": {
+    "date": "2025-08-05",
+    "precision": "day",
+    "sourceIds": [
+      "src3"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Larissa B. Little",
+      "role": "Founder; president, treasurer, secretary and sole director on the Massachusetts filing",
+      "background": "Materials engineering degree from Olin College, then several years as a materials scientist at Formlabs (per Activate). Harvard PhD (May 2024), thesis 'Oxide thin films and surfaces for electro-optics and superconductivity', listed by Jennifer Hoffman's lab; her first-author papers are from the superconductivity side (a 2025 Physical Review B on Ca-doped YBCO and a 2020 APS abstract). On the Mundy group's BaTiO3 work she is second author (Advanced Optical Materials, June 2025; the transfer paper, Physical Review Materials, September 2026; CLEO 2026) or sixth of 21 (December 2026 preprint), with Julia Mundy last author on all; in the transfer paper she assisted a colleague's film growth, and Mundy, Barton and Lončar conceived the study. She discloses her Epitactic role in the January and December 2026 preprints. Activate Fellow, Cohort 2025.",
+      "sourceIds": [
+        "src1",
+        "src8",
+        "src10",
+        "src11",
+        "src12",
+        "src25",
+        "src3",
+        "src13"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "sp-2",
+      "fit": "direct",
+      "mechanism": "Electro-optic materials: thin-film barium titanate (BaTiO3) on silicon for low-voltage, high-speed modulators.",
+      "rationale": "Electro-optic materials are a named mechanism and barium titanate is in the theme's vocabulary. Epitactic is a materials supplier, not a modulator or transceiver maker, so its fit depends on photonics fabs adopting its film."
+    },
+    {
+      "themeId": "sp-1",
+      "fit": "adjacent",
+      "mechanism": "New semiconductor materials: an epitaxial oxide film meant to drop into silicon foundry flows.",
+      "rationale": "A new material for silicon fabs, but its use is optical modulation rather than electronic power or memory devices."
+    }
+  ],
+  "stage": {
+    "value": "grant-only",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src4",
+      "src5",
+      "src6",
+      "src7",
+      "src13",
+      "src15"
+    ],
+    "note": "Only non-dilutive support is public: the Activate Fellowship (Cohort 2025), which Activate says comes with zero equity. No Form D, no EDGAR filer, no NSF or other federal award, and no equity round in any source as of 28 December 2026. A small SAFE with no Form D cannot be ruled out."
+  },
+  "funding": [
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-07",
+      "precision": "month",
+      "investors": [
+        "Activate Fellowship, Cohort 2025 (amount to Epitactic not disclosed; Activate's terms are more than USD 300K over two years, including USD 100K of research funding per company, for zero equity)"
+      ],
+      "sourceIds": [
+        "src13",
+        "src14",
+        "src15"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2024-02-05",
+      "precision": "day",
+      "title": "Alternate cleavage structure and electronic inhomogeneity in Ca-doped YBa2Cu3O7 (Little, Coulter, Kang, ... Hoffman; later Physical Review B 111, 214509, 2025)",
+      "url": "https://export.arxiv.org/api/query?search_query=au:%22Little,%20Larissa%22&max_results=30",
+      "what": "First-author STM study from the superconductivity half of her PhD; not photonics work.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "thesis",
+      "date": "2024-05",
+      "precision": "month",
+      "title": "PhD thesis, Harvard: Oxide thin films and surfaces for electro-optics and superconductivity",
+      "url": "https://hoffman.physics.harvard.edu/theses.html",
+      "what": "Listed by Jennifer Hoffman's lab; the electro-optics part covers BaTiO3 thin films.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2025-06-24",
+      "precision": "day",
+      "title": "Effect of Stoichiometry on the Structure and Polarization of BaTiO3 (Cavanagh, Little, Zhang, Barton, ... Westervelt, Mundy; Advanced Optical Materials 13(22))",
+      "url": "https://escholarship.org/uc/item/43x4222x",
+      "what": "STEM study of MBE-grown BaTiO3: excess titanium forms pervasive defects even in films that look smooth, excess barium forms a soluble surface layer; titanium displacement is larger in strained films than in bulk. Published online 24 June 2025 (issue date August 2025); Little is second of 13 authors, Mundy last.",
+      "sourceIds": [
+        "src10",
+        "src25"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "program",
+      "date": "2025-07-07",
+      "precision": "day",
+      "title": "Activate Fellowship, Cohort 2025",
+      "url": "https://activate.org/news/activate-welcomes-47-new-fellows-to-cohort-2025",
+      "what": "Little named among 47 fellows, linked to Epitactic, as 'scaling cutting-edge integrated photonic materials'. Activate requires fellows to work full-time on their company.",
+      "sourceIds": [
+        "src13",
+        "src14"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "filing",
+      "date": "2025-08-05",
+      "precision": "day",
+      "title": "Epitactic Inc. organized as a Delaware corporation",
+      "url": "https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSummary.aspx?sysvalue=N0muhfghzTwrZot47gUiDmneYavftHtQrnd00dBfZEo-",
+      "what": "Date of organization as stated on the Massachusetts registration.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "filing",
+      "date": "2025-08-14",
+      "precision": "day",
+      "title": "Registered in Massachusetts as a foreign corporation, principal office in Cambridge",
+      "url": "https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSummary.aspx?sysvalue=N0muhfghzTwrZot47gUiDmneYavftHtQrnd00dBfZEo-",
+      "what": "Office at the CIC Cambridge shared-office building; Little is the only officer and director listed.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "paper",
+      "date": "2026-01-21",
+      "precision": "day",
+      "title": "Heterogeneous Transfer of Thin Film BaTiO3 onto Silicon for Device Fabrication (Zulu, Little, Day, ... Loncar, Mundy; arXiv 2601.14551)",
+      "url": "https://arxiv.org/abs/2601.14551",
+      "what": "Hybrid-MBE BaTiO3 grown at over 100 nm per hour on a water-soluble SrO layer, bonded to silicon and lifted off; millimeter-scale crack-free areas and sub-micron etched features, no electro-optic measurement. Film synthesis was performed by a colleague (Zulu) with Little among those assisting; Mundy, Barton and Lončar conceived the study. Little discloses her Epitactic role.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "paper",
+      "date": "2026-09-22",
+      "precision": "day",
+      "title": "Heterogeneous transfer of thin film BaTiO3 onto silicon (Zulu, Little, ... Mundy; Physical Review Materials 10(9), DOI 10.1103/vsr2-wd6w)",
+      "url": "https://doi.org/10.1103/vsr2-wd6w",
+      "what": "Peer-reviewed publication of the January 2026 transfer preprint: 12 authors, Little second, Mundy last. A related CLEO 2026 conference paper on hybrid-MBE BaTiO3 membranes and their transfer onto silicon also lists Little second.",
+      "sourceIds": [
+        "src25"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "paper",
+      "date": "2026-12-21",
+      "precision": "day",
+      "title": "Monolithic Photonic Integration of BaTiO3-on-Insulator by Hybrid Molecular-Beam Epitaxy (Zhang, Zulu, Day, ... Little, ... Loncar, Mundy; arXiv 2612.35976)",
+      "url": "https://arxiv.org/abs/2612.35976",
+      "what": "What the authors call, to their knowledge, the first characterization of passive and electro-optic performance of integrated devices in hybrid-MBE BaTiO3-on-insulator grown on SrTiO3/SiO2/Si: under 0.35 dB/cm loss, ring Q of 1.31 million, Mach-Zehnder modulators at 1.44 V-cm single-arm (effective 132 pm/V). Funded by NSF and DARPA awards to Harvard. Little is sixth of 21 authors and discloses her Epitactic role.",
+      "sourceIds": [
+        "src12",
+        "src25"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Activate companies index",
+    "query": "Full index scan (about 270 companies, all cohorts)",
+    "url": "https://activate.org/epitactic",
+    "signalType": "program",
+    "signalDate": "2025-07-07",
+    "precision": "day",
+    "note": "Surfaced in the December 2026 compute screen's scan of Activate companies (p2-2 lasers and light sources, as an adjacent modulator-material fit). The earliest public signal is the founder's May 2024 thesis on BaTiO3 films; the company name first appears with the Activate Cohort 2025 announcement."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "registry",
+      "statement": "Epitactic Inc. is a Delaware corporation organized on 5 August 2025 and registered in Massachusetts on 14 August 2025, with its principal office at a shared-office building in Cambridge, MA. Larissa Little is listed as president, treasurer, secretary and the only director.",
+      "status": "verified",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technology",
+      "statement": "Describes itself as a materials supply company whose platform, thin-film barium titanate, is scalable, foundry-compatible and made with techniques similar to those used in the semiconductor industry; the site's tagline is scaling up next-generation photonic materials. No product, wafer size or specification is published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "market focus",
+      "statement": "Telecom and datacom bandwidth is the first market named on both the Activate profile and the website, followed by photonic or optical computing and then quantum computing; data-center energy use is cited as the impact. AI and AI interconnect are not named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "team",
+      "statement": "Little completed a Harvard PhD in May 2024 with the thesis 'Oxide thin films and surfaces for electro-optics and superconductivity', listed by Jennifer Hoffman's lab, and is second of 13 authors (Mundy last) on the Mundy group's Advanced Optical Materials paper on how stoichiometry changes the structure and polarization of MBE-grown BaTiO3, published online 24 June 2025 (issue date August 2025).",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src10",
+        "src25"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "team",
+      "statement": "Before her PhD she studied materials engineering at Olin College and worked for several years as a materials scientist at Formlabs.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "team",
+      "statement": "The website lists Little as the only founder and Harvard associate professor Julia Mundy, whose group grows BaTiO3 by hybrid MBE, as scientific advisor. Activate says Little 'cofounded' the company, but no other co-founder is named anywhere, and the state filing lists her as the only officer and director. No employees or job posts are public.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src1",
+        "src3",
+        "src23"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "Inferred: Little works on Epitactic full-time, because Activate requires every fellow to work full-time on the company from the start of the fellowship (July 2025). Her January and December 2026 preprints still list Harvard affiliations, which may reflect when the work was done.",
+      "status": "inferred",
+      "sourceIds": [
+        "src14",
+        "src13",
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "technology origin",
+      "statement": "The Mundy group's January 2026 preprint, published in Physical Review Materials 10(9) on 22 September 2026 (12 authors, Little second, Mundy last), grows BaTiO3 by hybrid metal-organic MBE at over 100 nm per hour with self-regulated stoichiometry, then transfers it to silicon by thermocompression bonding and dissolving a SrO layer, giving millimeter-scale crack-free areas; it reports no electro-optic measurement. Per its author contributions, film synthesis was performed by Zulu with assistance from Brooks, Little, Fazlioglu-Yalcin and Mundy, and Mundy, Barton and Lončar conceived and guided the study. Little states she is developing barium titanate technologies at Epitactic Inc.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src25"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "technology origin",
+      "statement": "The group's December 2026 preprint grows 200 nm hybrid-MBE BaTiO3 directly on SrTiO3/SiO2/Si templates and reports waveguide loss under 0.35 dB/cm, ring Q of 1.31 million and Mach-Zehnder modulators at 1.44 V-cm single-arm, an effective coefficient of 132 pm/V; it finds barium-depleted regions at the bottom of etched waveguides. The authors call it, to their knowledge, the first characterization of passive and electro-optic performance of integrated devices in hybrid-MBE BaTiO3-on-insulator. The work was funded by NSF (the CQN Engineering Research Center) and DARPA (HARQ, award HR0011-26-9-E120) grants to Harvard, not to Epitactic; Little is sixth of 21 authors, Mundy is last, and Little discloses her Epitactic role.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src25"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "physics",
+      "statement": "Bulk BaTiO3's coefficient is above 1,300 pm/V (about 40 times lithium niobate), but the December 2026 preprint itself notes that waveguides etched into BaTiO3 typically reach only 90-200 pm/V, an order of magnitude below bulk, and strip-loaded designs up to 950 pm/V.",
+      "status": "verified",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "IP",
+      "statement": "Inferred from absence: Google Patents shows no patent or published application naming Larissa Little as inventor or Epitactic as assignee, Julia Mundy's only listed application covers freestanding quartz membranes, and no Harvard license to Epitactic was found. Applications filed after mid-2025 would not yet be published, and the core growth and transfer methods are published openly.",
+      "status": "inferred",
+      "sourceIds": [
+        "src16",
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "funding",
+      "statement": "Little is an Activate Fellow (Cohort 2025, announced 7 July 2025). Activate says the fellowship provides more than USD 300K over two years for zero equity, including USD 100K of research funding per company; the amount Epitactic received is not stated.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "stage",
+      "statement": "No Form D (EDGAR full-text search, 0 hits) and no EDGAR filer named Epitactic; no NSF award (NSF award API, 0 hits) and no federal contract or grant to an Epitactic recipient in 2024-2026 (USAspending, 0 results), as of 28 December 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src6",
+        "src7"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "commercial",
+      "statement": "Inferred from absence: no customer, sample shipment, pilot, design partner, LOI, product page or hiring is public; the website is a single landing page with a contact address, and the registered office is a shared-office building, so there is no public evidence of a company lab or growth tool.",
+      "status": "inferred",
+      "sourceIds": [
+        "src2",
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "competition",
+      "statement": "La Luce Cristallina (Austin) already offers beta 200 mm BaTiO3 wafers to customers for evaluation (March 2026), made by sputtering on 200 mm SOI and silicon in its own Austin fab, and holds an NSF SBIR Phase II (USD 1.21M, September 2025) to move its process from 50 mm to 200 mm wafers with foundry design kits. It claims losses under 0.2 dB/cm and ring Q above one million.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src18",
+        "src19"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "competition",
+      "statement": "Veeco and imec announced a 300 mm, volume-manufacturing-compatible BaTiO3-on-silicon process in January 2026; Veeco delivered its first MBE cluster system for it, offered with solid or hybrid MBE (hybrid MBE being the same growth family the Mundy lab uses), which lets fabs grow the film themselves with commercial tooling. Imec said no production-compatible commercial solution existed at the time.",
+      "status": "verified",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "competition",
+      "statement": "PsiQuantum's Omega chipset (Nature, February 2025), built on GlobalFoundries silicon wafers, includes an electro-optic phase switch made of barium titanate, so the largest known BaTiO3 user already has its own supply.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src20"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "timing",
+      "statement": "Imec puts the datacom optical transceiver market at USD 2.9B in 2024 rising to USD 13.1B by 2030 and says new electro-optic materials such as BaTiO3 are needed to ease the power, speed and area limits of silicon modulators; La Luce Cristallina pitches BaTiO3 for co-packaged optics in AI data centers.",
+      "status": "verified",
+      "sourceIds": [
+        "src21",
+        "src20"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "exposure",
+      "statement": "Inferred from absence: no press coverage of Epitactic was found; the only public traces are Activate's profile and cohort announcement, a one-page website, a state registration and competing-interest lines in two arXiv preprints.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src13",
+        "src2",
+        "src3",
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "portfolio",
+      "statement": "Inferred from absence: a web search for \"Epitactic\" with \"South Park Commons\" returned nothing relevant, and SPC's Fall 2026 Founder Fellowship announcement does not mention Epitactic or its founder.",
+      "status": "inferred",
+      "sourceIds": [
+        "src24"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "team",
+      "statement": "Authorship: OpenAlex lists nine works for Larissa B. Little; she is lead author only on her 2024 thesis, a 2025 Physical Review B on Ca-doped YBCO and a 2020 APS abstract. On the BaTiO3 work she is second author (Advanced Optical Materials 2025, Physical Review Materials 2026, CLEO 2026) or sixth of 21 (December 2026 preprint), and Julia Mundy, Epitactic's scientific advisor, is last author on all four. The transfer paper's author contributions credit film synthesis to Zulu, with Little among those assisting, and the study's conception to Mundy, Barton and Lončar, so the growth and transfer process Epitactic would scale was led by others in the Mundy lab.",
+      "status": "verified",
+      "sourceIds": [
+        "src25",
+        "src11",
+        "src12",
+        "src2"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c2",
+          "c3",
+          "c9"
+        ],
+        "why": "Strong match to a named mechanism (electro-optic materials, with barium titanate in the theme's vocabulary); the Harvard lab of the company's scientific advisor has shown hybrid-MBE BaTiO3 modulators on silicon, but Epitactic itself has shown nothing yet, so not 4."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c8",
+          "c11",
+          "c16",
+          "c21"
+        ],
+        "why": "Asserted: the company claims a scalable, foundry-compatible platform but has published nothing; the early evidence (fast self-regulating hybrid MBE, modulators at 132 pm/V) is Harvard's, openly published, led by others in the Mundy lab and offered as commercial Veeco tooling, and no patent, license or company lab is public."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c4",
+          "c5",
+          "c6",
+          "c21"
+        ],
+        "why": "Relevant work: a Harvard PhD that included MBE BaTiO3 stoichiometry and several years as an industry materials scientist; but on the BaTiO3 papers she is second or middle author, the growth and transfer were led by others and conceived by Mundy, Barton and Lončar, and she is a solo founder with no wafer-production or sales record."
+      },
+      "commercial": {
+        "rating": 0,
+        "claimIds": [
+          "c14",
+          "c13"
+        ],
+        "why": "None for the company: registry, SEC, NSF, USAspending, site, Activate and paper checks show no product, sample, customer, pilot, LOI or hire; the lab devices are Harvard's and grant-funded, not an Epitactic prototype."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c18",
+          "c15",
+          "c16",
+          "c17"
+        ],
+        "why": "Datacom and co-packaged optics create a real need for better modulator materials, but the same catalyst favours competitors already sampling 200 mm wafers and a 300 mm tool that lets fabs grow BaTiO3 in-house, so it cuts both ways."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c19",
+          "c12"
+        ],
+        "why": "No press; visible only through an Activate listing, a state filing and arXiv competing-interest lines, though Activate cohorts are publicly announced."
+      }
+    },
+    "whyNow": "On 21 December 2026 the Harvard lab of Epitactic's scientific advisor, Julia Mundy, posted what it calls the first characterization of integrated devices in hybrid-MBE barium titanate on insulator (loss under 0.35 dB/cm, modulators at 132 pm/V), with the founder as a co-author disclosing her Epitactic role, and the company has raised no disclosed equity.",
+    "pitch": "A one-founder Cambridge, MA startup (incorporated August 2025, Activate 2025 fellow) whose founder's Harvard PhD included BaTiO3 thin-film work, aiming to sell barium titanate as a foundry-ready electro-optic material for telecom and datacom modulators first, then optical and quantum computing. The bet is that hybrid MBE, which in the Harvard lab of its scientific advisor self-regulates stoichiometry at over 100 nm per hour, makes better and cheaper films than sputtering; that process was led by others in the lab, and the company is grant-funded with no product of its own.",
+    "countercase": "Epitactic enters a material-supply race late and alone, and the know-how it would sell is not demonstrably its own: the hybrid-MBE growth and transfer were run by a lab colleague and conceived by Mundy (its scientific advisor), Barton and Lončar, and no patent, Harvard license, sponsored-research agreement, company growth tool or sample is public. Against it, La Luce Cristallina has offered 200 mm BaTiO3 wafers for evaluation since March 2026 from its own fab, Veeco and imec sell a 300 mm tool with the same hybrid-MBE option so fabs can grow the film in-house, PsiQuantum makes its own, and etched hybrid-MBE devices from the Mundy lab reach only 132 pm/V, a tenth of the bulk figure the pitch relies on.",
+    "diligenceQuestions": [
+      "Where does Epitactic grow BaTiO3 today (its own hybrid MBE system, the Mundy lab or Harvard's shared facilities under an agreement, or a partner), on what wafer size, and what does 150-200 mm cost per wafer against La Luce Cristallina's sputtered wafers?",
+      "What IP does Epitactic hold or license: any Harvard license or sponsored-research agreement for the hybrid-MBE growth or SrO transfer process, any company filings since August 2025, and is anything exclusive?",
+      "Which modulator, transceiver or quantum-photonics teams have received or asked for Epitactic films, and what effective electro-optic coefficient and loss did they measure in etched devices?",
+      "Which steps of the hybrid-MBE growth and transfer process has the founder run herself, given that the transfer paper credits growth to a colleague and the study design to Mundy, Barton and Lončar, and what is Mundy's formal role in the company beyond scientific advisor?"
+    ],
+    "killCriteria": [
+      "No route to 150-200 mm films that beats sputtered or Veeco-tool BaTiO3 on cost, uniformity and device coefficient.",
+      "No owned or licensed rights to the growth or transfer process, which Harvard has published openly.",
+      "No modulator or photonics maker willing to evaluate Epitactic films in 2027."
+    ],
+    "competitors": [
+      "La Luce Cristallina (Austin; 200 mm BaTiO3 wafers in beta, NSF SBIR Phase II)",
+      "Veeco with imec (300 mm solid and hybrid MBE tooling for BaTiO3 on silicon, letting fabs grow in-house)",
+      "Lumiphase (Swiss BaTiO3-on-silicon photonics company)",
+      "PsiQuantum (makes its own BaTiO3 switches)",
+      "Thin-film lithium niobate platforms (for example HyperLight) and silicon ring modulators, the incumbent modulator materials",
+      "Academic groups growing or transferring BaTiO3: UT Austin (Demkov), Illinois (Bahl), WashU (Bae), Northwestern (Barton)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://activate.org/epitactic",
+      "title": "Epitactic, Activate Fellow profile (Larissa Little)",
+      "publisher": "Activate",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://epitactic.com/",
+      "title": "Epitactic home page (applications, people)",
+      "publisher": "Epitactic Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSummary.aspx?sysvalue=N0muhfghzTwrZot47gUiDmneYavftHtQrnd00dBfZEo-",
+      "title": "Business Entity Summary: Epitactic Inc. (ID 001907957), foreign corporation organized in Delaware",
+      "publisher": "Secretary of the Commonwealth of Massachusetts, Corporations Division",
+      "publishedAt": "2025-08-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Epitactic%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Epitactic\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=epitactic&owner=exclude&action=getcompany",
+      "title": "EDGAR company search, \"epitactic\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=Epitactic",
+      "title": "NSF Awards API, keyword \"Epitactic\" (0 awards)",
+      "publisher": "National Science Foundation",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
+      "title": "USAspending award search, recipient text \"Epitactic\", contracts and grants, 2024-01-01 to 2026-12-31 (0 results)",
+      "publisher": "USAspending.gov",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://hoffman.physics.harvard.edu/theses.html",
+      "title": "Hoffman Lab theses: Oxide thin films and surfaces for electro-optics and superconductivity (Larissa Little, PhD, May 2024)",
+      "publisher": "Hoffman Lab, Harvard University",
+      "publishedAt": "2024-05",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://export.arxiv.org/api/query?search_query=au:%22Little,%20Larissa%22&max_results=30",
+      "title": "arXiv API author search \"Little, Larissa\" (3 papers, 2024-2026)",
+      "publisher": "arXiv",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://escholarship.org/uc/item/43x4222x",
+      "title": "Effect of Stoichiometry on the Structure and Polarization of BaTiO3 (Advanced Optical Materials 13(22), DOI 10.1002/adom.202501037)",
+      "publisher": "eScholarship (Lawrence Berkeley National Laboratory)",
+      "publishedAt": "2025-08-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://arxiv.org/html/2601.14551v1",
+      "title": "Heterogeneous Transfer of Thin Film BaTiO3 onto Silicon for Device Fabrication (arXiv 2601.14551)",
+      "publisher": "arXiv",
+      "publishedAt": "2026-01-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://arxiv.org/html/2612.35976v1",
+      "title": "Monolithic Photonic Integration of BaTiO3-on-Insulator by Hybrid Molecular-Beam Epitaxy (arXiv 2612.35976)",
+      "publisher": "arXiv",
+      "publishedAt": "2026-12-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://activate.org/news/activate-welcomes-47-new-fellows-to-cohort-2025",
+      "title": "Activate Welcomes 47 New Fellows to Cohort 2025",
+      "publisher": "Activate",
+      "publishedAt": "2025-07-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://activate.org/faq",
+      "title": "Activate Fellowship FAQ (full-time requirement; USD 100,000 research funding per company)",
+      "publisher": "Activate",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://activate.org/the-fellowship",
+      "title": "The Activate Fellowship (more than USD 300K over two years, zero equity)",
+      "publisher": "Activate",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://patents.google.com/?inventor=Larissa+Little&oq=inventor:(Larissa+Little)",
+      "title": "Google Patents searches: inventor Larissa Little (0), assignee Epitactic (0), inventor Julia Mundy (1: WO2026044198A1, freestanding quartz membranes)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=%22barium%20titanate%22&dateStart=01/01/2024",
+      "title": "NSF Awards API, \"barium titanate\" since 2024, including SBIR Phase II 2528323 to La Luce Cristallina (USD 1,210,801, September 2025)",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2025-09-04",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.techconnectworld.com/World2026/a.php?i=280",
+      "title": "Scaling Novel Photonic Materials: Lessons from Barium Titanate for the Semiconductor Industry (Demkov, Posadas, La Luce Cristallina)",
+      "publisher": "TechConnect World 2026",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src20",
+      "url": "https://semiconductor-today.com/news_items/2026/mar/laluce-cristallina-110326.shtml",
+      "title": "La Luce Cristallina releases beta-version of 200mm barium titanate wafer",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2026-03-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.imec-int.com/en/press/veeco-and-imec-develop-300mm-compatible-process-enable-integration-barium-titanate-silicon",
+      "title": "Veeco and imec develop 300mm-compatible process to enable integration of barium titanate on silicon photonics",
+      "publisher": "imec",
+      "publishedAt": "2026-01-27",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.optica-opn.org/home/industry/2025/march/psiquantum_unveils_manufacturable_chipset/",
+      "title": "PsiQuantum Unveils Manufacturable Chipset",
+      "publisher": "Optics & Photonics News (Optica)",
+      "publishedAt": "2025-03-07",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://www.physics.harvard.edu/people/facpages/mundy",
+      "title": "Julia Mundy, John L. Loeb Associate Professor of the Natural Sciences and of Engineering and Applied Sciences",
+      "publisher": "Harvard University, Department of Physics",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://www.southparkcommons.com/news/f26-founder-fellowship",
+      "title": "SPC Founder Fellowship Fall 2026 (checked for Epitactic; not mentioned)",
+      "publisher": "South Park Commons",
+      "publishedAt": "2026-07-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://api.openalex.org/works?filter=author.id:A5032825140",
+      "title": "OpenAlex works for author Larissa B. Little (A5032825140): nine works with dates, venues and author order",
+      "publisher": "OpenAlex",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Market named first: telecom and datacom bandwidth (Activate profile and website), then photonic or optical computing, then quantum computing; AI and AI interconnect are not named, though data-center energy is the stated impact. Growth route: the lead said films are grown on silicon; the January 2026 preprint grows on an SrO sacrificial layer and transfers to silicon, while the December 2026 preprint grows directly on SrTiO3/SiO2/Si templates; which route Epitactic uses is not stated. All device performance in the record comes from Harvard preprints, not from Epitactic; the company has published no numbers, so there are no company performance claims to qualify. Blocked or unreadable: Harvard DASH thesis record (human-verification page, not bypassed); the thesis PDF on the Hoffman lab site would not render, so advisors and chapter contents were not read (a search summary says Hoffman and Mundy co-advised; not used as a claim); MRS 2023 and 2024 abstract pages returned Cloudflare 520 errors; the SBIR.gov API returned 403 (NSF API and USAspending used instead); Business Wire's PsiQuantum release returned 403 (Optica's coverage used). Not checked: the Delaware registry (paid or bot-checked); the Activate companies index did not render its list, so the Boston community label comes from the screen file, while HQ comes from the Massachusetts registry. Activate says Little 'cofounded' Epitactic but no co-founder is named anywhere; the state filing lists her alone. Whether she still holds a Harvard appointment is unknown. Patents: an application filed after about June 2025 would not yet be published. Equity: none found; a small SAFE without a Form D cannot be excluded. Lumiphase and HyperLight are listed as competitors from general knowledge; no page about them was opened and no claim relies on them. Polaris Electro-Optics (from the screen notes) was not re-checked. Team size: one named person plus an academic advisor. No Wayback Machine, no LinkedIn, no contact. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: confirmed). Applied: the January 2026 transfer preprint is now recorded as published in Physical Review Materials 10(9) on 22 September 2026 (new t9, c8); the DOI URL is the verification's, but the APS page returned a 403 bot check on 2026-12-28 and was not bypassed, so title, date, volume, issue and author order come from the OpenAlex author record (src25, opened 2026-12-28). Founder claims no longer overstate her role (founder background, c4, c8, c9, new c21, t4, t7, t8, pitch, whyNow, thesis why): she is lead author only on her thesis, a 2025 Physical Review B on Ca-doped YBCO and a 2020 APS abstract; on the BaTiO3 papers she is second author (Advanced Optical Materials, Physical Review Materials, CLEO 2026) or sixth of 21 (December 2026 preprint); Mundy, Epitactic's scientific advisor, is last author on all; the transfer paper credits film synthesis to Zulu, with Little assisting, and the study design to Mundy, Barton and Lončar. OpenAlex listed nine works on 2026-12-28 (the blind check said ten). t4 re-dated to the Advanced Optical Materials online date, 24 June 2025 (OpenAlex; 1 August 2025 is the issue date), and moved ahead of t3. The December 2026 preprint's 'first' is now attributed to its authors, with its NSF CQN ERC and DARPA HARQ funding to Harvard (c9, t8). c7 notes the December 2026 preprint still lists Harvard affiliations; c16 notes Veeco's hybrid-MBE option is the same growth family the Mundy lab uses. Countercase strengthened with the blind check's point that the know-how is not demonstrably the founder's or the company's; added a diligence question on the founder's hands-on role and the advisor's position. Funding unchanged: no patent, Harvard license, Form D, NSF award or USAspending recipient (the blind check also reached SBIR.gov and found no award, not cited here as no URL was given); the Activate fellowship is the only funding; nothing shipped or sampled. The blind check found Epitactic listed under Activate Boston on src13. It could not re-run Google Patents (src16 partly supported) and did not confirm Veeco's 'first cluster delivered' detail (c16); both are kept as first recorded. All source independence flags confirmed. Ratings: thesis 3, timing 2 and novelty 2 matched. Moat 2 -> 1: the higher rating's evidence (c8, c9) is Harvard's openly published work, led by others in the lab and available on Veeco's hybrid-MBE tool, not an Epitactic approach, so it does not meet anchor 2; the lower stands. Founder 3 -> 2: anchor 3 needs exceptional relevant technical experience, and the higher rested on PhD research on exactly this film, which the author order and contribution statements do not support; the lower stands. Commercial 1 -> 0: the higher counted Harvard's grant-funded lab devices as a prototype, which is not Epitactic evidence meeting anchor 1; the lower stands on the exhaustive empty search.",
+  "reviewStatus": "reviewed"
+}

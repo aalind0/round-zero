@@ -1,0 +1,723 @@
+{
+  "id": "nagare-labs",
+  "name": "Nagare Labs",
+  "kind": "company",
+  "aliases": [
+    "Nagare Labs, Inc. (Delaware corporation; Georgia registry)"
+  ],
+  "website": "https://www.nagarelabs.ai",
+  "oneLine": "Georgia Tech spinout building Z2RAM, a capacitor-less oxide-transistor memory deposited in layers on top of AI accelerators.",
+  "hq": {
+    "city": "Atlanta",
+    "region": "GA",
+    "country": "US",
+    "sourceIds": [
+      "src2",
+      "src10"
+    ]
+  },
+  "founded": {
+    "date": "2026",
+    "precision": "year",
+    "sourceIds": [
+      "src1",
+      "src10"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Suman Datta",
+      "role": "Co-founder and CEO",
+      "background": "Georgia Tech Joseph M. Pettit Chair professor; spent eight years in Intel's Advanced Transistor Group helping pioneer high-k/metal gate and Tri-gate (FinFET) transistors deployed in Intel microprocessors (confirmed by Duke; the company and its release call him a co-inventor). 2026 IEEE Andrew S. Grove Award. His group (then at Notre Dame) showed the first tungsten-doped indium oxide two-transistor gain cell at IEDM 2020. Duke announced on 13 November 2026 that he will join Duke as the inaugural Pierre R. Lamond Presidential Distinguished Chair in ECE from 15 July 2027 (pending trustee approval); the company site already lists a Duke professorship.",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src8",
+        "src6",
+        "src10",
+        "src1",
+        "src15"
+      ]
+    },
+    {
+      "name": "Shimeng Yu",
+      "role": "Co-founder and CTO (CFO and Secretary in the Georgia registry)",
+      "background": "Georgia Tech Dean's Professor; creator of NeuroSim, the open-source simulator for benchmarking emerging memories, and MATRIX-PDK; 2025 SRC Technical Excellence Award; Stanford PhD. Co-author with Datta of the 2025-2026 gain-cell papers behind Z2RAM.",
+      "sourceIds": [
+        "src2",
+        "src1",
+        "src7",
+        "src10"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tr-2",
+      "fit": "direct",
+      "mechanism": "New memory devices: a two-transistor oxide-semiconductor gain cell stacked monolithically over logic as a dense on-die tier between SRAM and HBM.",
+      "rationale": "A new memory device aimed squarely at the AI memory wall, holding weights and KV cache next to compute. It is a device bet at the lab-prototype stage, so the fit is to the mechanism, not yet to evidence that it works as a product."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src2",
+      "src4",
+      "src11",
+      "src12"
+    ],
+    "note": "USD 5M seed led by Playground Global, announced 26 October 2026 at stealth exit (The Register calls it the first seed round). Other investors not named. No Form D found on EDGAR. Delaware corporation registered in Georgia on 10 December 2026."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 5000000,
+      "currency": "USD",
+      "date": "2026-10-26",
+      "precision": "day",
+      "investors": [
+        "Playground Global (lead; general partner Pat Gelsinger joined the board)"
+      ],
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src4"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2019",
+      "precision": "year",
+      "title": "Datta's IEEE Micro perspective proposes back-end-of-line oxide-semiconductor transistors for monolithic 3D integration",
+      "url": "https://www.nagarelabs.ai",
+      "what": "Start of the research line, as dated on the company site (paper not opened).",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2020-12",
+      "precision": "month",
+      "title": "IEDM 2020: W-doped indium oxide two-transistor, zero-capacitor gain cell eDRAM (Datta's group at Notre Dame, with Georgia Tech)",
+      "url": "https://spectrum.ieee.org/new-type-of-dram-could-accelerate-ai",
+      "what": "First oxide-semiconductor 2T0C gain cell from Datta's team; simulated 4- and 8-layer versions cut embedded-memory area 3.5x and 7.3x. Imec showed an IGZO 2T0C cell at the same meeting.",
+      "sourceIds": [
+        "src6",
+        "src5"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2025",
+      "precision": "year",
+      "title": "IEDM 2025: Demonstration of 3T0C gain cells with self-aligned oxide transistors for parasitic-aware design at array level (Deng et al., Yu, Datta)",
+      "url": "https://shimeng.ece.gatech.edu/publication/",
+      "what": "Removing gate overlap lifted retention above 1,000 seconds at 25 degrees C, per Tom's Hardware's reading of the paper.",
+      "sourceIds": [
+        "src7",
+        "src5"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2026",
+      "precision": "year",
+      "title": "VLSI 2026: FAB gain cell memory, a folded asymmetric boosted design for refresh-free operation (Sonawane et al., Datta, Yu)",
+      "url": "https://shimeng.ece.gatech.edu/publication/",
+      "what": "Three-transistor cell holding data over 300 seconds at 85 degrees C, against about 100 ms for a conventional 3T cell.",
+      "sourceIds": [
+        "src7",
+        "src5"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2026",
+      "precision": "year",
+      "title": "IEEE EDL 47(3): Asymmetric underlap-overlap 2T gain cell with minimized capacitive coupling (Sonawane et al., Datta, Yu)",
+      "url": "https://shimeng.ece.gatech.edu/publication/",
+      "what": "Addresses the write-coupling disturb that Z2RAM's shield is meant to fix.",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "press",
+      "date": "2026-04-15",
+      "precision": "day",
+      "title": "Datta named 2026 IEEE Andrew S. Grove Award recipient",
+      "url": "https://dattalab.ece.gatech.edu/2026/04/15/professor-datta-wins-ieee-andrew-s-grove-award/",
+      "what": "Top IEEE honor for semiconductor device contributions.",
+      "sourceIds": [
+        "src8",
+        "src15"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "program",
+      "date": "2026-09-24",
+      "precision": "day",
+      "title": "Presents at Georgia Tech's Silicon Valley RoadShow (Quadrant-i), where Pat Gelsinger gave the keynote",
+      "url": "https://news.gatech.edu/news/2026/10/22/research-market-georgia-tech-ventures-hold-term-sheets-after-silicon-valley",
+      "what": "One of ten Georgia Tech ventures; six had term sheets within two weeks (which six is not stated).",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "press",
+      "date": "2026-10-26",
+      "precision": "day",
+      "title": "Emerges from stealth with USD 5M led by Playground Global",
+      "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck",
+      "what": "Business Wire release plus a same-day Register exclusive in which Datta calls the technology lab prototypes.",
+      "sourceIds": [
+        "src2",
+        "src4"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2026-11-06",
+      "precision": "day",
+      "title": "Tom's Hardware: published cells hold data over 300 s at 85 C, but Z2RAM figures are projected",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/gelsinger-backed-nagare-labs-capacitorless-z2ram-promises-sram-speed-with-dram-density-latest-published-cell-retains-data-for-over-300-seconds-at-85-c-but-further-figures-are-projected",
+      "what": "Independent read of the founders' papers; Nagare declined to share measured retention, latency or energy.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "press",
+      "date": "2026-11-13",
+      "precision": "day",
+      "title": "Duke announces Datta will take the inaugural Lamond Presidential Distinguished Chair in ECE from 15 July 2027",
+      "url": "https://pratt.duke.edu/news/suman-datta-lamond-presidential-distinguished-chair-ece/",
+      "what": "The CEO of the Atlanta company, built on Georgia Tech research, is due to move to a chair at Duke in Durham, NC (pending Duke trustee approval), years before the targeted Z2RAM samples.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2026-11-21",
+      "precision": "day",
+      "title": "IEEE Spectrum: Z2RAM claims SRAM speeds at much greater density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "what": "Gen 1 target of six layers and 185 Mb/mm2; next steps are a fab partner and 300 mm wafers.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "paper",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "IEDM 2026: Monolithic 3D 1T-1FeFET technology bridging SRAM-class latency and DRAM-class density (Park et al., Yu, Datta)",
+      "url": "https://shimeng.ece.gatech.edu/publication/",
+      "what": "A different device from the same groups aimed at the same gap.",
+      "sourceIds": [
+        "src7",
+        "src5"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "filing",
+      "date": "2026-12-10",
+      "precision": "day",
+      "title": "Nagare Labs, Inc. (Delaware) registers in Georgia as a foreign profit corporation",
+      "url": "https://ecorp.sos.ga.gov/BusinessSearch",
+      "what": "Control number 26256847, active; officers Datta (CEO) and Yu (CFO, Secretary); research and development NAICS code.",
+      "sourceIds": [
+        "src10"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch then Business Wire (via Morningstar)",
+    "query": "Primary Venture Partners memory startup investment stealth compute",
+    "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck",
+    "signalType": "press",
+    "signalDate": "2026-10-26",
+    "precision": "day",
+    "note": "Surfaced in the December 2026 compute screen (p2-6) and set aside there as beyond an agent-memory call; profiled here as a new memory device. The research trail is older: oxide-semiconductor gain cells from Datta's group since IEDM 2020."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Z2RAM is a two-transistor, zero-capacitor gain cell with a metal shield between the write and read transistors: the bit is held on the read transistor's gate, so reads are non-destructive. Oxide-semiconductor channels (indium-gallium oxides, sometimes with zinc, or tungsten-doped indium oxide) are deposited by plasma-enhanced ALD below 450 degrees C over finished CMOS, several layers per lithography step without EUV, and the die is bonded onto an accelerator as a chiplet.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "targets",
+      "statement": "Gen 1 targets six layers and 185 Mb/mm2 (about 5x high-density SRAM), 1-2 ns best-case reads, 14x DRAM speed and 3x lower read energy than SRAM, with a roadmap to 106 layers (about 90x SRAM). All are projections from layout simulation; Nagare declined to give Tom's Hardware measured retention, latency or energy figures.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src5"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "maturity",
+      "statement": "Datta says the company is at 'literally lab prototypes': it has no fab, is seeking an R&D fab partner to move beyond the university clean room and onto 300 mm wafers, and targets sampling Z2RAM tiles within four years and production shipments within the next decade.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src3"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "published results",
+      "statement": "The founders' published cells improved fast but stop at 85 degrees C: the 2020 tungsten-doped indium oxide 2T cell held data about 1 s at 25 C and 300 ms at 85 C; a 2025 self-aligned 3T cell exceeded 1,000 s at 25 C; the 2026 folded asymmetric boosted 3T cell exceeded 300 s at 85 C. None has shown retention above the roughly 95 C at which Nagare says DRAM fails, and the tested cells are three-transistor designs rather than the two-transistor-plus-shield product.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src6",
+        "src7"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "IP",
+      "statement": "The company site says it was founded with an exclusive license from Georgia Tech; Magica, relaying the launch, calls it an institutional license, and neither the launch release nor any Georgia Tech page found mentions a license (Georgia Tech's RoadShow is run by its Office of Commercialization, which fits a Georgia Tech venture but confirms no terms). IEEE Spectrum's writer, not Datta, calls the in-cell metal shield patented. Google Patents searches for Datta and Yu as inventors (priority from 2020 and 2023) found no published gain-cell or shield patent; their recent published applications cover ferroelectric devices, assigned to Georgia Tech, Notre Dame or Samsung. Licence scope and exclusivity are not public.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src16",
+        "src2",
+        "src9",
+        "src3",
+        "src13",
+        "src14"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "team",
+      "statement": "Datta, Georgia Tech's Pettit Chair professor, spent eight years in Intel's Advanced Transistor Group helping pioneer high-k/metal gate and Tri-gate transistors deployed in Intel microprocessors, and received the 2026 IEEE Andrew S. Grove Award (both confirmed by Duke; the company calls him a co-inventor). Yu, a Georgia Tech Dean's Professor, created the NeuroSim memory benchmarking simulator and received the 2025 SRC Technical Excellence Award. Together they have co-authored a steady stream of oxide-transistor and gain-cell papers at IEDM and VLSI since 2025.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src8",
+        "src3",
+        "src2",
+        "src7",
+        "src1"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "The Georgia registry lists Datta as CEO and Yu as CFO and Secretary; its principal office is the same as the CEO's officer address and its registered agent is a commercial service, so no separate company facility is listed, consistent with work still running in the university clean room. Both founders are described as Georgia Tech professors and no source says either is full-time at Nagare. The company names a VP of Engineering, Wei-Chih (Richard) Chien, with 20+ years of memory R&D including PCM and selector work in the IBM-Macronix program and a role at Natcast.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src2",
+        "src3",
+        "src5",
+        "src1"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "board",
+      "statement": "Pat Gelsinger (Playground Global general partner, former Intel CEO) sits on the board; the company lists Sanjay Natarajan (former head of Intel Foundry technology R&D) and H.-S. Philip Wong (Stanford, former TSMC vice president) as advisors.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src5"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "funding",
+      "statement": "Raised USD 5 million led by Playground Global, announced 26 October 2026 at stealth exit. Gelsinger told IEEE Spectrum this is only the start and the company will need 'multiple tranches of real funding'; Datta says it needs a lot of runway in capital and time.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "stage",
+      "statement": "Nagare Labs, Inc. is a Delaware corporation registered in Georgia as a foreign profit corporation on 10 December 2026 (active). EDGAR full-text search found no Form D mentioning Nagare Labs, and EDGAR's only 'Nagare' filer is an unrelated 2014 membrane company.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "commercial",
+      "statement": "Inferred from absence: no customer, design partner, fab partner, evaluation or LOI is named in any source read; the site only invites accelerator and system designers to partner.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "risk",
+      "statement": "Open problems named by the founders: write-coupling disturb (the shield fixes it but widens the cell), threshold-voltage drift under bias and temperature in oxide transistors (still testing channel recipes), single-electron effects that can upset a cell, and no standard for bonding a new memory to an accelerator, so Nagare may have to design the interface itself.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src5",
+        "src4"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "timing",
+      "statement": "The need is real: HBM is yield- and heat-limited, DRAM stacked on logic must stay below about 95 C, capping logic power at about 220 W/cm2 (Yu's group, 2025), and Samsung's zHBM is planned at about four layers for heat; Micron's stacked plans add heat spreaders. These are the limits Z2RAM's temperature tolerance targets.",
+      "status": "verified",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "Others chase the same gap: Imec showed an IGZO 2T0C gain cell with 200 s mean retention at IEDM 2020; AMD's 3D V-Cache already stacks SRAM on compute and is the model Datta cites; Innovative Silicon's capacitor-less Z-RAM promised 5x SRAM density 20 years ago and was licensed by AMD but not pursued; and the same Georgia Tech groups present a different device (1T-1FeFET) for the same gap at IEDM 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src5",
+        "src4",
+        "src7"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "exposure",
+      "statement": "Announced by Business Wire with a Register exclusive the same day, then covered by Tom's Hardware and IEEE Spectrum and syndicated by aggregators (Magica among them), with a former Intel CEO as the public face of the round.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src4",
+        "src5",
+        "src3",
+        "src16"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "origin",
+      "statement": "Georgia Tech lists Nagare Labs among ten Georgia Tech ventures at its Quadrant-i Silicon Valley RoadShow (24 September 2026); the launch release calls it a Georgia Tech spinout based in Atlanta.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src2"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "IP",
+      "statement": "Several published patent applications naming both founders as inventors (ferroelectric NAND, priority 2023-2024) are assigned to Samsung Electronics. No source says why; a sponsored-research relationship with a memory incumbent is a possible reading, and diligence should check it against the Georgia Tech license.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src14"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "team",
+      "statement": "Duke announced on 13 November 2026 that Datta, Nagare's CEO, will join Duke in Durham, NC as the inaugural Pierre R. Lamond Presidential Distinguished Chair in Electrical and Computer Engineering from 15 July 2027, pending approval by Duke's Board of Trustees. The company is in Atlanta and built on Georgia Tech work; the company site already lists him as a Duke professor, ahead of that start date. The announcement does not mention Nagare.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src1",
+        "src2"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c13"
+        ],
+        "why": "Strong match to the 'new memory devices' mechanism, aimed at the AI memory wall; not 4 because no evidence yet that Z2RAM works beyond lab cells."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c4",
+          "c5",
+          "c1",
+          "c14",
+          "c17"
+        ],
+        "why": "Credible approach with fast-improving published cells, a hard process and a claimed exclusive Georgia Tech license; license scope, the shield patent and possible sponsor rights are unverified, and Imec and others work on similar oxide gain cells."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c6",
+          "c7",
+          "c8",
+          "c18"
+        ],
+        "why": "Exceptional, directly relevant device and memory-design records (Datta's Intel transistor work, confirmed by Duke; Yu's NeuroSim) plus a memory-R&D VP and heavyweight board; not 4 because both founders remain professors with unknown full-time status, the CEO is due to move to a Duke chair in July 2027, and no memory-product shipping or startup operating record is verified."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c11",
+          "c3"
+        ],
+        "why": "Lab prototypes only: no fab partner, customer, design partner or evaluation named."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c13",
+          "c3",
+          "c14"
+        ],
+        "why": "The memory wall is a real, documented bottleneck, but Nagare's samples are about four years out, with no interface standard; stacked SRAM and DRAM on logic attack the same need sooner."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c15"
+        ],
+        "why": "Widely announced: wire release, a Register exclusive, Tom's Hardware and IEEE Spectrum, fronted by Pat Gelsinger."
+      }
+    },
+    "whyNow": "Nagare came out of stealth on 26 October 2026 with a USD 5 million Playground-led seed, and its lead investor and CEO both say far larger tranches are needed to sign a fab partner and show Z2RAM on 300 mm wafers.",
+    "pitch": "A Georgia Tech spinout from device pioneers Suman Datta and Shimeng Yu building Z2RAM, a capacitor-less two-transistor oxide-semiconductor memory deposited in layers directly over AI accelerators to give near-SRAM speed at several times SRAM's density without HBM's interposer. It is an early, capital-hungry bet on a new on-die memory tier, with Pat Gelsinger on the board and only a USD 5 million seed raised.",
+    "countercase": "The team may not stay put to build it: the CEO has an announced Duke chair from July 2027, in another state and years before the roughly four-year target for samples, the CTO remains a Georgia Tech professor, no founder is stated to be full-time, the registered office is the CEO's own address, the Georgia Tech license ('exclusive' on the site, 'institutional' elsewhere) is unconfirmed, and both founders also invent on Samsung-assigned memory patents. And every headline number is a projection: the company calls itself 'literally lab prototypes', declined to share measured figures, has no fab partner and has not shown retention above the roughly 95 C line its pitch depends on, while stacked SRAM (AMD V-Cache, TeRAM), DRAM on logic (Samsung, Micron) and Imec's oxide gain cells chase the same gap with far more capital.",
+    "diligenceQuestions": [
+      "What retention, read latency and disturb margin has the two-transistor-plus-shield cell shown at 95-105 C, on how many stacked tiers, and on which wafers?",
+      "What exactly does the Georgia Tech exclusive license cover (shield, process flow, 3T and FAB cells), and do Samsung or other sponsors of the founders' research hold rights to any of it?",
+      "Which fab will run the 300 mm demonstration, how much capital reaches first samples, and which accelerator makers have agreed to evaluate a bonded Z2RAM tile?",
+      "After Datta moves to Duke in July 2027, who runs Nagare day to day, which founder (if any) goes full-time, and does Duke's policy on outside roles or any Duke research claim affect the company?"
+    ],
+    "killCriteria": [
+      "Cells cannot retain data at accelerator temperatures above 95 C with acceptable refresh.",
+      "The Georgia Tech license is non-exclusive or encumbered by sponsor rights.",
+      "No R&D fab partner is signed within roughly 18 months.",
+      "No founder commits full-time, or the CEO's move to Duke leaves the company without an operating leader before samples."
+    ],
+    "competitors": [
+      "Stacked SRAM on logic: AMD 3D V-Cache (with TSMC), TeRAM",
+      "DRAM stacked on or beside logic: Samsung (zHBM), SK hynix, Micron (vHBM)",
+      "Oxide-semiconductor gain-cell and 3D DRAM research: Imec, NEO Semiconductor",
+      "Other embedded memories: MRAM, ReRAM and FeRAM/FeFET from foundries and startups"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.nagarelabs.ai",
+      "title": "Nagare Labs home page (Z2RAM, technology, team, advisors, news)",
+      "publisher": "Nagare Labs",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck",
+      "title": "Nagare Labs Emerges from Stealth to Break AI's Memory Bottleneck (Business Wire release)",
+      "publisher": "Business Wire via Morningstar",
+      "publishedAt": "2026-10-26",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "publisher": "IEEE Spectrum",
+      "publishedAt": "2026-11-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://www.theregister.com/systems/2026/10/26/former-intel-ceo-pat-gelsinger-bets-on-nagare-labs-to-vault-the-memory-wall/5305181",
+      "title": "Former Intel CEO Pat Gelsinger bets on Nagare Labs to vault the memory wall",
+      "publisher": "The Register",
+      "publishedAt": "2026-10-26",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/gelsinger-backed-nagare-labs-capacitorless-z2ram-promises-sram-speed-with-dram-density-latest-published-cell-retains-data-for-over-300-seconds-at-85-c-but-further-figures-are-projected",
+      "title": "Gelsinger-backed Nagare Labs' capacitorless Z2RAM promises SRAM speed with DRAM density; latest published cell retains data for over 300 seconds at 85 C, but further figures are projected",
+      "publisher": "Tom's Hardware",
+      "publishedAt": "2026-11-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://spectrum.ieee.org/new-type-of-dram-could-accelerate-ai",
+      "title": "New Type of DRAM Could Accelerate AI",
+      "publisher": "IEEE Spectrum",
+      "publishedAt": "2021-02-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://shimeng.ece.gatech.edu/publication/",
+      "title": "Publications, Laboratory for Emerging Devices and Circuits (Shimeng Yu)",
+      "publisher": "Georgia Tech",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://dattalab.ece.gatech.edu/2026/04/15/professor-datta-wins-ieee-andrew-s-grove-award/",
+      "title": "Professor Datta Wins IEEE Andrew S. Grove Award",
+      "publisher": "STAR Lab, Georgia Tech",
+      "publishedAt": "2026-04-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://news.gatech.edu/news/2026/10/22/research-market-georgia-tech-ventures-hold-term-sheets-after-silicon-valley",
+      "title": "From Research to Market: Georgia Tech Ventures Hold Term Sheets After Silicon Valley 'RoadShow'",
+      "publisher": "Georgia Tech News Center",
+      "publishedAt": "2026-10-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://ecorp.sos.ga.gov/BusinessSearch",
+      "title": "Georgia Secretary of State business search: NAGARE LABS, INC., control number 26256847",
+      "publisher": "Georgia Secretary of State, Corporations Division",
+      "publishedAt": "2026-12-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Nagare%20Labs%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Nagare Labs\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=nagare&type=D&dateb=&owner=include&count=40",
+      "title": "EDGAR company search, \"nagare\" (only Nagare Membranes, LLC, 2014)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://patents.google.com/?inventor=Shimeng+Yu&after=priority:20230101",
+      "title": "Google Patents: inventor Shimeng Yu, priority after 2023-01-01 (6 results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://patents.google.com/?q=(oxide+semiconductor+memory)&inventor=Suman+Datta&after=priority:20200101",
+      "title": "Google Patents: \"oxide semiconductor memory\", inventor Suman Datta, priority after 2020-01-01 (6 results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://pratt.duke.edu/news/suman-datta-lamond-presidential-distinguished-chair-ece/",
+      "title": "Suman Datta Appointed Inaugural Pierre R. Lamond Presidential Distinguished Chair in Electrical and Computer Engineering",
+      "publisher": "Duke Pratt School of Engineering",
+      "publishedAt": "2026-11-13",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://magica.com/news/nagare-labs-z2ram-ai-memory-funding",
+      "title": "Nagare Labs raises $5 million for AI memory that still faces years of development",
+      "publisher": "Magica",
+      "publishedAt": "2026-10-26",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Founders and trail: the founders are Suman Datta (CEO per the Georgia registry) and Shimeng Yu (CTO per the site; CFO and Secretary per the registry); both remain Georgia Tech professors and no source says either is full-time, so the only full-time leader named is the VP of Engineering (company-reported). The Georgia Tech trail is dense: Datta's 2020 IWO 2T0C cell (then at Notre Dame), then joint Datta-Yu gain-cell papers at IEDM 2025, VLSI 2026 and IEEE EDL 2026, plus related 3D DRAM, BTI and stacking work, all from Yu's publication page. The company's 2019 IEEE Micro item and its '4-tier stacked oxide transistor' VLSI 2026 milestone were not opened; the nearest match on Yu's list is a 4-tier BEOL FeRAM at 125 C, which is not a gain cell. Retention figures are taken from Tom's Hardware's reading of the papers, not from the papers themselves. IP: the exclusive Georgia Tech license and the shield patent are company statements; no gain-cell patent has published (applications publish about 18 months after priority, so a 2025 filing could still be unpublished). Several of the founders' applications are assigned to Samsung, and the Datta lab lists Samsung, SK hynix, Micron and others as industry partners, so sponsor rights are a diligence item, not a finding. Registry: Georgia lists a Delaware corporation registered 10 December 2026; the principal office and officer addresses appear residential and are deliberately not recorded. Delaware formation date not checked. The Register link redirected to the publisher's tollbit.theregister.com gateway, which served the full article without login or payment. A SemiWiki article showed a future date (2027-01-06) and was not used; Dealroom and aggregator profiles were not opened. Stage: one USD 5M seed; other participants not named. Portfolio: Nagare is not in Triatomic's exclusions and searches for \"Nagare Labs\" with \"Triatomic\" found no link. Overlap with Triatomic's portfolio: none direct; d-Matrix, MatX and Efficient Computer build accelerators that would be natural evaluation partners or customers for an on-die memory tile (their memory designs were not checked here). TeRAM (3D SRAM on logic, USD 37M seed co-led by Primary in September 2026, per the p2-6 screen) is the closest venture-backed competitor. The p2-6 screen excluded Nagare as 'beyond the call' for Primary's agent-memory theme; for Triatomic's new-memory-devices mechanism it is a direct fit. No Wayback Machine used. No page contained instructions aimed at the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: added Duke Pratt's 13 November 2026 announcement (src15, opened 2026-12-28) that Datta takes the inaugural Lamond Presidential Distinguished Chair at Duke from 15 July 2027, pending trustees, as claim c18, timeline t13 and the lead point of the countercase (the CEO moves universities before samples), with a new diligence question and kill criterion; Duke also independently confirms the Intel high-k/metal gate and Tri-gate work and the Grove Award (c6, founder background; Duke says he helped pioneer them, the company says co-inventor); src8 (Datta's own lab page) re-marked not independent; c5 now says the license is called 'exclusive' on the site and 'institutional' by Magica (src16, opened 2026-12-28, relaying the launch), no Georgia Tech source confirms it, and 'patented' is Spectrum's word, not Datta's; c7 adds that the registry's principal office is the CEO's officer address with a commercial registered agent (address not recorded); c12 now also rests on Tom's Hardware because the blind check met a TollBit gate on The Register and did not work around it; c17 no longer asserts a sponsored-research relationship. The blind check also found Samsung-assigned ferroelectric applications naming Datta (US20250194095A1, US20260073964A1); not opened here, so not added as sources. Ratings: thesis 3, moat 2, founder 3, commercial 1 and novelty 1 matched the blind check. Timing differs by one point (record 2, blind 3); the lower stands because the blind 3 cites no adoption path that meets the higher anchor (samples are about four years out, with no interface standard), which the blind check itself accepts. No rating moved.",
+  "reviewStatus": "reviewed"
+}

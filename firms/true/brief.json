@@ -1,0 +1,753 @@
+{
+  "snapshot": "2026-12-28",
+  "title": "Three companies True can lead now.",
+  "author": {
+    "name": "Aalind Singh",
+    "linkedin": "https://www.linkedin.com/in/aalindsingh"
+  },
+  "picks": [
+    {
+      "id": "gallox-semiconductors",
+      "tag": "The big swing",
+      "headline": "Gallium-oxide power chips for the converters that feed AI racks 800 V DC.",
+      "why": {
+        "text": "Its first priced round comes before its first test chips. Engineering samples are planned for the first half of 2027, the year NVIDIA's 800 V DC data-center power design is due.",
+        "src": [
+          "src9",
+          "src23"
+        ]
+      },
+      "stage": "grants",
+      "raisedShort": "$445K in grants",
+      "raised": {
+        "text": "$445K in grants. No investors yet: federal R&D awards from NSF and the US Air Force.",
+        "src": [
+          "src2",
+          "src3",
+          "src18"
+        ]
+      },
+      "edge": {
+        "text": "Cornell technology from the Jena-Xing lab, licensed to the founders (terms not public); the CEO is a co-inventor on its heat-removal patent filing.",
+        "src": [
+          "src25",
+          "src11",
+          "src12"
+        ]
+      },
+      "goRight": {
+        "text": "Packaged chips that beat today's 10 kV silicon-carbide switches in a transformer test circuit.",
+        "src": [
+          "src27",
+          "src28"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2016",
+          "lane": "research",
+          "text": "CEO co-authors the Air Force Research Lab's normally-off Ga2O3 transistor paper",
+          "src": [
+            "src14"
+          ]
+        },
+        {
+          "date": "2018-06",
+          "lane": "research",
+          "text": "Cornell's Jena-Xing lab reports vertical normally-off Ga2O3 transistors",
+          "src": [
+            "src13"
+          ]
+        },
+        {
+          "date": "2023-08",
+          "lane": "ip",
+          "text": "Cornell's US patent on vertical Ga2O3 power transistors granted",
+          "src": [
+            "src12"
+          ]
+        },
+        {
+          "date": "2024-10",
+          "lane": "money",
+          "text": "Breakthrough Energy Fellowship",
+          "src": [
+            "src6"
+          ]
+        },
+        {
+          "date": "2024-11",
+          "lane": "ip",
+          "text": "Cornell lists Gallox as a startup licensing its technology",
+          "src": [
+            "src21"
+          ]
+        },
+        {
+          "date": "2025-01",
+          "lane": "money",
+          "text": "NSF STTR: Ga2O3 power conversion for data centers",
+          "src": [
+            "src2"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "lane": "traction",
+          "text": "Wins Hello Tomorrow's Advanced Computing and Electronics track",
+          "src": [
+            "src24"
+          ]
+        },
+        {
+          "date": "2025-07",
+          "lane": "traction",
+          "text": "Joins Activate's 2025 fellowship cohort",
+          "src": [
+            "src5"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "traction",
+          "text": "Named to Cleantech Group's 50 to Watch",
+          "src": [
+            "src19"
+          ]
+        },
+        {
+          "date": "2026-01",
+          "lane": "ip",
+          "text": "Cornell filing on Ga2O3 heat removal, CEO a co-inventor",
+          "src": [
+            "src11"
+          ]
+        },
+        {
+          "date": "2026-03",
+          "lane": "money",
+          "text": "Air Force Research Lab contract, won against 13 offers",
+          "src": [
+            "src3"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "lane": "traction",
+          "text": "Berlin wafer maker NextGO Epi names Gallox a collaborator",
+          "src": [
+            "src20"
+          ]
+        },
+        {
+          "date": "2026-11",
+          "lane": "traction",
+          "text": "Sets its roadmap: engineering samples in the first half of 2027",
+          "src": [
+            "src9"
+          ]
+        }
+      ],
+      "next": {
+        "date": "2027-04",
+        "lane": "traction",
+        "text": "Engineering samples, first half of 2027 (planned)",
+        "src": [
+          "src9"
+        ]
+      },
+      "comparables": [
+        "k3",
+        "k2",
+        "k1"
+      ],
+      "how": {
+        "title": "Where the chip sits in the AI power chain",
+        "steps": [
+          {
+            "label": "Grid feed",
+            "text": "Power reaches an AI data center as 13.8 kV AC.",
+            "src": [
+              "src23"
+            ]
+          },
+          {
+            "label": "Solid-state transformer",
+            "text": "Converts it straight to 800 V DC. Gallox's gallium-oxide switches go here, rated in kilovolts.",
+            "src": [
+              "src23",
+              "src1"
+            ]
+          },
+          {
+            "label": "GPU racks",
+            "text": "NVIDIA's 800 V DC design feeds the racks from 2027.",
+            "src": [
+              "src23"
+            ]
+          }
+        ],
+        "note": {
+          "text": "The claim: 25% less loss than silicon carbide, the switch used today, at 98.5% efficiency in a 4 MW transformer (company figure).",
+          "src": [
+            "src1",
+            "src9"
+          ]
+        }
+      },
+      "team": {
+        "count": "1",
+        "countText": "full-time founder · hiring a senior power-device engineer (company site)",
+        "countSrc": [
+          "src1"
+        ],
+        "people": [
+          {
+            "name": "Jon McCandless",
+            "role": "Founder and CEO",
+            "core": true,
+            "text": "Researcher at the Air Force Research Laboratory and co-author of its 2016 gallium-oxide transistor paper, then a Cornell PhD growing the material.",
+            "src": [
+              "src14",
+              "src6"
+            ]
+          },
+          {
+            "name": "Debdeep Jena",
+            "role": "Co-founder, now advisor",
+            "core": false,
+            "text": "Cornell professor; co-inventor on Cornell's vertical gallium-oxide transistor patent.",
+            "src": [
+              "src12",
+              "src6"
+            ]
+          },
+          {
+            "name": "Huili Grace Xing",
+            "role": "Co-founder, now advisor",
+            "core": false,
+            "text": "Cornell professor and co-inventor; the lab reported vertical transistors above 1 kV in 2018.",
+            "src": [
+              "src12",
+              "src13"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Advisors who have shipped power chips: Navitas co-founder Nick Fichtenbaum and AgileSwitch co-founder Rob Weber (company site).",
+          "src": [
+            "src1"
+          ]
+        },
+        "strength": {
+          "text": "Hands-on in both the device and the material, with the field's leading lab behind the company."
+        },
+        "gap": {
+          "text": "One person carries device work, the fab, fundraising and customers, and the shipping experience sits with advisors, not staff. The seed has to buy a senior device lead.",
+          "src": [
+            "src1"
+          ]
+        }
+      },
+      "hook": "First test chips due in 2027, the year NVIDIA's 800 V DC power design arrives",
+      "foundVia": {
+        "text": "an NSF STTR award",
+        "date": "2025-01",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451404"
+      },
+      "raisedNote": "No investors yet",
+      "onePager": {
+        "against": "Wolfspeed's 10 kV silicon-carbide switch is already sampling for the same job; the best gallium-oxide transistor reported carries about 1 A, against Gallox's 100 A target; NVIDIA hasn't committed to solid-state transformers.",
+        "why": "Test chips due in 2027, the year NVIDIA's 800 V DC design arrives",
+        "bull": "The first US startup dedicated to gallium-oxide power chips, on Cornell technology licensed from the field's leading lab, aimed at the megawatt transformers 800 V DC racks need.",
+        "raisedNote": "No investors yet · NSF and US Air Force awards"
+      },
+      "against": {
+        "text": "A rival material, silicon carbide, is already there: Wolfspeed's 10 kV switch has been sampling since March 2026 for the same data-center transformers. The best vertical gallium-oxide transistor reported so far carries about 1 A at 900 V; Gallox targets 100 A above 2,000 V in 2027, about 100 times the current at more than twice the voltage, and has published no device data yet. NVIDIA is also still weighing solid-state transformers, the stage Gallox targets, against conventional ones.",
+        "src": [
+          "src27",
+          "src28",
+          "src9",
+          "src23"
+        ]
+      }
+    },
+    {
+      "id": "not-diamond",
+      "tag": "The closest fit",
+      "website": "https://www.notdiamond.ai/",
+      "headline": "A router that picks the model and the effort for every turn of a coding agent.",
+      "why": {
+        "text": "Agent tokens are now the main AI cost, and teams send routine steps to the smallest model that can do them. Not Diamond launched a per-turn router for coding agents in August and published savings data from production on 21 December, with only $2.3M of disclosed funding.",
+        "src": [
+          "src27",
+          "src8",
+          "src10",
+          "src2"
+        ]
+      },
+      "stage": "preseed",
+      "raisedShort": "$2.3M+ raised",
+      "raised": {
+        "text": "$2.3M disclosed. A pre-seed led by Defy in 2024, plus an undisclosed May 2025 round with IBM Ventures, SAP.iO and others. Its size, lead and instrument are not public, so confirm on a first call that the seed is still open.",
+        "src": [
+          "src2",
+          "src29",
+          "src11"
+        ]
+      },
+      "edge": {
+        "text": "Three years of shipped routers: a free Hugging Face router in 2023, a routing API, an open-source router (RoRF) and, since August, a per-turn router for coding agents.",
+        "src": [
+          "src6",
+          "src2",
+          "src23",
+          "src8"
+        ]
+      },
+      "goRight": {
+        "text": "Paying customers who measure the savings on their own traffic, now that OpenRouter has built its own router.",
+        "src": [
+          "src30",
+          "src15",
+          "src10"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2023-12",
+          "lane": "traction",
+          "text": "Releases a free router on Hugging Face",
+          "src": [
+            "src6"
+          ]
+        },
+        {
+          "date": "2024-07",
+          "lane": "money",
+          "text": "$2.3M pre-seed led by Defy",
+          "src": [
+            "src2"
+          ]
+        },
+        {
+          "date": "2024-09",
+          "lane": "research",
+          "text": "Open-sources RoRF, a random-forest router",
+          "src": [
+            "src23"
+          ]
+        },
+        {
+          "date": "2024-12",
+          "lane": "traction",
+          "text": "Routing listed on AWS Marketplace",
+          "src": [
+            "src5"
+          ]
+        },
+        {
+          "date": "2025-01",
+          "lane": "traction",
+          "text": "OpenRouter tests its Auto Router on Not Diamond's model",
+          "src": [
+            "src15"
+          ]
+        },
+        {
+          "date": "2025-05",
+          "lane": "traction",
+          "text": "SAP builds its prompt optimizer with Not Diamond",
+          "src": [
+            "src13"
+          ]
+        },
+        {
+          "date": "2025-05",
+          "lane": "money",
+          "text": "New round with IBM Ventures and SAP.iO, amount undisclosed",
+          "src": [
+            "src29",
+            "src11"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "traction",
+          "text": "Rootly publishes SRE benchmark gains from its prompt adaptation",
+          "src": [
+            "src14"
+          ]
+        },
+        {
+          "date": "2026-08",
+          "lane": "traction",
+          "text": "Launches Not Diamond Code for coding agents",
+          "src": [
+            "src8"
+          ]
+        },
+        {
+          "date": "2026-09",
+          "lane": "research",
+          "text": "Publishes an interactive benchmark method for routers",
+          "src": [
+            "src9"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "traction",
+          "text": "Publishes savings data from production deployments",
+          "src": [
+            "src10"
+          ]
+        }
+      ],
+      "how": {
+        "title": "What happens on each turn of a coding session",
+        "steps": [
+          {
+            "label": "Each turn",
+            "text": "Before every turn, it reads the session state and how hard the next step is.",
+            "src": [
+              "src8"
+            ]
+          },
+          {
+            "label": "The pick",
+            "text": "It predicts the reward and the cost, and sends the turn to the model and reasoning effort worth paying for.",
+            "src": [
+              "src8",
+              "src9"
+            ]
+          },
+          {
+            "label": "The claim to test",
+            "text": "Scores near the most expensive Claude setting at 39% lower cost on a standard coding benchmark (Poly-SWE-bench Verified), switching Claude Code between Haiku, Sonnet and Opus (company test).",
+            "src": [
+              "src8"
+            ]
+          }
+        ],
+        "note": {
+          "text": "In its own organization, 5% of agent sessions made up 96% of metered spend (company figure).",
+          "src": [
+            "src10"
+          ]
+        }
+      },
+      "team": {
+        "count": "3",
+        "countText": "co-founders, all still listed on the About page",
+        "countSrc": [
+          "src31"
+        ],
+        "people": [
+          {
+            "name": "Tomás Hernando Kofman",
+            "role": "Co-founder and CEO",
+            "core": true,
+            "text": "Started it after hitting the model-choice problem while building a no-code AI product.",
+            "src": [
+              "src2"
+            ]
+          },
+          {
+            "name": "Tze-Yang Tung",
+            "role": "Co-founder and CTO",
+            "core": true,
+            "text": "Imperial College PhD on deep learning for communication between ML systems; Nokia Bell Labs before this.",
+            "src": [
+              "src24"
+            ]
+          },
+          {
+            "name": "Jeffrey Akiki",
+            "role": "Co-founder and COO",
+            "core": true,
+            "text": "Named a co-founder and machine-learning colleague at launch; COO per the company's About page.",
+            "src": [
+              "src2",
+              "src31"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Angels include Jeff Dean, Ion Stoica, Julien Chaumond and Jeff Weiner.",
+          "src": [
+            "src2",
+            "src3"
+          ]
+        },
+        "strength": {
+          "text": "Three years of shipping routers, from before routing was a category."
+        },
+        "gap": {
+          "text": "Its biggest distribution partner, OpenRouter, built its own router in August, and no paying customer is confirmed outside its investors. The seed has to buy proof on customers' own traffic.",
+          "src": [
+            "src30",
+            "src13"
+          ]
+        }
+      },
+      "hook": "Cuts coding-agent model spend; production savings data out 21 Dec",
+      "foundVia": {
+        "text": "its launch post",
+        "date": "2024-07",
+        "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+        "short": "Launch post"
+      },
+      "raisedNote": "2024 pre-seed + May 2025 round, size undisclosed",
+      "onePager": {
+        "against": "OpenRouter, which tested Not Diamond's routing from January 2025, moved all Auto Router users to its own router on 10 August 2026, and SAP, its only named enterprise relationship, is also an investor.",
+        "bull": "Three years of shipped routers, before routing was a category. SAP built its prompt adaptation into its AI hub, and it now routes every turn of a coding agent.",
+        "raisedNote": "Defy (lead), IBM Ventures, SAP.iO; angels incl. Jeff Dean"
+      },
+      "against": {
+        "text": "Its best-placed user moved on: OpenRouter, which began testing Not Diamond's routing in its Auto Router in January 2025, put all Auto Router users on a router of its own on 10 August 2026. SAP, its only named enterprise relationship, is also an investor.",
+        "src": [
+          "src15",
+          "src30",
+          "src13"
+        ]
+      },
+      "roundCheck": "round status"
+    },
+    {
+      "id": "hexaspec",
+      "tag": "The early find",
+      "headline": "A chip-package mold compound that carries heat out.",
+      "why": {
+        "text": "Still under the radar: an NSF Fast-Track of up to $1.55M began in September and it won a Houston Innovation Award in November, yet only Rice and Houston outlets have covered it. Its only equity is an $800K pre-seed (company-reported).",
+        "src": [
+          "src1",
+          "src19",
+          "src3"
+        ]
+      },
+      "stage": "preseed",
+      "raisedShort": "$800K pre-seed",
+      "raised": {
+        "text": "$800K pre-seed (company-reported). An NSF Fast-Track grant adds up to $1.55M from September 2026, with $389K awarded so far.",
+        "src": [
+          "src1",
+          "src19"
+        ]
+      },
+      "edge": {
+        "text": "A peer-reviewed, low-cost way to mass-produce the nanosheets in its heat-carrying filler, covered by a Rice University patent application.",
+        "src": [
+          "src11",
+          "src10"
+        ]
+      },
+      "goRight": {
+        "text": "Package tests that beat commercial high-conductivity compounds, then a packaging-house trial.",
+        "src": [
+          "src15",
+          "src20"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2023-06",
+          "lane": "traction",
+          "text": "NSF I-Corps: about 200 customer interviews point to chip packaging",
+          "src": [
+            "src2"
+          ]
+        },
+        {
+          "date": "2024-04",
+          "lane": "ip",
+          "text": "Rice files the nanosheet process patent (priority date)",
+          "src": [
+            "src10"
+          ]
+        },
+        {
+          "date": "2024-04",
+          "lane": "money",
+          "text": "Wins the Rice Launch Challenge ($50K)",
+          "src": [
+            "src5"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "lane": "research",
+          "text": "Peer-reviewed process paper in Materials Today Nano",
+          "src": [
+            "src11"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "lane": "money",
+          "text": "Rice wins an NSF translation grant for boron-nitride mold compounds",
+          "src": [
+            "src3",
+            "src4"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "ip",
+          "text": "Rice's international patent application published",
+          "src": [
+            "src10"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "lane": "traction",
+          "text": "Joins Tesoro's chip accelerator, with Amkor packaging access (company-reported)",
+          "src": [
+            "src8"
+          ]
+        },
+        {
+          "date": "2026-09",
+          "lane": "money",
+          "text": "NSF SBIR Fast-Track of up to $1.55M for molding, reliability and package tests",
+          "src": [
+            "src1"
+          ]
+        },
+        {
+          "date": "2026-11",
+          "lane": "traction",
+          "text": "Wins a 2026 Houston Innovation Award",
+          "src": [
+            "src19"
+          ]
+        }
+      ],
+      "next": {
+        "date": "2027-06",
+        "lane": "traction",
+        "text": "Next proof point: package test results from the NSF Fast-Track",
+        "src": [
+          "src1"
+        ]
+      },
+      "comparables": [
+        "k3",
+        "k2",
+        "k1"
+      ],
+      "how": {
+        "title": "What changes inside the chip package",
+        "steps": [
+          {
+            "label": "Today",
+            "text": "The mold compound around a chip traps heat: a standard grade lists 0.92 W/m·K.",
+            "src": [
+              "src16"
+            ]
+          },
+          {
+            "label": "The filler",
+            "text": "Ultrathin boron-nitride flakes from a cheap ball-milling process carry heat out but not electricity.",
+            "src": [
+              "src11",
+              "src1"
+            ]
+          },
+          {
+            "label": "The claim to test",
+            "text": "10 to 20 times standard compound, roughly 9 to 18 W/m·K against that 0.92 grade (company figure; not yet measured). The best high-conductivity grade on sale, Kyocera's, is about 6 W/m·K.",
+            "src": [
+              "src6",
+              "src9",
+              "src21"
+            ]
+          }
+        ]
+      },
+      "team": {
+        "count": "3",
+        "countText": "co-founders, all from Jun Lou's lab at Rice University",
+        "countSrc": [
+          "src3",
+          "src11"
+        ],
+        "people": [
+          {
+            "name": "Tianshu Zhai",
+            "role": "CEO and Chief Scientist",
+            "core": true,
+            "text": "Rice materials PhD; leads its NSF grant of up to $1.55M and co-invented the nanosheet process.",
+            "src": [
+              "src1",
+              "src10"
+            ]
+          },
+          {
+            "name": "Jing Zhang",
+            "role": "CTO",
+            "core": true,
+            "text": "Former Rice research scientist; first author of the 2025 paper behind the filler.",
+            "src": [
+              "src11",
+              "src4"
+            ]
+          },
+          {
+            "name": "Chen-Yang Lin",
+            "role": "Chief Product Officer",
+            "core": true,
+            "text": "Rice PhD in chip-level thermal management; reports 5+ years at TSMC and Powertech (company-reported).",
+            "src": [
+              "src3",
+              "src7"
+            ]
+          }
+        ],
+        "strength": {
+          "text": "The three authors of the paper behind the material, with chip-packaging experience on the team."
+        },
+        "gap": {
+          "text": "First-time founders, straight out of Rice, and the TSMC and Powertech years are company-reported. The seed should add someone who has taken a material through a packaging house's qualification.",
+          "src": [
+            "src3",
+            "src7"
+          ]
+        }
+      },
+      "hook": "Up to $1.55M from NSF, and only local press so far",
+      "foundVia": {
+        "text": "an NSF SBIR Fast-Track award",
+        "date": "2026-09",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2554320"
+      },
+      "raisedNote": "+ up to $1.55M NSF Fast-Track",
+      "onePager": {
+        "against": "Boron-nitride fillers are already sold and Kyocera's best compound reaches about 6 W/m·K; HEXAspec's 10 to 20 times claim is unmeasured, and Rice owns the patent application.",
+        "bull": "A peer-reviewed, low-cost way to mass-produce heat-carrying nanosheets, from the paper's three authors, aimed at heat trapped inside AI chip packages.",
+        "raisedNote": "Investors not named · + up to $1.55M NSF Fast-Track"
+      },
+      "against": {
+        "text": "Boron-nitride fillers are already sold, and Kyocera's best molding compound already reaches about 6 W/m·K, so the unmeasured 10 to 20 times claim has to hold in a real package. The core patent application belongs to Rice, and no license to HEXAspec is public. And where package heat matters most, between HBM memory dies, SK hynix is moving to hybrid bonding, which removes molded fill.",
+        "src": [
+          "src15",
+          "src21",
+          "src10",
+          "src20"
+        ]
+      },
+      "askNote": "Same ask as Gallox, one layer down: heat trapped inside the chip package."
+    }
+  ],
+  "next": [
+    {
+      "id": "neurometric",
+      "text": "Routes each task to the cheapest model that clears a quality floor; $4M pre-seed, New York."
+    },
+    {
+      "id": "kernelize",
+      "text": "Open-source Triton backends that bring new chips up to speed; backed by Open Core Ventures."
+    }
+  ]
+}

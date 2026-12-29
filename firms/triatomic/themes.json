@@ -1,0 +1,206 @@
+{
+  "fund": "Triatomic Capital",
+  "thesis": {
+    "title": "Triatomic Capital: century-defining themes",
+    "authors": [
+      "Triatomic Capital"
+    ],
+    "published": null,
+    "url": "https://www.triatomic.ai/#thesis",
+    "retrievedAt": "2026-12-28",
+    "note": "Theme summaries are our paraphrases of the themes on Triatomic's site. Triatomic writes USD 10–20M initial checks, lead or follow; this screen reuses a December 2026 screen of compute startups."
+  },
+  "policy": {
+    "region": "US",
+    "geography": "US headquarters",
+    "stage": "early stage; no Series B or later; not acquired or public",
+    "recency": "founded or first visible as a company in 2022 or later",
+    "gateLine": "US, early stage (before a Series B), active in the last 12 months",
+    "searchLine": "SBIR and NSF awards, accelerator batches, Form D filings and round announcements"
+  },
+  "exclusions": {
+    "triatomicPortfolio": {
+      "retrievedAt": "2026-12-28",
+      "sources": [
+        "https://www.triatomic.ai/#portfolio"
+      ],
+      "companies": [
+        "Arete Power",
+        "Atum Works",
+        "Axiom",
+        "Chalk",
+        "Chemify",
+        "Core Automation",
+        "Coworker",
+        "d-Matrix",
+        "Edison Scientific",
+        "Efficient Computer",
+        "Elegen",
+        "Fluidstack",
+        "General Control",
+        "Gimlet Labs",
+        "Havoc AI",
+        "iPronics",
+        "Lyten",
+        "Manifold",
+        "MatX",
+        "Radical Numerics",
+        "Volantis",
+        "Zapata Quantum",
+        "Hoid (Triatomic is named in its December 2026 round)"
+      ]
+    }
+  },
+  "themes": [
+    {
+      "id": "tr-1",
+      "label": "The 'picks and shovels' of AI",
+      "short": "Picks & shovels",
+      "summary": "Next-gen compute: the infrastructure every AI workload pays for, from compilers that move models across chips to the hardware that powers and cools them.",
+      "wants": "the infrastructure every AI workload has to buy",
+      "mechanisms": [
+        "model-to-chip compilers and inference infrastructure",
+        "power delivery and cooling for AI hardware",
+        "alternative computing architectures"
+      ],
+      "vocabulary": [
+        "AI infrastructure",
+        "inference",
+        "accelerator"
+      ],
+      "sources": [
+        "round announcements",
+        "Form D"
+      ],
+      "incumbents": [
+        "NVIDIA",
+        "hyperscalers"
+      ],
+      "negative": [
+        "GPU resellers"
+      ],
+      "knownContext": [
+        "Triatomic already owns d-Matrix, Efficient Computer, MatX, Gimlet Labs, Volantis, iPronics and Fluidstack."
+      ]
+    },
+    {
+      "id": "tr-2",
+      "label": "Next-gen memory and storage",
+      "short": "Memory & storage",
+      "summary": "Next-gen compute: new memory devices and the software and hardware tiers that keep models' working state and data close to the chip.",
+      "wants": "memory and storage built for AI",
+      "mechanisms": [
+        "new memory devices",
+        "KV-cache and agent-state tiers",
+        "archive media for AI-era data"
+      ],
+      "vocabulary": [
+        "KV cache",
+        "memory wall",
+        "3D DRAM",
+        "DNA storage"
+      ],
+      "sources": [
+        "papers",
+        "Form D"
+      ],
+      "incumbents": [
+        "Samsung",
+        "SK hynix",
+        "Micron"
+      ],
+      "negative": [],
+      "knownContext": []
+    },
+    {
+      "id": "tr-3",
+      "label": "Automation of chip design",
+      "short": "Chip design",
+      "summary": "Next-gen compute: AI that designs, simulates and verifies chips faster than today's design tools.",
+      "wants": "AI that designs and verifies chips",
+      "mechanisms": [
+        "AI-driven physical design and 3D-IC design",
+        "physics simulation for chips",
+        "automatic kernel and compiler generation"
+      ],
+      "vocabulary": [
+        "EDA",
+        "3D-IC",
+        "thermal simulation"
+      ],
+      "sources": [
+        "YC batches",
+        "DARPA"
+      ],
+      "incumbents": [
+        "Synopsys",
+        "Cadence",
+        "Ansys"
+      ],
+      "negative": [],
+      "knownContext": []
+    },
+    {
+      "id": "tr-4",
+      "label": "New materials",
+      "short": "Materials",
+      "summary": "Novel materials, computational chemistry and AI-optimized synthesis, here applied to the materials chips and data centers need.",
+      "wants": "materials discovered and made faster with AI",
+      "mechanisms": [
+        "AI-driven materials discovery",
+        "thermal and dielectric materials for chips",
+        "engineered substrates"
+      ],
+      "vocabulary": [
+        "materials discovery",
+        "self-driving lab",
+        "thermal interface material"
+      ],
+      "sources": [
+        "papers",
+        "Form D"
+      ],
+      "incumbents": [
+        "3M",
+        "Henkel",
+        "Ajinomoto"
+      ],
+      "negative": [],
+      "knownContext": [
+        "Triatomic already owns Chemify, Lyten, Radical Numerics and Edison Scientific."
+      ]
+    },
+    {
+      "id": "tr-5",
+      "label": "New energy",
+      "short": "Energy",
+      "summary": "Energy optimization and new power technology, here applied to the power AI data centers draw.",
+      "wants": "power for AI, delivered with less waste",
+      "mechanisms": [
+        "wide-bandgap power devices",
+        "800 V DC and solid-state transformers",
+        "rack power conversion"
+      ],
+      "vocabulary": [
+        "800 V DC",
+        "GaN",
+        "gallium oxide",
+        "solid-state transformer"
+      ],
+      "sources": [
+        "NSF SBIR",
+        "DOE"
+      ],
+      "incumbents": [
+        "Infineon",
+        "Navitas",
+        "Wolfspeed"
+      ],
+      "negative": [],
+      "knownContext": [
+        "Triatomic already owns Arete Power (HVDC power architecture for AI data centers)."
+      ]
+    }
+  ],
+  "supplemental": []
+}

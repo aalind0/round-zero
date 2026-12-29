@@ -1,0 +1,696 @@
+{
+  "id": "gensee",
+  "name": "Gensee",
+  "kind": "company",
+  "aliases": [
+    "GenseeAI Inc. (legal name; Delaware corporation, SEC CIK 0002065973)",
+    "GenseeAI"
+  ],
+  "website": "https://www.gensee.ai/",
+  "oneLine": "Runtime security for AI agents: policies, monitoring, blocking and investigation of what agents access, run and change.",
+  "hq": {
+    "city": "La Jolla (San Diego)",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src21",
+      "src20",
+      "src1",
+      "src5",
+      "src6"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src20"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Yiying Zhang",
+      "role": "Co-founder and CEO",
+      "background": "Associate Professor of Computer Science and Engineering at UC San Diego, where she leads the WukLab systems group; assistant professor at Purdue ECE (2015 to 2019); PhD, University of Wisconsin-Madison. OSDI best paper award and NSF CAREER award. Her UCSD page names her founder and CEO of GenseeAI. Signed the April 2025 Form D as CEO and is its only listed executive officer and director; in December 2026 her UCSD page still shows her as a current associate professor leading WukLab, so she is not shown to be full-time at the company.",
+      "sourceIds": [
+        "src4",
+        "src2",
+        "src20"
+      ]
+    },
+    {
+      "name": "Shengqi Zhu",
+      "role": "Co-founder and Head of Engineering",
+      "background": "Computer science PhD from UW-Madison; more than ten years at Google as an engineer and then tech lead manager on an ML orchestration pipeline (company and investor descriptions). Not listed as an officer or director on the April 2025 Form D; active on GitHub for the company in August 2026.",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src20",
+        "src13"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tv-sec",
+      "fit": "direct",
+      "mechanism": "Security for AI agents: runtime policy, monitoring, blocking and investigation of agent actions on devices, apps and cloud workspaces.",
+      "rationale": "The lane asks for security for AI agents and models, and agent runtime security is now Gensee's only product. It was found by the compute screen while checking the founder's earlier agent-infrastructure work; the first product (workflow tuning) would have sat closer to token cost."
+    }
+  ],
+  "stage": {
+    "value": "safe",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src20",
+      "src21",
+      "src3"
+    ],
+    "note": "One Form D (filed 2025-04-29): a USD 750,000 SAFE sold in full to one investor, first sale 2025-04-11. Two Small Fish Ventures announced its investment on 2025-05-12 and is probably that investor (inferred). No priced round or other investor found. EDGAR full-text search misses the filing; the EDGAR entity search finds it."
+  },
+  "funding": [
+    {
+      "kind": "safe",
+      "stage": null,
+      "amount": 750000,
+      "currency": "USD",
+      "date": "2025-04-11",
+      "precision": "day",
+      "investors": [
+        "One investor per the Form D: probably Two Small Fish Ventures, which announced its investment on 12 May 2025 (inferred)"
+      ],
+      "sourceIds": [
+        "src20",
+        "src3"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2025-02-12",
+      "precision": "day",
+      "title": "Cognify: Supercharging Gen-AI Workflows With Hierarchical Autotuning (He, Abhyankar, Srivatsa, Zhang; arXiv 2502.08056)",
+      "url": "https://arxiv.org/abs/2502.08056",
+      "what": "The company's first product: autotuning LangChain and DSPy workflows for quality, latency and cost, open-sourced under the GenseeAI GitHub organization.",
+      "sourceIds": [
+        "src9",
+        "src6"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "company_web",
+      "date": "2025-03-12",
+      "precision": "day",
+      "title": "Blog: Agent Auto-Tuning with Cognify, Part 1",
+      "url": "https://www.gensee.ai/blog.html",
+      "what": "Earliest dated company post in the blog index.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "filing",
+      "date": "2025-04-29",
+      "precision": "day",
+      "title": "Files a Form D for a USD 750K SAFE",
+      "url": "https://www.sec.gov/Archives/edgar/data/2065973/000121390025036468/0001213900-25-036468.txt",
+      "what": "GenseeAI Inc., a Delaware corporation incorporated in 2024 and located in San Diego, sold a USD 750,000 SAFE to one investor (first sale 11 April 2025); the CEO signed and is the only related person listed.",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "press",
+      "date": "2025-05-12",
+      "precision": "day",
+      "title": "Two Small Fish Ventures: Why We Invested in GenseeAI",
+      "url": "https://twosmallfish.vc/why-we-invested-in-genseeai",
+      "what": "Investor post describing Gensee as an optimization layer and planned serving runtime for AI agents and workflows, not security; no amount. Probably the single SAFE investor on the April 2025 Form D (inferred).",
+      "sourceIds": [
+        "src3",
+        "src20"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "company_web",
+      "date": "2025-07-31",
+      "precision": "day",
+      "title": "Blog: Databricks Agent Bricks vs. AWS AgentCore vs. Gensee",
+      "url": "https://www.gensee.ai/blog.html",
+      "what": "Positions Gensee as a platform for building and deploying agents, its second product.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2026-05-17",
+      "precision": "day",
+      "title": "TClone: Low-Latency Forking of Live GUI Environments for Computer-Use Agents (arXiv 2605.17320)",
+      "url": "https://arxiv.org/abs/2605.17320",
+      "what": "The CEO's UCSD lab: snapshot, fork, roll back and merge a live agent workspace, the mechanism behind Gensee's isolated cloud workspaces.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "open_source",
+      "date": "2026-06-29",
+      "precision": "day",
+      "title": "Open-sourcing Gensee Crate, a runtime safety sidecar for coding agents",
+      "url": "https://www.gensee.ai/blogs/blog-introducing-gensee-crate.html",
+      "what": "The turn to security: monitoring, policy checks and enforcement around unmodified Claude Code, Codex and Omnigent. The post says its agent hosting platform had served over 10,000 users.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "open_source",
+      "date": "2026-08-16",
+      "precision": "day",
+      "title": "Uber merges a Gensee engineer's fix to its open-source ADR detection code (PR 44)",
+      "url": "https://github.com/uber/ADR/pull/44",
+      "what": "A small parser fix in Uber's agent detection-and-response repository; this is what the site's Uber 'design partner' logo links to.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "open_source",
+      "date": "2026-09-15",
+      "precision": "day",
+      "title": "Omnigent v0.14.0 adds managed sandboxes provisioned through Gensee",
+      "url": "https://github.com/omnigent-ai/omnigent/releases/tag/v0.14.0",
+      "what": "Third-party integration: the open-source agent framework lists Gensee among about a dozen sandbox providers.",
+      "sourceIds": [
+        "src14",
+        "src15"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "company_web",
+      "date": "2026-12",
+      "precision": "month",
+      "title": "Site sells Gensee Crate Enterprise, an AI agent security and ADR platform",
+      "url": "https://www.gensee.ai/",
+      "what": "As seen on 28 December 2026: enterprise agent security with a free personal tier and custom-priced pilots; no other product is offered.",
+      "sourceIds": [
+        "src1",
+        "src19"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch",
+    "query": "GenseeAI Yiying Zhang startup agent infrastructure funding",
+    "url": "https://www.gensee.ai/",
+    "signalType": "company site",
+    "signalDate": "2026-12-24",
+    "precision": "day",
+    "note": "Checked during the p2-6 screen because the founder's UCSD group publishes on agent infrastructure; the product turned out to be agent security, so it was moved to the security lane. Earlier public signals: the Cognify paper (February 2025) and Two Small Fish's investment post (May 2025)."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "Sells Gensee Crate Enterprise, deployed in the customer's environment to set policies on, observe, block and investigate AI agents' actions on employee devices, business applications and cloud workspaces, for agents such as Claude Code, Codex, Cursor and GitHub Copilot. The Crate runtime sidecar is open source (Rust, Apache 2.0, released June 2026); a personal tier is free and enterprise pilots are custom-priced.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src11",
+        "src6",
+        "src19"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "location",
+      "statement": "SEC records give GenseeAI Inc. as a Delaware corporation located in San Diego, CA; the site footer gives a La Jolla, CA 92093 business address, the terms of use are issued by GenseeAI Inc. under California law with disputes heard in San Diego, and the GitHub organization lists the United States.",
+      "status": "verified",
+      "sourceIds": [
+        "src21",
+        "src20",
+        "src1",
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "team",
+      "statement": "CEO Yiying Zhang is an associate professor at UC San Diego who leads the WukLab systems group, holds an OSDI best paper award and an NSF CAREER award, taught at Purdue from 2015 to 2019, and states on her UCSD page that she is founder and CEO of GenseeAI. In December 2026 her UCSD page still describes her as a current associate professor leading WukLab, and the company's About page says she 'is an Associate Professor', so she is not shown to be full-time at Gensee.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src2"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "team",
+      "statement": "Co-founder and head of engineering Shengqi Zhu has a UW-Madison CS PhD and spent over ten years at Google, ending as a tech lead manager on an ML orchestration pipeline; the third listed team member leads go-to-market. No security-product or enterprise-sales experience is described. He is not listed as an officer or director on the April 2025 Form D, though a Gensee account in his name (shengqi-gensee) was active on GitHub in August 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src20",
+        "src13"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "focus",
+      "statement": "Inferred from dated sources: this is the third product in about 18 months. Gensee began with Cognify, a gen-AI workflow optimizer (paper February 2025; the May 2025 investor post describes an optimization and serving layer), then ran an agent hosting platform it says served over 10,000 users, and turned to agent runtime security with Crate in June 2026; the December 2026 site offers only security.",
+      "status": "inferred",
+      "sourceIds": [
+        "src9",
+        "src3",
+        "src12",
+        "src11",
+        "src1"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "funding",
+      "statement": "GenseeAI Inc. filed a Form D on 29 April 2025 for a USD 750,000 SAFE, sold in full to one investor (first sale 11 April 2025; revenue not disclosed); Yiying Zhang signed as CEO and is the only related person listed. Two Small Fish Ventures announced an investment on 12 May 2025 without an amount and is probably the single SAFE investor (inferred). No priced round or other investor was found. EDGAR full-text search for 'Gensee' misses the filing, which the EDGAR entity search finds.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src21",
+        "src3",
+        "src7"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "commercial",
+      "statement": "The site lists Databricks, Uber and Eigent AI as design partners, but the links lead to open-source work: Omnigent, an open-source agent framework with Databricks support, added managed sandboxes through Gensee in v0.14.0 (September 2026) alongside about a dozen other providers; Uber merged a Gensee engineer's parser fix to its open-source ADR repository (August 2026); Eigent AI's about page does not mention Gensee. No paying customer or named enterprise pilot was found. Databricks' own documentation for its managed, Beta version of Omnigent (updated December 2026) does not mention Gensee, so the Databricks link rests on Gensee being one of the open-source project's sandbox providers.",
+      "status": "verified",
+      "sourceIds": [
+        "src1",
+        "src14",
+        "src15",
+        "src13",
+        "src16",
+        "src22"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "benchmark",
+      "statement": "In its own evaluation on Uber's ADR-Bench, Gensee reports 92.9% recall against a 73.8% baseline, an 11.5% false-positive rate against 13.8%, and 89.1% accuracy against 84.5%.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "technology",
+      "statement": "The CEO's lab published TClone (May 2026), which snapshots, forks, rolls back and merges live GUI workspaces for computer-use agents, and Gensee's GitHub forks the lab's os4agent transactional runtime; the product's isolated workspaces with merge, promote and roll back draw on this work.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src6",
+        "src1"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "market",
+      "statement": "Dark Reading, citing Momentum Cyber (October 2026), reports 40 AI-security acquisitions in the first three quarters of 2026 against 10 in all of 2025, names agentic security and runtime protection among the main categories, and says companies adopting agents now treat security for them as a necessity.",
+      "status": "verified",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "competition",
+      "statement": "Manifold, a California startup founded in 2025, raised an USD 8M seed led by Costanoa Ventures in March 2026 for agentic AI detection and response that maps agents' tool calls, system access and actions at runtime, the same category Gensee now sells into.",
+      "status": "verified",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "portfolio",
+      "statement": "Not listed on True Ventures' companies page (checked 28 December 2026), and a web search for \"Gensee\" with \"True Ventures\" found no link between them.",
+      "status": "verified",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "exposure",
+      "statement": "Public traces are the investor's 2025 post, the founders' arXiv papers and GitHub (Cognify about 280 stars, gensee-crate about 125 on 28 December 2026); no press coverage of the company was found.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src9",
+        "src6"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "team",
+      "statement": "The careers page says applications are closed and no roles are open, and the About page lists a team of three: the CEO, the head of engineering and a go-to-market and growth lead.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src23",
+        "src2"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Shown only in True's security lane (supplemental), unranked. HQ San Diego, CA: SEC records give a Delaware corporation located in San Diego, and the site and terms give La Jolla. Stage: one Form D, a USD 750K SAFE sold to one investor in April 2025 (probably Two Small Fish, which announced its investment in May 2025); no priced round. Not in True's portfolio (trueventures.com/companies, checked 2026-12-28), but True already lists Weilliptic (verifying autonomous systems' actions) and Goodweek (AI rollout with governance), which sit close to this product. Incorporated in 2024 per the Form D; first visible in 2025; active in December 2026."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c8"
+        ],
+        "why": "Strong match to security for AI agents, the lane's whole ask: runtime policy and response for agents is its only product. Only internal benchmarks show it working, so not 4."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c9",
+          "c1",
+          "c8"
+        ],
+        "why": "Credible, research-backed approach (live workspace forking and operation-scoped authority from the founder's lab) with early internal results; the core sidecar is open source and IP ownership between UCSD and the company is unknown."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c3",
+          "c4",
+          "c6"
+        ],
+        "why": "Exceptional systems research (OSDI best paper, NSF CAREER) paired with a decade of Google ML-infrastructure engineering; no security-product or enterprise-sales experience, and the CEO still leads a UCSD lab and is the only officer on the Form D."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c7",
+          "c5"
+        ],
+        "why": "Credible early interest only: an open-source framework integrates it and Uber accepted a code fix, but the 'design partners' are not shown to be pilots and no paying customer is named."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c10",
+          "c11"
+        ],
+        "why": "Clear catalyst with buyer pain: companies deploying agents treat securing them as a necessity, acquisitions quadrupled in 2026 and seed money is flowing to agent detection and response; the adoption path for a small entrant in that crowd is not yet shown."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c13",
+          "c6"
+        ],
+        "why": "Known through an investor blog post, arXiv and GitHub; no press coverage found."
+      }
+    },
+    "whyNow": "Gensee open-sourced its Crate agent runtime-security sidecar on 29 June 2026 and by December 2026 had relaunched as an enterprise agent-security platform, on a single USD 750K SAFE from April 2025 and no priced round.",
+    "pitch": "A UC San Diego systems professor and a ten-year Google ML-infrastructure lead building runtime security for AI agents: it sets and enforces limits on what coding and automation agents read, run and change across laptops, business apps and cloud workspaces, and runs risky work in forkable workspaces that can be rolled back, built on the founder's lab research. It is small and early: one USD 750K SAFE (April 2025), an open-source sidecar, a free personal tier and enterprise pilots, with no named paying customer.",
+    "countercase": "This is the company's third product in about 18 months (workflow tuning, then agent hosting, then security), entering the most crowded corner of security, where seed-funded agent detection-and-response startups compete and 40 AI-security companies were acquired in the first nine months of 2026. Its only disclosed capital is a USD 750K SAFE from April 2025, 20 months ago, for a team of three that has since pivoted twice and closed hiring; its named 'design partners' are open-source integrations and a bug-fix pull request, and the CEO still leads a university lab, so runway and full-time commitment are the binding questions, not product quality.",
+    "diligenceQuestions": [
+      "Which organizations run Enterprise pilots today, are any paid, and what does the relationship with Databricks, Uber and Eigent AI involve beyond open-source contributions?",
+      "How is the CEO's time split between UCSD and Gensee, how much runway remains from the USD 750K SAFE, and does Gensee own or exclusively license the workspace-forking and transactional-runtime work from her lab?",
+      "On a benchmark Gensee did not build or run, what does operation-scoped authority catch that agent detection-and-response startups and EDR vendors adding agent telemetry miss?"
+    ],
+    "killCriteria": [
+      "No paid enterprise pilot by mid-2027.",
+      "The core workspace-forking IP stays with UCSD without a license to Gensee.",
+      "Neither founder is committed full-time."
+    ],
+    "competitors": [
+      "Agent security startups: Zenity, Manifold, Noma Security, Pillar Security, Lasso Security",
+      "Security incumbents building or buying agent security: Palo Alto Networks, CrowdStrike, SentinelOne, Check Point, Cisco, Snyk",
+      "Agent sandbox providers: E2B, Modal, Daytona",
+      "Coding-agent vendors' own permissions and sandboxes (Anthropic, OpenAI, Cursor, GitHub)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.gensee.ai/",
+      "title": "Gensee Crate Enterprise home page (product, design partners, benchmark, address)",
+      "publisher": "Gensee",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.gensee.ai/about.html",
+      "title": "About Gensee (founders and team)",
+      "publisher": "Gensee",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://twosmallfish.vc/why-we-invested-in-genseeai",
+      "title": "Why We Invested in GenseeAI",
+      "publisher": "Two Small Fish Ventures",
+      "publishedAt": "2025-05-12",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://cseweb.ucsd.edu/~yiying/",
+      "title": "Yiying Zhang's home page, UC San Diego CSE",
+      "publisher": "University of California, San Diego",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://www.gensee.ai/terms-of-use.html",
+      "title": "Gensee Terms of Use (GenseeAI Inc.; last updated 14 May 2026)",
+      "publisher": "Gensee",
+      "publishedAt": "2026-05-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://github.com/GenseeAI",
+      "title": "GenseeAI GitHub organisation (cognify, gensee-crate, os4agent fork)",
+      "publisher": "GitHub (Gensee)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Gensee%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Gensee\" (0 hits; misses the April 2025 Form D, which the entity search finds)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.trueventures.com/companies",
+      "title": "True Ventures companies page (All companies view)",
+      "publisher": "True Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://arxiv.org/abs/2502.08056",
+      "title": "Cognify: Supercharging Gen-AI Workflows With Hierarchical Autotuning (He, Abhyankar, Srivatsa, Zhang)",
+      "publisher": "arXiv",
+      "publishedAt": "2025-02-12",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://arxiv.org/abs/2605.17320",
+      "title": "TClone: Low-Latency Forking of Live GUI Environments for Computer-Use Agents (Huang, Srivatsa, Asch, Patwa, Zhang)",
+      "publisher": "arXiv",
+      "publishedAt": "2026-05-17",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.gensee.ai/blogs/blog-introducing-gensee-crate.html",
+      "title": "Open-Sourcing Gensee Crate: Runtime Safety for Coding Agents That Goes Deeper and Longer",
+      "publisher": "Gensee",
+      "publishedAt": "2026-06-29",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://www.gensee.ai/blog.html",
+      "title": "Gensee Research & Blog index (dated posts from March 2025)",
+      "publisher": "Gensee",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://github.com/uber/ADR/pull/44",
+      "title": "uber/ADR pull request 44: Fix case-sensitive ADR triage confidence parsing (merged)",
+      "publisher": "GitHub (Uber)",
+      "publishedAt": "2026-08-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://github.com/omnigent-ai/omnigent/releases/tag/v0.14.0",
+      "title": "Omnigent release v0.14.0 (managed sandboxes through Gensee)",
+      "publisher": "GitHub (omnigent-ai)",
+      "publishedAt": "2026-09-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "title": "Omnigent README (sandbox providers and Databricks support)",
+      "publisher": "GitHub (omnigent-ai)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://www.eigent.ai/about",
+      "title": "About Eigent AI",
+      "publisher": "Eigent AI",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://www.darkreading.com/cybersecurity-analytics/ai-scramble-cybersecurity-ma-boom",
+      "title": "AI Scramble Drives Cybersecurity M&A Boom",
+      "publisher": "Dark Reading",
+      "publishedAt": "2026-10-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://www.securityweek.com/manifold-raises-8-million-for-ai-detection-and-response/",
+      "title": "Manifold Raises $8 Million for AI Detection and Response",
+      "publisher": "SecurityWeek",
+      "publishedAt": "2026-03-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.gensee.ai/pricing.html",
+      "title": "Gensee pricing (free Personal, custom Enterprise pilots)",
+      "publisher": "Gensee",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2065973/000121390025036468/0001213900-25-036468.txt",
+      "title": "GenseeAI Inc., Form D (filed 29 April 2025): USD 750,000 SAFE, one investor, first sale 11 April 2025",
+      "publisher": "U.S. Securities and Exchange Commission (EDGAR)",
+      "publishedAt": "2025-04-29",
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002065973&type=&dateb=&owner=include&count=40",
+      "title": "EDGAR company record, GenseeAI Inc. (CIK 0002065973; State of Inc. DE; located in San Diego, CA; one filing)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://docs.databricks.com/aws/en/omnigent/",
+      "title": "Omnigent on Databricks (Beta), Databricks documentation",
+      "publisher": "Databricks",
+      "publishedAt": "2026-12-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://www.gensee.ai/jobs.html",
+      "title": "Careers at Gensee (applications closed)",
+      "publisher": "Gensee",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Geography: the brief asked to establish HQ; all three location signals (site footer address in La Jolla, CA; California governing law and San Diego venue in the terms; GitHub location United States) are the company's own, and the California or Delaware registry record was not checked. The footer address is on the UCSD campus ZIP (92093). Founding date unknown: an AI-generated startup-seeker profile (not used) says 2024; the earliest dated trace is the Cognify paper of 12 February 2025, so recency rests on first visibility in 2025. The Two Small Fish investment has no amount or round; no other investor found. CB Insights has an older, unrelated 'Gensee' (acquired 2015); not this company. Whether the CEO is full-time is unknown: her UCSD page lists her as an associate professor leading WukLab and as GenseeAI's founder and CEO. The 'over 10,000 users' figure is for the earlier agent hosting platform and is the company's own. The design-partner links were each opened: Omnigent's integration is real but generic, Uber's is a merged bug fix, and Eigent AI's about page does not mention Gensee. The AgentCanary paper linked from the benchmark section is a third-party framework, not Gensee's. Firm-specific: True's companies page lists Weilliptic and Goodweek, which overlap with agent governance; recorded in the gate reason only. LinkedIn was not used. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: a Form D does exist (src20), found through the EDGAR entity search (src21) although full-text search (src7) misses it, so c6 is rewritten from 'no Form D' to the filing: GenseeAI Inc., a Delaware corporation in San Diego, sold a USD 750K SAFE to one investor (first sale 11 April 2025, filed 29 April 2025). The funding entry is now a USD 750K SAFE, stage.value is safe, and Two Small Fish is recorded as the probable sole investor (inferred from its 12 May 2025 post); new timeline entry t10. This supersedes the notes above on the unchecked registry record, the unknown founding date (the Form D gives 2024 as the year of incorporation, now recorded) and the undisclosed amount. c2 upgraded to verified on the SEC records, which HQ now also cites. The CEO is the only officer or director on the Form D and her UCSD page still shows her as a current associate professor, so full-time commitment is unverified (c3, founder entries); Shengqi Zhu is not on the filing (c4). Databricks' own Omnigent documentation does not mention Gensee (src22, c7). Careers page: applications closed, team of three (src23, c14). Gate reason no longer says 'no Form D'; stage still passes, and the lead stays in the security lane only. Ratings: all six matched the blind check (thesis 3, moat 2, founder 3, commercial 1, timing 3, novelty 2); none moved. Countercase strengthened with the Form D: one USD 750K SAFE 20 months ago for a team of three that has pivoted twice and closed hiring.",
+  "reviewStatus": "reviewed"
+}

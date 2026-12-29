@@ -1,0 +1,973 @@
+{
+  "id": "not-diamond",
+  "name": "Not Diamond",
+  "kind": "company",
+  "aliases": [
+    "NotDiamond (OpenRouter and GitHub spelling)"
+  ],
+  "website": "https://www.notdiamond.ai/",
+  "oneLine": "Model router that picks the model and reasoning effort for each turn of a coding-agent session, cache-aware, beside existing harnesses and gateways.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src2",
+      "src19",
+      "src33"
+    ]
+  },
+  "founded": {
+    "date": "2023",
+    "precision": "year",
+    "sourceIds": [
+      "src6",
+      "src2",
+      "src33"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Tomás Hernando Kofman",
+      "role": "CEO and co-founder",
+      "background": "Was building a no-code AI product, ran into the model-choice problem and started Not Diamond with two machine-learning colleagues (VentureBeat). No further professional background verified from an opened source.",
+      "sourceIds": [
+        "src2",
+        "src31"
+      ]
+    },
+    {
+      "name": "Tze-Yang Tung",
+      "role": "CTO and co-founder",
+      "background": "PhD research in Imperial College London's Information Processing and Communications Lab on deep learning for wireless and semantic communication between machine-learning agents (IEEE talks 2018-2023); first-class honours and an IEEE thesis prize at Imperial. Member of Technical Staff at Nokia Bell Labs and co-founder and CEO of WAIveform (machine learning for wireless video) before Not Diamond.",
+      "sourceIds": [
+        "src24",
+        "src2",
+        "src3",
+        "src31"
+      ]
+    },
+    {
+      "name": "Jeffrey Akiki",
+      "role": "Co-founder and COO",
+      "background": "Named a co-founder and machine-learning colleague of the CEO at launch (July 2024); the company's About page lists him as COO (December 2026). His professional background before Not Diamond was not confirmed from an opened source.",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src31"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tv-2",
+      "fit": "direct",
+      "mechanism": "Per-step model routing against an accuracy bar: picks the model and reasoning effort for each turn of an agent session, accounting for cost, quality and the warm KV cache.",
+      "rationale": "Not Diamond Code predicts future reward and cost of each model and effort level at every step of a coding-agent trajectory and only recommends; execution stays in the customer's harness and gateway, so it is routing logic, not a gateway or reseller. Its evidence that it works on this problem is its own benchmarks; independent proof is for its earlier per-request router."
+    }
+  ],
+  "stage": {
+    "value": "undisclosed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src1",
+      "src2",
+      "src29",
+      "src11",
+      "src12",
+      "src19",
+      "src33",
+      "src20"
+    ],
+    "note": "USD 2.3M pre-seed led by Defy (announced 2024-07-30), then additional funding announced on 2025-05-20 with the Prompt Adaptation launch, from IBM, SAP.iO Fund, Myriad, Deepwater, DNX and Ambush Capital plus further investment from Defy; amount, lead, instrument and stage not disclosed. CB Insights and Caplight still show USD 2.3M in total. No Form D, no EDGAR entity and no priced Series A found."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": "pre-seed",
+      "amount": 2300000,
+      "currency": "USD",
+      "date": "2024-07-30",
+      "precision": "day",
+      "investors": [
+        "Defy (lead)",
+        "Inovia Capital",
+        "640 Oxford",
+        "VitalStage Ventures",
+        "Karman VC",
+        "Angels including Jeff Dean, Julien Chaumond, Zack Kass, Ion Stoica, Tom Preston-Werner, Scott Belsky and Jeff Weiner"
+      ],
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src3"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-05-20",
+      "precision": "day",
+      "investors": [
+        "IBM Ventures",
+        "SAP.iO Fund",
+        "Myriad Venture Partners",
+        "Deepwater (Deepwater Venture Fund II)",
+        "DNX Ventures",
+        "Ambush Capital",
+        "Defy (further investment)",
+        "(amount, lead and instrument not disclosed)"
+      ],
+      "sourceIds": [
+        "src29",
+        "src11",
+        "src12",
+        "src33"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "open_source",
+      "date": "2023-12-13",
+      "precision": "day",
+      "title": "Releases notdiamond-0001, a free router on Hugging Face",
+      "url": "https://www.notdiamond.ai/blog/notdiamond-0001",
+      "what": "Chooses between GPT-3.5 and GPT-4 per query; the first public trace of the company.",
+      "sourceIds": [
+        "src6",
+        "src2"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "press",
+      "date": "2024-07-30",
+      "precision": "day",
+      "title": "Router generally available; USD 2.3M pre-seed led by Defy",
+      "url": "https://venturebeat.com/ai/not-diamond-automatically-routes-your-query-to-the-best-llm",
+      "what": "VentureBeat covers the stealth exit: a meta-model trained on a large evaluation set ranks LLMs per query, with custom routers trained on customer data.",
+      "sourceIds": [
+        "src2",
+        "src1"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "open_source",
+      "date": "2024-09-25",
+      "precision": "day",
+      "title": "Open-sources RoRF (routing on random forests)",
+      "url": "https://github.com/Not-Diamond",
+      "what": "Its most-starred code repository (about 250 stars), next to a curated list of model-routing methods.",
+      "sourceIds": [
+        "src5",
+        "src23"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "product",
+      "date": "2024-12-03",
+      "precision": "day",
+      "title": "Model routing listed on AWS Marketplace",
+      "url": "https://www.notdiamond.ai/blog",
+      "what": "Enterprise procurement channel.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "customer",
+      "date": "2025-01-01",
+      "precision": "day",
+      "title": "OpenRouter tests Auto Router routing powered by Not Diamond's meta model",
+      "url": "https://openrouter.ai/blog/announcements/happy-new-year-introducing-a-new-auto-router/",
+      "what": "Independent adoption by the largest model gateway; Not Diamond's site quotes OpenRouter's CEO saying it powers OpenRouter's intelligent routing.",
+      "sourceIds": [
+        "src15",
+        "src4"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "customer",
+      "date": "2025-05-20",
+      "precision": "day",
+      "title": "Prompt Adaptation launched at SAP Sapphire; additional funding announced the same day",
+      "url": "https://news.sap.com/2025/05/sap-business-ai-reimagine-how-enterprises-run/",
+      "what": "Product broadens from routing to rewriting prompts per model; SAP, also an investor, presents the integration in its generative AI hub. The same release announces additional funding from IBM, SAP and other investors, with no amount, lead or instrument.",
+      "sourceIds": [
+        "src13",
+        "src7",
+        "src29"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2025-07-16",
+      "precision": "day",
+      "title": "IBM Ventures explains its investment; Deepwater posts its own (8 July)",
+      "url": "https://www.ibm.com/think/insights/why-ibm-ventures-invested-in-not-diamond",
+      "what": "Later investor commentary on the round announced on 20 May 2025; the amount is still not disclosed.",
+      "sourceIds": [
+        "src11",
+        "src12"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "customer",
+      "date": "2025-10-08",
+      "precision": "day",
+      "title": "Rootly publishes SRE benchmark results with Not Diamond's prompt adaptation",
+      "url": "https://rootly.com/blog/benchmarking-llms-for-sre-tasks-boosting-sonnet-4-5-performance-by-100",
+      "what": "Joint benchmark, not an arm's-length evaluation: Not Diamond's team ran the optimizations on Rootly's open SRE benchmark, with up to about 2x better Sonnet 4.5 scores on some tasks after prompt adaptation (not routing).",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "product",
+      "date": "2026-01-20",
+      "precision": "day",
+      "title": "Prompt Optimization generally available",
+      "url": "https://www.notdiamond.ai/blog/prompt-optimization-is-now-generally-available",
+      "what": "Last enterprise prompt-product milestone before the shift to coding agents (posts from May 2026 onward are about Claude Code and coding-agent costs). The post says SAP released a new version of its prompt optimization features the same day, developed in close collaboration with Not Diamond.",
+      "sourceIds": [
+        "src32",
+        "src5"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "product",
+      "date": "2026-08-04",
+      "precision": "day",
+      "title": "Launches Not Diamond Code, a per-turn router for coding agents",
+      "url": "https://www.notdiamond.ai/blog/not-diamond-code-intelligent-model-routing-for-coding-agents",
+      "what": "Cache-aware model and reasoning-effort choice at each step of a session, through a local proxy beside Claude Code and existing gateways.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "press",
+      "date": "2026-08-10",
+      "precision": "day",
+      "title": "OpenRouter replaces its old Auto router for all users with a spend-share router",
+      "url": "https://openrouter.ai/blog/announcements/introducing-the-new-auto-router/",
+      "what": "The new router ranks models by what OpenRouter users spent on each task type over the past 7 days; OpenRouter's benchmarks show it matching or beating the old router, which it had said in January 2025 was being tested with Not Diamond's meta model, in most domains. The post does not name Not Diamond.",
+      "sourceIds": [
+        "src30",
+        "src15"
+      ],
+      "context": true
+    },
+    {
+      "id": "t11",
+      "type": "company_web",
+      "date": "2026-09-01",
+      "precision": "day",
+      "title": "Publishes an interactive benchmark method and a Harbor-based harness for clients",
+      "url": "https://www.notdiamond.ai/blog/interactive-benchmarks-a-new-methodology-for-evaluating-model-routing",
+      "what": "Simulated-user coding benchmarks (SWE-Interact, SWE-Together, Dialogue SWE-Bench-Pro) so customers can test the router themselves.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "press",
+      "date": "2026-11-06",
+      "precision": "day",
+      "title": "OpenRouter rebuilds its Auto Router again and launches Auto Code for coding harnesses",
+      "url": "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/",
+      "what": "New in-house foundation validated through TypeSafe's Jev router; OpenRouter's router docs no longer mention Not Diamond.",
+      "sourceIds": [
+        "src16",
+        "src17"
+      ],
+      "context": true
+    },
+    {
+      "id": "t13",
+      "type": "company_web",
+      "date": "2026-12-21",
+      "precision": "day",
+      "title": "Publishes savings and ROI method with data from production deployments",
+      "url": "https://www.notdiamond.ai/blog/measuring-savings-and-roi-for-intelligent-model-routing",
+      "what": "Session-spend data from its own use and an unnamed client organization.",
+      "sourceIds": [
+        "src10"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch then company blog",
+    "query": "Mako GPU kernel generation startup funding MakoGenerate (incidental), then the Not Diamond blog",
+    "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+    "signalType": "launch",
+    "signalDate": "2024-07-30",
+    "precision": "day",
+    "note": "Found incidentally by the December 2026 compute screen; the earliest public signal is the December 2023 open-source router."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "Not Diamond Code (August 2026) chooses a model and reasoning effort before each turn of a coding-agent session by predicting future reward and cost, weighing session state, task complexity, developer feedback and whether the KV cache is warm. It runs as a local proxy that sends only derived metadata to Not Diamond and executes calls through the customer's own harness and gateway, including Claude Code.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "performance",
+      "statement": "In company tests with Claude Code routing between Haiku, Sonnet and Opus, it approximated the top Opus setting at 39% lower cost on Poly-SWE-bench Verified and 61% lower on LongCodeQA; adding open-weight models raised savings to 66%. It reports 20% or more savings in an enterprise early-access program.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "history",
+      "statement": "Not Diamond has shipped model routers since December 2023: a free router on Hugging Face, a generally available routing API with customer-trained routers (July 2024), the RoRF open-source router, an AWS Marketplace listing, Prompt Adaptation (May 2025) and Prompt Optimization GA (January 2026), before refocusing on coding agents in 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src2",
+        "src5",
+        "src7"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "open source",
+      "statement": "Its GitHub organization holds 38 repositories; RoRF and a curated list of routing methods have about 250 stars each, and the original Python and TypeScript SDKs are archived.",
+      "status": "verified",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "IP",
+      "statement": "No patents or applications were found under the assignee names Not Diamond or Notdiamond.",
+      "status": "verified",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "customer",
+      "statement": "OpenRouter announced on 1 January 2025 that it was testing Auto Router routing powered by Not Diamond's meta model, and Not Diamond's home page quotes OpenRouter's CEO saying it uses Not Diamond to power its intelligent routing feature.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src4"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "competition",
+      "statement": "On 6 November 2026 OpenRouter launched an Auto Router rebuilt on an entirely new technical foundation, validated through TypeSafe's Jev router, plus Auto Code for coding harnesses; both pick model and reasoning effort per request, stay on a model for most agent turns to protect the cache, and charge no routing fee. OpenRouter's router docs now list its own engine, NVIDIA's NeMo Switchyard and Jev, and do not mention Not Diamond.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src17",
+        "src28"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "customer",
+      "statement": "Inferred: Not Diamond no longer appears to power OpenRouter's Auto Router. OpenRouter replaced its old Auto router for all users on 10 August 2026 with one that ranks models by its users' 7-day spend share per task type, and its benchmarks showed the new router matching or beating the old one in most domains; it rebuilt the router again in November 2026, and its docs omit Not Diamond. Not Diamond's site still shows the OpenRouter quote, and neither company has said so directly.",
+      "status": "inferred",
+      "sourceIds": [
+        "src30",
+        "src15",
+        "src16",
+        "src17",
+        "src4"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "customer",
+      "statement": "SAP's Sapphire release (May 2025) says its new prompt optimizer was designed with Not Diamond, and Deepwater says SAP also uses Not Diamond internally as a direct customer. Not Diamond says SAP released a new version of its prompt optimization features in AI Foundation on 20 January 2026, developed in close collaboration with it. SAP is an investor through the SAP.iO Fund, so this is not independent.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src13",
+        "src12",
+        "src7",
+        "src29",
+        "src32"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "evaluation",
+      "statement": "Rootly, an incident-management company, published in October 2025 a benchmark run in partnership with Not Diamond: Not Diamond's team applied prompt adaptation to Rootly's open SRE benchmark and Sonnet 4.5 improved by up to about 2x on some tasks. It is a joint result, not an independent evaluation (Rootly's AI lead is also quoted on Not Diamond's home page), and it tests prompt rewriting, not routing.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src14",
+        "src4"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "customer",
+      "statement": "Other named users come through the company: Samwell AI's CTO reported 10% better output quality and 10% lower cost and latency (July 2024 release), Replicated's CEO, an angel investor, praises it on the site, and the company said in May 2025 that its router had served over 100,000 users. No revenue or paying-customer count is published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src7",
+        "src1"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "funding",
+      "statement": "Raised a USD 2.3M pre-seed led by Defy (announced 30 July 2024; amount and lead confirmed by VentureBeat), with Inovia, 640 Oxford, VitalStage and Karman (named only in the company post) and angels including Jeff Dean, Julien Chaumond, Ion Stoica and Jeff Weiner.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "funding",
+      "statement": "Additional funding was announced on 20 May 2025, with the Prompt Adaptation launch, from IBM, SAP.iO Fund, Myriad Venture Partners, Deepwater, DNX and Ambush Capital plus further investment from Defy; the release gives no amount, lead or instrument. IBM Ventures and Deepwater later describe the same round, and CB Insights and Caplight still list USD 2.3M in total.",
+      "status": "verified",
+      "sourceIds": [
+        "src29",
+        "src11",
+        "src12",
+        "src19",
+        "src33"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "stage",
+      "statement": "EDGAR full-text search for Form D filings mentioning \"Not Diamond\" returned no results on 28 December 2026, EDGAR has no company named Not Diamond or Notdiamond, and no priced Series A was found.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "team",
+      "statement": "Tomás Hernando Kofman (CEO), Tze-Yang Tung (CTO) and Jeffrey Akiki co-founded the company; Tung did PhD research at Imperial College London on deep learning for communication between ML systems and worked at Nokia Bell Labs and on his own ML startup, WAIveform, before it. The company's About page (December 2026) still lists all three, with Akiki as COO.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src24",
+        "src31"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "competition",
+      "statement": "OpenRouter raised a USD 113M Series B in May 2026 (CapitalG lead, with NVIDIA's NVentures) and reported weekly volume growing from 5 to 25 trillion tokens in six months, with intelligent routing named as a use of funds.",
+      "status": "verified",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "timing",
+      "statement": "The New Stack (July 2026) reports that as agentic AI scales, token consumption becomes the main cost driver and teams route routine agent steps to the smallest capable model; Not Diamond says inference spend rose sharply in the first half of 2026 as long-running coding agents spread.",
+      "status": "verified",
+      "sourceIds": [
+        "src27",
+        "src8"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "momentum",
+      "statement": "Its December 2026 post reports data from production deployments: in its own organization 5% of agent sessions made up 96% of metered spend, and at one client 5% made up 44%; the client is not named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "exposure",
+      "statement": "Covered by VentureBeat and Taiwan News at launch, written up by IBM's Think site and SAP's newsroom, and named by OpenRouter.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src11",
+        "src13",
+        "src15"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "team",
+      "statement": "Not Diamond's About page lists an 11-person team, including the three co-founders as CEO, CTO and COO, a founding head of revenue and several founding engineers; no report of a co-founder leaving was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src31"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "momentum",
+      "statement": "Caplight lists Not Diamond in San Francisco, founded 2023, with a Pre Seed round (30 July 2024), an Early Funding round (20 May 2025) and USD 2.3M raised in total. Its signals show open roles rising to 10 (3 August 2026) and 14 (7 September 2026, described as 40% of headcount); its firmographics give 17 employees and the About page names 11 people, so current headcount is uncertain.",
+      "status": "verified",
+      "sourceIds": [
+        "src33",
+        "src31"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c6"
+        ],
+        "why": "Strong match to deciding which agent step needs the capable model, with cost and cache in the decision; not 4 because the per-step router's results are the company's own, and independent proof (OpenRouter) covers the older per-request router."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c3",
+          "c4",
+          "c5",
+          "c7",
+          "c8"
+        ],
+        "why": "Credible, three-year routing research lineage with cache-aware, trajectory-level routing; no patents, much of the earlier work is open, and OpenRouter replaced the router that had used its model with an in-house one (August 2026) that matched or beat it on OpenRouter's own benchmarks, then rebuilt again."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c15",
+          "c3",
+          "c6"
+        ],
+        "why": "An ML-research CTO (Imperial PhD, Bell Labs, a prior ML startup) and a team that has shipped routers since 2023, used in production by OpenRouter; the CEO's and COO's professional backgrounds are thin in public sources."
+      },
+      "commercial": {
+        "rating": 3,
+        "claimIds": [
+          "c6",
+          "c9",
+          "c10",
+          "c11",
+          "c8"
+        ],
+        "why": "Strong named design partner: SAP's own newsroom names Not Diamond for a shipped prompt optimizer, and OpenRouter ran its meta model in Auto Router in 2025. Not 4: SAP is an investor, OpenRouter replaced that router in August 2026, Rootly's benchmark was run by Not Diamond's own team, the coding product has no named customer and no revenue is disclosed."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c17",
+          "c16"
+        ],
+        "why": "Clear buyer pain from coding-agent token spend, reported independently; not 4 because gateways and labs are building the same routing in for free."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c19"
+        ],
+        "why": "Widely announced: tech press at launch, investor and SAP newsroom write-ups, named by OpenRouter."
+      }
+    },
+    "whyNow": "Not Diamond launched Not Diamond Code, a per-turn router for coding agents, on 4 August 2026 and published production savings data on 21 December 2026, still on a disclosed USD 2.3M pre-seed plus an undisclosed round announced in May 2025.",
+    "pitch": "A San Francisco team that has built model routers since December 2023, whose meta model OpenRouter tested and ran for its Auto Router in 2025 and whose prompt adaptation SAP built into its generative AI hub. Its new product picks the model and reasoning effort for every turn of a coding-agent session, accounting for the warm cache, and runs as a local proxy beside Claude Code and existing gateways.",
+    "countercase": "Its best-placed independent user found a commodity signal good enough: OpenRouter, which said in January 2025 it was testing Auto Router routing powered by Not Diamond's meta model, replaced that router for all users on 10 August 2026 with a spend-share heuristic that matched or beat it in most domains on OpenRouter's own benchmarks, then rebuilt again in November with an Auto Code router for coding harnesses, no routing fee and USD 113M of fresh capital behind it. Not Diamond has since moved from per-request routing to prompt adaptation to coding agents; its current product has no named customer, its only named enterprise relationship (SAP) is with an investor and on a different product line, and model labs can add per-turn model choice inside their own coding agents.",
+    "diligenceQuestions": [
+      "Does Not Diamond still power any part of OpenRouter's routing after OpenRouter replaced its old Auto router in August 2026, and what share of 2025 revenue or traffic came through OpenRouter?",
+      "How many organizations run Not Diamond Code in production, what do they pay, and how are the 20% or more savings measured against counterfactual spend on their own traffic?",
+      "How much did the round announced in May 2025 raise, who led it and on what terms, and what is SAP's commercial relationship beyond the prompt optimizer?"
+    ],
+    "killCriteria": [
+      "OpenRouter and SAP no longer use Not Diamond and no comparable paying customers have replaced them.",
+      "Labs' own model and effort selection inside their coding agents matches its savings.",
+      "Savings fall away on customers' own traffic in their own measurement."
+    ],
+    "competitors": [
+      "OpenRouter Auto Router and Auto Code",
+      "NVIDIA NeMo Switchyard",
+      "TypeSafe Jev router",
+      "Martian",
+      "Neurometric (TaskRouter)",
+      "Model labs' built-in model and effort selection in their coding agents",
+      "LLM gateways with routing (Portkey, LiteLLM)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+      "title": "Launching Not Diamond",
+      "publisher": "Not Diamond",
+      "publishedAt": "2024-07-30",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://venturebeat.com/ai/not-diamond-automatically-routes-your-query-to-the-best-llm",
+      "title": "Not Diamond automatically routes your query to the best LLM",
+      "publisher": "VentureBeat",
+      "publishedAt": "2024-07-30",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://www.taiwannews.com.tw/news/5906945",
+      "title": "Taiwan's Not Diamond founder raises NT$75.4 million to develop AI model router",
+      "publisher": "Taiwan News",
+      "publishedAt": "2024-08-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://www.notdiamond.ai/",
+      "title": "Not Diamond home page: model routing for coding agents (customer quotes)",
+      "publisher": "Not Diamond",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.notdiamond.ai/blog",
+      "title": "Not Diamond blog index (December 2023 to December 2026)",
+      "publisher": "Not Diamond",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://www.notdiamond.ai/blog/notdiamond-0001",
+      "title": "notdiamond-0001",
+      "publisher": "Not Diamond",
+      "publishedAt": "2023-12-13",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://www.notdiamond.ai/blog/launching-prompt-adaptation-3",
+      "title": "Launching prompt adaptation",
+      "publisher": "Not Diamond",
+      "publishedAt": "2025-05-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.notdiamond.ai/blog/not-diamond-code-intelligent-model-routing-for-coding-agents",
+      "title": "Not Diamond Code: intelligent model routing for coding agents",
+      "publisher": "Not Diamond",
+      "publishedAt": "2026-08-04",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://www.notdiamond.ai/blog/interactive-benchmarks-a-new-methodology-for-evaluating-model-routing",
+      "title": "Interactive benchmarks: a new methodology for evaluating model routing",
+      "publisher": "Not Diamond",
+      "publishedAt": "2026-09-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://www.notdiamond.ai/blog/measuring-savings-and-roi-for-intelligent-model-routing",
+      "title": "Measuring savings and ROI for intelligent model routing",
+      "publisher": "Not Diamond",
+      "publishedAt": "2026-12-21",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://www.ibm.com/think/insights/why-ibm-ventures-invested-in-not-diamond",
+      "title": "Why IBM invested in Not Diamond: the future of AI is multi-model",
+      "publisher": "IBM (IBM Ventures)",
+      "publishedAt": "2025-07-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://www.deepwatermgmt.com/insights/investing-in-not-diamond",
+      "title": "Investing in Not Diamond",
+      "publisher": "Deepwater Asset Management",
+      "publishedAt": "2025-07-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://news.sap.com/2025/05/sap-business-ai-reimagine-how-enterprises-run/",
+      "title": "SAP Reimagines How Enterprises Run With Business AI (Sapphire 2025 release)",
+      "publisher": "SAP News Center",
+      "publishedAt": "2025-05-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://rootly.com/blog/benchmarking-llms-for-sre-tasks-boosting-sonnet-4-5-performance-by-100",
+      "title": "Benchmarking LLMs for SRE tasks, boosting Sonnet 4.5 performance by 100% (joint benchmark with Not Diamond)",
+      "publisher": "Rootly",
+      "publishedAt": "2025-10-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://openrouter.ai/blog/announcements/happy-new-year-introducing-a-new-auto-router/",
+      "title": "Happy New Year! Introducing a new Auto Router",
+      "publisher": "OpenRouter",
+      "publishedAt": "2025-01-01",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/",
+      "title": "Introducing the New Auto and Auto Code Routers",
+      "publisher": "OpenRouter",
+      "publishedAt": "2026-11-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://openrouter.ai/docs/guides/routing/routers/overview",
+      "title": "Model Routing: choose a router for every request (OpenRouter docs)",
+      "publisher": "OpenRouter",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://openrouter.ai/blog/announcements/series-b/",
+      "title": "OpenRouter Raises $113M Series B",
+      "publisher": "OpenRouter",
+      "publishedAt": "2026-05-28",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.cbinsights.com/company/not-diamond",
+      "title": "Not Diamond company profile (San Francisco, Seed VC, USD 2.3M total)",
+      "publisher": "CB Insights",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Not%20Diamond%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Not Diamond\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=not+diamond&type=&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR company search, \"not diamond\" and \"notdiamond\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://patents.google.com/?assignee=Not+Diamond&oq=assignee:(Not+Diamond)",
+      "title": "Google Patents, assignee \"Not Diamond\" and \"Notdiamond\" (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://github.com/Not-Diamond",
+      "title": "Not-Diamond GitHub organisation (38 repositories)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://tze-yang-tung.github.io/",
+      "title": "Tze-Yang Tung, personal site (career and achievements pages)",
+      "publisher": "Tze-Yang Tung",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src25",
+      "url": "https://defy.vc/company/not-diamond/",
+      "title": "Not Diamond, Defy portfolio page",
+      "publisher": "Defy",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src26",
+      "url": "https://www.trueventures.com/companies",
+      "title": "True Ventures companies (all companies view)",
+      "publisher": "True Ventures",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://thenewstack.io/agentic-ai-token-costs/",
+      "title": "Why cheaper models alone won't save your AI budget",
+      "publisher": "The New Stack",
+      "publishedAt": "2026-07-04",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://openrouter.ai/openrouter/auto",
+      "title": "Auto Router (openrouter/auto): description and live routing mix",
+      "publisher": "OpenRouter",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://aithority.com/machine-learning/not-diamond-launches-prompt-adaptation-an-agentic-system-for-multi-model-enterprise-ai/",
+      "title": "Not Diamond Launches Prompt Adaptation, an Agentic System for Multi-Model Enterprise AI (PR Newswire release)",
+      "publisher": "AiThority (PR Newswire release by Not Diamond)",
+      "publishedAt": "2025-05-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src30",
+      "url": "https://openrouter.ai/blog/announcements/introducing-the-new-auto-router/",
+      "title": "Model Routing Powered by Wisdom of the Market (new Auto router)",
+      "publisher": "OpenRouter",
+      "publishedAt": "2026-08-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src31",
+      "url": "https://www.notdiamond.ai/about",
+      "title": "About Not Diamond (team, investors)",
+      "publisher": "Not Diamond",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src32",
+      "url": "https://www.notdiamond.ai/blog/prompt-optimization-is-now-generally-available",
+      "title": "Prompt Optimization is now generally available",
+      "publisher": "Not Diamond",
+      "publishedAt": "2026-01-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src33",
+      "url": "https://www.caplight.com/company/not-diamond",
+      "title": "Not Diamond valuation and funding history (San Francisco; Pre Seed July 2024, Early Funding May 2025; USD 2.3M total)",
+      "publisher": "Caplight",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Portfolio check: Not Diamond is not on True Ventures' all-companies page (src26) and searching \"Not Diamond\" \"True Ventures\" found no link; CB Insights shows five named investors plus twelve unlisted, so an undisclosed cheque cannot be fully ruled out. True's list does include Concentrate, an LLM gateway with routing and spend tracking, which overlaps this space. HQ: San Francisco per VentureBeat (2024) and CB Insights; the New York office in the screen lead comes from the company's Notion careers page, which did not render in the browser and is not used. CB Insights shows a street address for the HQ that looks residential; it is not recorded. Founding year: CB Insights says 2024, but the company's first router was public on 13 December 2023 and VentureBeat confirms the December 2023 open-source release; recorded as 2023. Incorporation state not checked. The 2025 round: IBM and Deepwater confirm investing, Deepwater calls it the most recent round, but neither gives an amount, instrument or stage, so the record's stage is undisclosed. The OpenRouter relationship is the key open fact: OpenRouter's January 2025 post says it was testing routing powered by Not Diamond's meta model and Not Diamond still shows OpenRouter's CEO quote, but OpenRouter's November 2026 rebuild and current docs omit Not Diamond; claim c8 is an inference, not a confirmed loss. Rootly's evaluation covers prompt adaptation, not routing. Replicated's CEO, quoted on the site, is an angel investor; SAP is an investor through SAP.iO, so both are treated as not independent. Founder backgrounds: Inovia's founder biography pages (cited in search results for the CEO's earlier company and the third co-founder's title) now redirect or return 404 and are not used; Tung's personal site predates Not Diamond. Whether all three co-founders are still full-time in 2026 was not confirmed; the 2026 blog posts carry no bylines. Not Diamond's 'Model Routing vs Gateways' and gateway-ranking posts (2026) were not read. No Wayback Machine use. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: the 2025 round re-dated to its 20 May 2025 announcement (PR Newswire release, opened on AiThority, src29), adding DNX, Ambush Capital and Defy's further investment; amount, lead and instrument remain undisclosed, and the IBM and Deepwater posts are later commentary on the same round (the blind check saw no date on either page, so their July 2025 dates rest on the first profile). OpenRouter replaced its old Auto router for all users on 10 August 2026 (src30, new timeline entry t14); c8 now dates the likely end of the OpenRouter link to August, not November 2026, and stays an inference because neither OpenRouter post names Not Diamond. Rootly's benchmark (src14) marked not independent and c10 moved to company_reported: Rootly says Not Diamond's team ran the optimizations in a stated partnership. Akiki's title set to COO from the About page (src31, company source; it lists 11 people with all three co-founders in role, c20). Added Not Diamond's report of SAP's January 2026 prompt-optimization release (src32, in c9 and t9); the blind check found that SAP's own prompt-optimization tutorial does not name Not Diamond. Added Caplight (src33, c21): Early Funding on 20 May 2025, USD 2.3M total, founded 2023, open roles rising to 14 by September 2026 described as 40% of headcount; Caplight's own firmographics give 17 employees, so the blind check's implied headcount of about 35 is not recorded. c12 now notes that the pre-seed co-investors other than Defy are named only in the company post. Countercase replaced with the blind check's sharper version. Ratings: all six matched the blind check (thesis 3, moat 2, founder 3, commercial 3, timing 3, novelty 1); none moved, and the commercial, moat and founder reasons were reworded for the corrections.",
+  "reviewStatus": "reviewed"
+}

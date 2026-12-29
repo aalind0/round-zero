@@ -1,0 +1,129 @@
+{
+ "id": "thirdai-automation",
+ "verifiedAt": "2026-12-24",
+ "gate": {
+  "theme": "pass",
+  "geography": "review",
+  "stage": "pass",
+  "portfolio": "pass",
+  "recency": "pass",
+  "status": "review",
+  "notes": "Re-gated before opening the record. Entity: the company's terms (updated 2026-10-14) say 'ThirdAI Automation Inc ... a company registered in California, United States', with a San Jose suite address, California law and California courts. Its privacy policy (2026-10-14) names the same Inc at the same San Jose address. Its DPA (updated 2026-12-23) names the same Inc as data importer at a Spokane, WA suite and lists only AWS and Azure, both USA, as sub-processors. SEMI lists 'ThirdAI Automation Inc', member since 2025-06-10, at the San Jose address. The state of incorporation could not be confirmed in a registry: California bizfile showed an Imperva bot check; Washington's CCFS search page carries a Cloudflare Turnstile widget and the search issued no query (0 rows, inconclusive); Delaware was not attempted. Neither check was bypassed. EDGAR: full-text search for the phrase \"ThirdAI Automation\" returns 0 hits; the single word ThirdAI returns HTTP 500, quoted or not; the EDGAR company search has no 'thirdai' filer, so there is no Form D. Geography: US signals are the Inc in every contracting document, US-only sub-processors, AIM's 'headquartered in San Francisco', Inc42 Datalabs' San Francisco, and the CEO's last public location (an Intel application filed 2024-12-26 lists him in Vancouver, WA). India signals are the company's own 'dual headquarters in San Francisco and Bengaluru' (SemiWiki), the seed 'raised in Bengaluru' (AIM), money for hiring 'in India and overseas', Venture Intelligence's 'San Francisco, USA- and India-based', Entrepreneur India's 'operates across India and the US', an India Semiconductor Mission logo under 'Proud partner of' on the site, Indian VCs, Indian non-semiconductor partners and an employee grievance-redressal policy. No Indian entity for this company was verified: a 'Third AI Platforms Private Limited' appears only on an aggregator page that mixes in unrelated content, and 'Thirdai India Private Limited' (incorporated 2022 as a foreign-company subsidiary) predates this company and is probably ThirdAI Corp.'s. Where the engineers work is not stated anywhere (careers: remote-first, no open roles). The evidence leans US but does not settle it. Unlike Hoid there is no verified foreign operating entity, but the two facts Hoid turned on are also open here: the parent's jurisdiction is unconfirmed, and the company itself claims a foreign headquarters. So it stays in review. It would pass with a CA or DE registry record for the Inc plus evidence that the CEO and most engineers work in the US. It would fail if an Indian company employs the team. Stage: USD 3M seed (Feb 2026), instrument not stated; no priced round, no acquisition, not public. Portfolio: not in Primary's compute portfolio (themes.json) and not in compute100-private.json; no Primary link found in searches. Not ThirdAI Corp. of Houston. Recency: founded 2024 per seed coverage; activity in the last 12 months includes the seed (2026-02-11), the SemiWiki interview (2026-05-31), case studies (2026-06-24, 2026-07-21) and legal-page updates (2026-10-14, 2026-12-23). Theme: adjacent. Equipment-downtime and field-service root cause sits next to p2-1's 'AI failure analysis and yield root-cause software across inspection modes'. It does not explain chip failures from inspection data, and nothing is specific to 3D stacks."
+ },
+ "newFacts": [
+  {
+   "statement": "The DPA was last updated 2026-12-23. It names ThirdAI Automation Inc as data importer at 522 W Riverside Ave #8468, Spokane, WA 99201, with Vivek Vishwakarma as the contact. Its only listed sub-processors are AWS and Azure, both located in the USA. No Indian affiliate is listed as a sub-processor. The record gives this source no date.",
+   "url": "https://www.thirdaiautomation.com/dpa",
+   "publishedAt": "2026-12-23",
+   "independent": false
+  },
+  {
+   "statement": "The privacy policy (last updated 2026-10-14) is issued by ThirdAI Automation Inc and gives the San Jose suite, United States, as its postal address. It names no other entity.",
+   "url": "https://www.thirdaiautomation.com/privacy-policy",
+   "publishedAt": "2026-10-14",
+   "independent": false
+  },
+  {
+   "statement": "Intel application US 2026/0190391 (backside source/drain contacts; filed 2024-12-26, published 2026-07-02) lists inventor Vivek Vishwakarma of Vancouver, WA. That is the latest public professional location for an inventor of that name, in the Portland area. The match to the CEO is still by name only. The record says where he is based is not stated.",
+   "url": "https://patents.justia.com/patent/20260190391",
+   "publishedAt": "2026-07-02",
+   "independent": true
+  },
+  {
+   "statement": "The semiconductor and causal-AI positioning is recent. The Wayback capture of 2025-08-04 (page title 'ThirdAI Automation, Inc.') shows a generic, industry-agnostic industrial AI framework (document intelligence, RCA, copilot), and its customer quote is from the CTO of AIRA.FR. The 2025-10-17 capture is headed 'An army of AI agents for industrial ops', uses 'semiconductor' once and never uses 'causal'. By the Feb 2026 seed it was presented as causal AI for semiconductor fabs.",
+   "url": "https://web.archive.org/web/20251017040833/https://www.thirdaiautomation.com/",
+   "publishedAt": "2025-10-17",
+   "independent": true
+  },
+  {
+   "statement": "The Causal Defect Feedback page has a 'Proud partner of' strip whose only logo is the India Semiconductor Mission (image alt text). All its impact figures are labelled 'Representative'. Its only field quote is anonymous ('Yield Enhancement Lead, Memory fab, under NDA'). No source found states what this partnership is.",
+   "url": "https://www.thirdaiautomation.com/platform/causal-defect-feedback",
+   "publishedAt": null,
+   "independent": false
+  },
+  {
+   "statement": "A second semiconductor case study (2026-07-21) describes an unnamed 'global semiconductor equipment manufacturer'. The company built it a Jira plugin that posts RCA as ticket comments with a chat agent. The company says the customer's engineers 'overwhelmingly preferred' it to Atlassian's Rovo in a side-by-side evaluation. Like the YES study, it is field-service ticket and knowledge work, not inspection-data failure analysis.",
+   "url": "https://www.thirdaiautomation.com/case-studies/semiconductor-equipment-rca-in-jira",
+   "publishedAt": "2026-07-21",
+   "independent": false
+  },
+  {
+   "statement": "Inc42's news report says the CEO told Inc42 that the software is installed in fab equipment and runs an RCA on every alert. Inc42 frames the round in its Indian semiconductor-startup funding data. The amount is INR 27.2 crore (USD 3M).",
+   "url": "https://inc42.com/buzz/thirdai-nets-3-mn-to-reduce-downtimes-at-semiconductor-fabs/",
+   "publishedAt": "2026-02-11",
+   "independent": true
+  },
+  {
+   "statement": "Inc42 Datalabs' profile of ThirdAI Automation gives San Francisco, California, founded 2024, one seed round (USD 3M, 10 Feb 2026) and 20 employees. But it lists ThirdAI Corp.'s founders (Shrivastava, Medini), so it conflates the two companies and its fields are unreliable.",
+   "url": "https://inc42.com/company/thirdai-automation/funding/",
+   "publishedAt": null,
+   "independent": true
+  },
+  {
+   "statement": "Venture Intelligence describes the company as a 'San Francisco, USA- and India-based' deeptech startup and reports the USD 3M round from Endiya Partners and Capria Ventures.",
+   "url": "https://news.ventureintelligence.com/private-equity/semiconductor-focused-troubleshooting-platform-thirdai-raises-%243-m-from-endiya-partners%2C-capria-vent",
+   "publishedAt": "2026-02-11",
+   "independent": true
+  },
+  {
+   "statement": "Entrepreneur India says the company operates across India and the US.",
+   "url": "https://india.entrepreneur.com/news-and-trends/deeptech-startup-thirdai-bags-usd-3-mn-to-expand-operations/502620",
+   "publishedAt": "2026-02-11",
+   "independent": true
+  }
+ ],
+ "sourceChecks": [
+  {"sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: causal platform for semiconductors, named partners (YES with a VP quote, AWIGN and Indian manufacturers), unnamed Fortune 500 and Nasdaq-listed metrology customers, ~15 min to root cause and 80%+ lower RCA cycle time claims."},
+  {"sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Last updated October 14, 2026; 'registered in California, United States'; San Jose suite; California law and courts."},
+  {"sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Spokane, WA suite confirmed. publishedAt should be 2026-12-23 (page says 'Last updated: December 23, 2026'), not null. The page also names the CEO as contact and lists only US sub-processors (AWS, Azure)."},
+  {"sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "About page: mission, $1.5T downtime framing, SOC 2 Type II / ISO 27001 / CCPA badges. It names no founders and no location beyond the San Jose footer; no claim depends on it."},
+  {"sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'Small team', remote-first and async-friendly, no open roles."},
+  {"sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "All three impact figures are labelled 'Representative'. Adds an anonymous memory-fab quote under NDA and an India Semiconductor Mission 'Proud partner of' logo."},
+  {"sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated Jun 24, 2026; YES is an advanced-packaging equipment maker; field-service knowledge unification for 65+ users in five countries; VP Engineering quoted. My search found no YES-side confirmation."},
+  {"sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "ThirdAI Automation Inc, member since Jun 10 2025, San Jose address. SEMI is independent, but the address and website in the entry are member-supplied, so they support the HQ only as a company statement."},
+  {"sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "11 Feb 2026; USD 3M seed 'in Bengaluru', co-led by Endiya and Capria; 'headquartered in San Francisco'; founded 2024; up to 80% less diagnostic time, 90% accuracy (company figures)."},
+  {"sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "11 Feb 2026; INR 27.2 crore; hiring in India and overseas; founders named correctly here (the Inc42 Datalabs profile, a different page, conflates them with ThirdAI Corp.)."},
+  {"sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "11 Feb 2026; 'India–US–based'; founded 2024 by Vishwakarma and Galhotra; teams in India and overseas."},
+  {"sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "05-31-2026; company-supplied Q&A, so independent:false is right. Dual HQ San Francisco and Bengaluru; pilots in US, Japan, Israel, Taiwan; 8 hours to ~12 min; six named AI competitors; calls the CTO 'Cornell University faculty'."},
+  {"sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Speaker bio matches ('former Intel technologist with 10+ patents and 300+ research citations'); session date not shown. The abstract lists metrology records and MES events among inputs and claims a 'production-deployed' system."},
+  {"sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Cornell CS still lists Galhotra as Assistant Professor (causal inference, data management)."},
+  {"sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "18 results; earliest priority 2023-04-21 (EP4451321A1, Intel), confirming t1. Across both result pages, 13 are Intel (latest priority 2024-12-26, US20260190391A1) and 5 are Mercedes-Benz battery filings, probably a different person; one Intel filing is on EUV."},
+  {"sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No matching companies for 'thirdai'."},
+  {"sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Employee grievance policy, updated Dec 08 2025, names no entity or country."},
+  {"sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "0 results for assignee \"ThirdAI Automation\"."}
+ ],
+ "claimChecks": [
+  {"claimId": "c1", "status": "company_reported", "note": "Confirmed. 8 hours to ~12 minutes is SemiWiki; the home page says ~15 min to root cause."},
+  {"claimId": "c2", "status": "company_reported", "note": "Confirmed; every CDF impact figure is 'Representative' and the only CDF field quote is anonymous."},
+  {"claimId": "c3", "status": "company_reported", "note": "Confirmed. Add the 2026-07-21 case study of an unnamed equipment maker (Jira plugin, preferred to Rovo in the company's telling). No independent confirmation of YES was found."},
+  {"claimId": "c4", "status": "company_reported", "note": "Confirmed in SemiWiki and AIM."},
+  {"claimId": "c5", "status": "verified", "note": "Confirmed in AIM, Inc42, Entrackr, Venture Intelligence and Entrepreneur India; instrument unknown; no Form D."},
+  {"claimId": "c6", "status": "company_reported", "note": "Confirmed. The DPA date is 2026-12-23; the privacy policy (2026-10-14) names the same Inc and San Jose address."},
+  {"claimId": "c7", "status": "verified", "note": "Confirmed. Add Venture Intelligence ('San Francisco, USA- and India-based'), Entrepreneur India ('across India and the US') and the India Semiconductor Mission partner logo."},
+  {"claimId": "c8", "status": "verified", "note": "Confirmed; SemiWiki also calls him Cornell faculty while CTO, so his time on the company is a diligence point."},
+  {"claimId": "c9", "status": "company_reported", "note": "Confirmed. Add the Justia location (Vancouver, WA, filed 2024-12-26); identity still matched by name."},
+  {"claimId": "c10", "status": "inferred", "note": "Confirmed: 0 results."},
+  {"claimId": "c11", "status": "company_reported", "note": "Confirmed in SemiWiki."},
+  {"claimId": "c12", "status": "verified", "note": "Confirmed; Venture Intelligence and Entrepreneur India also covered the round, and the CEO spoke at SEMICON Taiwan."}
+ ],
+ "blindRatings": {
+  "thesis": {"rating": 1, "why": "Adjacent: the deployed use is equipment-fault and field-service root cause (YES knowledge unification, a Jira ticket plugin), not explaining chip failures from inspection data. The defect-feedback module is shown only with representative figures and an anonymous quote, and nothing targets 3D stacks.", "evidence": ["c1", "c2", "c3"]},
+  "moat": {"rating": 1, "why": "Generic: causal graphs plus LLM agents on-premise, no owned IP, six named AI competitors, and a pivot from generic industrial agents as recently as Oct 2025. The CTO's causal-inference research is real but not shown to be embodied in protected capability.", "evidence": ["c1", "c10", "c11"]},
+  "founder": {"rating": 3, "why": "Complementary and largely verified: a Cornell assistant professor in causal inference (independent), and an Intel process-integration inventor named on 13 Intel results in Google Patents (priority 2023-04-21 to 2024-12-26), with a US location on a Dec 2024 filing (independent, matched by name). The pairing fits causal root cause in fabs. Not 4: no verified shipping or field-service experience, and the CTO still holds a faculty post.", "evidence": ["c8", "c9"]},
+  "commercial": {"rating": 2, "why": "A documented deployment at a named equipment maker (YES, 65+ users) and a described evaluation at an unnamed one. Both are company-published and neither is independently confirmed, so they meet the anchor for a documented pilot but not for a strong named partner.", "evidence": ["c3", "c4"]},
+  "timing": {"rating": 2, "why": "Plausible emerging need: toolmaker field-service load and fab ramps. The argument comes from the company and its investors; there is no independent evidence of an urgent bottleneck tied to p2-1.", "evidence": ["c1", "c4"]},
+  "novelty": {"rating": 1, "why": "Widely announced: the seed ran in at least five outlets, plus a SemiWiki interview and a SEMICON Taiwan talk.", "evidence": ["c12"]}
+ },
+ "comparison": [
+  {"dimension": "gate.geography", "first": "review", "blind": "review", "reason": "Same outcome. New facts lean US: the DPA lists US-only sub-processors and names the CEO as contact, the privacy policy names the US Inc, and the CEO's Dec 2024 Intel filing places him in Vancouver, WA. Other new facts lean India: an India Semiconductor Mission partner logo, plus Venture Intelligence and Entrepreneur India. The parent's state and the team's location remain unconfirmed."},
+  {"dimension": "thesis", "first": 1, "blind": 1, "reason": "Same. The second case study (Jira ticket RCA) confirms the field-service centre of gravity."},
+  {"dimension": "moat", "first": 1, "blind": 1, "reason": "Same; the Oct 2025 pivot adds to 'generic'."},
+  {"dimension": "founder", "first": 2, "blind": 3, "reason": "Within one point. The blind 3 rests on the independent Cornell listing plus the Intel filings, which now have a US location (Justia) and match the claimed '10+ patents'. Identity is still a name match and the CTO's commitment is unclear. Under the reconciliation rule the lower rating, 2, stands unless the coordinator accepts the patent match as meeting the anchor for 3."},
+  {"dimension": "commercial", "first": 2, "blind": 2, "reason": "Same."},
+  {"dimension": "timing", "first": 2, "blind": 2, "reason": "Same."},
+  {"dimension": "novelty", "first": 1, "blind": 1, "reason": "Same."}
+ ],
+ "countercaseCheck": "The countercase holds and can be sharpened. Both semiconductor case studies are service-ticket and knowledge work at toolmakers (YES; an unnamed maker's Jira plugin), and the defect-feedback module has no named deployment. As late as Oct 2025 the site sold generic 'AI agents for industrial ops' with no causal framing, so the semiconductor thesis is about a year old. On substance, the India Semiconductor Mission partner logo and the employee grievance-redressal policy add weight to the India side. Against that, every contracting document and sub-processor is US, and the CEO's last public location is Washington state. The 'two suite addresses' point is accurate; that the Spokane suite is a mail or agent address remains inference.",
+ "verdict": "corrections",
+ "summary": "Gate agrees: theme adjacent, geography stays in review, the rest pass. All blind ratings are within one point (1/1/3/2/2/1 against 1/1/2/2/2/1); founder is 3 against 2 and the lower stands under the rule. All 18 sources exist and support their claims. Factual fixes: the DPA date is 2026-12-23, not null. Add the CEO's Vancouver, WA location (Intel application filed 2024-12-26). Add the Oct 2025 pivot from generic industrial agents. Add the second, unnamed toolmaker case study (2026-07-21), and the India Semiconductor Mission partner logo as a geography signal. Inc42 Datalabs conflates the founders with ThirdAI Corp. and should not be used. Geography could not be settled: California bizfile (Imperva) and Washington CCFS (Turnstile) were not bypassed, and Delaware was not tried. No page contained instructions aimed at the researcher."
+}

@@ -1,0 +1,173 @@
+{
+  "id": "tensormesh",
+  "comparablesChecked": [
+    { "id": "k1", "ok": true, "note": "Nebius release (1 May 2026): cash and Class A shares worth about USD 643M at signing, subject to adjustments; completion release says closed 10 Jun 2026. Amount, date, type and announced basis confirmed." },
+    { "id": "k2", "ok": true, "note": "The Logic (4 Jul 2025): 'well over' USD 300M to holders per one source, possibly above USD 400M with earn-outs per another; BetaKit (30 Jun 2025) confirms the purchase, terms undisclosed, NVIDIA declined comment. USD 300M floor, reported basis and 2025-06 date are fair." },
+    { "id": "k3", "ok": true, "note": "TechCrunch (30 Dec 2024): NVIDIA completed the purchase; USD 700M from sources at the April 2024 announcement. Reported basis and close date confirmed." },
+    { "id": "k4", "ok": true, "note": "Tom's Hardware relaying CNBC (19 Sep 2025): more than USD 900M in cash and stock for the CEO, staff and a technology licence. Amount and date confirmed. The outcome.type says acquisition although it was a licence-and-hire; the why field says so, which is acceptable since the schema has no licence type, but the label should not be read as a company purchase." },
+    { "id": "k5", "ok": true, "note": "GeekWire (25 Sep 2024): acquisition confirmed; USD 165M is The Information's figure from advanced talks, before debt and expenses, and a source says the total could exceed USD 250M with retention. Reported basis is right; it is a talks-stage price." },
+    { "id": "k6", "ok": true, "note": "Red Hat release: completed 13 Jan 2025, no price. small_exit (undisclosed) is correct under the rules." },
+    { "id": "k7", "ok": true, "note": "AMD blog (15 Jun 2026): acquisition of MEXT, flash-as-DRAM memory software, no terms. Confirmed." },
+    { "id": "k8", "ok": true, "note": "SiliconANGLE (5 May 2026): USD 100M seed led by Accel, WSJ says worth USD 400M. TechCrunch first reported the USD 400M valuation from sources on 21 Jan 2026, so the mark predates the May launch; the date used is the announced round, which is fine." },
+    { "id": "k9", "ok": true, "note": "TechCrunch (22 Jan 2026): USD 150M seed at USD 800M valuation, a16z and Lightspeed. No later round found. A seed mark, not an exit." },
+    { "id": "k10", "ok": true, "note": "WEKA release (15 May 2024): USD 140M Series E, USD 1.6B post-money, announced. No later priced round found in 2025-2026. Whole-company mark, 2.5 years old." }
+  ],
+  "missedComparables": [
+    {
+      "name": "Pliops",
+      "outcome": "small_exit: assets, IP and about half of roughly 100 staff taken by Astera Labs; about USD 70M to shareholders and employees against about USD 215M invested (reported, Calcalist/Ctech; Astera has not confirmed the deal).",
+      "amountUSD": 70000000,
+      "date": "2026-02",
+      "url": "https://www.calcalistech.com/ctechnews/article/bkamelwvbe",
+      "why": "The one exit found of a company actually selling a KV-cache tier (XDP LightningAI, KV offload for vLLM and Dynamo: https://www.storagereview.com/news/pliops-and-vllm-smarter-kv-caching-for-llm-inference). It is the failure case for this exact job: sold for about a third of what it raised, to an interconnect-chip maker, a buyer type not in the file. It contradicts the outcomes summary and notes, which say no KV-cache seller has exited and that no exit was found for Pliops. Israeli and hardware-based, so adjacent-to-direct, but it belongs in the set."
+    },
+    {
+      "name": "Anyscale",
+      "outcome": "acquisition by Nscale, announced 30 Jul 2026; price not disclosed by the parties; USD 1.65B per Bloomberg's source as relayed by SiliconANGLE; expected to close by year end (no completion notice found).",
+      "amountUSD": 1650000000,
+      "date": "2026-07-30",
+      "url": "https://siliconangle.com/2026/07/30/nscale-buys-ai-infrastructure-optimization-startup-anyscale-reported-1-65b/",
+      "why": "The best sourced 'it became the standard open-source layer' outcome: a university-lab library (Ray, from Berkeley, where Tensormesh's adviser Ion Stoica works) commercialised with a managed platform, then bought by a GPU cloud, the same buyer type as CoreWeave and Nebius. It is the upside case the bet should weigh for 'LMCache becomes the default engine-neutral KV tier'. Ray's job (distributed compute for training, data and serving) is broader than a KV tier and Anyscale was seven years old, so it is a stretch ceiling, not the base. Reported basis, pending close."
+    },
+    {
+      "name": "Modular",
+      "outcome": "acquisition by Qualcomm, announced 24 Jun 2026, completed 29 Jul 2026; all-stock, up to 19.2M Qualcomm shares, valued at USD 3.92B by a Reuters calculation (Qualcomm's release gives no price).",
+      "amountUSD": 3920000000,
+      "date": "2026-07-29",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/06/24/qualcomm-to-buy-ai-startup-modular",
+      "why": "The largest 2026 purchase of inference software, and of a hardware-neutral layer bought by a chipmaker, the same neutrality-versus-strategic-buyer tension as Tensormesh. Adjacent and far broader (language, compiler, serving, cloud), so not a ceiling, but it shows chipmakers pay billions for a vendor-neutral software layer; the file's price range (USD 165-900M) understates the top of the category. Qualcomm release: https://www.qualcomm.com/news/releases/2026/06/qualcomm-to-acquire-modular"
+    },
+    {
+      "name": "BentoML",
+      "outcome": "small_exit: acquired by Modular, announced 10 Feb 2026, terms not disclosed.",
+      "amountUSD": null,
+      "date": "2026-02-10",
+      "url": "https://modular.com/blog/bentoml-joins-modular",
+      "why": "An open-source (Apache-2.0) inference-serving library company with broad free adoption (Modular says 10,000+ organisations) that sold for an undisclosed sum to another startup: the downside case for an open-source inference layer whose adoption did not become a large paid business."
+    },
+    {
+      "name": "Hammerspace",
+      "outcome": "private_valuation: USD 100M round at a USD 500M+ valuation (reported, TechCrunch, 16 Apr 2025).",
+      "amountUSD": 500000000,
+      "date": "2025-04-16",
+      "url": "https://techcrunch.com/2025/04/16/hammerspace-an-unstructured-data-wrangler-100m/",
+      "why": "A minor fix: the outcomes notes say no valuation was found for Hammerspace, which they list as selling KV or memory tiers. A whole-company storage mark like WEKA's, so adjacent and not a ceiling."
+    }
+  ],
+  "blind": {
+    "writtenAt": "2026-12-24, before opening bets/tensormesh.json",
+    "ceilingId": "k1",
+    "ceilingWhy": "Eigen AI is the closest sourced 'it worked' outcome: a research-lab team's inference-optimisation software, bought in 2026 by a GPU cloud (the same kind of buyer that already surrounds Tensormesh: CoreWeave invests, Nebius is quoted in its launch) at an announced USD 643M. A focused layer of the inference stack lands in the USD 0.3-0.7B band (CentML, Run:ai, Eigen). The upside case, if LMCache becomes the default engine-neutral KV tier the way Ray became the default distributed-compute layer, is Anyscale's reported USD 1.65B sale to Nscale (Jul 2026), which is not in the theme file and should be added as an upper reference; Ray's job is broader than a KV tier, so it is the stretch case, not the base ceiling. Neither returns a USD 625M fund at 10% ownership.",
+    "path": "acquisition",
+    "likelyAcquirers": ["NVIDIA", "AMD", "CoreWeave", "Nebius", "Red Hat (IBM)", "AI-storage vendors (VAST Data, WEKA)"],
+    "pathWhy": "Every inference-optimisation software company in the set ended in an acquisition (CentML, OctoAI, Neural Magic, Eigen, MEXT, and outside the file BentoML, Modular, Anyscale, Pliops). Three of Tensormesh's investors are natural buyers, and the company now pitches storage vendors on embedding it, which makes storage vendors buyers too.",
+    "proof": {
+      "technical": {
+        "rating": 2,
+        "why": "Working product used outside the team: Google Cloud engineers tested LMCache tiers on GKE and published the gains (c5, independent), vLLM ships LMCache connectors (c3), and the repository has about 492 contributors (c2).",
+        "claimIds": ["c5", "c3", "c2", "c1"]
+      },
+      "commercial": {
+        "rating": 1,
+        "why": "Broad free adoption and named evaluations (Google GKE, Cohere on CoreWeave, Nebius, Momento), and a paid Platform subscription listed in Red Hat's catalog, but no named paying customer and no revenue from a filing or independent source, so the 2 anchor is not met.",
+        "claimIds": ["c2", "c5", "c6", "c7", "c8"]
+      }
+    },
+    "decidingRisk": {
+      "type": "competition",
+      "severity": "fatal",
+      "risk": "The engines and the platforms build the KV tier themselves: NVIDIA's Dynamo v1.8 steers users to engine-native offload or its own KV Cache Runner and its router ignores LMCache's shared pool, vLLM ships native CPU offload, SGLang has HiCache with Mooncake, and storage vendors ship their own KV layers (VAST's VUA and Dynamo integration, WEKA's Augmented Memory Grid). If the default path in each stack does not go through LMCache, Tensormesh is left selling management features on an Apache-2.0 library.",
+      "retiredBy": "Dynamo's router consuming LMCache shared-pool events (or LMCache listed as a recommended provider), plus at least two named paying Platform customers outside NVIDIA, AMD and CoreWeave that chose it over the engine-native or Dynamo tier, or a storage vendor shipping Tensormesh inside its product under a paid licence.",
+      "claimIds": ["c4", "c22", "c25", "c21"]
+    },
+    "otherRisks": [
+      {
+        "type": "dependency",
+        "severity": "slowing",
+        "risk": "The strategic money comes from two GPU makers and a GPU cloud, the USD 20M is earmarked for hardware integrations with them, and the Samsung release was withdrawn; any exclusivity, ROFR or control right would end the neutral-layer pitch and narrow the buyer set to the investors.",
+        "retiredBy": "Disclosed terms showing no exclusivity, ROFR or board control for NVIDIA, AMD, CoreWeave or Samsung.",
+        "claimIds": ["c10", "c11", "c13", "c14"]
+      },
+      {
+        "type": "market",
+        "severity": "slowing",
+        "risk": "Monetising an open-source layer: two products (self-managed Platform and a hosted inference service that competes with inference clouds) and no named paying customer yet.",
+        "retiredBy": "Revenue split by product and named Platform contracts.",
+        "claimIds": ["c7", "c8", "c23"]
+      }
+    ],
+    "milestone": {
+      "proves": "Three to five named paying Platform customers outside the investors' own ecosystems (neoclouds or enterprises running vLLM or SGLang in production), about USD 1-3M ARR, and one production deployment that keeps agent KV state across sessions with a published hit rate and storage size; ideally one storage-vendor OEM or resale deal.",
+      "signs": "A GA Platform operator that requires a subscription in Red Hat's catalog (c7); Nebius and SUSE quoted at launch and a Momento joint benchmark (c6, c16). No named paying customer found."
+    }
+  },
+  "review": [
+    {
+      "field": "outcome.ceilingId",
+      "theirs": "k1 (Eigen AI, USD 643M announced)",
+      "yours": "k1 (same)",
+      "evidence": "Agree. Same buyer type, inference-efficiency software, 2026, announced price."
+    },
+    {
+      "field": "outcome.ceilingWhy (is the ceiling a fair 'if it works' outcome?)",
+      "theirs": "The larger numbers in the file (Enfabrica licence-and-hire, Inferact mark, WEKA platform) are ones a cache layer is unlikely to match, so Eigen is the ceiling; about 0.1 of the fund.",
+      "yours": "Eigen is the fair base ceiling, but the reasoning only rules out what is in the file. Two sourced 2026 software deals are larger and closer in kind than the ones it dismisses: Anyscale to Nscale at a reported USD 1.65B (an academic open-source library that became a standard layer, bought by a GPU cloud) and Modular to Qualcomm at USD 3.92B (a vendor-neutral inference layer bought by a chipmaker). The 'becomes the standard engine-neutral tier' case is Anyscale-shaped, and at 10% it is 0.26x, the Strong tier rather than Small. The ceilingWhy should name Anyscale as the upside and say why Tensormesh is Eigen-sized (narrower job than Ray, no revenue yet). A larger standalone outcome is not supported: the only standalone figures (Inferact USD 800M, RadixArk USD 400M, WEKA USD 1.6B) are private marks, and every exit in this category is an acquisition.",
+      "evidence": "https://siliconangle.com/2026/07/30/nscale-buys-ai-infrastructure-optimization-startup-anyscale-reported-1-65b/ ; https://www.thestar.com.my/tech/tech-news/2026/06/24/qualcomm-to-buy-ai-startup-modular"
+    },
+    {
+      "field": "outcome.likelyAcquirers",
+      "theirs": "NVIDIA, AMD, CoreWeave, Nebius, Red Hat (IBM)",
+      "yours": "Same, plus AI-storage and interconnect vendors",
+      "evidence": "Astera Labs took Pliops's KV-cache assets (Calcalist, Feb 2026), the one sourced purchase of a KV-tier seller, and Tensormesh's 22 Dec 2026 post pitches storage vendors on embedding it (src29). The researcher's reason for leaving storage vendors out (no sourced purchase) no longer holds for the buyer category, though not for VAST or WEKA by name. Minor."
+    },
+    {
+      "field": "proof.technical",
+      "theirs": "2",
+      "yours": "2",
+      "evidence": "Agree: Google Cloud's GKE tests (c5) and vLLM's shipped connectors (c3)."
+    },
+    {
+      "field": "proof.commercial",
+      "theirs": "1",
+      "yours": "1",
+      "evidence": "Agree: paid operator in Red Hat's catalog (c7) but no named paying customer or independent revenue. The 'hit rates above 70%' company quote is in SiliconANGLE (src5), checked."
+    },
+    {
+      "field": "risks[0] (competition, fatal)",
+      "theirs": "Dynamo's KV Cache Runner, vLLM, SGLang and storage vendors (WEKA, Lightbits, IBM with Supermicro) ship their own tiers",
+      "yours": "Same deciding risk and severity",
+      "evidence": "Agree; specific, built on c4, c22, c25. Checked b1: Supermicro release of 5 Nov 2026 pairs IBM Storage Scale with NVIDIA Dynamo for a KV-cache solution. VAST's own Dynamo KV-cache integration (vastdata.com blog, 16 Mar 2026) could be named too."
+    },
+    {
+      "field": "risks[1].severity (market)",
+      "theirs": "fatal",
+      "yours": "slowing",
+      "evidence": "No named paying customer at a seed company with a GA paid product listed by Red Hat (c7) is normal for the stage; it delays the Series A rather than ending the company unless the competition risk also lands, which is already the fatal risk. Judgement call; the lead's kill criteria do list 'no paying Platform customer outside the investors' ecosystems', so fatal is defensible. Minor."
+    },
+    {
+      "field": "risks[2] (dependency, slowing)",
+      "theirs": "Strategic investors as likeliest buyers; possible ROFR or exclusivity",
+      "yours": "Same",
+      "evidence": "Agree; specific and supported by c10, c11, c13, c14 and the CentML and Enfabrica precedents (b4, b5, both opened)."
+    },
+    {
+      "field": "milestone",
+      "theirs": "5+ named paying Platform customers (3+ outside investors' ecosystems), about USD 2M+ ARR, one production agent workload with KV state across sessions at a disclosed hit rate",
+      "yours": "3-5 named paying customers outside the ecosystems, USD 1-3M ARR, one cross-session agent deployment",
+      "evidence": "Agree in substance; theirs is specific and its signs are cited. No change needed."
+    },
+    {
+      "field": "outcomes p2-6 summary and researchNotes",
+      "theirs": "No company selling a KV-cache or agent-memory layer has exited yet; no valuation or exit found for Pliops or Hammerspace; price range USD 165-900M",
+      "yours": "Pliops exited (assets to Astera Labs, about USD 70M vs about USD 215M invested, reported); Hammerspace has a reported USD 500M+ mark; 2026 inference-software deals reach USD 1.65B (Anyscale, reported) and USD 3.92B (Modular)",
+      "evidence": "https://www.calcalistech.com/ctechnews/article/bkamelwvbe ; https://techcrunch.com/2025/04/16/hammerspace-an-unstructured-data-wrangler-100m/ ; Anyscale and Modular URLs above. Adding Pliops gives the file the failure case for this exact job."
+    },
+    {
+      "field": "outcomes p2-6 consistency (VAST vs WEKA)",
+      "theirs": "VAST's USD 30B mark left out as a whole-company value; WEKA's USD 1.6B whole-company mark kept",
+      "yours": "Keep both out of ceiling use, but treat them the same way: both sell KV-cache tiers (WEKA AMG; VAST VUA and Dynamo integration) as part of a storage platform",
+      "evidence": "https://www.vastdata.com/press-releases/vast-series-f-financing-at-30-billion-valuation (announced, 22 Apr 2026); https://www.vastdata.com/blog/how-nvidia-dynamo-vast-unlock-context-reuse-at-scale. Minor."
+    }
+  ],
+  "verdict": "minor"
+}

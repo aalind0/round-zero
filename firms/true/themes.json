@@ -1,0 +1,177 @@
+{
+  "fund": "True Ventures",
+  "thesis": {
+    "title": "What True's Team Is Looking for in 2027",
+    "authors": [
+      "True Team"
+    ],
+    "published": "2026-12-14",
+    "url": "https://www.trueventures.com/writings/what-trues-team-is-looking-for-in-2027",
+    "retrievedAt": "2026-12-28",
+    "also": [
+      {
+        "title": "True North: Many take a lot",
+        "url": "https://www.trueventures.com/writings/true-north-many-take-a-lot",
+        "published": "2026-10-21"
+      },
+      {
+        "title": "Scarcity vs. Abundance",
+        "url": "https://www.trueventures.com/writings/scarcity-vs-abundance",
+        "published": "2026-10-15"
+      }
+    ],
+    "note": "Theme summaries are our paraphrases of True partners' public posts. This screen reuses a December 2026 screen of compute startups, so it covers only the asks that screen could answer.",
+    "notCovered": "robotics, edge AI and ocean tech; security, the post's top ask, appears only as named leads below"
+  },
+  "policy": {
+    "region": "US",
+    "geography": "US headquarters",
+    "stage": "pre-seed, seed, SAFE-only, grant-only or undisclosed; no announced priced Series A or later",
+    "recency": "founded or first visible as a company in 2022 or later, or a seed-or-earlier round since 2024-01",
+    "gateLine": "US, before a priced Series A, active in the last 12 months",
+    "searchLine": "SBIR and NSF awards, Activate, The Engine, YC and other accelerator batches, Form D filings"
+  },
+  "exclusions": {
+    "truePortfolio": {
+      "retrievedAt": "2026-12-28",
+      "sources": [
+        "https://www.trueventures.com/companies"
+      ],
+      "note": "True lists about 500 companies; leads are checked against the companies page and by searching each name with \"True Ventures\"."
+    }
+  },
+  "themes": [
+    {
+      "id": "tv-1",
+      "label": "Make data centers more efficient",
+      "short": "Data centers",
+      "summary": "Puneet Agarwal sees room to make data centers more efficient, right down to what it costs to staff one. The screen covers the hardware side of that efficiency: power conversion from the grid to the chip, cooling, and the materials in between.",
+      "wants": "efficiency in power, cooling and the cost of running a data center",
+      "mechanisms": [
+        "power conversion and delivery (GaN, gallium oxide, SiC devices, rack power, solid-state transformers)",
+        "chip and package cooling and thermal materials",
+        "diamond and other wide-bandgap materials for heat and power"
+      ],
+      "vocabulary": [
+        "800 V DC data center",
+        "solid-state transformer",
+        "thermal interface material",
+        "gallium oxide power device"
+      ],
+      "sources": [
+        "NSF SBIR/STTR",
+        "Activate",
+        "DOE programs",
+        "Form D"
+      ],
+      "incumbents": [
+        "Infineon",
+        "Navitas",
+        "Wolfspeed",
+        "Vertiv",
+        "Delta"
+      ],
+      "negative": [
+        "data-center real estate and facility builders",
+        "grid-scale generation"
+      ],
+      "knownContext": [
+        "True already backs Conifer (motors including data-center cooling), HyCom Core (optical links for AI clusters), Sailplane (agents that run rack-scale hardware) and The Nuclear Company."
+      ],
+      "askQuote": {
+        "who": "Puneet Agarwal",
+        "verb": "sees",
+        "quote": "room to make data centers more efficient, right down to what it costs to staff one.",
+        "src": "True's 2027 post, 14 Dec 2026",
+        "url": "https://www.trueventures.com/writings/what-trues-team-is-looking-for-in-2027"
+      }
+    },
+    {
+      "id": "tv-2",
+      "label": "Which step needs the capable model",
+      "short": "Token spend",
+      "summary": "Rohit Sharma says teams running AI end to end must decide which steps need a more capable model and whether the better result is worth the cost; True's October newsletter adds that nobody has a benchmark for healthy token spend. The screen looks for companies that route, reuse or cut the cost of tokens.",
+      "wants": "routing each step to the model it needs, and cutting the cost of the tokens",
+      "mechanisms": [
+        "per-step model routing against an accuracy bar",
+        "evaluation of cost against quality",
+        "reusing computed state (KV cache) instead of paying for it twice",
+        "routing requests to the cheapest hardware"
+      ],
+      "vocabulary": [
+        "LLM router",
+        "token cost",
+        "KV cache reuse",
+        "inference cost"
+      ],
+      "sources": [
+        "YC batches",
+        "arXiv cs.LG",
+        "GitHub",
+        "Form D"
+      ],
+      "incumbents": [
+        "OpenRouter",
+        "model providers' own routing",
+        "vLLM and SGLang"
+      ],
+      "negative": [
+        "inference API resellers without routing logic",
+        "generic LLM gateways"
+      ],
+      "knownContext": [],
+      "askQuote": {
+        "who": "Rohit Sharma",
+        "verb": "says teams",
+        "quote": "have to decide which steps need a more capable model and whether the better result for the customer is worth the extra cost.",
+        "src": "True's 2027 post, 14 Dec 2026",
+        "url": "https://www.trueventures.com/writings/what-trues-team-is-looking-for-in-2027"
+      }
+    },
+    {
+      "id": "tv-3",
+      "label": "Code that reaches silicon",
+      "short": "Custom silicon",
+      "summary": "True's October newsletter predicts that once code can reach custom silicon, AI rewrites everything above the foundry. The screen covers tools that take models and designs down to chips: model-to-chip compilers and AI tools for designing and simulating chips.",
+      "wants": "AI that takes code and models down to the chip",
+      "mechanisms": [
+        "compilers from any model to any accelerator",
+        "AI tools for chip and 3D-IC design",
+        "physics simulation for chip design"
+      ],
+      "vocabulary": [
+        "ML compiler",
+        "AI chip design",
+        "3D-IC",
+        "thermal simulation"
+      ],
+      "sources": [
+        "YC batches",
+        "arXiv",
+        "DARPA and NSF awards"
+      ],
+      "incumbents": [
+        "Synopsys",
+        "Cadence",
+        "Ansys",
+        "NVIDIA software stack"
+      ],
+      "negative": [
+        "inference clouds"
+      ],
+      "knownContext": []
+    }
+  ],
+  "supplemental": [
+    {
+      "id": "tv-sec",
+      "label": "Also on True's list: security for AI",
+      "short": "AI security",
+      "summary": "Puneet Agarwal calls security the biggest opportunity in AI right now. The compute screen was not built for security, so this lane holds only companies it found in passing.",
+      "wants": "security for AI agents and models",
+      "source": "https://www.trueventures.com/writings/what-trues-team-is-looking-for-in-2027",
+      "sourceTitle": "What True's Team Is Looking for in 2027 (14 Dec 2026)",
+      "retrievedAt": "2026-12-28"
+    }
+  ]
+}

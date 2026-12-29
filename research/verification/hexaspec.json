@@ -1,0 +1,110 @@
+{
+  "id": "hexaspec",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: direct fit to p2-2. The product is a functionalized hBN-nanosheet filler for thermally conductive, electrically insulating, low-CTE epoxy molding compounds, which covers 'packaging dielectrics' and 'thermal materials' and touches the underfill/CTE mechanism (NSF award 2554320 abstract). Geography: HEXASPEC INC, Houston, TX (NSF award record; Greentown Houston member). Stage: passes, but it is NOT grant-only. InnovationMap (2026-10-14, repeated 2026-11-18) reports USD 800,000 in pre-seed funding plus USD 1.5M in non-dilutive grants, citing the company's own awards application. Investors and instrument are not named. EDGAR full-text search for \"HEXAspec\" returns 0 hits, so no Form D. No priced round, acquisition or listing found. Portfolio: not in themes.json Primary compute list, not in compute100-private.json, no web result linking Primary. Recency: hexaspec.com first captured 2024-04-11; InnovationMap and Greentown say the company was founded in 2025; NSF Fast-Track to the company starts 2026-09-01; it won the Minority-founded Business category of the 2026 Houston Innovation Awards (2026-11-18)."
+  },
+  "newFacts": [
+    {
+      "statement": "HEXAspec has raised USD 800,000 in pre-seed funding and another USD 1.5 million in non-dilutive grants, according to the company's application for the 2026 Houston Innovation Awards; founded in 2025 by Zhai (CEO), Zhang (CTO) and Lin (CPO). Investors are not named.",
+      "url": "https://houston.innovationmap.com/houston-innovation-awards-2026-minority-2678079317.html",
+      "publishedAt": "2026-10-14",
+      "independent": false
+    },
+    {
+      "statement": "HEXAspec won the Minority-founded Business category of the 2026 Houston Innovation Awards; the winners article repeats the founding year (2025) and the funding description.",
+      "url": "https://houston.innovationmap.com/2026-houston-innovation-awards-winners-2678371694.html",
+      "publishedAt": "2026-11-18",
+      "independent": true
+    },
+    {
+      "statement": "ServeTheHome's report on SK hynix at Hot Chips 2026: as HBM stacks rise toward 20 or more dies, thermal management becomes the binding constraint; MR-MUF handles warpage but has higher thermal resistivity than TC-NCF; hybrid bonding allows finer pitch and lower thermal resistance; and SK hynix's i-HBM embeds a high-thermal-conductivity, electrically insulating cooling component in the hot PHY area. The buyer pain is real and in the package, but the largest memory buyer is solving it with its own heat paths and moving toward hybrid bonding, which removes molded underfill between dies.",
+      "url": "https://www.servethehome.com/sk-hynix-hbm-packaging-at-hot-chips-2026/",
+      "publishedAt": "2026-08-23",
+      "independent": true
+    },
+    {
+      "statement": "Kyocera announced an epoxy molding compound at 6 W/mK, against a conventional range it gives as 0.9-3 W/mK, using higher alumina filler loading. So high-conductivity mold compounds are already commercial, and HEXAspec's '10x' or '20x' claims need a stated baseline to mean anything.",
+      "url": "https://europe.kyocera.com/index/news/news_detail.L29yZ2FuaWNfbWF0ZXJpYWxzL25ld3MvMjAxNi9LeW9jZXJhX0JyaW5nc19IaWdoLVRlbXBlcmF0dXJlX19IaWdoLVRoZXJtYWwtQ29uZHVjdGl2aXR5X0Vwb3h5X01vbGRpbmdfQ29tcG91bmRfdG9fdGhlX0V1cm9wZWFuX01hcmtldA~~.html",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "3M says its BN cooling fillers (400 W/m·K in plane) boost polymer conductivity 2-8x compared with alumina fillers, and raise a compound's conductivity by 50-100% when 10% BN replaces part of the mineral filler.",
+      "url": "https://www.3m.com/3M/en_US/p/c/advanced-materials/ceramics/boron-nitride-cooling-fillers/",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The Fast-Track to HEXASPEC INC (award 2554320) was made on 2026-08-24, runs 2026-09-01 to 2029-08-31, PI Tianshu Zhai, estimated total USD 1,554,959 with USD 388,740 obligated in FY2026. The 2025 PFI-TT (2431965, USD 550,000) and the 2023 I-Corps (2325675, USD 50,000) were awarded to Rice University with Jun Lou as PI, not to the company.",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=HEXAspec",
+      "publishedAt": "2026-08-24",
+      "independent": true
+    },
+    {
+      "statement": "Tesoro describes itself as providing venture funding alongside its accelerator. Whether Tesoro is behind any of the reported pre-seed is not public.",
+      "url": "https://tesoro.vc/f/tesoro-vc-launches-global-ai-and-semiconductor-accelerator",
+      "publishedAt": "2025-09-18",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "NSF award 2554320 to HEXASPEC INC, Houston: SBIR Fast-Track, est. USD 1,554,959, USD 388,740 FY2026, start 2026-09-01, end 2029-08-31; abstract matches c2 and c12. The record's awardee-name query string differs from mine but returns the same award." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "I-Corps 2325675 abstract is about hBN coatings for HVAC heat-exchanger coils; the outcomes report cites about 200 interviews pointing to high-conductivity, low-expansion molding compounds compatible with current tools. PFI-TT 2431965 to Rice, USD 550,000, molding compounds. The outcomes report is written by the PI, so the interview finding is the team's own." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Rice News 2025-06-04 supports the spinout, PFI, TEX-E, Lilie and Fellows facts. But Rice owns the core patent application and runs the programs it is praising; on the same logic as other university-press sources in the radar it should be marked not independent." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "InnovationMap 2025-06-18: USD 500K PFI, TEX-E USD 25,000, Zhang named as third co-founder per the company site." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "InnovationMap 2024-04-30: won the NRLC top prize and USD 50,000 among 100 teams, quoting Rice's '20 times higher thermal conductivity'. It also took a USD 1,000 climate-solutions prize, not in the record." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: '20 times higher thermal conductivity' for inorganic packaging fillers; no W/m·K or baseline; partner logos (Greentown, Lilie, NSF, Rice Nexus, Ion District and others), no customer." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Core team page: TSMC and Powertech for Lin, Neuralink for Zhang, EMD Electronics, Daktronics and Applied Materials collaborations for Zhai, and 'patented technology'. All company statements." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "News page lists the Tesoro item dated 5/15/26; the item itself has no body text and links to Tesoro's generic 2025 launch article." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Greentown profile: '10x higher thermal conductivity than conventional epoxies', founded 2025, CEO Zhai. Correctly marked not independent (member profile)." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "WO2025212601A1: assignee Rice University, inventors Lou, Zhang, Zhai; provisional 63/573,111 of 2024-04-02; PCT filed 2025-04-01, published 2025-10-09; status pending; federal funding under NSF 1539999 and 2113882. No thermal-conductivity figure in the text I searched; it mentions TIMs and 2.5D/3D packaging as motivation." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "NSF PAR record: Materials Today Nano 30, 100604 (2025-06-01); 17 polymers, starch best for aspect ratio, ML ranking; authors include Zhang, Zhai, Lin and Lou. The abstract reports no composite or package thermal-conductivity value." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CDX: first capture 2024-04-11 (301), first 200 response 2024-04-24." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Archived 2024-04-24 page: 20x claim, 'Molding Compound and Fillers', 'Ceramic Heat-Sinks', 'Ceramic Thermal Paste'." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Tesoro article names TSMC, Cadence, Amkor and the City of Phoenix as partners and does not mention HEXAspec, as the record says. Tesoro is a program operator promoting itself, and its page also says it provides venture funding, so it is not an independent source." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "3M page supports the 50-100% figure; it also says 2-8x versus alumina fillers." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Distributor datasheet lists Sumikon EME-S351 thermal conductivity 0.92 W/m/K (ASTM C177). A standard grade; high-conductivity commercial grades go to about 6 W/mK (Kyocera), which is the fairer baseline." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reran 2026-12-24: 0 hits. This shows no Form D, not that no equity was raised; see newFacts." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "contradicted", "note": "The award facts are right, but 'no equity round was found' is contradicted: InnovationMap (2026-10-14 and 2026-11-18) reports USD 800,000 pre-seed per the company's application. The stage should be pre-seed (undisclosed investors), not grant-only. The gate still passes." },
+    { "claimId": "c2", "status": "verified", "note": "Matches the NSF abstract." },
+    { "claimId": "c3", "status": "company_reported", "note": "Confirmed on the site (20x), the 2024 archive and Greentown (10x). No W/m·K value found anywhere, including the paper abstract and the PCT text." },
+    { "claimId": "c4", "status": "inferred", "note": "Sound. Stronger with Kyocera's 6 W/mK EMC and 3M's 2-8x-versus-alumina claim." },
+    { "claimId": "c5", "status": "verified", "note": "Matches the PAR record." },
+    { "claimId": "c6", "status": "verified", "note": "Rice is the assignee and the application is pending; no licence announcement found. The company site's 'patented technology' wording is not supported by a grant." },
+    { "claimId": "c7", "status": "verified", "note": "I-Corps abstract (HVAC coils) and outcomes report (about 200 interviews, molding compounds) confirmed; 2024 archive confirmed." },
+    { "claimId": "c8", "status": "company_reported", "note": "Only the company's team page states the TSMC, Powertech, Neuralink and industry-collaboration history; LinkedIn was not used (login wall). Not independently verified." },
+    { "claimId": "c9", "status": "verified", "note": "Confirmed by the paper author list, NSF records and InnovationMap; src3 is not independent but the claim stands on src11 and src2." },
+    { "claimId": "c10", "status": "company_reported", "note": "Confirmed; Tesoro's site does not name HEXAspec." },
+    { "claimId": "c11", "status": "verified", "note": "Confirmed. Add the 2026 Houston Innovation Awards win and the USD 1,000 NRLC climate prize." },
+    { "claimId": "c12", "status": "company_reported", "note": "Right as stated. Independent evidence now exists for the underlying need (ServeTheHome on SK hynix, Hot Chips 2026)." },
+    { "claimId": "c13", "status": "contradicted", "note": "Coverage is wider than stated: InnovationMap also ran the 2026 Houston Innovation Awards finalist and winner articles (Oct-Nov 2026), Energy Capital covered it, and the company lists an MIT 2025 Climate and Energy Prize finalist slot. Still regional and specialised, so novelty 2 is unaffected." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "The call names packaging dielectrics and thermal materials as the limit in dense packages; an insulating, high-conductivity, low-CTE hBN mold-compound filler with a funded molding, Dk/Df, CTE and reliability plan is a strong match to that named mechanism. No package data, so not 4.", "evidence": ["c2", "c5", "c7"] },
+    "moat": { "rating": 2, "why": "A peer-reviewed, cheap flake process with an ML angle and a pending Rice application, but BN fillers are already sold, commercial EMCs reach about 6 W/mK, no conductivity figure is public, and the IP is Rice's with no public licence.", "evidence": ["c5", "c6", "c4", "https://europe.kyocera.com/index/news/news_detail.L29yZ2FuaWNfbWF0ZXJpYWxzL25ld3MvMjAxNi9LeW9jZXJhX0JyaW5nc19IaWdoLVRlbXBlcmF0dXJlX19IaWdoLVRoZXJtYWwtQ29uZHVjdGl2aXR5X0Vwb3h5X01vbGRpbmdfQ29tcG91bmRfdG9fdGhlX0V1cm9wZWFuX01hcmtldA~~.html"] },
+    "founder": { "rating": 2, "why": "Verified 2D-materials and hBN research (PhDs, paper, PCT); the TSMC and Powertech packaging experience that would lift it to 3 is company-reported only.", "evidence": ["c9", "c8"] },
+    "commercial": { "rating": 1, "why": "Customer discovery (about 200 interviews) and a company-claimed accelerator place; no named compounder, OSAT evaluation, pilot or customer. Prizes and grants do not count.", "evidence": ["c7", "c10"] },
+    "timing": { "rating": 3, "why": "Independent trade coverage of SK hynix at Hot Chips 2026 shows thermal resistance as the binding constraint for taller HBM stacks and the buyer adding insulating high-conductivity heat paths inside the package; a clear catalyst with buyer pain, though hybrid bonding may shrink the molded-underfill role.", "evidence": ["c12", "https://www.servethehome.com/sk-hynix-hbm-packaging-at-hot-chips-2026/"] },
+    "novelty": { "rating": 2, "why": "Exposure is Rice News, Houston regional startup press (several articles 2024-2026, including an awards win) and a Greentown profile; no national tech or trade coverage.", "evidence": ["c13", "https://houston.innovationmap.com/2026-houston-innovation-awards-winners-2678371694.html"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 2, "blind": 3, "reason": "The first rating penalises missing package data and qualification, which is the 3-to-4 step. The 3 anchor asks for a strong match to a mechanism the theme names, and c2 (NSF abstract, verified) shows exactly that: an insulating, thermally conductive, low-CTE packaging material with a molding-compatibility test plan." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Same. I add Kyocera's 6 W/mK commercial EMC as the fairer baseline." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Same." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "timing", "first": 2, "blind": 3, "reason": "The first rating says buyer pain rests only on the team's interviews. New independent evidence (ServeTheHome on SK hynix, Hot Chips 2026, 2026-08-23) shows thermal resistance is the binding constraint as HBM stacks grow, and that the buyer is adding insulating high-conductivity heat paths in the package." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Same rating; the record understates exposure (2026 Houston Innovation Awards finalist and winner coverage)." }
+  ],
+  "countercaseCheck": "Strong on incumbents and IP, but it misses two points. First, the place where in-package thermal conductivity matters most for AI, between HBM dies, is moving to hybrid bonding, which removes molded underfill; SK hynix says hybrid bonding has lower thermal resistance than MR-MUF and is building its own insulating heat paths (i-HBM). So the mold-compound opportunity may shrink exactly where the pain is greatest. Second, alumina-filled commercial EMCs already reach about 6 W/mK (Kyocera), so an unanchored '10x' or '20x' claim may be no better than existing high-conductivity grades. Separately, the record and pitch call it grant-only with no equity investor; it reports USD 800K pre-seed, so who invested (Tesoro says it funds its startups) and on what terms is a diligence question.",
+  "verdict": "corrections",
+  "summary": "Gate passes and all ratings are within one point (I rate thesis and timing 3 against the first researcher's 2, citing c2 and new independent Hot Chips 2026 coverage). The main factual correction: HEXAspec is not grant-only. InnovationMap (Oct and Nov 2026) reports USD 800K pre-seed per the company's application, so c1, the stage field, the pitch and whyNow need fixing. The founding year is 2025 per two sources, not 2024; Rice News (src3) should be marked not independent; and the countercase should add hybrid bonding displacing molded underfill in HBM."
+}

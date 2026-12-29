@@ -1,0 +1,1360 @@
+{
+  "id": "great-sky",
+  "name": "Great Sky",
+  "kind": "company",
+  "aliases": [
+    "Great Sky Inc. (Delaware corporation, EDGAR CIK 0002041183)",
+    "Great Sky AI (website title, 2025)"
+  ],
+  "website": "https://www.greatsky.ai/",
+  "oneLine": "Superconducting optoelectronic neuromorphic AI chips: analog Josephson-junction neurons linked by single-photon optical signals, spun out of NIST.",
+  "hq": {
+    "city": "Boulder",
+    "region": "CO",
+    "country": "US",
+    "sourceIds": [
+      "src17",
+      "src4",
+      "src12"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src17",
+      "src2",
+      "src12"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Jeffrey (Jeff) Shainline",
+      "role": "Founder and CEO",
+      "background": "BS in physics from CU Boulder (2005) and PhD in physics from Brown (2010). Research associate at CU Boulder (2010 to 2013) on integrated photonics in commercial CMOS, co-authoring with Mark Wade, now a Great Sky director. Joined NIST Boulder as an NRC postdoc in 2013 and was a staff scientist from 2017 in the Quantum Nanophotonics Group. He originated superconducting optoelectronic networks (first paper 2016) and is lead inventor on NIST's SOEN patents.",
+      "sourceIds": [
+        "src34",
+        "src33",
+        "src29",
+        "src25",
+        "src5"
+      ]
+    },
+    {
+      "name": "Jeffrey (Jeff) Chiles",
+      "role": "Co-founder and CTO",
+      "background": "BSEE and BSCPE from the Illinois Institute of Technology (2011); MS and PhD in optics from CREOL, University of Central Florida (2016). NRC postdoc (2018), then staff scientist in NIST's Quantum Nanophotonics Group working on integrated photonics, single-photon detectors and neuromorphic hardware. Co-author of the 2022 synapse demonstration and co-inventor on a NIST light-emitting junction application (priority July 2024).",
+      "sourceIds": [
+        "src35",
+        "src30",
+        "src26"
+      ]
+    },
+    {
+      "name": "Bryce Primavera",
+      "role": "Co-founder (site: superconducting circuit design senior expert; launch release: VP of Architecture)",
+      "background": "PhD in physics from CU Boulder (2023), with Shainline as his NIST research advisor, focused on the design and testing of superconducting optoelectronic synaptic circuits; then a NIST postdoc. Co-first author of the 2022 Nature Electronics synapse paper and first author of the 2023 programmable-synapse work.",
+      "sourceIds": [
+        "src37",
+        "src30",
+        "src31",
+        "src2",
+        "src4"
+      ]
+    },
+    {
+      "name": "Saeed Khan",
+      "role": "Co-founder (site: expert manufacturing engineer; launch release: VP of Fabrication)",
+      "background": "NIST associate in the Quantum Nanophotonics Group, brought onto the team through an IARPA program. First author of the 2022 Nature Electronics paper that first integrated superconducting-nanowire single-photon detectors with Josephson junctions on one chip; also published on fiber-to-chip coupling (2020).",
+      "sourceIds": [
+        "src36",
+        "src30",
+        "src5",
+        "src2",
+        "src4"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p1-supplemental",
+      "fit": "direct",
+      "mechanism": "Alternative computing: superconducting, optical and neuromorphic hardware with a step-function efficiency claim.",
+      "rationale": "Great Sky combines three of the alternative-computing routes the lane names (superconducting circuits, optical communication, neuromorphic architecture). It claims orders-of-magnitude speed and energy gains over GPUs by computing with analog Josephson-junction neurons that store weights locally. The claim is the kind of discontinuous gain Primary's February 2026 thesis asks for, but it is backed so far by component results and small chips, not system-level measurements."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src21",
+      "src20",
+      "src4",
+      "src22",
+      "src49"
+    ],
+    "note": "The latest Form D (filed 23 July 2026) is labelled Series Seed: USD 20.72M priced Series Seed offered (USD 20.12M sold) plus USD 10M of SAFEs (USD 5.78M sold), USD 25.9M sold in total, 17 investors. No Series A has been announced. The priced seed is above USD 20M, so sourcing novelty is capped at 1. imec.ventures made an undisclosed strategic investment in December 2026. CB Insights labels the July 2026 filing a USD 25.9M Series A; the filing itself, the company and Dealroom call it seed."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 630000,
+      "currency": "USD",
+      "date": "2024-10-08",
+      "precision": "day",
+      "investors": [
+        "Not named (Form D: 3 investors by November 2024)"
+      ],
+      "sourceIds": [
+        "src17",
+        "src18"
+      ],
+      "note": "Form D offering of USD 1M in a security to be acquired on exercise of a right (likely a SAFE or similar, not stated); USD 630K sold by the 5 November 2024 amendment."
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 14000000,
+      "currency": "USD",
+      "date": "2025-09",
+      "precision": "month",
+      "investors": [
+        "Bison Ventures (lead)",
+        "Matchstick Ventures",
+        "Range Ventures",
+        "Mark Leslie (angel)",
+        "Adam Pritzker (angel)",
+        "Ivan Vendrov (angel)"
+      ],
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src19",
+        "src20"
+      ],
+      "note": "Company-announced on 13 March 2026; the CEO's blog dated 1 September 2025 says the round had just closed. Inferred to match two Form Ds: a USD 7.5M convertible-type offering from 25 June 2025 (USD 1.76M sold by 4 August 2025) and a USD 6.51M equity offering from 12 September 2025 (USD 3.0M sold by 26 September 2025, Bison's Tom Biegala named director). The two offerings total USD 14.01M."
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 20122678,
+      "currency": "USD",
+      "date": "2026-07-10",
+      "precision": "day",
+      "investors": [
+        "Not named in the filing (17 investors across the Series Seed and SAFEs); Mark Wade (Ayar Labs CEO) named director"
+      ],
+      "sourceIds": [
+        "src21",
+        "src22"
+      ],
+      "note": "Series Seed: USD 20.72M offered, USD 20.12M sold by 23 July 2026. Whether part of it converted earlier SAFEs is not stated. Dealroom reported the whole filing as a USD 30.7M seed."
+    },
+    {
+      "kind": "safe",
+      "stage": "seed",
+      "amount": 5784504,
+      "currency": "USD",
+      "date": "2026-07-10",
+      "precision": "day",
+      "investors": [
+        "Not named in the filing"
+      ],
+      "sourceIds": [
+        "src21"
+      ],
+      "note": "Filed with the Series Seed: USD 10M of SAFEs offered, USD 5.78M sold by 23 July 2026."
+    },
+    {
+      "kind": "unknown",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-12-01",
+      "precision": "day",
+      "investors": [
+        "imec.ventures (strategic investment; amount and instrument not disclosed)"
+      ],
+      "sourceIds": [
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 400000,
+      "currency": "USD",
+      "date": "2025",
+      "precision": "year",
+      "investors": [
+        "DARPA Microsystems Technology Office, Spark Tank Pitch Day award (summer 2025); amount company-reported (DARPA lists awards of USD 400K or 200K)"
+      ],
+      "sourceIds": [
+        "src15",
+        "src5"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-07-22",
+      "precision": "day",
+      "investors": [
+        "US Department of Energy, Genesis Mission Phase I (nine-month project with Brookhaven National Laboratory; amount not disclosed)"
+      ],
+      "sourceIds": [
+        "src13",
+        "src6",
+        "src14"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2016-09-30",
+      "precision": "day",
+      "title": "Superconducting optoelectronic circuits for neuromorphic computing (Shainline, Buckley, Mirin, Nam; arXiv, then Physical Review Applied 7, 034013, 2017)",
+      "url": "https://arxiv.org/abs/1610.00053",
+      "what": "First proposal of the platform: few-photon light sources and superconducting-nanowire single-photon detectors acting as spiking neurons, connected by optical waveguides. A design paper with no hardware network.",
+      "sourceIds": [
+        "src29"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "patent",
+      "date": "2017-01-25",
+      "precision": "day",
+      "title": "NIST provisional 'Optoelectronic neural networks', later US11258415B2 Neuromimetic circuit (Shainline, Nam, Buckley)",
+      "url": "https://patents.google.com/patent/US11258415B2/en",
+      "what": "Earliest SOEN patent priority. Granted 2022-02-22; the assignee is the US Department of Commerce (NIST docket 17-001).",
+      "sourceIds": [
+        "src25"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2018-05-04",
+      "precision": "day",
+      "title": "Superconducting Optoelectronic Neurons I-V (Shainline, Buckley, McCaughan, Chiles, Mirin, Nam and others; arXiv)",
+      "url": "https://export.arxiv.org/api/query?search_query=au:Shainline&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+      "what": "Five-part theory and design series covering principles, receivers, plasticity, transmitters and scaling. Circuit designs and simulations, not hardware.",
+      "sourceIds": [
+        "src33"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2021-09-06",
+      "precision": "day",
+      "title": "Considerations for neuromorphic supercomputing in semiconducting and superconducting optoelectronic hardware (Primavera and Shainline, Frontiers in Neuroscience)",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.732368/full",
+      "what": "The founders' own comparison. It assumes 1 kW of refrigeration per watt at 4 K and finds energy per spike may be about the same as a semiconductor optoelectronic design once cooling is counted.",
+      "sourceIds": [
+        "src32"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "talk",
+      "date": "2021-09-21",
+      "precision": "day",
+      "title": "Shainline on the Lex Fridman Podcast (#225, neuromorphic computing and optoelectronic intelligence)",
+      "url": "https://www.greatsky.ai/news",
+      "what": "Broad public exposure of the SOEN idea three years before the company was formed. Date from the company's news page.",
+      "sourceIds": [
+        "src47"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "paper",
+      "date": "2022-10-06",
+      "precision": "day",
+      "title": "Demonstration of Superconducting Optoelectronic Single-Photon Synapses (Khan, Primavera, Chiles ... Shainline; Nature Electronics)",
+      "url": "https://www.nist.gov/publications/demonstration-superconducting-optoelectronic-single-photon-synapses",
+      "what": "First monolithic integration of single-photon detectors with Josephson junctions: synapses that respond above 10 MHz at about 33 aJ per synapse event before cooling. A component result, not a network.",
+      "sourceIds": [
+        "src30"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "paper",
+      "date": "2023-11-10",
+      "precision": "day",
+      "title": "Programmable Superconducting Optoelectronic Single-Photon Synapses with Integrated Multi-State Memory (Primavera, Khan, Mirin, Nam, Shainline; arXiv)",
+      "url": "https://arxiv.org/abs/2311.05881",
+      "what": "Synapses with on-chip weight memory of more than 400 states and 0.4 fJ programming energy including cooling. Another component result.",
+      "sourceIds": [
+        "src31"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2024-08-13",
+      "precision": "day",
+      "title": "greatsky.ai first captured by the Wayback Machine",
+      "url": "https://web.archive.org/cdx/search/cdx?url=greatsky.ai&output=json&limit=40&fl=timestamp,original,statuscode&collapse=timestamp:6",
+      "what": "First trace of the domain. The March 2025 capture is a blank page carrying only a copyright line, so the company stayed in stealth.",
+      "sourceIds": [
+        "src39",
+        "src40"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "filing",
+      "date": "2024-10-15",
+      "precision": "day",
+      "title": "First Form D: Great Sky Inc. (Delaware, incorporated 2024, Boulder CO)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118324000001/xslFormDX01/primary_doc.xml",
+      "what": "First sale on 8 October 2024: USD 1M convertible-type offering, USD 630K sold to 3 investors by the November amendment. Shainline is the only related person.",
+      "sourceIds": [
+        "src17",
+        "src18"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "grant",
+      "date": "2025",
+      "precision": "year",
+      "title": "DARPA MTO Spark Tank Pitch Day awardee (summer 2025)",
+      "url": "https://www.darpa.mil/events/rewinds/spark-tank-2025",
+      "what": "DARPA lists Great Sky Inc. among 19 awardees in a round that included unconventional computing; the company says it received USD 400K.",
+      "sourceIds": [
+        "src15",
+        "src5"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "tlo",
+      "date": "2025-02-03",
+      "precision": "day",
+      "title": "NIST notice of prospective exclusive licence to Great Sky Inc. (15 patents and applications)",
+      "url": "https://sam.gov/opp/3d944ecf1f014538b4cf2e504f1b3f10/view",
+      "what": "Worldwide, royalty-bearing exclusive license to the core SOEN portfolio (neuromimetic circuit, Josephson neuron and synapse circuits, fluxonic processor, readout and light-source filings), limited to AI applications.",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "filing",
+      "date": "2025-08-04",
+      "precision": "day",
+      "title": "Form D: USD 7.5M convertible-type offering (first sale 25 June 2025)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118325000001/xslFormDX01/primary_doc.xml",
+      "what": "USD 1.76M sold to 4 investors by filing.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "filing",
+      "date": "2025-09-26",
+      "precision": "day",
+      "title": "Form D: USD 6.51M equity offering (first sale 12 September 2025)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118325000003/xslFormDX01/primary_doc.xml",
+      "what": "USD 3.0M sold to 14 investors; Bison's Tom Biegala named director. With the June offering this is inferred to be the USD 14M seed.",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "company_web",
+      "date": "2026-02-19",
+      "precision": "day",
+      "title": "One-page website before launch",
+      "url": "https://web.archive.org/web/20260219093810/https://www.greatsky.ai/",
+      "what": "Tagline only (superconductors, semiconductors and photonics) with no team, investors or results: still effectively in stealth in early 2026.",
+      "sourceIds": [
+        "src41",
+        "src42"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "press",
+      "date": "2026-03-13",
+      "precision": "day",
+      "title": "Great Sky emerges from NIST with a USD 14M seed led by Bison Ventures (Business Wire)",
+      "url": "https://www.greatsky.ai/news/great-sky-ai-emerges-from-nist",
+      "what": "Public debut: names investors, the board (Biegala, Wade), the four founders, multiple tape-outs, and a claim of 60 million video frames per second.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "paper",
+      "date": "2026-05-22",
+      "precision": "day",
+      "title": "Superconductors and Light Will Transform AI (Shainline, IEEE-HKN The Bridge, May 2026)",
+      "url": "https://www.greatsky.ai/news/ieee-superconductors-and-light-will-transform-ai",
+      "what": "CEO's article: three wafers in the past year (small-image and spoken-word classifiers, then a reprogrammable chip with 1,008 parameters) and a roadmap to about 100M parameters in about three years. The 300x cheaper LLM tokens figure is presented as a projection.",
+      "sourceIds": [
+        "src38"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "tlo",
+      "date": "2026-06-12",
+      "precision": "day",
+      "title": "Second NIST notice of prospective exclusive licence: Superconducting Opto-Electronic Transmitter Circuit (US 12,639,563)",
+      "url": "https://sam.gov/opp/6e85ee31b4354955afae97496b15bf30/view",
+      "what": "Adds the transmitter patent (issued 26 May 2026) and a continuation, worldwide and limited to AI.",
+      "sourceIds": [
+        "src24"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "grant",
+      "date": "2026-07-22",
+      "precision": "day",
+      "title": "DOE Genesis Mission Phase I: Great Sky lead institution, Brookhaven partner",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=223070",
+      "what": "Project 'Highly connected superconducting optoelectronic neuromorphic systems for scalable AI' (PI Shainline). Goals include on-chip photonic distribution and chip-to-chip optical links.",
+      "sourceIds": [
+        "src13",
+        "src6"
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "filing",
+      "date": "2026-07-23",
+      "precision": "day",
+      "title": "Form D: USD 30.72M offering (Series Seed USD 20.72M plus SAFEs USD 10M), first sale 10 July 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118326000002/xslFormDX01/primary_doc.xml",
+      "what": "USD 25.9M sold to 17 investors; Ayar Labs CEO Mark Wade named director. Dealroom covered it on 6 August 2026 as a USD 30.7M seed.",
+      "sourceIds": [
+        "src21",
+        "src22"
+      ]
+    },
+    {
+      "id": "t20",
+      "type": "press",
+      "date": "2026-10-19",
+      "precision": "day",
+      "title": "Brookhaven: superconducting neural-network chips analyze fusion plasmas",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=123222",
+      "what": "BNL-led team with PPPL, DIII-D and Great Sky ran Great Sky's largest chip on DIII-D data sampled at 1 million samples per second and on TORAX-simulated data. A paper is in preparation; a chip with a 10x larger network is due at BNL in early 2027.",
+      "sourceIds": [
+        "src12",
+        "src7"
+      ]
+    },
+    {
+      "id": "t21",
+      "type": "press",
+      "date": "2026-12-01",
+      "precision": "day",
+      "title": "imec partnership and imec.ventures strategic investment",
+      "url": "https://www.imec-int.com/en/press/great-sky-partners-imec-develop-next-generation-superconducting-ai-chips",
+      "what": "Proof-of-concept chips combining superconducting circuits with commercial CMOS in imec's 300 mm-compatible NbTiN process.",
+      "sourceIds": [
+        "src9",
+        "src8"
+      ]
+    },
+    {
+      "id": "t22",
+      "type": "press",
+      "date": "2026-12-16",
+      "precision": "day",
+      "title": "SEEQC commercial foundry services agreement",
+      "url": "https://seeqc.com/resources/seeqc-announces-commercial-foundry-agreement-with-great-sky-to-rapidly-prototype-next-generation-superconducting-ai-chips",
+      "what": "Great Sky prototypes chips in SEEQC's superconducting foundry; the two are also exploring uses in quantum error correction and qubit control. A supplier relationship, not a customer.",
+      "sourceIds": [
+        "src10",
+        "src11"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Project brief (named lead for the supplemental lane)",
+    "query": "Great Sky, named in the project brief; no discovery sweep was run for p1-supplemental",
+    "url": "https://www.greatsky.ai/news/great-sky-ai-emerges-from-nist",
+    "signalType": "press",
+    "signalDate": "2026-03-13",
+    "precision": "day",
+    "note": "Named in the project brief, not found by a sweep. The brief pointed to the 13 March 2026 launch release. Earlier public signals exist: the 2016 SOEN paper, the 2021 Lex Fridman episode, a Form D in October 2024 and a NIST exclusive-license notice in February 2025."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Builds superconducting optoelectronic networks (SOENs). Analog Josephson-junction circuits act as neurons and synapses and store weights locally. Integrated waveguides carry single-photon signals to superconducting detectors at each synapse, and semiconductor circuits handle light emission and control. The chips run at about 4 K and, the company says, on foundry nodes that were standard in 2005.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src38",
+        "src4"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "performance claims",
+      "statement": "The company claims 300x lower LLM cost per token, 60 million video frames per second and 4,500x less video-inference energy than today's AI hardware, saying the figures derive from experimental data and published research. The CEO's May 2026 article calls the token figure a projection, and none of these numbers has been published or independently measured at system level.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src38",
+        "src4"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "hardware status",
+      "statement": "In the year before May 2026 the company taped out three wafers: a small-image classifier (up to 10 million frames per second), a speech chip classifying over a million spoken words per minute, and a reprogrammable chip with 1,008 configurable parameters. By July 2026 it reported four tape-outs in 15 months for under USD 4M. The roadmap reaches about 100M parameters through multi-chip modules in about three years, the scale at which it says substantial revenue becomes possible. 1,008 is the only parameter count published; Brookhaven calls the October 2026 fusion chip the company's largest to date without giving its size.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src38",
+        "src6",
+        "src5",
+        "src12"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "external demonstration",
+      "statement": "Brookhaven reports that a BNL-led team with PPPL, DIII-D and Great Sky ran Great Sky's largest chip to date on three tokamak tasks: anomaly classification and disruption prediction on DIII-D data sampled at 1 million samples per second, and sawtooth-instability prediction on data from DeepMind's TORAX simulator. BNL algorithms were used. BNL describes the chip as superconducting circuitry and gives no accuracy, chip power, cryostat power or network size. A paper is in preparation, and DIII-D says it is ready to integrate the chip in its next campaign.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src7"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "technology origin",
+      "statement": "Shainline, Buckley, Mirin and Nam proposed the SOEN platform at NIST (arXiv September 2016, Physical Review Applied 2017), followed by a five-part design series in May 2018. Both were theory and circuit design.",
+      "status": "verified",
+      "sourceIds": [
+        "src29",
+        "src33"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "component results",
+      "statement": "Published hardware is at component level. In Nature Electronics (October 2022) Khan, Primavera, Chiles and Shainline's group made the first monolithic integration of single-photon detectors with Josephson junctions: synapses responsive above 10 MHz at about 33 aJ per synapse event before cooling. A November 2023 preprint (Primavera, Khan, Mirin, Nam, Shainline) showed synapses with more than 400 memory states and 0.4 fJ programming energy including cooling. No network-level SOEN result has been published.",
+      "status": "verified",
+      "sourceIds": [
+        "src30",
+        "src31",
+        "src33"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "IP ownership",
+      "statement": "NIST, through the US Department of Commerce, owns the SOEN patents with Shainline as lead inventor. Examples are US11258415B2 Neuromimetic circuit (priority January 2017, granted February 2022, with Nam and Buckley), US11283002B2 (Josephson circuits for single-photon neurons and synapses), US11468000B2 (fluxonic processor) and pending WO2026011183A1 (light-emitting junction, Chiles and Shainline, priority July 2024). Google Patents shows no patent or application assigned to Great Sky Inc.",
+      "status": "verified",
+      "sourceIds": [
+        "src25",
+        "src26",
+        "src27",
+        "src28"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "IP license",
+      "statement": "NIST published two notices of a prospective exclusive, worldwide, royalty-bearing license to Great Sky Inc. The first (3 February 2025) covers 15 patents and applications, from the neuromimetic circuit to Josephson neuron and synapse circuits, readout circuits, a fiber-to-chip coupler and a light-emitting junction. The second (12 June 2026) covers the transmitter circuit, US 12,639,563 and a continuation. Both limit the field of use to AI products combined with Great Sky's own technology. NIST has not published that the licenses were executed; the CEO writes that NIST supported the team through to licensing its IP.",
+      "status": "verified",
+      "sourceIds": [
+        "src23",
+        "src24",
+        "src5"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "Shainline (PhD physics, Brown 2010; NIST staff scientist from 2017) originated SOENs. Chiles (PhD optics, CREOL 2016; NIST staff scientist) brings integrated photonics and detectors. Primavera (PhD physics, CU Boulder 2023) designed and tested the synapse circuits. Khan (NIST associate) is first author of the 2022 integration paper. All four co-authored the core NIST hardware papers.",
+      "status": "verified",
+      "sourceIds": [
+        "src34",
+        "src35",
+        "src37",
+        "src36",
+        "src30"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "team",
+      "statement": "The site lists about 22 staff, including superconducting circuit design, photonics, EDA, algorithm and test roles. The board is Tom Biegala (Bison Ventures) and Mark Wade (Ayar Labs CEO), and advisors are Rory McInerney, Mike Noonen and Chester Chipperfield. Public sources show no founder with experience shipping a commercial chip; that experience sits on the board.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src4",
+        "src21"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "funding (filings)",
+      "statement": "Great Sky Inc. (Delaware, incorporated 2024, Boulder CO) filed four Form D offerings, none naming investors. October 2024: USD 630K sold of USD 1M, 3 investors. August 2025: USD 1.76M sold of a USD 7.5M convertible-type offering. September 2025: USD 3.0M sold of USD 6.51M equity, 14 investors, Biegala a director. July 2026: USD 20.12M Series Seed sold of USD 20.72M plus USD 5.78M SAFEs sold of USD 10M, 17 investors, Wade a director.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src17",
+        "src18",
+        "src19",
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "funding (announced)",
+      "statement": "The company announced a USD 14M seed led by Bison Ventures with Matchstick Ventures, Range Ventures and angels Mark Leslie, Adam Pritzker and Ivan Vendrov (13 March 2026; the CEO's blog dated September 2025 says it had just closed). Later releases add Olive Tree Capital and Access Venture Partners. imec.ventures made a strategic investment in December 2026, amount not disclosed.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src7",
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "stage",
+      "statement": "Inferred from the July 2026 Form D: the priced round is labelled Series Seed, not Series A, so the stage gate passes on the protocol's label rule. At USD 20.72M priced plus USD 10M of SAFEs it is above the USD 20M seed threshold, so sourcing novelty is capped at 1. One database, CB Insights, labels the same filing a USD 25.9M Series A; no company, investor or press announcement uses that label. Whether some of the round converted earlier SAFEs, and how much was new money, is not stated.",
+      "status": "inferred",
+      "sourceIds": [
+        "src21",
+        "src22",
+        "src49"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "portfolio",
+      "statement": "No Primary Venture Partners link was found. Primary is absent from every investor list published by Great Sky and imec, the Form D related persons are Shainline, Biegala and Wade, and Primary's portfolio pages (including its Infrastructure page) do not list Great Sky. Great Sky is not on the Compute 100. Primary's February 2026 thesis mentions stealth investments in memory and alternative computing; its Infrastructure page now lists seed investments that match those categories (TeRAM, 3D SRAM, invested 2026; The Biological Computing Company, neuron-based compute, invested 2025). Matching them to the thesis remark is an inference. About 17 investors are reported in the July 2026 filing against roughly 9 named publicly, so a small undisclosed stake cannot be excluded, but nothing points to one.",
+      "status": "inferred",
+      "sourceIds": [
+        "src42",
+        "src43",
+        "src44",
+        "src21",
+        "src4",
+        "src7",
+        "src40",
+        "src41",
+        "src46",
+        "src48"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "government programs",
+      "statement": "DARPA lists Great Sky Inc. among the 19 Spark Tank Pitch Day awardees (summer 2025; awards of USD 400K or 200K, and the company says USD 400K). Brookhaven lists Great Sky Inc. as lead institution, with Shainline as PI, on a DOE Genesis Mission Phase I project. The company says it is a nine-month project with BNL; the amount is not disclosed. These are R&D funds, not sales.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src5",
+        "src13",
+        "src6"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "supply chain",
+      "statement": "SEEQC announced (16 December 2026) a commercial foundry services agreement to prototype Great Sky's chips in its superconducting foundry, and the two are exploring neuromorphic uses in quantum error correction and qubit control. imec (1 December 2026) will co-develop proof-of-concept chips that join superconducting circuits to commercial CMOS in its 300 mm-compatible NbTiN process, and has invested. These are supplier and development partners, not customers.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src9"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "commercial",
+      "statement": "Inferred from absence: no paying customer, revenue, LOI or commercial pilot is named in any source read. External users so far are DOE labs in research collaborations (BNL, PPPL, DIII-D) and grant programs. The website invites contact to try the chip.",
+      "status": "inferred",
+      "sourceIds": [
+        "src12",
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "physics and cooling",
+      "statement": "The founders' 2021 Frontiers paper assumes 1 kW of refrigeration per watt dissipated at 4 K. It finds that energy per spike may be quite similar to a room-temperature optoelectronic design once cooling is counted. It lists interfacing to light sources, serial biasing at scale, a less mature fabrication ecosystem and cryogenic infrastructure as challenges, and ties a scalability advantage to cryogenic silicon light sources becoming viable.",
+      "status": "verified",
+      "sourceIds": [
+        "src32"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "cooling and I/O claims",
+      "statement": "The CEO argues 4 K operation needs only closed-cycle helium-4 refrigerators: about USD 6M for a 10-trillion-parameter system, about 20% of its capital cost, with about USD 55K of helium that is not consumed. He also says data can enter the cryostat optically through a window at about 3 Pbps.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src38"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "competition",
+      "statement": "Snowcap Compute raised a USD 23M seed led by Playground Global (June 2025) for superconducting AI processors, with Pat Gelsinger on its board and co-founders from imec's superconducting program; it is on the Compute 100. So are Unconventional AI (analog neuromorphic chips) and the photonic companies Lightmatter and Neurophos. imec says it works with foundries, hyperscalers and system companies on superconducting NbTiN computing.",
+      "status": "verified",
+      "sourceIds": [
+        "src45",
+        "src46",
+        "src9"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "exposure",
+      "statement": "Widely exposed: the CEO appeared on the Lex Fridman Podcast in 2021, the launch went out on Business Wire (March 2026), Dealroom covered the USD 30.7M filing (August 2026), and Brookhaven, imec and SEEQC issued releases naming the company. The CEO also wrote in IEEE-HKN's magazine and appeared on EE Times' podcast.",
+      "status": "verified",
+      "sourceIds": [
+        "src47",
+        "src4",
+        "src22",
+        "src12",
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "c22",
+      "field": "timing",
+      "statement": "The company frames demand around AI power limits, citing a Morgan Stanley estimate of up to a 13 GW US power shortfall by 2028, and around DOE's need to process streaming data from synchrotrons, colliders and fusion reactors in real time.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src6"
+      ]
+    },
+    {
+      "id": "c23",
+      "field": "hardware status",
+      "statement": "In October 2026 the company said it would demonstrate a next-generation chip with a 10x larger neural network in December 2026; Brookhaven gives early 2027 for the next BNL tests, then DIII-D deployment later that year. No December 2026 demonstration had been reported by 24 December 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src7",
+        "src12"
+      ]
+    },
+    {
+      "id": "c24",
+      "field": "technology status",
+      "statement": "The goals of its nine-month DOE Genesis Phase I project include advancing on-chip photonic distribution and demonstrating chip-to-chip optical communication, and Brookhaven describes the fusion demo chip only as superconducting circuitry. Inference: the optical half of the architecture has not yet been shown at chip-to-chip or network scale.",
+      "status": "inferred",
+      "sourceIds": [
+        "src6",
+        "src12"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Eligible for the separate Beyond the call list. Delaware corporation headquartered in Boulder, CO; incorporated 2024; latest priced round is a USD 20.72M Series Seed (July 2026), so stage passes on the filing label but novelty is capped at 1; very active in 2026. Portfolio passes: no Primary link in any investor list, Form D, Primary portfolio page or the Compute 100, and the only case for one was generic (Primary mentions stealth alternative-computing investments). Primary's Infrastructure page lists seed investments matching that description (TeRAM in memory, The Biological Computing Company in alternative compute), and Great Sky was publicly named in 2025 by NIST, DARPA and its own Form Ds."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c4",
+          "c6"
+        ],
+        "why": "Strong match to named mechanisms (superconducting, optical and neuromorphic alternative computing with a step-function efficiency claim). It has component results and a lab-verified chip demo but no system-level efficiency evidence against GPUs, so not 4."
+      },
+      "moat": {
+        "rating": 3,
+        "claimIds": [
+          "c6",
+          "c7",
+          "c8",
+          "c4"
+        ],
+        "why": "Validated, hard-to-copy integration of single-photon detectors with Josephson junctions, 12 years of NIST know-how and NIST notices of exclusive worldwide AI-field licenses to the core patents. Not 4: the licenses are not confirmed as executed, the company owns no visible patents, and its network chips are unpublished."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c9",
+          "c10",
+          "c5"
+        ],
+        "why": "The founders invented, built and published the SOEN platform at NIST across concept, photonics, circuits and fabrication. None has shipped commercial silicon; that experience sits on the board (Ayar Labs' CEO), so not 4."
+      },
+      "commercial": {
+        "rating": 2,
+        "claimIds": [
+          "c4",
+          "c16",
+          "c17"
+        ],
+        "why": "A BNL-led demonstration on DIII-D tokamak data, confirmed by Brookhaven, is an external evaluation. There is no paying customer, LOI or revenue, and SEEQC and imec are suppliers or investors."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c18",
+          "c3",
+          "c15",
+          "c22"
+        ],
+        "why": "AI energy pain is real and DOE funds a fusion-control niche, but by the company's own roadmap commercially meaningful scale is about three years away, and cooling erodes the energy edge."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c13",
+          "c21"
+        ],
+        "why": "Capped at 1 by the USD 20.7M priced Series Seed; also widely announced through Business Wire, Dealroom, national-lab, imec and SEEQC releases and a 2021 Lex Fridman episode."
+      }
+    },
+    "whyNow": "Since its 13 March 2026 debut, Great Sky has filed a USD 30.7M seed-labelled offering (July 2026), run a chip on DIII-D tokamak data with Brookhaven (19 October 2026), and signed imec (1 December 2026) and SEEQC (16 December 2026) to move toward foundry-made chips.",
+    "pitch": "A NIST spinout from the team that invented superconducting optoelectronic networks: analog Josephson-junction neurons and synapses with local weight memory, connected by single-photon optical links, aiming for orders-of-magnitude gains in speed and energy over GPUs. It holds NIST's core patents under exclusive-license notices, has a Brookhaven-verified fusion-control demo and is moving to SEEQC and imec foundries.",
+    "countercase": "The claimed edge rests on the optical half of the design (single-photon links with very high fan-out), yet chip-to-chip optical links are still a goal of its 2026 DOE project, and the founders' own 2021 analysis found energy per spike roughly equal to a room-temperature design once 4 K cooling is counted. The only published chip size is 1,008 parameters against a roadmap of about 100M, the 300x token claim is a company projection with no wall-plug measurement, it builds in imec and SEEQC processes open to rivals such as Snowcap (USD 23M seed, Pat Gelsinger on its board), and it has no customer yet.",
+    "diligenceQuestions": [
+      "On the Brookhaven fusion chip, what were the network size, accuracy, latency, chip power and cryostat wall-plug power, and did it use on-chip optical links or only superconducting circuits?",
+      "Have NIST's exclusive licenses (the February 2025 portfolio and the June 2026 transmitter patent) been executed, on what royalty and diligence terms, and does the AI-only field of use cover the quantum-control work with SEEQC?",
+      "What is the engineering path from the published 1,008-parameter chip to roughly 100M-parameter multi-chip modules, including on-chip light sources and chip-to-chip optical links at 4 K, and which workload will pay first: fusion control, DOE streaming data, video or something else?"
+    ],
+    "killCriteria": [
+      "System-level energy per inference, including refrigeration, is not clearly better than GPUs or room-temperature accelerators on the target workload.",
+      "The NIST licenses are unexecuted, non-exclusive or too narrow in field of use.",
+      "No paying customer is plausible before the 100M-parameter multi-chip stage, about three years out."
+    ],
+    "competitors": [
+      "Snowcap Compute (superconducting AI processors)",
+      "imec's superconducting NbTiN computing program and SEEQC's digital superconducting electronics (also partners)",
+      "Unconventional AI (analog neuromorphic chips)",
+      "Intel and IBM neuromorphic research chips",
+      "Lightmatter and Neurophos (photonic AI hardware)",
+      "NVIDIA GPUs and digital inference ASICs (incumbents)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.greatsky.ai/",
+      "title": "Great Sky home page",
+      "publisher": "Great Sky",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.greatsky.ai/about",
+      "title": "About Us: team, board and advisors",
+      "publisher": "Great Sky",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.greatsky.ai/tech",
+      "title": "Technology: superconducting optoelectronic networks",
+      "publisher": "Great Sky",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.greatsky.ai/news/great-sky-ai-emerges-from-nist",
+      "title": "Great Sky Emerges from NIST: A New Kind of AI Hardware Company (Business Wire release)",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-03-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.greatsky.ai/news/building-a-deep-tech-company-what-we-learned-at-nist",
+      "title": "The History of Great Sky (Jeff Shainline)",
+      "publisher": "Great Sky",
+      "publishedAt": "2025-09-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://www.greatsky.ai/news/genesis-mission",
+      "title": "Great Sky Selected for DOE's Genesis Mission",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-07-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://www.greatsky.ai/news/fusion-plasmas",
+      "title": "High-speed AI Chips Analyze Fusion Plasmas",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-10-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.greatsky.ai/news/imec-partnership",
+      "title": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-12-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://www.imec-int.com/en/press/great-sky-partners-imec-develop-next-generation-superconducting-ai-chips",
+      "title": "Great Sky Partners with imec to Develop Next-Generation Superconducting AI Chips",
+      "publisher": "imec (partner and investor via imec.ventures)",
+      "publishedAt": "2026-12-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://seeqc.com/resources/seeqc-announces-commercial-foundry-agreement-with-great-sky-to-rapidly-prototype-next-generation-superconducting-ai-chips",
+      "title": "SEEQC Announces Commercial Foundry Agreement with Great Sky to Rapidly Prototype Next-Generation Superconducting AI Chips",
+      "publisher": "SEEQC (foundry supplier; counterparty to the agreement)",
+      "publishedAt": "2026-12-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.greatsky.ai/news/seecq",
+      "title": "Building Superconducting Neuromorphic Chips with SEEQC",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-12-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=123222",
+      "title": "First-of-a-Kind Super Intelligence Chips Successfully Analyze Fusion Plasmas",
+      "publisher": "Brookhaven National Laboratory",
+      "publishedAt": "2026-10-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=223070",
+      "title": "Complete List of Brookhaven Lab Genesis Mission Phase I Projects (updated 8 October 2026)",
+      "publisher": "Brookhaven National Laboratory",
+      "publishedAt": "2026-07-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://www.energy.gov/articles/secretary-energy-chris-wright-announces-first-genesis-mission-projects-selected-accelerate",
+      "title": "Secretary of Energy Chris Wright Announces First Genesis Mission Projects Selected to Accelerate AI-Driven Scientific Discovery",
+      "publisher": "US Department of Energy",
+      "publishedAt": "2026-07-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://www.darpa.mil/events/rewinds/spark-tank-2025",
+      "title": "Spark Tank 2025 (MTO Pitch Day awardees)",
+      "publisher": "DARPA",
+      "publishedAt": "2025",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Great%20Sky%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Great Sky\" (7 filings by Great Sky Inc., CIK 0002041183)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118324000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Great Sky Inc. (filed 2024-10-15)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2024-10-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118324000003/xslFormDX01/primary_doc.xml",
+      "title": "Form D/A, Great Sky Inc. (signed 2024-11-05)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2024-11-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118325000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Great Sky Inc. (filed 2025-08-04)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2025-08-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118325000003/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Great Sky Inc. (filed 2025-09-26)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2025-09-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041183/000204118326000002/xslFormDX01/primary_doc.xml",
+      "title": "Form D, Great Sky Inc. (filed 2026-07-23): Series Seed and SAFE offering",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2026-07-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://dealroom.co/news/143599-great-sky-raises-30-7m-seed-to-build-ai-chips-from-superconductors-and-l/",
+      "title": "Great Sky raises $30.7M seed to build AI chips from superconductors and light",
+      "publisher": "Dealroom News",
+      "publishedAt": "2026-08-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://sam.gov/opp/3d944ecf1f014538b4cf2e504f1b3f10/view",
+      "title": "NIST-OAAM-AMD-TPO-SN-25-07: Prospective Grant of Exclusive Patent License (Great Sky Inc.)",
+      "publisher": "SAM.gov (NIST Technology Partnerships Office)",
+      "publishedAt": "2025-02-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://sam.gov/opp/6e85ee31b4354955afae97496b15bf30/view",
+      "title": "NIST-OAAM-AMD-TPO-SN-26-08: Prospective Grant of Exclusive Patent License, Superconducting Opto-Electronic Transmitter Circuit (Great Sky Inc.)",
+      "publisher": "SAM.gov (NIST Technology Partnerships Office)",
+      "publishedAt": "2026-06-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://patents.google.com/patent/US11258415B2/en",
+      "title": "US11258415B2: Neuromimetic circuit (US Department of Commerce)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2022-02-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://patents.google.com/patent/WO2026011183A1/en",
+      "title": "WO2026011183A1: Semiconductor junction with lateral heterostructure (US Department of Commerce; Chiles, Shainline)",
+      "publisher": "Google Patents (WIPO)",
+      "publishedAt": "2026-01-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://patents.google.com/?inventor=Jeffrey+Shainline&oq=inventor:(Jeffrey+Shainline)",
+      "title": "Google Patents: inventor Jeffrey Shainline (about 12 results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://patents.google.com/?assignee=Great+Sky+Inc&oq=assignee:(Great+Sky+Inc)",
+      "title": "Google Patents: assignee Great Sky Inc (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://arxiv.org/abs/1610.00053",
+      "title": "Superconducting optoelectronic circuits for neuromorphic computing (Physical Review Applied 7, 034013)",
+      "publisher": "arXiv",
+      "publishedAt": "2016-09-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src30",
+      "url": "https://www.nist.gov/publications/demonstration-superconducting-optoelectronic-single-photon-synapses",
+      "title": "Demonstration of Superconducting Optoelectronic Single-Photon Synapses (Nature Electronics)",
+      "publisher": "NIST",
+      "publishedAt": "2022-10-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src31",
+      "url": "https://arxiv.org/abs/2311.05881",
+      "title": "Programmable Superconducting Optoelectronic Single-Photon Synapses with Integrated Multi-State Memory",
+      "publisher": "arXiv",
+      "publishedAt": "2023-11-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src32",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.732368/full",
+      "title": "Considerations for Neuromorphic Supercomputing in Semiconducting and Superconducting Optoelectronic Hardware (Frontiers in Neuroscience 15)",
+      "publisher": "Frontiers",
+      "publishedAt": "2021-09-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src33",
+      "url": "https://export.arxiv.org/api/query?search_query=au:Shainline&start=0&max_results=100&sortBy=submittedDate&sortOrder=ascending",
+      "title": "arXiv listing: papers by Shainline (44 results, 2004-2025)",
+      "publisher": "arXiv",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src34",
+      "url": "https://web.archive.org/web/20230929032516/https://www.nist.gov/people/jeff-shainline",
+      "title": "Jeff Shainline, NIST staff page (Wayback capture of 29 September 2023)",
+      "publisher": "NIST via Internet Archive",
+      "publishedAt": "2023-09-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src35",
+      "url": "https://web.archive.org/web/20230928154354/https://www.nist.gov/people/jeff-chiles",
+      "title": "Jeff Chiles, NIST staff page (Wayback capture of 28 September 2023)",
+      "publisher": "NIST via Internet Archive",
+      "publishedAt": "2023-09-28",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src36",
+      "url": "https://web.archive.org/web/20250105214237/https://www.nist.gov/people/saeed-khan",
+      "title": "Saeed Khan, NIST staff page (Wayback capture of 5 January 2025)",
+      "publisher": "NIST via Internet Archive",
+      "publishedAt": "2025-01-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src37",
+      "url": "https://www.colorado.edu/program/cuprep/2024/05/02/cu-prep-alumni-highlight-bryce-primavera",
+      "title": "CU PREP Alumni Highlight: Bryce Primavera",
+      "publisher": "University of Colorado Boulder",
+      "publishedAt": "2024-05-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src38",
+      "url": "https://www.greatsky.ai/news/ieee-superconductors-and-light-will-transform-ai",
+      "title": "Superconductors and Light Will Transform AI (Shainline; company copy of an IEEE-HKN The Bridge article, May 2026)",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-05-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src39",
+      "url": "https://web.archive.org/cdx/search/cdx?url=greatsky.ai&output=json&limit=40&fl=timestamp,original,statuscode&collapse=timestamp:6",
+      "title": "Wayback Machine capture index for greatsky.ai",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src40",
+      "url": "https://web.archive.org/web/20250306021108/https://greatsky.ai/",
+      "title": "greatsky.ai, Wayback capture of 6 March 2025 (blank holding page)",
+      "publisher": "Internet Archive",
+      "publishedAt": "2025-03-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src41",
+      "url": "https://web.archive.org/web/20260219093810/https://www.greatsky.ai/",
+      "title": "greatsky.ai, Wayback capture of 19 February 2026 (one-page site)",
+      "publisher": "Internet Archive",
+      "publishedAt": "2026-02-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src42",
+      "url": "https://www.primary.vc/articles/our-compute-thesis-etched-and-beyond",
+      "title": "Our compute thesis: Etched and beyond (Brian Schechter)",
+      "publisher": "Primary Venture Partners",
+      "publishedAt": "2026-02-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src43",
+      "url": "https://www.primary.vc/portfolio/specialization",
+      "title": "Primary portfolio by specialization (no Great Sky)",
+      "publisher": "Primary Venture Partners",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src44",
+      "url": "https://www.primary.vc/portfolio-investors/brian-schechter",
+      "title": "Primary Portfolio: Brian Schechter (no Great Sky)",
+      "publisher": "Primary Venture Partners",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src45",
+      "url": "https://siliconangle.com/2025/06/23/superconducting-chip-startup-snowcap-compute-reels-23m/",
+      "title": "Superconducting chip startup Snowcap Compute reels in $23M",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2025-06-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src46",
+      "url": "research/origin-stories/compute100-private.json",
+      "title": "Compute 100 private-company list (project file; no Great Sky; includes Snowcap Compute, Unconventional AI, Lightmatter, Neurophos, Ayar Labs)",
+      "publisher": "Project file derived from thecompute100.com",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src47",
+      "url": "https://www.greatsky.ai/news",
+      "title": "Great Sky news and research index (lists the 2021 Lex Fridman episode, EE Times and IEEE appearances)",
+      "publisher": "Great Sky",
+      "publishedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src48",
+      "url": "https://www.primary.vc/portfolio-specialization/infrastructure-6229v",
+      "title": "Primary portfolio: Infrastructure specialization (lists TeRAM and The Biological Computing Company; no Great Sky)",
+      "publisher": "Primary Venture Partners",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src49",
+      "url": "https://www.cbinsights.com/company/great-sky/financials",
+      "title": "Great Sky financials (CB Insights profile)",
+      "publisher": "CB Insights",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate: set to review only because of the Primary caution. No Primary link was found anywhere: Primary's portfolio and Brian Schechter pages, the 'Great Sky' plus 'Primary Venture Partners' search, Great Sky's and imec's investor lists, aggregator snippets, Form D related persons. It cannot be excluded for the reasons in c14. Stage: the July 2026 Form D is labelled Series Seed (USD 20.72M priced plus USD 10M SAFEs). The protocol is label-based, so stage passes with novelty capped at 1, but a reviewer may judge USD 25.9M sold to be a Series A in substance; flag for the coordinator. Form D amounts are not summed, because the 2026 Series Seed may include conversions of earlier SAFEs. Aggregator totals (VCBacked USD 17M, CB Insights USD 14M, Tracxn USD 42.9M in snippets) were not used. Brief items checked: the USD 14M Bison-led seed (company-reported, consistent with the 2025 Form Ds) and the SEEQC foundry agreement of 16 December 2026 (confirmed on both sites; a supplier relationship). The Brookhaven fusion-plasma demonstration is sourced to BNL's own 19 October 2026 release. The NIST publications are sourced to arXiv, NIST, Frontiers and Nature Electronics records; the company says 23 NIST papers. Patent counts differ by source: the launch release says eight patents, the CEO's blog nine, and NIST's February 2025 license notice lists 15 patents, applications and provisionals. The blog posts dated February and September 2025 may have been published at the March 2026 launch: Wayback shows a blank holding page in March 2025 and a one-page site in February 2026. The USD 14M close in September 2025 still matches the Form D. USAspending (contracts and grants, 2024-2026) returned no prime awards to 'Great Sky'. The DARPA award may be an other-transaction agreement, and the Genesis Mission amount is undisclosed; DOE's Genesis announcement page does not name Great Sky. Blocked or skipped: OpenAlex returned a 429 rate-limit page that told AI agents to obtain an API key for the user, which was ignored; the FBO mirror of the 2025 NIST notice had an expired TLS certificate, so the SAM.gov original was used; HPCwire showed a bot check (not bypassed); nature.com returned 503, so the NIST record was used; Google Patents page 2 and co-founder inventor searches did not load; Wayback replay was intermittently offline, so the 2024-08 capture could not be read. Company applications filed after mid-2025 would not yet be public, so the absence of Great Sky-assigned patents is not conclusive. Not verified: whether the NIST licenses were executed; investor names behind the 17 Form D investors; Olive Tree Capital's and Access Venture Partners' roles; the instrument and amount of imec.ventures' investment; whether the fusion chip used on-chip optical communication; any system-level power figure. Key NIST co-inventors Sae Woo Nam, Sonia Buckley and Adam McCaughan are not on Great Sky's team page. Ken Segall (senior manager, superconducting electronics) is listed by the company; his background was not checked. No personal contact details are recorded, although the Form D and NIST pages show them. Blind verification (2026-12-24): all six ratings matched (3/3/3/2/2/1). Coordinator decision on the one dispute: portfolio gate set to pass, because the case for review was generic and the fuller search found counter-evidence (src48). Corrections applied: CB Insights Series A label noted (stage still passes on the filing label); 1,008 parameters is the only published count, not the largest chip; Frontiers paper published 2021-09-06 (accepted 2021-08-09); added the promised December 2026 demo (c23) and the undemonstrated optical links (c24); countercase rebuilt around the optical half. The verifier could not find Shainline's 2013 and 2017 NIST dates in the src34 capture; the coordinator re-opened it and the staff-employment list shows them, so they stand.",
+  "reviewStatus": "reviewed"
+}

@@ -1,0 +1,989 @@
+{
+  "id": "euqlid",
+  "name": "EuQlid",
+  "kind": "company",
+  "aliases": [
+    "EuQlid Inc. (Euqlid Inc on its granted patent)"
+  ],
+  "website": "https://euqlid.io",
+  "oneLine": "Quantum-diamond (NV-center) magnetic imaging that maps buried current paths in chips, packages and batteries without cutting them open.",
+  "hq": {
+    "city": "College Park",
+    "region": "MD",
+    "country": "US",
+    "sourceIds": [
+      "src3",
+      "src4",
+      "src10"
+    ]
+  },
+  "founded": {
+    "date": "2022",
+    "precision": "year",
+    "sourceIds": [
+      "src8",
+      "src13"
+    ],
+    "note": "Incubated at Quantum Catalyzer (Q-Cat) from 2022 and spun out in 2024, per Q-Cat. Incorporation date not confirmed in a registry."
+  },
+  "founders": [
+    {
+      "name": "Sanjive Agarwala",
+      "role": "CEO and co-founder",
+      "background": "Former corporate vice president and general manager of the IP Group at Cadence. Earlier a Senior Fellow and Director of Worldwide Silicon Development for embedded processors at Texas Instruments, where he led system-on-chip platform development (2015 award bio).",
+      "sourceIds": [
+        "src4",
+        "src29",
+        "src2"
+      ]
+    },
+    {
+      "name": "David Glenn",
+      "role": "CTO and co-founder",
+      "background": "PhD in atomic physics, Yale; more than ten years developing quantum sensing tools (super-resolution microscopy, NMR, medical diagnostics). Lead author of the 2017 quantum diamond microscope paper from Walsworth's Harvard group and inventor on all of EuQlid's patent filings.",
+      "sourceIds": [
+        "src11",
+        "src15",
+        "src19"
+      ]
+    },
+    {
+      "name": "Ronald Walsworth",
+      "role": "Co-founder (academic)",
+      "background": "Professor of electrical and computer engineering and of physics at the University of Maryland and founding director of its Quantum Technology Center; senior author on the quantum diamond microscope papers since 2017.",
+      "sourceIds": [
+        "src4",
+        "src15",
+        "src2"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-1",
+      "fit": "direct",
+      "mechanism": "Non-destructive buried-defect inspection: images the magnetic field of current flowing through stacked dies, interconnects and HBM to locate shorts and opens without decapsulation.",
+      "rationale": "Primary asks for tools that see buried defects in stacked parts. EuQlid's work with imec on short localization in 2.5D devices fits that mechanism, but what is shown is offline failure analysis on powered devices, not inline inspection at production speed."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src3",
+      "src4",
+      "src6",
+      "src26",
+      "src27"
+    ],
+    "note": "USD 3M round led by QDNL Participations with Quantonation (Nov 2025), described as seed or 'Seed+'. No Form D on EDGAR and no priced Series A found."
+  },
+  "funding": [
+    {
+      "kind": "prize",
+      "stage": null,
+      "amount": 25000,
+      "currency": "USD",
+      "date": "2024-09-13",
+      "precision": "day",
+      "investors": [
+        "Quantum World Congress 2024 Startup Pitch Competition (grand prize)"
+      ],
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 3000000,
+      "currency": "USD",
+      "date": "2025-11-04",
+      "precision": "day",
+      "investors": [
+        "QDNL Participations (lead)",
+        "Quantonation",
+        "Audacia (per Caplight and Deep Tech Week)"
+      ],
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src6"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2017-07-20",
+      "precision": "day",
+      "title": "Micrometer-scale magnetic imaging of geological samples using a quantum diamond microscope (Glenn, Fu, ... Walsworth; arXiv 1707.06714)",
+      "url": "https://arxiv.org/search/?query=Walsworth+quantum+diamond+microscope&searchtype=all&order=-announced_date_first&size=100",
+      "what": "Glenn and Walsworth describe the wide-field quantum diamond microscope applied to rock magnetism, the market where EuQlid's first product later sold.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2019-09-30",
+      "precision": "day",
+      "title": "Principles and techniques of the quantum diamond microscope (Levine, ... Hart, ... Glenn, ... Walsworth; arXiv 1910.00061)",
+      "url": "https://arxiv.org/search/?query=Walsworth+quantum+diamond+microscope&searchtype=all&order=-announced_date_first&size=100",
+      "what": "Review of the instrument by the Walsworth group; two later EuQlid staff (Glenn and Connor Hart) are co-authors.",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2020-04-07",
+      "precision": "day",
+      "title": "Magnetic field fingerprinting of integrated circuit activity with a quantum diamond microscope (Turner, ... Walsworth, Levine; Phys. Rev. Applied 14, 014097)",
+      "url": "https://arxiv.org/abs/2004.03707",
+      "what": "First chip result from the group: vector magnetic images of working FPGAs at about 10 micrometre resolution over a 3.7 mm field, aimed at security and failure analysis.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "company_web",
+      "date": "2022",
+      "precision": "year",
+      "title": "EuQlid incubated at Quantum Catalyzer (Q-Cat), College Park",
+      "url": "https://q-cat.io/portfolio",
+      "what": "Q-Cat lists EuQlid as founded in 2022 inside its incubator and spun out in 2024; Q-Cat says its quantum diamond microscope product is now sold by EuQlid.",
+      "sourceIds": [
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "paper",
+      "date": "2022-02-16",
+      "precision": "day",
+      "title": "Vector magnetic current imaging of an 8 nm process node chip and 3D current distributions using the quantum diamond microscope (Oliver, ... Walsworth, Levine; arXiv 2202.08135)",
+      "url": "https://arxiv.org/abs/2202.08135",
+      "what": "Images current in an 8 nm flip-chip die and resolves vias and layer spacing in a multilayer board, framed as failure analysis for 3D packaging.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "patent",
+      "date": "2024-02-17",
+      "precision": "day",
+      "title": "US application 18/444,685, Solid-state spin sensor with a compliant head (inventor David Glenn)",
+      "url": "https://patents.google.com/patent/US12724091B2/en",
+      "what": "Filed with a December 2023 priority; published in June 2025 under Quantum Catalyzer LLC and later granted to Euqlid Inc, which suggests the IP moved from the incubator to the company. Five inventors: David Glenn, Cole Meisenhelder, Stephen DeVience, Connor Hart and Aakash Ravi.",
+      "sourceIds": [
+        "src19",
+        "src21"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "talk",
+      "date": "2024-06-26",
+      "precision": "day",
+      "title": "Magnetic current imaging using the quantum diamond microscope (Glenn, CALCE Counterfeit Symposium, University of Maryland)",
+      "url": "https://calce.umd.edu/24-counterfeit-symposium-david-glenn",
+      "what": "Describes EuQlid as building diamond magnetic sensors for chip failure analysis and hardware security; parallel imaging over about 20 square millimetres at under 1 micrometre resolution, plus a scanned high-sensitivity mode.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2024-08-30",
+      "precision": "day",
+      "title": "euqlid.io first archived as a live site",
+      "url": "https://web.archive.org/cdx/search/cdx?url=euqlid.io&output=txt&fl=timestamp,original,statuscode&collapse=timestamp:6&limit=60",
+      "what": "Earlier captures (2022 to March 2024) return errors or nothing; the first successful capture is August 2024, matching the 2024 spin-out.",
+      "sourceIds": [
+        "src30"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "program",
+      "date": "2024-09-13",
+      "precision": "day",
+      "title": "Wins the Quantum World Congress 2024 Startup Pitch Competition (USD 25,000)",
+      "url": "https://www.quantumworldcongress.com/news/quantum-startup-pitch-competition-2024-euqlids-quantum-sensing-triumphs-in-a-battle-of-groundbreaking-startups",
+      "what": "Grand prize among seven finalists, pitched as quantum sensing for semiconductor and battery manufacturing.",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2025-11-04",
+      "precision": "day",
+      "title": "Emerges from stealth with USD 3M (QDNL Participations, Quantonation) and over USD 1.5M early revenue",
+      "url": "https://www.einpresswire.com/article/864040084/euqlid-emerges-from-stealth-with-quantum-sensing-platform-for-3d-imaging-of-semiconductors-and-batteries",
+      "what": "Launches the Qu-MRI platform for chips and batteries; the first-generation microscope is sold for geoscience and bioimaging to Harvard, NYU, Oxford and Curtin.",
+      "sourceIds": [
+        "src3",
+        "src6",
+        "src4"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2025-11-18",
+      "precision": "day",
+      "title": "IEEE Spectrum: Quantum sensor startup seeks flaws in 3D chips",
+      "url": "https://spectrum.ieee.org/quantum-sensors-2674296517",
+      "what": "CEO claims 100 times the speed of X-ray with no damage, and X-ray-like precision to 100 to 150 micrometres of depth.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "talk",
+      "date": "2026",
+      "precision": "year",
+      "title": "TechConnect World 2026 abstract: Unlocking 3D metrology with quantum sensing (C. Hart)",
+      "url": "https://techconnectworld.com/World2026/a.php?i=690",
+      "what": "Conference abstract naming HBM stacking-error detection and power-flow analysis in working CPUs and GPUs as target uses, for R&D labs and manufacturing.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "talk",
+      "date": "2026-04-01",
+      "precision": "day",
+      "title": "Presents at Deep Tech Week New York (Quantonation Physics Tech session)",
+      "url": "https://www.deep-tech-week.com/organizations/euqlid",
+      "what": "CEO presents to an investor audience of about 230.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "patent",
+      "date": "2026-09-01",
+      "precision": "day",
+      "title": "US 12,724,091 B2 granted to Euqlid Inc: Solid-state spin sensor with a compliant head",
+      "url": "https://patents.google.com/patent/US12724091B2/en",
+      "what": "First granted US patent: an NV-ensemble sensor head that sits in compliant contact with the sample, with force or image feedback for positioning.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "paper",
+      "date": "2026-10-07",
+      "precision": "day",
+      "title": "ISTFA 2026 poster with imec: Quantum diamond microscopy as a non-destructive method for short localization in high-density 2.5D MIMCAP",
+      "url": "https://asm.confex.com/asm/istfa26/webprogram/Paper66282.html",
+      "what": "Co-authored by four EuQlid staff and four imec researchers, including Eric Beyne and Paul van der Heide. It applies the microscope to locating shorts in 2.5D capacitor structures in a failure-analysis setting.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "patent",
+      "date": "2026-10-15",
+      "precision": "day",
+      "title": "WO 2026/218004 A1, External electromagnetic excitation in magnetic microscopy (Euqlid Inc)",
+      "url": "https://patents.google.com/xhr/query?url=assignee%3DEuQlid%26oq%3Dassignee%3AEuQlid&exp=",
+      "what": "PCT application with an April 2025 priority, published in October 2026.",
+      "sourceIds": [
+        "src20"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "SiliconANGLE",
+    "query": "quantum diamond microscope semiconductor 3D inspection startup",
+    "url": "https://siliconangle.com/2025/11/04/quantum-diamond-microscope-startup-euqlid-launches-3m/",
+    "signalType": "press",
+    "signalDate": "2025-11-04",
+    "precision": "day",
+    "note": "Surfaced from launch coverage of its seed round. Earlier public signals were the 2024 CALCE talk on chip failure analysis and the 2024 Quantum World Congress pitch win."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Uses a diamond chip with a near-surface layer of NV centers, read out optically with microwave pulses, to image the vector magnetic field of current flowing in a powered device; signal processing then reconstructs the buried current paths.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src3",
+        "src1"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "validation",
+      "statement": "Four EuQlid staff and four imec researchers (including imec's 3D integration lead and its materials and component analysis director) co-authored an ISTFA 2026 poster, presented on 7 Oct 2026, on using the microscope to localize shorts in high-density 2.5D MIM capacitors. The abstract was not shown, so the results are unknown.",
+      "status": "verified",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "endorsement",
+      "statement": "imec's materials and component analysis director is quoted in the launch release as saying Qu-MRI meets a foundational need by showing buried connectivity defects without damage.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src5"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "commercial",
+      "statement": "Reports over USD 1.5M in early customer revenue. The first-generation microscope is sold for geoscience and bioimaging and is in use at Harvard, NYU, Oxford and Curtin, among others. No semiconductor customer is named. No source splits the revenue; the only product listed as available is the lab microscope inherited from QDM.IO, so semiconductor revenue is probably small (our inference).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src7"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "focus",
+      "statement": "The CEO told an industry newsletter in Nov 2025 that the first product targets geoscience, bioimaging and materials, and that the company is in the process of expanding into semiconductor and battery products.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "funding",
+      "statement": "Raised USD 3M led by QDNL Participations with Quantonation, announced 4 Nov 2025; Audacia also participated (per Caplight and Deep Tech Week). Caplight names Ground State Ventures as lead, which conflicts with the company release.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src37",
+        "src4",
+        "src6"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "stage",
+      "statement": "EDGAR full-text search and company search return no filing naming EuQlid (checked 2026-12-24), and no press or company source mentions a priced Series A.",
+      "status": "verified",
+      "sourceIds": [
+        "src26",
+        "src27"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "formation",
+      "statement": "Founded in 2022 inside the Quantum Catalyzer incubator in College Park and spun out in 2024; Q-Cat says its quantum diamond microscope product is now sold by EuQlid. The revenue-earning microscope was launched in Nov 2023 by QDM.IO, a sister Q-Cat company co-founded by Roger Fu and Walsworth; qdm.io now says the instrument is a EuQlid product.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src13",
+        "src31",
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "Co-founder Walsworth is a UMD professor and founding director of its Quantum Technology Center. CTO Glenn holds a Yale atomic-physics PhD with more than ten years in quantum sensing. CEO Agarwala ran Cadence's IP Group and was a Senior Fellow directing worldwide silicon development for TI's embedded processors.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src11",
+        "src29"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "technology origin",
+      "statement": "The Walsworth group published the quantum diamond microscope for geology (2017, with Glenn as first author) and a review of the method (2019). The 2020 and 2022 chip-imaging papers (IC activity fingerprinting; current imaging of an 8 nm chip) were led by MITRE and Harvard researchers with Walsworth as co-author and no EuQlid staff, so they are the field's chip precedent, not EuQlid's own chip track record.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src16",
+        "src17"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "IP",
+      "statement": "Euqlid Inc holds US 12,724,091 B2 (granted 1 Sep 2026, filed Feb 2024; the application was published under Quantum Catalyzer LLC) and a published PCT application on external excitation in magnetic microscopy (Oct 2026). No license of Harvard or UMD patents to EuQlid was found. A third EuQlid filing covers battery inspection (US 2025/0060431 A1). Q-Cat lists 19 Harvard and UMD/Harvard patents, including one on fingerprinting IC activity, as the 'IP backbone' behind EuQlid without stating license terms, and MITRE separately offers a license to its own patent on IC imaging with a diamond microscope.",
+      "status": "verified",
+      "sourceIds": [
+        "src19",
+        "src20",
+        "src21",
+        "src32",
+        "src33",
+        "src36"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "performance",
+      "statement": "Company figures: about 1 micrometre resolution, about 20 square millimetre parallel field of view, nano-amp sensitivity, X-ray-like precision to 100 to 150 micrometres of depth, and 100 times the speed of X-ray. No wafers-per-hour or devices-per-hour figure is public.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src6",
+        "src11",
+        "src3"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "place in flow",
+      "statement": "Inferred: today the tool sits in offline failure analysis and design validation on powered devices, as the 2024 CALCE talk and the 2026 imec poster both describe. Inline use in HBM manufacturing is a stated goal, not a demonstrated one.",
+      "status": "inferred",
+      "sourceIds": [
+        "src11",
+        "src10",
+        "src3",
+        "src7"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "QuantumDiamonds (Munich) received EUR 76M in non-dilutive aid plus a EUR 15M equity round in July 2026. It says its lab tools sell for single-digit millions of dollars, that it is building a high-throughput in-fab system, and that no US or Asian company has shipped such tools. Eurofins EAG, a US failure-analysis lab, added a QuantumDiamonds QDm.1 in March 2026. On equity alone, QuantumDiamonds' EUR 15M round is about five times EuQlid's USD 3M; its own CEO calls in-fab, high-throughput testing a future goal.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src25",
+        "src35"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "competition",
+      "statement": "Other NV-diamond groups also presented chip failure-analysis work at ISTFA 2026: DiaSense (Copenhagen), with Eurofins MASER, claiming up to 1000 times the magnetic sensitivity of current systems; and MIT Lincoln Laboratory, with Intel, on 2.5D chiplet devices. Stuttgart researchers published 3D current imaging in a multilayer IC in 2021.",
+      "status": "verified",
+      "sourceIds": [
+        "src23",
+        "src24",
+        "src18"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "exposure",
+      "statement": "The launch was covered by SiliconANGLE, Tom's Hardware, IEEE Spectrum and a semiconductor newsletter; the company won a 2024 quantum industry pitch competition and presented at Deep Tech Week New York in 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src7",
+        "src5",
+        "src4",
+        "src14",
+        "src13"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "activity",
+      "statement": "Recent activity: TechConnect World 2026 abstract, US patent grant (Sep 2026), ISTFA poster with imec (Oct 2026) and PCT publication (Oct 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src19",
+        "src10",
+        "src20"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "distribution",
+      "statement": "The microscope is sold exclusively through the instrument distributor Quantum Design. That distributor, Quantum Design, bought the rival Swiss diamond-microscope maker Qnami in June 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src34"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "timing",
+      "statement": "Failure-analysis buyers are adopting diamond magnetic imaging for 2.5D/3D packages: a major US lab installed a commercial unit in 2026, and ISTFA 2026 ran three diamond-microscope papers in its package-level fault isolation sessions, which describe conventional tools as unable to see weak or buried current paths in stacked packages.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src23",
+        "src24",
+        "src10"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "College Park, MD. Founded 2022 with a USD 3M seed in Nov 2025, no Form D and no priced round. Not in Primary's portfolio or on the Compute 100. Active in 2026 (patent grant, ISTFA poster with imec)."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c2",
+          "c13",
+          "c1"
+        ],
+        "why": "Matches the named mechanism, seeing buried defects without cutting the package open, with verified imec co-authored work on shorts in 2.5D parts. Shown in offline failure analysis, not at production speed, so not 4."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c11",
+          "c10",
+          "c15"
+        ],
+        "why": "A decade of published know-how and one granted patent, but the method is published, at least four other groups do the same physics, and key IC-imaging patents sit with MITRE and Harvard with no confirmed license."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c9",
+          "c10"
+        ],
+        "why": "Inventors of the instrument plus a senior semiconductor executive. No one on the team has commercialized inspection or metrology equipment, so not 4."
+      },
+      "commercial": {
+        "rating": 2,
+        "claimIds": [
+          "c2",
+          "c4",
+          "c5"
+        ],
+        "why": "An external evaluation with imec is documented. The reported revenue comes from geoscience and bio instruments, and no paying semiconductor customer is named."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c19",
+          "c14"
+        ],
+        "why": "Stacked packages break today's fault-isolation tools, and US failure-analysis labs are buying diamond microscopes, but that demand is in the lab, not yet inline."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c16"
+        ],
+        "why": "Widely announced at launch in tech and semiconductor press."
+      }
+    },
+    "whyNow": "In October 2026 EuQlid co-presented chip failure-analysis work with imec at ISTFA, a month after its first US patent was granted, which shows the semiconductor product moving from claims to joint work with a leading fab research lab a year after its USD 3M seed.",
+    "pitch": "The team behind the quantum diamond microscope, led by a former head of Cadence's IP group, is adapting it to image buried current paths in 2.5D/3D packages and HBM without cutting them open. It sells a lab version of the instrument to geoscience labs today and co-published chip failure-analysis work with imec in October 2026.",
+    "countercase": "EuQlid is a lab-instrument business that has not yet shipped a semiconductor product, and its only sales channel bought a rival diamond-microscope maker in June 2026. Magnetic imaging needs powered parts with electrical faults, which suits failure analysis rather than inline inspection at production speed; the chip-imaging precedent papers and some key patents sit with MITRE and Harvard, and QuantumDiamonds is about five times better funded on equity and already installed at a major US failure-analysis lab.",
+    "diligenceQuestions": [
+      "How much of the reported USD 1.5M+ revenue is semiconductor, which chip companies have paid for a system or service, and what did imec conclude from the 2.5D short-localization study?",
+      "What throughput (devices or wafers per hour) and depth resolution has Qu-MRI shown on a real HBM or hybrid-bonded stack, and what is the engineering path from a lab failure-analysis tool to inline inspection?",
+      "What IP does EuQlid own or license beyond its one granted patent (Harvard and UMD microscope work, Q-Cat assignments), and why would a fab or failure-analysis lab buy it over QuantumDiamonds?"
+    ],
+    "killCriteria": [
+      "No paying semiconductor customer or funded evaluation beyond imec within about a year.",
+      "The method cannot localize defects in real hybrid-bonded or HBM stacks at useful depth and speed.",
+      "The underlying microscope IP is held or licensed by others, leaving no barrier against better-funded rivals."
+    ],
+    "competitors": [
+      "QuantumDiamonds (Munich; NV-diamond failure analysis, EUR 91M package)",
+      "DiaSense (Copenhagen; NV-diamond magnetic microscopy)",
+      "MIT Lincoln Laboratory diamond microscope work with Intel",
+      "Thermo Fisher and Hamamatsu (lock-in thermography, emission microscopy for fault isolation)",
+      "Zeiss and Bruker (X-ray inspection)",
+      "Nordson (acoustic microscopy)",
+      "KLA, Onto Innovation, Nova (inline inspection and metrology)",
+      "Nearfield Instruments and Invisix (Netherlands; buried-feature metrology)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://euqlid.io/",
+      "title": "See Beyond the Surface (EuQlid home page)",
+      "publisher": "EuQlid",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://euqlid.io/our-team",
+      "title": "Our Team",
+      "publisher": "EuQlid",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.einpresswire.com/article/864040084/euqlid-emerges-from-stealth-with-quantum-sensing-platform-for-3d-imaging-of-semiconductors-and-batteries",
+      "title": "EuQlid Emerges from Stealth with Quantum Sensing Platform for 3D Imaging of Semiconductors and Batteries",
+      "publisher": "EIN Presswire (company release via HKA Marketing Communications)",
+      "publishedAt": "2025-11-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://marklapedus.substack.com/p/quantum-metrology-startup-emerges",
+      "title": "Quantum Metrology Startup Emerges",
+      "publisher": "Semiecosystem (Mark LaPedus)",
+      "publishedAt": "2025-11-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://spectrum.ieee.org/quantum-sensors-2674296517",
+      "title": "Quantum Sensor Startup Seeks Flaws in 3D Chips",
+      "publisher": "IEEE Spectrum",
+      "publishedAt": "2025-11-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://siliconangle.com/2025/11/04/quantum-diamond-microscope-startup-euqlid-launches-3m/",
+      "title": "Quantum diamond microscope startup EuQlid launches with $3M",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2025-11-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/quantum-diamond-scanner-delivers-non-invasive-3d-imaging-of-semiconductors-euqlid-qu-mri-could-save-chip-foundries-billions-of-dollars",
+      "title": "Quantum diamond scanner delivers non-invasive 3D imaging of semiconductors",
+      "publisher": "Tom's Hardware",
+      "publishedAt": "2025-11-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://q-cat.io/portfolio",
+      "title": "Portfolio",
+      "publisher": "Quantum Catalyzer (Q-Cat)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://q-cat.io/",
+      "title": "Quantum Catalyzer (Q-Cat) home page",
+      "publisher": "Quantum Catalyzer (Q-Cat)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://asm.confex.com/asm/istfa26/webprogram/Paper66282.html",
+      "title": "Quantum Diamond Microscopy as a Non-Destructive Method for Short Localization in High-Density 2.5D MIMCAP (ISTFA 2026 poster)",
+      "publisher": "ASM International, ISTFA 2026 technical program",
+      "publishedAt": "2026-10-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://calce.umd.edu/24-counterfeit-symposium-david-glenn",
+      "title": "Magnetic Current Imaging Using the Quantum Diamond Microscope (David Glenn, EuQlid)",
+      "publisher": "CALCE, University of Maryland",
+      "publishedAt": "2024-06-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://techconnectworld.com/World2026/a.php?i=690",
+      "title": "EuQlid: Unlocking 3D Metrology with Quantum Sensing (abstract)",
+      "publisher": "TechConnect World 2026",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://www.deep-tech-week.com/organizations/euqlid",
+      "title": "EuQlid organization page",
+      "publisher": "Deep Tech Week",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://www.quantumworldcongress.com/news/quantum-startup-pitch-competition-2024-euqlids-quantum-sensing-triumphs-in-a-battle-of-groundbreaking-startups",
+      "title": "Quantum Startup Pitch Competition 2024: EuQlid's Quantum Sensing Triumphs",
+      "publisher": "Quantum World Congress",
+      "publishedAt": "2024-09-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://arxiv.org/search/?query=Walsworth+quantum+diamond+microscope&searchtype=all&order=-announced_date_first&size=100",
+      "title": "arXiv search: Walsworth quantum diamond microscope (listing with titles, authors, dates)",
+      "publisher": "arXiv",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://arxiv.org/abs/2004.03707",
+      "title": "Magnetic Field Fingerprinting of Integrated Circuit Activity with a Quantum Diamond Microscope",
+      "publisher": "arXiv (Phys. Rev. Applied 14, 014097)",
+      "publishedAt": "2020-04-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://arxiv.org/abs/2202.08135",
+      "title": "Vector Magnetic Current Imaging of an 8 nm Process Node Chip and 3D Current Distributions Using the Quantum Diamond Microscope",
+      "publisher": "arXiv",
+      "publishedAt": "2022-02-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://arxiv.org/abs/2112.12242",
+      "title": "Three-dimensional imaging of integrated-circuit activity using quantum defects in diamond (Garsi ... Wrachtrup)",
+      "publisher": "arXiv (Phys. Rev. Applied 21, 014055)",
+      "publishedAt": "2021-12-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://patents.google.com/patent/US12724091B2/en",
+      "title": "US12724091B2: Solid-state spin sensor with a compliant head",
+      "publisher": "Google Patents",
+      "publishedAt": "2026-09-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://patents.google.com/xhr/query?url=assignee%3DEuQlid%26oq%3Dassignee%3AEuQlid&exp=",
+      "title": "Google Patents query: assignee EuQlid (3 results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://patents.google.com/xhr/query?url=assignee%3D%22Quantum%20Catalyzer%22%26oq%3Dassignee%3A%22Quantum%20Catalyzer%22&exp=",
+      "title": "Google Patents query: assignee Quantum Catalyzer (US20250189603A1)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://www.eag.com/newsroom/experience-next-gen-quantum-testing-detect-issues-sooner-reduce-waste-and-improve-yield/",
+      "title": "Experience Next Gen Testing: Quantum Diamond Microscopy to Detect Issues Faster, Reduce Waste, and Improve Yield",
+      "publisher": "Eurofins EAG Laboratories",
+      "publishedAt": "2026-03-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://asm.confex.com/asm/istfa26/webprogram/Paper66263.html",
+      "title": "Breaking the Sensitivity and Speed Barriers of Quantum Diamond Magnetic Microscopy for Semiconductor Failure Analysis (DiaSense, Eurofins MASER)",
+      "publisher": "ASM International, ISTFA 2026 technical program",
+      "publishedAt": "2026-10-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://asm.confex.com/asm/istfa26/webprogram/Paper66553.html",
+      "title": "Comparison of Magnetic Field Imaging and Lock-In Thermography Techniques for 2.5D Advanced-Package Microelectronics Devices (MIT Lincoln Laboratory, Intel)",
+      "publisher": "ASM International, ISTFA 2026 technical program",
+      "publishedAt": "2026-10-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+      "title": "With EU backing, QuantumDiamonds aims to speed up chip manufacturing",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-07-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22EuQlid%22",
+      "title": "EDGAR full-text search for \"EuQlid\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=euqlid&type=&dateb=&owner=include&count=40&action=getcompany",
+      "title": "EDGAR company search for \"euqlid\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://www.2015.aaeoy.org/2015/Bios/SanJive_Agarwala.pdf",
+      "title": "Asian American Engineer of the Year Award 2015: Sanjive Agarwala (bio)",
+      "publisher": "Asian American Engineer of the Year (CIE-USA)",
+      "publishedAt": "2015",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src30",
+      "url": "https://web.archive.org/cdx/search/cdx?url=euqlid.io&output=txt&fl=timestamp,original,statuscode&collapse=timestamp:6&limit=60",
+      "title": "Wayback Machine capture index for euqlid.io",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src31",
+      "url": "https://q-cat.io/news/qdm-io-quantum-diamond-microscope-launch",
+      "title": "QDM.IO launches the Quantum Diamond Microscope",
+      "publisher": "Quantum Catalyzer",
+      "publishedAt": "2023-11-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src32",
+      "url": "https://q-cat.io/portfolio",
+      "title": "Q-Cat portfolio and patent list",
+      "publisher": "Quantum Catalyzer",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src33",
+      "url": "https://www.mitre.org/our-impact/intellectual-property/digital-lock-magnetic-imaging-nitrogen-vacancy-centers-diamonds",
+      "title": "MITRE licensing listing: IC activity mapping with a quantum diamond microscope (US 12,687,595)",
+      "publisher": "MITRE",
+      "publishedAt": "2026-08-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src34",
+      "url": "https://thenextweb.com/news/quantumdiamonds-91m-eu-chips-act-inspection",
+      "title": "QuantumDiamonds' EUR 91M and the Qnami acquisition by Quantum Design",
+      "publisher": "The Next Web",
+      "publishedAt": "2026-07-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src35",
+      "url": "https://techcrunch.com/2026/07/08/with-eu-backing-quantumdiamonds-aims-to-speed-up-chip-manufacturing/",
+      "title": "With EU backing, QuantumDiamonds aims to speed up chip manufacturing",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-07-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src36",
+      "url": "https://patents.google.com/patent/US20250060431A1/en",
+      "title": "US 2025/0060431 A1: Solid state spin sensor for battery inspection",
+      "publisher": "Google Patents",
+      "publishedAt": "2025-02-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src37",
+      "url": "https://www.caplight.com/company/euqlid",
+      "title": "EuQlid company profile",
+      "publisher": "Caplight",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate: EDGAR full-text search for \"EuQlid\" returned 0 hits; a control query (Quantonation, Form D) returned results, so the search was working. EDGAR company search found no match. No priced round in any source. No SBIR/STTR award to EuQlid; Q-Cat's own SBIR awards are for other sensors. Maryland's business search hung on submit and was not retried, so incorporation date and entity type are unconfirmed; the patent names Euqlid Inc and SiliconANGLE says EuQlid Inc. Aggregators (Deep Tech Week, and search snippets for Caplight and VCBacked) also name Audacia and Ground State Ventures as seed investors; not confirmed on a primary page. QDNL's deal-news page returned 404. Wayback capture index works, but snapshot playback was offline (503), so the site's earlier wording could not be compared. No license from UMD or Harvard to EuQlid was found; Glenn's earlier diagnostics patent (2019 priority) is assigned to Quantum Diamond Technologies Inc, a different company. The ISTFA listing labels three EuQlid authors as CTO, which looks like a listing error; the company site lists Connor Hart as Head of Product. The imec poster abstract was not shown, so its results are unknown. The imec quote and every throughput or depth figure come from the company. The Quantum Design Europe product pages appeared only in search results and were not opened. Lucid Matter and ArQ Sensors are separate Q-Cat ventures. No page contained instructions aimed at the researcher. Reconciled 2026-12-24 with the blind verification (verdict: corrections). Applied: the 2020 and 2022 chip papers are MITRE-led with no EuQlid staff; QDM.IO lineage of the revenue product; Q-Cat IP claim, MITRE's IC-imaging patent and the battery filing; Audacia as investor; Qnami bought by EuQlid's distributor; equity-only funding comparison (grants kept separate); src7, src11, src13 and src23 marked not independent. Thesis kept at 3 (blind 2): the higher rating cites verified evidence (imec poster) of the mechanism Primary names, seeing buried defects, which meets anchor 3; production speed is unshown, so not 4.",
+  "reviewStatus": "reviewed"
+}

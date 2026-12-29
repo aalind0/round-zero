@@ -1,0 +1,495 @@
+{
+  "id": "renesin",
+  "name": "Renesin",
+  "kind": "company",
+  "aliases": [
+    "Renesin Corp. (website footer)"
+  ],
+  "website": "https://renesin.com/",
+  "oneLine": "Renewable, low-dielectric-loss, heat-stable resins and laminates for AI circuit boards and chip package substrates.",
+  "hq": {
+    "city": "Austin",
+    "region": "TX",
+    "country": "US",
+    "sourceIds": [
+      "src12",
+      "src3",
+      "src5"
+    ]
+  },
+  "founded": {
+    "date": "2026",
+    "precision": "year",
+    "sourceIds": [
+      "src12"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Tim Lee",
+      "role": "Founder",
+      "background": "Named as Renesin's founder in Activate's 2026 cohort (Houston) and on a LabStart fellow page; the company's LinkedIn page lists him as 'Tim Lee, Ph.D.' (company-reported; field and institution not stated). No education, employer, publication or patent record could be tied to him from public pages.",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src6",
+        "src13",
+        "src12"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tv-1",
+      "fit": "adjacent",
+      "mechanism": "Low-loss, heat-stable dielectric resins for the boards and package substrates around AI chips (the materials between chip and system).",
+      "rationale": "The theme covers power, cooling and the materials in between. Renesin's resins sit in that layer and it claims less heat from lower dielectric loss, but the main benefit of a low-loss resin is signal integrity at high data rates; any power or cooling gain is indirect and unquantified."
+    }
+  ],
+  "stage": {
+    "value": "undisclosed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src7",
+      "src8",
+      "src9",
+      "src4",
+      "src14"
+    ],
+    "note": "The only known support is the Activate Fellowship (Cohort 2026: living stipend and R&D funding, amount not disclosed). No Form D, no EDGAR entity, no NSF or SBIR/STTR award and no announced equity round found."
+  },
+  "funding": [
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-07-14",
+      "precision": "day",
+      "investors": [
+        "Activate Fellowship, Cohort 2026, Houston (living stipend and R&D funding for two years; amount not disclosed)"
+      ],
+      "sourceIds": [
+        "src4",
+        "src5"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "company_web",
+      "date": "2026",
+      "precision": "year",
+      "title": "renesin.com: resins and laminates for AI PCBs and substrates",
+      "url": "https://renesin.com/",
+      "what": "One-page site (copyright 2026, Renesin Corp.) claiming ultra-low dielectric loss and high thermal stability from patented Defense Department research first meant for combat vehicles; asks for collaboration and prototyping requests.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "program",
+      "date": "2026",
+      "precision": "year",
+      "title": "Listed as a company of UT Austin's Austin Technology Incubator",
+      "url": "https://ati.utexas.edu/company/renesin-where-ai-breakthroughs-meet-materials-breakthroughs/",
+      "what": "ATI describes renewable resins for PCBs and semiconductor substrates that cut signal loss and heat for AI data-center hardware; the listing is undated.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "program",
+      "date": "2026-07-14",
+      "precision": "day",
+      "title": "Activate Fellowship, Cohort 2026 (Houston): Tim Lee, Renesin",
+      "url": "https://activate.org/news/activate-welcomes-50-new-fellows-to-cohort-2026",
+      "what": "One of 50 fellows and 41 companies; Activate's profile says circuit-board and package materials bottleneck AI infrastructure.",
+      "sourceIds": [
+        "src4",
+        "src2"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "press",
+      "date": "2026-07-22",
+      "precision": "day",
+      "title": "InnovationMap: Activate Houston names 8 founders to 2026 cohort",
+      "url": "https://houston.innovationmap.com/activate-houston-2026-cohort-2677253826.html",
+      "what": "Regional press names Tim Lee as founder of Renesin; the only third-party coverage found.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "program",
+      "date": "2026-10-14",
+      "precision": "day",
+      "title": "Presented at Activate Houston's Meet the Cohort week",
+      "url": "https://activate.org/news/from-first-stage-to-first-pilot-a-week-of-hard-tech-in-houston",
+      "what": "",
+      "sourceIds": [
+        "src6"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Activate companies index",
+    "query": "Full index scan (about 270 companies, all cohorts)",
+    "url": "https://activate.org/renesin",
+    "signalType": "program",
+    "signalDate": "2026-07-14",
+    "precision": "day",
+    "note": "Found in the p2-2 screen's scan of Activate's company index; the cohort announcement of 14 July 2026 is the earliest dated public signal found."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Develops resins and laminates for AI circuit boards and semiconductor package substrates with high thermal stability and ultra-low dielectric loss, and says they can also cut cost, simplify processing and reduce regulatory and supply-chain risk. Its LinkedIn page adds faster data transfer, lower energy consumption and less heat for high-speed boards and substrates in AI data centers, 5G/6G and edge computing. No dielectric constant, loss tangent, glass transition temperature, data sheet or test result is published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src12"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technology origin",
+      "statement": "Says the resins come from more than a decade of patented research spun out of collaborations between the US Department of War (Defense) and other research institutions, first meant for rugged use in combat vehicles; UT's incubator calls them renewable resins and Activate describes a more sustainable, domestically sourced supply chain. The lab, patents and license terms are not named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3",
+        "src2"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "IP",
+      "statement": "Google Patents returns no patent or application assigned to Renesin (28 December 2026), so the patented research it cites belongs to someone else and any license is unconfirmed.",
+      "status": "verified",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "team",
+      "statement": "Tim Lee is named as Renesin's founder in Activate's 2026 Houston cohort and by InnovationMap, and on a LabStart fellow page; the company's LinkedIn page lists one employee, 'Tim Lee, Ph.D.' (company-reported). No other team member, degree field or professional background was found; Activate describes its fellows as scientists leaving the lab without a salary or a customer.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src6",
+        "src13",
+        "src12"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "location",
+      "statement": "Based in Texas: an Activate Houston fellow and a listed company of UT Austin's Austin Technology Incubator. Its LinkedIn company page (company-reported) gives headquarters as Austin, Texas.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src3",
+        "src12"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "stage",
+      "statement": "EDGAR full-text search for Form D filings mentioning \"Renesin\" returned no hits, EDGAR's company search found no entity of that name NSF's award search returned nothing and SBIR.gov's award search found no results (28 December 2026). The only known funding is the non-dilutive Activate Fellowship.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src8",
+        "src9",
+        "src14",
+        "src4"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "commercial",
+      "statement": "Pre-market by its own account: the site says it is working to bring the resins to market and invites collaboration, technical-information and prototyping requests. No customer, laminator, substrate maker, pilot or evaluation is named in any source.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "timing",
+      "statement": "AI demand has stretched lead times for advanced low-loss laminates to 14 to 18 weeks (FR-4: 6 to 8), Intel and Broadcom executives cite organic-substrate shortages, North American PCB bookings rose 56.1% against 13.3% shipment growth in the first nine months of 2026, and the Global Electronics Association expects material constraints through at least the first half of 2027, with meaningful improvement unlikely before mid-2028.",
+      "status": "verified",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "exposure",
+      "statement": "Visible only through Activate's profile, cohort release and event recap, UT's incubator listing, a LabStart fellow page, its own LinkedIn page and one regional InnovationMap article; no trade press, conference paper or funding coverage found.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src13",
+        "src12",
+        "src4",
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "fit",
+      "statement": "Inferred: a lower loss tangent mainly extends signal reach and integrity at high data rates; it reduces heat and signal-conditioning power only indirectly, and the company gives no figure. The cited report attributes the shortage to PCB materials and manufacturing capacity, with Intel pointing to advanced organic substrates and Broadcom building its own substrate capacity; it does not mention resin, so it is not shown that resin chemistry is the binding constraint.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src11"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "company facts",
+      "statement": "Its LinkedIn company page says Renesin was founded in 2026, is privately held, has 2 to 10 employees with one listed, and is in semiconductor manufacturing.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src12"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c10"
+        ],
+        "why": "Adjacent: board and substrate resins are part of the materials layer, but their main benefit is signal integrity, and the heat or efficiency gain is indirect and unquantified."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c3"
+        ],
+        "why": "Asserted: patented Defense-derived chemistry is claimed, but no patent in its name, license, data sheet or measured property is public."
+      },
+      "founder": {
+        "rating": null,
+        "claimIds": [
+          "c4"
+        ],
+        "why": "Unknown: the founder is named and the company lists a Ph.D., but no field, employer, publication or patent could be tied to him."
+      },
+      "commercial": {
+        "rating": 0,
+        "claimIds": [
+          "c7"
+        ],
+        "why": "Pre-market by its own account; no customer, laminator, pilot or evaluation named anywhere."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c8",
+          "c10"
+        ],
+        "why": "Independent reporting shows real buyer pain in low-loss laminates and substrates, but it attributes the shortage to PCB materials and capacity without naming resin, and a new resin must be qualified by laminators before the shortage, with meaningful improvement not expected before mid-2028, could help it; a catalyst that cuts both ways caps timing at 2."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c9"
+        ],
+        "why": "Specialised publication only: visible through program pages (Activate, ATI, LabStart), its own LinkedIn page, Activate's public cohort release and one regional article."
+      }
+    },
+    "whyNow": "Activate named founder Tim Lee to its 2026 Houston cohort on 14 July 2026, the first dated public sign of the company, while AI demand has pushed lead times for advanced low-loss laminates to 14 to 18 weeks (December 2026).",
+    "pitch": "An Austin, Texas startup founded in 2026, in Activate's 2026 Houston cohort and UT Austin's incubator that says it has renewable, ultra-low-loss, heat-stable resins for AI circuit boards and package substrates, spun out of more than a decade of patented Defense Department research first meant for combat vehicles. It is pre-market and nearly invisible: one founder named, no data sheet, no patent in its name and no funding disclosed.",
+    "countercase": "Renesin's edge rests on more than a decade of patented research from government collaborations that it neither owns nor shows a license to; patents that old are published, may be government-owned and licensable to others, and the earliest would expire within about a decade, so they offer little barrier. Incumbent resin and laminate makers (Panasonic, Resonac, SABIC, Isola, Rogers) already sell qualified low-loss systems through established laminator relationships, and a sole founder with no public background, no published loss or thermal data and no named partner must get a new resin through laminator and substrate-maker qualification during a shortage of PCB materials and manufacturing capacity, when those partners are likely to favor grades already qualified.",
+    "diligenceQuestions": [
+      "Which Defense Department lab or university patents does the resin come from, who owns them, and does Renesin hold an exclusive license for electronics?",
+      "What dielectric constant and loss tangent at 10 to 40 GHz, glass transition temperature, CTE and moisture uptake have you measured, on what laminate or build-up film, against which incumbent grade, and in whose lab?",
+      "Who besides Tim Lee is on the team, what is his background (the company lists a Ph.D.: in what field, and from which lab), and which laminator or substrate maker has agreed to make test panels or run qualification?"
+    ],
+    "killCriteria": [
+      "Measured loss and thermal stability are no better than incumbent low-loss resin systems at comparable cost.",
+      "Renesin has no license or ownership of the Defense-derived patents.",
+      "No laminator or substrate maker agrees to run qualification panels within a year."
+    ],
+    "competitors": [
+      "Panasonic (MEGTRON low-loss laminates)",
+      "Elite Material, ITEQ, TUC and Doosan (high-speed copper-clad laminates)",
+      "Ajinomoto (ABF build-up film for package substrates)",
+      "Resonac and SABIC (low-loss resins and PPE)",
+      "Isola and Rogers (high-frequency laminates)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://renesin.com/",
+      "title": "Renesin home page",
+      "publisher": "Renesin Corp.",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://activate.org/renesin",
+      "title": "Renesin, Activate company profile",
+      "publisher": "Activate",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://ati.utexas.edu/company/renesin-where-ai-breakthroughs-meet-materials-breakthroughs/",
+      "title": "Renesin: Where AI breakthroughs meet materials breakthroughs (company listing)",
+      "publisher": "Austin Technology Incubator, University of Texas at Austin",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://activate.org/news/activate-welcomes-50-new-fellows-to-cohort-2026",
+      "title": "Activate Welcomes 50 New Fellows to Cohort 2026",
+      "publisher": "Activate",
+      "publishedAt": "2026-07-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://houston.innovationmap.com/activate-houston-2026-cohort-2677253826.html",
+      "title": "Houston hardtech accelerator names 8 founders to 2026 cohort",
+      "publisher": "InnovationMap (Laura Furr Mericas)",
+      "publishedAt": "2026-07-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://activate.org/news/from-first-stage-to-first-pilot-a-week-of-hard-tech-in-houston",
+      "title": "From First Stage to First Pilot: A Week of Hard Tech in Houston",
+      "publisher": "Activate",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Renesin%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Renesin\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=renesin&owner=include&action=getcompany",
+      "title": "EDGAR company search, \"renesin\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=Renesin",
+      "title": "NSF Award Search API, keyword \"Renesin\" (0 awards)",
+      "publisher": "National Science Foundation",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://patents.google.com/?assignee=Renesin",
+      "title": "Google Patents search, assignee \"Renesin\" (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.networkworld.com/article/4259931/ai-buildout-exacerbates-shortage-of-printed-circuit-boards.html",
+      "title": "AI buildout exacerbates shortage of printed circuit boards",
+      "publisher": "Network World (Andy Patrizio)",
+      "publishedAt": "2026-12-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://www.linkedin.com/company/renesin",
+      "title": "Renesin, LinkedIn company page (HQ Austin, Texas; founded 2026; 2-10 employees; one listed: Tim Lee, Ph.D.)",
+      "publisher": "LinkedIn (company-maintained page)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://labstart.co/fellows/tim",
+      "title": "Renesin, LabStart fellow page (Tim Lee)",
+      "publisher": "LabStart Innovations Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://www.sbir.gov/awards?keywords=Renesin",
+      "title": "SBIR.gov award search, keyword \"Renesin\" (no results found)",
+      "publisher": "U.S. Small Business Administration (SBIR.gov)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    }
+  ],
+  "confidence": "low",
+  "researchNotes": "Gate for True: US (Austin, Texas, per its LinkedIn company page), no priced round, first visible as a company in 2026 and active in October 2026; not on trueventures.com/companies (full list checked 2026-12-28) and a search for \"Renesin\" \"True Ventures\" found no link. The public record is very thin: a one-page website, Activate and UT incubator listings, an Activate event recap and one regional article. The founder's background could not be found on any public page; LinkedIn was not used in the first pass; the founder's personal profile is behind a login and is not cited. The Defense Department origin of the resin is the company's claim: no patent is assigned to Renesin, and searches for Army and Navy bio-based resin programs found nothing linking them to Renesin or Tim Lee. Incorporation state is unknown (the LinkedIn company page later gave Austin and 2026 for HQ and founding): OpenCorporates showed a bot check and the Texas registry needs a paid account, so no registry was read. A PitchBook snippet (Austin, 2026, about USD 700K from Activate and ATI) was seen in search results but the page was not opened and is not used; Activate's fellowship amount is not disclosed. The p2-2 screen noted from Wayback captures that renesin.com earlier hosted an unrelated resin-art shop and that the current site was first captured in August 2026; the Wayback Machine was not used in this run, so older web results under the name should be treated as a different business. The Register's December 2026 PCB-shortage story was behind a paywall gateway and was not used; vendor blogs on a SABIC PPE resin disruption were not opened. EDGAR full-text search without a form filter returned a server error; the Form D-filtered search worked. A YC company named Resin (PCB design software) is unrelated. No page contained instructions to the researcher. | Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: HQ Austin, Texas, and founded 2026 from Renesin's LinkedIn company page (src12, opened without a login; company-reported), with its one listed employee, 'Tim Lee, Ph.D.', and its energy and heat claims (c1, c4, c5, c11); a LabStart fellow page (src13) and an empty SBIR.gov award search (src14) added (c6, c9); c10, the countercase and the timing reason reworded to say only what Network World reports (a shortage of PCB materials and manufacturing capacity, Intel on advanced organic substrates, Broadcom building substrate capacity; it mentions no glass cloth, copper or resin), and 'forecast to ease by mid-2028' corrected to the report's 'meaningful improvement unlikely before mid-2028'; the countercase now uses the check's stronger version (unowned, ageing government-collaboration patents, qualified incumbents, a sole founder facing qualification during a shortage). The check could not reload the Google Patents assignee search, so c3 rests on the first retrieval. Ratings: novelty moves from 3 to 2, the blind rating: the higher rested on Activate's cohort, which is publicly announced and covered by regional press, so it does not meet the anchor 'early signal from the technical ecosystem' (consistent with Epitactic and Hexaspec). Founder stays null against the blind 1: the evidence is a sourced name plus a company-listed degree with no field or employer, and the check itself said null keeps coverage honest until a background is sourced. Thesis, moat, commercial and timing matched.",
+  "reviewStatus": "reviewed"
+}

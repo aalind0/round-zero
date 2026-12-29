@@ -1,0 +1,9 @@
+{
+  "_about": "Which candidates from the shared compute screen count as screened for each True theme. Rules run in order; a candidate goes to the first rule it matches (by its original screen theme and, if given, a pattern on its name, one-line and mechanism). Candidates that match no rule were not counted for True.",
+  "from": "research/screen/compute-2026-12",
+  "rules": [
+    { "theme": "tv-3", "from": ["p2-1", "p2-3", "p2-5"], "match": "compil|kernel|\\bRTL\\b|\\bEDA\\b|chip design|design automation|ASIC|FPGA|across chips|portab|hardware-aware" },
+    { "theme": "tv-2", "from": ["p2-5", "p2-6"] },
+    { "theme": "tv-1", "from": ["p2-2", "p2-3", "p2-4"] }
+  ]
+}

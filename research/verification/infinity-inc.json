@@ -1,0 +1,123 @@
+{
+  "id": "infinity-inc",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "I re-gated with my own searches before opening the record. Theme: Ignition is sold as a cross-hardware compiler that writes kernels per chip, plans partitioning (pipeline, tensor, head and batch parallelism on Corsair) and runs numerical-parity checks. Those are four of p2-5's named mechanisms. It does not route requests. Geography: the July, August and December Business Wire releases say 'headquartered in San Francisco', and the careers page lists on-site roles in San Francisco. Stage: a USD 15M seed at USD 100M post-money (Business Wire release and SiliconANGLE, 2026-07-20; TechCrunch gives a 'USD 100 million valuation'). Searches for a Series A or any later round through 2026-12-24 found nothing. EDGAR full-text search found no Form D: 'Infinity' with forms=D, 2025-2026, CA locations gave 5 unrelated hits; 'Jeremy Nixon' across all forms, 2024-2026, gave 0; 'Infinity Artificial Intelligence', 2025-2026, gave 0. Unfiltered quoted queries returned HTTP 500 and only worked with a date range. The company is not acquired or listed. Portfolio: the co-investor is Principal Venture Partners (Songyee Yoon, Palo Alto, principalvc.com), not Primary. Infinity is not on primary.vc's compute list in themes.json, not in compute100-private.json, and not on the public Compute 100 page. Recency: the release says it was founded in August 2025 and TechCrunch says it 'launched last year'. The first company-era Wayback capture of infinity.inc is 2026-03-11 (2020 and 2023 captures predate the company). Activity in the last 12 months includes hires (23 Oct), the DGX Station result (2 Dec) and the Ignition launch (17 and 22 Dec)."
+  },
+  "newFacts": [
+    {
+      "statement": "An independent review of HP's ZGX Fury (GB300 workstation) says HP worked with 'Infinity AI' on a custom quantization of NVIDIA's Nemotron Super tuned for the GB300 with Infinity's autoresearch system. The review says this roughly doubled concurrent users and token throughput, and lists the quantization in HP's software stack for the machine. This is the only independent corroboration I found of a relationship other than d-Matrix. HP is a system OEM, not a chip vendor, and HP's own ZGX Fury product page does not mention Infinity.",
+      "url": "https://www.mindstudio.ai/blog/hp-zgx-fury-dgx-station/",
+      "publishedAt": "2026-10-31",
+      "independent": true
+    },
+    {
+      "statement": "The vLLM case study, published in March 2026, still says 'Independent audit (pending)' in December 2026, nine months after the team told Hacker News that third-party verification was under way.",
+      "url": "https://infinity.inc/research/qwen3-optimization",
+      "publishedAt": "2026-03",
+      "independent": false
+    },
+    {
+      "statement": "The seed release's FAQ says Ignition took Qwen3-8B from about 1,400 to more than 20,000 tokens/s, 'a 14x gain' in one day that beat vLLM by more than 34%. The company's own case study gives two different workloads. About 22,470 tok/s is the prefill-heavy result, which is +15.9% over vLLM after 111 iterations. The +34.3% is the decode-heavy result, at 6,712 tok/s. The release therefore puts the absolute figure from one workload next to the percentage from another. The same release also says Ignition works with 'human-led architectural steering' and, in its FAQ, that it 'operates without human kernel engineers'.",
+      "url": "https://www.webull.com/news/15260378527785984",
+      "publishedAt": "2026-07-20",
+      "independent": false
+    },
+    {
+      "statement": "The per-chip model counts move between documents five days apart. SiliconANGLE (17 Dec) gives B300 174, MI300X 190, Trainium2 173 and TPU v6e 81. The 22 Dec release gives B300 167, MI300X 138, Trainium2 129 and TPU v6e 111. The universal-compiler page gives B300 149. The 22 Dec release claims 10 chips in its body, but its FAQ list names only nine (no H100). The Infinity Store lists 12 chips, adding TPU v5p, TPU v7x and RTX PRO 6000. Chip bring-up times also differ: the release says 1.6 to 3.2 hours, and the universal-compiler page says under 8 hours for a GPU and under 24 for a custom accelerator.",
+      "url": "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+      "publishedAt": "2026-12-17",
+      "independent": true
+    },
+    {
+      "statement": "The Infinity Store sells precompiled inference packages 'for the accelerators you already own'. Its catalogue counts 408 'enablements' (a model brought to a chip where nothing ran it before) and only 2 'optimizations' (faster than the open-source version). So the 'outperforming vendor stacks' claim rests on very few optimized listings. The store also targets chip owners, not only chip vendors.",
+      "url": "https://infinity.inc/store/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Google Patents returns no results for assignee 'Infinity Artificial Intelligence', or for inventor Jeremy Nixon with priority after 2024-01-01. The query assignee 'Infinity' AND compiler AND accelerator (priority 2024 or later) returns only an unrelated Xeroptix Infinity Limited application (US20260178425A1). The company was founded in August 2025, so a regular application would not publish before about February 2027. 'Patented' on the site is at best 'patent pending' and cannot be checked.",
+      "url": "https://patents.google.com/?assignee=Infinity&q=(compiler)+(accelerator)&after=priority:20240101",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "d-Matrix's own blog confirms that Qwen3 reached complete, stateful inference on Corsair through the joint work. It does not mention the 92%-of-peak figure, the 20x speedup, Qwen3.5 or Gemma4, and it attributes the hours-and-days timing to Infinity ('According to Infinity'). d-Matrix is a named customer (TechCrunch, per Nixon), and the seed round included unnamed 'executives at major chip companies', so its confirmation comes from an interested partner.",
+      "url": "https://www.d-matrix.ai/advancing-full-model-ai-inference-on-corsair-with-infinity/",
+      "publishedAt": "2026-07-22",
+      "independent": true
+    },
+    {
+      "statement": "The seed release quotes Songyee Yoon, founder and Managing Partner of Principal Venture Partners, and Samir Kumar, General Partner at Touring Capital. This confirms the co-investor is Principal, not Primary.",
+      "url": "https://www.webull.com/news/15260378527785984",
+      "publishedAt": "2026-07-20",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page shows the 'patented Universal Compiler' banner, the April 2026 d-Matrix bring-up (90%+ of peak in 10 hours, Qwen3 in 10 days) and the 20x Corsair deep dive." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Team page matches c8 and the founder background (Google Brain, AGI House, Harvard). It also lists a VP of Commercial (ex-COO of SEW, ex-CRO of Bakkt), whom the record does not mention." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists 10 chips, 235 distinct models, 61 on Corsair and 149 on B300, and says 'invented and patented'. Gives bring-up as under 8 hours for a GPU and under 24 for a custom accelerator, which differs from the release's 1.6 to 3.2 hours." },
+    { "sourceId": "src4", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports USD 15M at a USD 100M valuation, d-Matrix as a customer (per Nixon), 26 staff, gain-share pricing and 'launched last year'. It does not say 'post-money' or 'seed'; those come from SiliconANGLE and the release. The funding note attributes 'post-money' to both outlets." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Supports the seed, the post-money figure, ARR in the millions, about 20% gain share, bit-for-bit checkers, the 34% result on one H100 'not yet independently validated', and Principal Venture Partners LP." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Nine chips, with per-chip counts B300 174, MI300X 190, Trainium2 173 and TPU v6e 81. Rewrites company figures without testing them." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Has the Corsair mapping, MemoryScope and the sanitizer, Sheth's 'models running ... in days' quote, and the 'Infinity d-Matrix Cloud' line." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms 10 chips in the body, with 1,100 versus 1,180 deployments and 238 versus 325 verified models. B300 167, H100 126, MI300X 138, Trainium2 129, TPU v6e 111. The FAQ chip list omits H100. The disclaimer says testing ran October to December 2026 by Infinity." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms the joint Qwen3 work on Corsair and attributes the timing to Infinity. 'Independent' holds in the sense of not being the company, but d-Matrix is a customer and partner, not a neutral evaluator." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "+34.3% decode-heavy and +15.9% prefill-heavy, FP8, one H100, vLLM 0.13.0. Still says 'Independent audit (pending)'." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "62 points and 22 comments (2026-03-10). Commenters ask for correctness, BF16 results and code; the team cites MMLU and HellaSwag and a planned third-party review." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Nixon is first author (v1 2019-04-02), with Google co-authors." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "A workshop poster (ICLR 2026 Workshop on AI with Recursive Self-Improvement) by Annika Singh and Jeremy Nixon, not a main-track paper." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists the 23 Oct (hires), 2 Dec (DGX Station) and 22 Dec (Ignition) releases." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Carries the NVIDIA (Allen Bourgoyne) and HP (Jim Nottingham) quotes. Both are generic endorsements with no numbers. Gives 2x for HP (164 against 82 agents) and 3.9x for DGX Station." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The store exists. It lists 12 chips (not 10), 408 enablements against 2 optimizations, and sells to owners of accelerators." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No results." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No results." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The recorded URL, with no date range, returned HTTP 500 for me. The same query with 2025-01-01 to 2026-12-24 returns 0 hits." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Principal Venture Partners, Palo Alto, CA 94301; Songyee Yoon listed." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Gimlet Labs, USD 80M Series A (2026-03-23)." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "My own CDX query shows captures in 2020 and 2023 (before the company), then 2026-03-11, 2026-03-12 and 2026-07-10." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Correct. The chip list and counts are internally inconsistent across src3, src6, src8 and src16 (see newFacts)." },
+    { "claimId": "c2", "status": "verified", "note": "d-Matrix confirms Qwen3 end to end on Corsair. Sheth's 'days' quote appears only in Infinity's own release. d-Matrix does not confirm 92% of peak, 20x, Qwen3.5 or Gemma4." },
+    { "claimId": "c3", "status": "company_reported", "note": "Correct. The 32 'bit-exact' Corsair LLMs and the verification gate come only from the 22 Dec release." },
+    { "claimId": "c4", "status": "company_reported", "note": "Correct. Add that the audit is still marked pending in December, and that the seed release mixes up the two workloads (the '1,400 to 20,000 tok/s, 14x' line)." },
+    { "claimId": "c5", "status": "verified", "note": "Correct. 'Post-money' and 'seed' come from SiliconANGLE and the release; TechCrunch says only 'USD 100 million valuation'." },
+    { "claimId": "c6", "status": "company_reported", "note": "Correct (SiliconANGLE for ARR and 20%; TechCrunch for 26 staff)." },
+    { "claimId": "c7", "status": "verified", "note": "Correct." },
+    { "claimId": "c8", "status": "company_reported", "note": "Correct. The 23 Oct release dates the hires of Aditya Om and Elliot Arledge." },
+    { "claimId": "c9", "status": "inferred", "note": "Agree. A broader assignee query finds only an unrelated Xeroptix Infinity filing, and the 18-month publication lag makes a granted or published patent unlikely by now." },
+    { "claimId": "c10", "status": "company_reported", "note": "The quotes exist on Infinity's page. The HP collaboration itself is independently reported by MindStudio's ZGX Fury review (2026-10-31), so its HP half could cite that source. The speedups remain Infinity's own." },
+    { "claimId": "c11", "status": "company_reported", "note": "Correct. The 'Infinity d-Matrix Cloud' line is already in the July seed release. The store also sells to chip owners, and Autoresearch to workload owners (HP baseline), so revenue may not come only from vendors. No routing product exists." },
+    { "claimId": "c12", "status": "verified", "note": "Correct for August to December. Counting the July seed release, there are five Business Wire releases in all, plus TheNextWeb, Dealroom and several crypto-news rewrites." },
+    { "claimId": "c13", "status": "verified", "note": "Correct. Gimlet's USD 80M Series A is confirmed. d-Matrix says Corsair is in full production and that rapid model enablement is essential." },
+    { "claimId": "c14", "status": "inferred", "note": "Confirmed and understated. Add MI300X 190 vs 138, Trainium2 173 vs 129 and TPU v6e 81 vs 111 (17 Dec vs 22 Dec); the FAQ chip list naming nine; the store's 12 chips; bring-up of 1.6 to 3.2 hours vs under 8 and under 24 hours; and 92% vs '90%+' of peak on Corsair." },
+    { "claimId": "c15", "status": "verified", "note": "Correct. The seed release quotes Songyee Yoon as founder and Managing Partner of Principal Venture Partners." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to named p2-5 mechanisms: a cross-hardware model compiler, AI-generated kernels, a partitioning planner (Corsair) and numerical-parity checks. Only one non-GPU bring-up (Corsair) is confirmed by a third party, there is no routing, and revenue tied to vendors leaves neutrality unproven, so not 4.", "evidence": ["c1", "c2", "c3", "c11", "src7"] },
+    "moat": { "rating": 2, "why": "A credible approach with early evidence (d-Matrix confirms Qwen3 on Corsair's own ISA; HP shipped an Infinity-tuned quantization). The figures shift between releases, the vLLM audit has been pending for nine months, the code is closed, the store lists 2 optimizations against 408 enablements, and 'patented' cannot be checked.", "evidence": ["c2", "c4", "c9", "c14", "newFacts: MindStudio, store"] },
+    "founder": { "rating": 2, "why": "Relevant work: Google Brain calibration research and LLM-generated ML algorithms (OMEGA workshop poster). No compiler, chip-SDK or kernel shipping record for the founder. Hires add HPC, custom-chip transport and CUDA depth.", "evidence": ["c7", "c8"] },
+    "commercial": { "rating": 3, "why": "A strong named design partner that publicly confirms the work (d-Matrix), and TechCrunch reports it as a customer. A second relationship (HP) is corroborated by an independent review. ARR and repeat revenue are company-reported, so not 4.", "evidence": ["c2", "c6", "c10", "newFacts: MindStudio"] },
+    "timing": { "rating": 3, "why": "Clear catalyst with buyer pain. New accelerators such as Corsair, Trainium2 and TPUs are in production and need day-zero model support, and capital is flowing to multi-silicon inference (Gimlet's USD 80M Series A). Independent evidence that buyers are paying for a third-party porting layer, as opposed to vendor stacks, is thin.", "evidence": ["c13", "c2"] },
+    "novelty": { "rating": 1, "why": "Widely announced: TechCrunch, SiliconANGLE twice, TheNextWeb, five Business Wire releases and a Hacker News front-page post.", "evidence": ["c12"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree. Same reading: literal compiler fit, one third-party-confirmed chip, no routing." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree. I add the store's 2 optimizations against 408 enablements and the audit still pending, which both support not going higher." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "commercial", "first": 3, "blind": 3, "reason": "Agree. The HP work is independently corroborated (MindStudio), which the record treats as company-reported only. That strengthens the 3 but does not reach 4." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "The first countercase is strong and on target: a vendor-funded porting service rather than a neutral layer, with self-measured and inconsistent claims. A stronger version: the multi-chip claims come only from Infinity's own October to December testing. No chip vendor other than d-Matrix has confirmed anything, and the NVIDIA and HP quotes are generic and give no numbers. The store shows 408 enablements against 2 optimizations, so 'outperforming vendor stacks' rests on a handful of cases. The vLLM audit promised in March was still pending in December. The seed release mixed up its own benchmark workloads, and the site calls the compiler patented when no patent is public. Gimlet Labs (Compute 100, USD 80M Series A) already pursues the multi-silicon routing layer Primary describes. Infinity's distinct piece, the per-chip port, is work vendors can bring in-house with the same LLM-agent kernel methods. Each port a vendor pays for also ties Infinity more closely to that vendor (for example, the 'Infinity d-Matrix Cloud').",
+  "verdict": "corrections",
+  "summary": "The gate and all six ratings match the first researcher exactly (3/2/2/3/3/1). The d-Matrix confirmation, the Principal-not-Primary investor and the seed with no later round all hold. Corrections: extend c14 with more count conflicts (MI300X, Trainium2 and TPU v6e counts, the nine-name FAQ list, the store's 12 chips, the bring-up hours); note that the seed release mixes the two Qwen3 workloads and that the vLLM audit is still pending; attribute 'post-money' to SiliconANGLE rather than TechCrunch; and cite MindStudio's independent report of the HP work."
+}

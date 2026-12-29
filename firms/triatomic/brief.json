@@ -1,0 +1,730 @@
+{
+  "snapshot": "2026-12-28",
+  "title": "Three companies Triatomic could lead next.",
+  "author": {
+    "name": "Aalind Singh",
+    "linkedin": "https://www.linkedin.com/in/aalindsingh"
+  },
+  "picks": [
+    {
+      "id": "systalyze",
+      "tag": "The Series A candidate",
+      "website": "https://systalyze.com",
+      "headline": "Tunes AI serving to each model, chip and traffic mix, and runs its own endpoints.",
+      "why": {
+        "text": "On 22 December it put GLM-5.4 on its own API, and Artificial Analysis ranks it fastest per task on both models it serves, while its only disclosed equity is a 2024 inception round.",
+        "src": [
+          "src5",
+          "src16",
+          "src17",
+          "src9"
+        ]
+      },
+      "stage": "seed",
+      "raisedShort": "Undisclosed seed",
+      "raised": {
+        "text": "One inception round with GV, Boldstart and MIT's E14 Fund (late 2024), amount not public; no Series A found.",
+        "src": [
+          "src9",
+          "src8",
+          "src10",
+          "src26"
+        ]
+      },
+      "edge": {
+        "text": "A decade of MIT research on networking and scheduling for ML clusters (MLSys 2021 best paper, NSDI 2024), now a pending patent assigned to the company.",
+        "src": [
+          "src20",
+          "src22"
+        ]
+      },
+      "goRight": {
+        "text": "Named enterprise contracts with a disclosed value, and a speed lead that holds on more than two models.",
+        "src": [
+          "src15",
+          "src4"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2021",
+          "lane": "research",
+          "text": "MLSys best paper on in-network aggregation for ML clusters",
+          "src": [
+            "src20"
+          ]
+        },
+        {
+          "date": "2024",
+          "lane": "research",
+          "text": "Cassini: network-aware job scheduling (NSDI 2024)",
+          "src": [
+            "src20"
+          ]
+        },
+        {
+          "date": "2024-11",
+          "lane": "money",
+          "text": "Inception round with GV, Boldstart and E14",
+          "src": [
+            "src8",
+            "src9"
+          ]
+        },
+        {
+          "date": "2025-01",
+          "lane": "ip",
+          "text": "Provisional patent on predicting and optimizing AI workloads",
+          "src": [
+            "src22"
+          ]
+        },
+        {
+          "date": "2025-08",
+          "lane": "traction",
+          "text": "NTT DATA names it a standout partner",
+          "src": [
+            "src13"
+          ]
+        },
+        {
+          "date": "2026-03",
+          "lane": "traction",
+          "text": "Bayer plans to make it a core technology partner",
+          "src": [
+            "src12"
+          ]
+        },
+        {
+          "date": "2026-04",
+          "lane": "research",
+          "text": "Open-sources Utilyze, a GPU utilization monitor",
+          "src": [
+            "src23"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "lane": "ip",
+          "text": "Patent application published, assigned to the company",
+          "src": [
+            "src22"
+          ]
+        },
+        {
+          "date": "2026-10",
+          "lane": "money",
+          "text": "Selected for NSF's STRIDE AI Efficiency Challenge",
+          "src": [
+            "src19",
+            "src18"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "traction",
+          "text": "Ranks first on time per task on Artificial Analysis",
+          "src": [
+            "src16",
+            "src17"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "traction",
+          "text": "Puts GLM-5.4 on its public API",
+          "src": [
+            "src5"
+          ]
+        }
+      ],
+      "how": {
+        "title": "What it changes when a model is served",
+        "steps": [
+          {
+            "label": "Profile",
+            "text": "It profiles each model, GPU and live traffic pattern (company description).",
+            "src": [
+              "src1",
+              "src3"
+            ]
+          },
+          {
+            "label": "Compose",
+            "text": "It combines optimizations across kernels, batching, caching, parallelism and routing for that mix.",
+            "src": [
+              "src1"
+            ]
+          },
+          {
+            "label": "The evidence",
+            "text": "Artificial Analysis ranks its endpoints first on time per task for Kimi K3.1 Pro (3.5 minutes against 4.2 for the next) and for GLM-5.4.",
+            "src": [
+              "src16",
+              "src17"
+            ]
+          }
+        ],
+        "note": {
+          "text": "On cost per task it ranks 5th and 7th, and its own gains over vLLM shrink to 16 to 34% lower cost on H200s.",
+          "src": [
+            "src16",
+            "src17",
+            "src6"
+          ]
+        }
+      },
+      "team": {
+        "count": "3",
+        "countText": "co-founders (company About page)",
+        "countSrc": [
+          "src2"
+        ],
+        "people": [
+          {
+            "name": "Manya Ghobadi",
+            "role": "Founder and CEO",
+            "core": true,
+            "text": "MIT associate professor working on systems for machine learning; earlier at Microsoft Research and Google.",
+            "src": [
+              "src20"
+            ]
+          },
+          {
+            "name": "Sudarsanan Rajasekaran",
+            "role": "Co-founder",
+            "core": true,
+            "text": "MIT PhD (2025) under Ghobadi on scheduling for distributed training; first author of Cassini.",
+            "src": [
+              "src21",
+              "src20"
+            ]
+          },
+          {
+            "name": "Armin Ghobadi",
+            "role": "Co-founder",
+            "core": true,
+            "text": "Described by MIT CSAIL as a multi-time startup CTO; inventor on the company's patent application.",
+            "src": [
+              "src11",
+              "src22"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Named users include Bayer and NTT DATA, through MIT's industry program.",
+          "src": [
+            "src12",
+            "src13"
+          ]
+        },
+        "strength": {
+          "text": "The research group behind scheduling for ML clusters, now shipping its own endpoints."
+        },
+        "gap": {
+          "text": "The CEO is still an MIT professor and no source says who is full-time. Running its own API also puts it against the providers it could sell to.",
+          "src": [
+            "src20",
+            "src15"
+          ]
+        }
+      },
+      "hook": "Ranked fastest per task on its models; no Series A yet",
+      "foundVia": {
+        "text": "NSF and Start2's STRIDE AI Efficiency Challenge",
+        "date": "2026-10",
+        "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+        "short": "NSF and Start2's STRIDE challenge"
+      },
+      "raisedNote": "GV, Boldstart · 2024",
+      "onePager": {
+        "against": "Speed leads are rented: many providers serve the same open models on the same NVIDIA GPUs, and its own benchmark shows only a 16 to 34% cost cut over vLLM on H200-class hardware.",
+        "bull": "A decade of MIT CSAIL research on ML-cluster systems (MLSys 2021 best paper), now serving software that Artificial Analysis ranks fastest per task on both models it serves."
+      },
+      "against": {
+        "text": "Speed leads are rented, not owned: many providers serve the same open models on the same NVIDIA GPUs. On H200-class hardware its own benchmark shows only a 16 to 34% cost cut over stock vLLM.",
+        "src": [
+          "src16",
+          "src17",
+          "src6"
+        ]
+      }
+    },
+    {
+      "id": "tensormesh",
+      "tag": "The standard in the making",
+      "website": "https://tensormesh.ai/",
+      "headline": "A storage tier for what LLMs have already read, so no GPU reads it twice.",
+      "why": {
+        "text": "Its paid platform went generally available on Red Hat's catalog in late 2026, and a Microsoft Research study of GitHub Copilot traffic found agent sessions losing much of their cached state between turns.",
+        "src": [
+          "src31",
+          "src33"
+        ]
+      },
+      "stage": "seed",
+      "raisedShort": "$24.5M seed",
+      "raised": {
+        "text": "$4.5M seed led by Laude Ventures (2025), then a $20M extension from AMD Ventures, CoreWeave and NVIDIA's NVentures (May 2026).",
+        "src": [
+          "src3",
+          "src5",
+          "src6"
+        ]
+      },
+      "edge": {
+        "text": "The authors of CacheGen and CacheBlend (EuroSys 2025 best paper) run the most used open KV-cache layer: about 12.7k GitHub stars, 492 contributors, and connectors inside vLLM.",
+        "src": [
+          "src21",
+          "src22",
+          "src17",
+          "src16"
+        ]
+      },
+      "goRight": {
+        "text": "Paying platform customers, and inference routers that send each request to where the cache already lives.",
+        "src": [
+          "src31",
+          "src15"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2023-10",
+          "lane": "research",
+          "text": "CacheGen paper: compressing and streaming KV cache",
+          "src": [
+            "src20"
+          ]
+        },
+        {
+          "date": "2024-05",
+          "lane": "research",
+          "text": "CacheBlend paper; LMCache repository opens",
+          "src": [
+            "src21",
+            "src18"
+          ]
+        },
+        {
+          "date": "2025-05",
+          "lane": "research",
+          "text": "CacheBlend wins the EuroSys 2025 best paper",
+          "src": [
+            "src22"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "money",
+          "text": "Out of stealth with a $4.5M seed led by Laude Ventures",
+          "src": [
+            "src3"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "traction",
+          "text": "LMCache joins the PyTorch Ecosystem",
+          "src": [
+            "src26"
+          ]
+        },
+        {
+          "date": "2025-11",
+          "lane": "traction",
+          "text": "Google Cloud tests tiered KV cache with LMCache on GKE",
+          "src": [
+            "src24"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "lane": "money",
+          "text": "$20M from AMD Ventures, CoreWeave and NVentures",
+          "src": [
+            "src5",
+            "src6"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "lane": "traction",
+          "text": "Collaboration with AMD on MI355 GPU memory",
+          "src": [
+            "src12"
+          ]
+        },
+        {
+          "date": "2026-10",
+          "lane": "traction",
+          "text": "Launches the Tensormesh Platform",
+          "src": [
+            "src9"
+          ]
+        },
+        {
+          "date": "2026-11",
+          "lane": "traction",
+          "text": "Shared cache tier for coding-agent swarms, with Momento",
+          "src": [
+            "src30"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "research",
+          "text": "Publishes CacheBlend results on agent workloads",
+          "src": [
+            "src28"
+          ]
+        }
+      ],
+      "how": {
+        "title": "Where the cache goes when the GPU runs out of memory",
+        "steps": [
+          {
+            "label": "The cache",
+            "text": "Every prompt a model reads leaves a KV cache in GPU memory. LMCache moves it out to CPU memory, local disks and remote storage.",
+            "src": [
+              "src17",
+              "src19"
+            ]
+          },
+          {
+            "label": "Reuse",
+            "text": "Later requests and other engines pick it up instead of recomputing it; vLLM ships LMCache connectors.",
+            "src": [
+              "src16",
+              "src19"
+            ]
+          },
+          {
+            "label": "The evidence",
+            "text": "Google Cloud's tests: with caches larger than GPU memory and long shared prompts, adding CPU and SSD tiers cut time to first token by 68 to 79%.",
+            "src": [
+              "src24"
+            ]
+          }
+        ],
+        "note": {
+          "text": "With caches that fit in GPU memory, the extra tiers gave no gain in the same tests.",
+          "src": [
+            "src24"
+          ]
+        }
+      },
+      "team": {
+        "count": "3",
+        "countText": "co-founders, plus commercial leaders from Red Hat (company site)",
+        "countSrc": [
+          "src23"
+        ],
+        "people": [
+          {
+            "name": "Junchen Jiang",
+            "role": "Co-founder and CEO",
+            "core": true,
+            "text": "University of Chicago computer science professor who leads the LMCache lab.",
+            "src": [
+              "src22",
+              "src23"
+            ]
+          },
+          {
+            "name": "Yihua Cheng",
+            "role": "Co-founder and CTO",
+            "core": true,
+            "text": "Created LMCache and the vLLM Production Stack; UChicago PhD.",
+            "src": [
+              "src3",
+              "src19"
+            ]
+          },
+          {
+            "name": "Kuntai Du",
+            "role": "Co-founder and chief scientist",
+            "core": true,
+            "text": "vLLM core contributor; co-author of CacheGen and CacheBlend.",
+            "src": [
+              "src23",
+              "src20"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Former Red Hat leaders run engineering and product (company site).",
+          "src": [
+            "src23"
+          ]
+        },
+        "strength": {
+          "text": "The people who wrote the techniques also run the open-source project everyone builds on."
+        },
+        "gap": {
+          "text": "The CEO is still a professor, and the paid platform only launched in October. Series A money has to turn open-source reach into paying platform customers.",
+          "src": [
+            "src22",
+            "src31"
+          ]
+        }
+      },
+      "hook": "Generally available on Red Hat's catalog; NVIDIA and AMD invested",
+      "foundVia": {
+        "text": "its seed announcement",
+        "short": "Seed announcement",
+        "date": "2025-10",
+        "url": "https://techcrunch.com/2025/10/23/tensormesh-raises-4-5m-to-squeeze-more-inference-out-of-ai-server-loads/"
+      },
+      "onePager": {
+        "against": "NVIDIA's Dynamo recommends NVIDIA's own KV Cache Runner over LMCache, and vLLM already ships its own offload, so LMCache is one option among many.",
+        "bull": "Its team runs LMCache, the most used open KV-cache layer (about 12.7k GitHub stars, built into vLLM): the closest US company to an engine-neutral memory tier for agents."
+      },
+      "against": {
+        "text": "NVIDIA's Dynamo, the stack of its most important investor, marks NVIDIA's own KV Cache Runner as recommended over LMCache. vLLM already ships its own offload and several rival cache tiers, so LMCache is one option among many.",
+        "src": [
+          "src15",
+          "src34",
+          "src16"
+        ]
+      },
+      "raisedNote": "Laude Ventures (lead), then AMD Ventures, CoreWeave, NVentures"
+    },
+    {
+      "id": "vertical-semiconductor",
+      "tag": "The hard-tech bet",
+      "website": "https://www.verticalsemi.com/",
+      "headline": "Vertical gallium-nitride power transistors for 800 V DC AI racks.",
+      "why": {
+        "text": "Commerce signed a letter of intent for up to $73M of CHIPS R&D funding on 22 October, and engineering samples are targeted for early 2027, as racks move to 800 V DC.",
+        "src": [
+          "src5",
+          "src9",
+          "src8"
+        ]
+      },
+      "stage": "seed",
+      "raisedShort": "$11M seed",
+      "raised": {
+        "text": "$11M seed led by Playground Global (2025), plus a CHIPS letter of intent for up to $73M that is not yet final.",
+        "src": [
+          "src3",
+          "src5"
+        ]
+      },
+      "edge": {
+        "text": "A decade of MIT vertical-GaN FinFET work, moved by the CTO onto a 200 mm line, under an MIT patent its licensing office lists as exclusively licensed.",
+        "src": [
+          "src12",
+          "src13",
+          "src14"
+        ]
+      },
+      "goRight": {
+        "text": "Published device data from its own 200 mm platform at an outside foundry, before onsemi ramps.",
+        "src": [
+          "src9",
+          "src17"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2014-06",
+          "lane": "ip",
+          "text": "MIT patent family on vertical nitride transistors filed",
+          "src": [
+            "src15"
+          ]
+        },
+        {
+          "date": "2019-01",
+          "lane": "research",
+          "text": "1.2 kV vertical GaN FinFETs from the Palacios group, CTO a co-author",
+          "src": [
+            "src11",
+            "src12"
+          ]
+        },
+        {
+          "date": "2020-06",
+          "lane": "research",
+          "text": "First vertical GaN FinFETs on an engineered substrate",
+          "src": [
+            "src12"
+          ]
+        },
+        {
+          "date": "2025-02",
+          "lane": "research",
+          "text": "CTO's MIT thesis on scalable vertical GaN",
+          "src": [
+            "src13"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "money",
+          "text": "$11M seed led by Playground Global",
+          "src": [
+            "src3",
+            "src2"
+          ]
+        },
+        {
+          "date": "2026-04",
+          "lane": "traction",
+          "text": "Joins MIT.nano's START.nano program",
+          "src": [
+            "src16"
+          ]
+        },
+        {
+          "date": "2026-10",
+          "lane": "money",
+          "text": "CHIPS letter of intent for up to $73M",
+          "src": [
+            "src5",
+            "src4"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "research",
+          "text": "Founders publish their case for vertical GaN in megawatt racks",
+          "src": [
+            "src10"
+          ]
+        }
+      ],
+      "next": {
+        "date": "2027-03",
+        "lane": "traction",
+        "text": "Engineering samples, early 2027 (planned)",
+        "src": [
+          "src9"
+        ]
+      },
+      "how": {
+        "title": "Where its chips sit in the 800 V rack",
+        "steps": [
+          {
+            "label": "1,200 V parts",
+            "text": "For solid-state transformers and 800 V front ends (company plan).",
+            "src": [
+              "src9",
+              "src10"
+            ]
+          },
+          {
+            "label": "800 V DC racks",
+            "text": "Data centers are moving to 800 V DC for megawatt racks, NVIDIA from 2027.",
+            "src": [
+              "src8"
+            ]
+          },
+          {
+            "label": "100 V parts",
+            "text": "For the low side of the 800-to-1 step down to the GPU (company plan).",
+            "src": [
+              "src9",
+              "src10"
+            ]
+          }
+        ],
+        "note": {
+          "text": "The claim to test: normally-off vertical GaN FinFETs on 200 mm engineered substrates in a CMOS-compatible flow. Its Gen 1 figures are targets; all testing so far is internal.",
+          "src": [
+            "src2",
+            "src9"
+          ]
+        }
+      },
+      "team": {
+        "count": "2",
+        "countText": "operating founders, with the device inventor as co-founder and advisor",
+        "countSrc": [
+          "src7"
+        ],
+        "people": [
+          {
+            "name": "Cynthia Liao",
+            "role": "Co-founder and CEO",
+            "core": true,
+            "text": "About ten years in energy infrastructure and energy policy; MIT Sloan Fellows MBA.",
+            "src": [
+              "src7",
+              "src8"
+            ]
+          },
+          {
+            "name": "Joshua Perozek",
+            "role": "Co-founder and CTO",
+            "core": true,
+            "text": "MIT PhD on scalable vertical GaN devices; moved the process to MIT Lincoln Laboratory's 200 mm line.",
+            "src": [
+              "src13",
+              "src7"
+            ]
+          },
+          {
+            "name": "Tomás Palacios",
+            "role": "Co-founder and advisor",
+            "core": false,
+            "text": "MIT professor whose group developed the vertical GaN FinFET; inventor on the licensed patent.",
+            "src": [
+              "src7",
+              "src15"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Shin-Etsu Chemical, which makes the substrates, is an investor.",
+          "src": [
+            "src3"
+          ]
+        },
+        "strength": {
+          "text": "The inventor's lab behind it, and a CTO who built the 200 mm process himself."
+        },
+        "gap": {
+          "text": "No published device data from its own platform yet, and the schedule has slipped about a year on its own dated statements.",
+          "src": [
+            "src9",
+            "src2"
+          ]
+        }
+      },
+      "hook": "Up to $73M CHIPS letter; samples targeted for early 2027",
+      "foundVia": {
+        "text": "its seed announcement",
+        "short": "Seed announcement",
+        "date": "2025-10",
+        "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+      },
+      "onePager": {
+        "against": "Incumbents with fabs have absorbed vertical-GaN startups (NexGen's fab to onsemi, Odyssey to Power Integrations), and Vertical has no device data on its own substrate yet.",
+        "bull": "MIT's award-winning vertical GaN FinFET, moved onto 200 mm substrates in silicon foundries. If it yields: GaN's switching speed at silicon carbide's voltages, without a bulk-GaN fab."
+      },
+      "against": {
+        "text": "Incumbents with fabs have absorbed vertical GaN startups before: NexGen's fab went to onsemi and Odyssey's assets to Power Integrations. Vertical has published no device data on its own substrate platform, and its schedule has slipped about a year.",
+        "src": [
+          "src7",
+          "src23",
+          "src9",
+          "src2"
+        ]
+      },
+      "raisedNote": "Playground Global (lead), JIMCO, Shin-Etsu, milemark"
+    }
+  ],
+  "next": [
+    {
+      "id": "great-sky",
+      "text": "Superconducting neurons linked by single photons, a NIST spinout; about $41M raised."
+    },
+    {
+      "id": "deepsim",
+      "text": "GPU- and AI-accelerated thermal simulation for chip design; YC S24, seed amount undisclosed."
+    }
+  ]
+}

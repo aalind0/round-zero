@@ -1,0 +1,125 @@
+{
+  "id": "systalyze",
+  "firm": "triatomic",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: systalyze.com and /public-inference sell a 'performance intelligence' layer that tunes serving from GPU kernels to batching, caching and routing, delivered in the customer's cloud, on dedicated capacity or through an OpenAI-compatible token API. That is tr-1's 'inference infrastructure' mechanism; no model-to-chip portability shown (all published results are NVIDIA). Geography: Boldstart gives Boston as HQ; Caplight and MGMT Boston give Cambridge, Massachusetts; NTT DATA and Bayer CSAIL pages call it 'Systalyze Inc'. Stage: EDGAR full-text search for \"Systalyze\" with forms=D returned 0 hits; EDGAR company search returned 'No matching companies'; NSF award search returned 0 active awards. Only equity found is an inception/seed round: Caplight dates it 22 Oct 2024 (Boldstart, GV, The E14 Fund), MGMT Boston 12 Nov 2024, Boldstart's first check 13 Nov 2024 'at Inception with GV'; amount undisclosed everywhere. Searches for 'Systalyze raises', 'Systalyze Series A' and a round led by anyone found nothing later; Caplight still shows Seed as the last round. Not acquired, not public. Portfolio: not among the 22 logos on triatomic.ai/#portfolio (checked page text and image alts); searches for \"Systalyze\" \"Triatomic\" and \"Systalyze\" \"Triatomic Capital\" return no co-mention. Recency: seed in Oct/Nov 2024; Caplight and MGMT Boston give founding year 2025 (inconsistent with a 2024 seed, but either passes); activity in the last 12 months is plentiful (GLM-5.4 launch on its API 22 Dec 2026, CSAIL news 9 Dec 2026, STRIDE selection 14 Oct 2026, Artificial Analysis listings updated Dec 2026). Agree: eligible."
+  },
+  "newFacts": [
+    {
+      "statement": "MIT CSAIL Alliances (9 Dec 2026) says Systalyze was ranked the fastest inference provider on Artificial Analysis this fall, 'first place on every model they entered', and names a further customer: Archive (AI creator-marketing company) CEO Paul Ben says Systalyze gave close to a 2x overall speedup with lower cost on some of its largest workflows (about 1 trillion tokens a month). The same piece lists collaborations with Bayer, Visa, NTT DATA and Google.",
+      "url": "https://cap.csail.mit.edu/systalyze-takes-first-inference-speed-wins-nsf-backing",
+      "publishedAt": "2026-12-09",
+      "independent": false
+    },
+    {
+      "statement": "MGMT Boston, a Boston startup-media outlet, profiled Systalyze on its Big Board (29 Sep 2026; news item 25 Sep 2026 'Systalyze Tops Artificial Analysis Inference Speed Benchmarks, Opens Hosted API'): HQ Cambridge, founded 2025, one round (Seed, 12 Nov 2024, amount undisclosed), investors GV, Boldstart and MIT's E14 Fund; in Sept 2026 it ranked first among 11 DeepSeek V4 Pro providers on output speed.",
+      "url": "https://mgmtboston.com/companies/systalyze",
+      "publishedAt": "2026-09-29",
+      "independent": true
+    },
+    {
+      "statement": "Caplight lists founding year 2025, employee range 15 and 'Top 25%' momentum, with the 11-to-14 employee signal dated 9 Oct 2026; its last round is still the Seed of 22 Oct 2024.",
+      "url": "https://www.caplight.com/company/systalyze",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Artificial Analysis now lists Systalyze with only two models (Kimi K3.1 Pro and GLM-5.4), while the company home page still shows charts for Gemma 4, DeepSeek V4 Pro/Flash, GLM-5.2/5.3 and Muse Glimmer from earlier listings. On cost per task AA ranks it 5th of 24 Kimi K3.1 Pro endpoints and 7th of 14 GLM-5.4 providers, which contradicts the /public-inference line 'the fastest and cheapest tokens on the planet'.",
+      "url": "https://artificialanalysis.ai/providers/systalyze",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The STRIDE list names the team 'UCSD-Systalyze (University of California, San Diego)' and counts it among the five university teams, so the award may run through UC San Diego; the STRIDE problem owners include Modal, DigitalOcean and Databricks, which compete with Systalyze on the Artificial Analysis leaderboards.",
+      "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+      "publishedAt": "2026-10-14",
+      "independent": true
+    },
+    {
+      "statement": "Ghobadi's MIT home page still lists her as Associate Professor with 2026 papers (NSDI 2026, OFC 2026) but its teaching list ends at Fall 2024, consistent with (not proof of) reduced teaching since the company started. No source states whether any founder is full-time at Systalyze.",
+      "url": "https://people.csail.mit.edu/ghobadi/",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The patent record shows an assignment to Systalyze, Inc. from all three inventors recorded 11 Oct 2026.",
+      "url": "https://patents.google.com/patent/US20260203106A1/en",
+      "publishedAt": "2026-07-16",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: performance intelligence, three delivery modes, Bayer/Visa/NTT DATA, GV, Boldstart, MIT E14." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "About page: Ghobadi founder and CEO and MIT associate professor; Rajasekaran and Armin Ghobadi co-founders; backers GV, Boldstart, MIT E14 (logo alts); NSF research support." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Public Inference: OpenAI-compatible, serverless and dedicated; lists kernels, decoding, batching, caching, parallelism, routing, scaling. Also claims 'fastest and cheapest tokens', which AA's cost rankings do not support." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Bayer (50x lower cost in radiology), Visa (8x vs Ray, 7.4x vs Run:AI), NTT DATA quote." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "22 Dec 2026: GLM-5.4 on its own stack with an in-house trained speculative decoder and custom kernels; claims 1st of 14 on AA time per task (3.6 min in its screenshot; AA shows 3.7 today)." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "25 Sep 2026: up to 8.9x (Gemma), 10.2x (Nemotron), 9.8x (Qwen) p99 ITL vs vLLM; 69-73% cost cut on 8x RTX PRO 4500, 16-34% on 8x H200; NVFP4, tuned MoE tiles, DSpark drafter." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First check 2024-11-13, co-investor GV, HQ Boston; investor page, correctly not independent." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Seed 22 Oct 2024; investors Boldstart, GV, The E14 Fund; Cambridge MA; 11 to 14 employees (9 Oct 2026). Also gives founding year 2025, not in the record." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reran: 0 hits." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Supports the co-founders, Bayer work and on-prem positioning, but it is a CSAIL Alliances promotional profile of an MIT spinout and Startup Connect member, built on founder quotes; MIT employs the CEO and MIT's E14 Fund is an investor. Treat as affiliated, not independent." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Bayer since 2024, regulatory documents 4-6 weeks to a few days, 10x latency and 1,000x cost, 'core technology partner' plan. Independent of the company but published by the CEO's employer's member program; the named Bayer staff make it usable." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "18 Aug 2025; 'Systalyze Inc'; NTT DATA GenAI architect quote. Same MIT-affiliation caveat as src12." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Google Cloud case study: GKE, H100, Marketplace listing, up to 90% cost cut; correctly marked not independent." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Two models listed: Kimi K3.1 Pro (max) and GLM-5.4 (max)." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "#1 time per task 3.5 min vs Fireworks Ultrafast 4.2; 24 endpoints, 19 providers; accuracy 101%; cost $3.92, 5th." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "#1 3.7 min vs Modal 4.5; 14 providers; cost $6.46 vs $3.86 lowest (Multiverse)." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "UCSD-Systalyze listed as a solution team; up to USD 3.5M per project; problem owners include Amazon, AMD, Google, Microsoft, NVIDIA. Labels the team a UC San Diego university team." },
+    { "sourceId": "src19", "exists": true, "supports": "partly", "independentCorrect": true, "note": "NSF page confirms nine teams (eight solution teams plus one benchmarking team) and up to USD 3.5M over two years, but does not name Systalyze or the problem owners; those come only from src18." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Associate Professor, bio (Microsoft Research, Google, Toronto PhD, awards), Cassini, MLTCP, Checkmate NSDI 2026." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Rajasekaran PhD Feb 2025, advisor Ghobadi; Cassini 1.6x and MLTCP 1.9x on A100." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Pending; priority 2025-01-15; filed 2026-01-14; published 2026-07-16; PCT/US2026/011304; assignee Systalyze Inc; three inventors as stated." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Apache-2.0, NVIDIA Ampere or newer, 389 stars and 27 forks on 28 Dec 2026." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Visa page: 8x vs Ray, 7.4x vs Run:AI, 'tens of millions' in savings; no Visa-authored material on the page." },
+    { "sourceId": "src26", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reran: 'No matching companies'." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src1 and src3." },
+    { "claimId": "c2", "status": "verified", "note": "AA lists it as a provider; the shift from on-prem platform (CSAIL 2025-26, Google Cloud) to also selling tokens is accurate." },
+    { "claimId": "c3", "status": "verified", "note": "Every figure matches AA on 28 Dec 2026." },
+    { "claimId": "c4", "status": "company_reported", "note": "Figures match src6." },
+    { "claimId": "c5", "status": "verified", "note": "Papers match src20 and src21." },
+    { "claimId": "c6", "status": "verified", "note": "Matches; assignment recorded 11 Oct 2026 can be added." },
+    { "claimId": "c7", "status": "verified", "note": "389 stars, 27 forks, Apache-2.0, Ampere or newer." },
+    { "claimId": "c8", "status": "verified", "note": "Correct; Armin Ghobadi's earlier companies remain unverified." },
+    { "claimId": "c9", "status": "verified", "note": "Correct: no public source on full-time status for any founder. Ghobadi's MIT page lists no teaching after Fall 2024, which hints at (but does not prove) a reduced load." },
+    { "claimId": "c10", "status": "verified", "note": "Correct. MGMT Boston dates the seed 12 Nov 2024; Caplight and MGMT Boston give founding year 2025, which the record could note." },
+    { "claimId": "c11", "status": "verified", "note": "My own EDGAR and web searches agree: no Series A or later round." },
+    { "claimId": "c12", "status": "verified", "note": "Correct from src18. Add that STRIDE labels it a UC San Diego university team, so the money may flow to UCSD rather than the company." },
+    { "claimId": "c13", "status": "verified", "note": "1,000x (Bayer story) vs 50x (company site) confirmed. Source is MIT-affiliated; payment not stated." },
+    { "claimId": "c14", "status": "verified", "note": "Quote and 'standout partnership' confirmed." },
+    { "claimId": "c15", "status": "company_reported", "note": "Correct; CSAIL's Dec 2026 piece also lists Visa, still from the company side." },
+    { "claimId": "c16", "status": "company_reported", "note": "Correct." },
+    { "claimId": "c17", "status": "verified", "note": "Correct." },
+    { "claimId": "c18", "status": "verified", "note": "Problem-owner list is in src18 only, not src19." },
+    { "claimId": "c19", "status": "inferred", "note": "Slightly understated: MGMT Boston ran a Big Board profile and a news item in Sept 2026, and CSAIL published a further story on 9 Dec 2026. Still no funding press or national coverage." },
+    { "claimId": "c20", "status": "verified", "note": "Boston (Boldstart), Cambridge MA (Caplight, MGMT Boston)." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to tr-1's 'inference infrastructure' with independent proof of speed (AA #1 time per task on two frontier open models), but nothing on model-to-chip portability (NVIDIA only) and the token API sits close to the theme's 'GPU resellers' negative.", "evidence": ["c1", "c2", "c3", "c4"] },
+    "moat": { "rating": 2, "why": "Independently measured speed lead, but the company's own write-up shows it composes known techniques, the only filing (pending) covers deployment prediction rather than the speed stack, and a rival is 0.7 min behind on a live leaderboard.", "evidence": ["c3", "c4", "c6", "c17"] },
+    "founder": { "rating": 3, "why": "Exceptional, relevant ML-systems research (MIT professor, ex-Google and MSR; co-founder's PhD on ML-cluster scheduling); not 4 because the third co-founder's shipping record is unverified and no founder's full-time status is sourced.", "evidence": ["c5", "c8", "c9"] },
+    "commercial": { "rating": 3, "why": "Bayer is a strong named design partner with work across several teams since 2024 and a stated plan to make Systalyze a core partner; NTT DATA and Archive quotes and a live pay-per-token API add to it; no contract value, so not repeatable traction.", "evidence": ["c13", "c14", "c2", "new:cap.csail.mit.edu/systalyze-takes-first-inference-speed-wins-nsf-backing"] },
+    "timing": { "rating": 3, "why": "Clear catalyst with buyer pain (GPU cost and capacity, slow agent loops) and an NSF program with hyperscaler problem owners; capped by a crowded, price-falling token market that can cut both ways for a provider.", "evidence": ["c18", "c3", "c17"] },
+    "novelty": { "rating": 2, "why": "Visible only in specialised places (CSAIL Alliances, MGMT Boston, AA leaderboards, STRIDE list, Google Cloud case study); no funding press; GV and Boldstart already in.", "evidence": ["c19", "c12", "new:mgmtboston.com/companies/systalyze"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Same rating and same caveats (NVIDIA only, token-API economics)." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree: measured lead, unprotected techniques, filing off the speed stack." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "commercial", "first": 3, "blind": 3, "reason": "Agree; Archive (CSAIL, Dec 2026) is an extra named user the record lacks. The Bayer evidence is from an MIT-affiliated publisher, which should be stated." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Agree; the MGMT Boston profile and news item belong in c19's exposure list." }
+  ],
+  "countercaseCheck": "The countercase is strong. It could add one sharper point: Systalyze controls which models it enters. AA listed five Systalyze models in September 2026 and lists two today, so 'first on every model they entered' may come from choosing the leaderboards it can win rather than a general lead. Its 'cheapest tokens' claim is already false on AA (5th of 24 and 7th of 14 on cost per task). And three STRIDE problem owners (Modal, DigitalOcean, Databricks) are its direct leaderboard rivals.",
+  "verdict": "corrections",
+  "summary": "Gate and all six ratings match the first profile exactly (3/2/3/3/3/2), and every key source says what the record claims; AA figures, the patent, Caplight, STRIDE and the Bayer and NTT DATA stories all check out. Corrections are minor: src11 (a CSAIL Alliances spinout profile) should not count as independent; c19 omits the MGMT Boston coverage and the 9 Dec 2026 CSAIL story (which names Archive as a user); STRIDE lists the grant team under UC San Diego; Caplight and MGMT Boston give founding year 2025."
+}

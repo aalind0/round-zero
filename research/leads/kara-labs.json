@@ -1,0 +1,603 @@
+{
+  "id": "kara-labs",
+  "name": "Kara (Kara Labs)",
+  "kind": "company",
+  "aliases": [
+    "Kara Labs Inc. (name in the website footer)",
+    "Kara (YC directory name)"
+  ],
+  "website": "https://karalabs.ai",
+  "oneLine": "Sells CVD diamond heat spreaders, wafers and bondable plates for AI chips; no source says where its diamond is grown.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src6"
+    ]
+  },
+  "founded": {
+    "date": "2026",
+    "precision": "year",
+    "sourceIds": [
+      "src1"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Aarin Jhaveri",
+      "role": "Co-founder and CEO",
+      "background": "Worked in and sold natural and lab-grown diamonds across the supply chain through a multi-generation diamond business before co-founding Kara; UC Berkeley economics and data science (company-reported; TechCrunch repeats it).",
+      "sourceIds": [
+        "src1",
+        "src4"
+      ]
+    },
+    {
+      "name": "Anuveer Chadha",
+      "role": "Co-founder and chief scientific officer",
+      "background": "Chemical engineer who worked at Lawrence Berkeley National Laboratory on diamond for quantum sensing and computing, with Defense and Energy Department collaborators, focusing on crystal quality and defects; earlier built ML for chemical formulations at Regeneron; left UC Berkeley chemical engineering to found Kara (company-reported; no papers in Crossref and no patents found under his name).",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src4",
+        "src9",
+        "src16"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tr-4",
+      "fit": "direct",
+      "mechanism": "Thermal materials for chips: CVD diamond heat spreaders, diamond-metal composites and bondable diamond plates placed next to the die, with diamond wafers as a possible engineered substrate.",
+      "rationale": "Diamond as a package-level heat spreader is a thermal material for chips, a named mechanism; the long-term diamond-transistor plan would touch engineered substrates. It is a materials-making company, not an AI-discovery one."
+    },
+    {
+      "themeId": "tr-1",
+      "fit": "adjacent",
+      "mechanism": "Cooling for AI hardware: spreading hot-spot heat so existing air or liquid cooling can remove it.",
+      "rationale": "Sells into the cooling stack of AI accelerators, but as a component material rather than a cooling system."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src4",
+      "src5",
+      "src10",
+      "src14"
+    ],
+    "note": "USD 8.2M seed led by Initialized Capital, reported 14 December 2026. Tekedia Capital's own post (18 November 2026) confirms an earlier Tekedia investment, amount and instrument not given; Rebel Fund appears only in a machine-written Dealroom item. No Form D found on EDGAR."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-11",
+      "precision": "month",
+      "investors": [
+        "Tekedia Capital (confirmed by its own post of 18 November 2026; amount and instrument not given); Rebel Fund and Y Combinator named only by a machine-written Dealroom item; may be part of the seed below"
+      ],
+      "sourceIds": [
+        "src14",
+        "src6"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 8200000,
+      "currency": "USD",
+      "date": "2026-12-14",
+      "precision": "day",
+      "investors": [
+        "Initialized Capital (lead)",
+        "Y Combinator",
+        "Angels: Paul Graham, Matt Bellamy, Jason Miller"
+      ],
+      "sourceIds": [
+        "src4",
+        "src5"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "program",
+      "date": "2026-08-11",
+      "precision": "day",
+      "title": "Launches on YC: Making Diamond an Engineering Material (Summer 2026 batch)",
+      "url": "https://www.ycombinator.com/launches/Sc0-kara-making-diamond-an-engineering-material",
+      "what": "Lists heat spreaders, ultra-high-purity wafers, copper and aluminium diamond composites and bondable plates; says it is producing custom samples under pilot agreements and purchase orders; asks for AI-accelerator packaging, OSAT and GaN RF introductions.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "press",
+      "date": "2026-11-18",
+      "precision": "day",
+      "title": "Dealroom reports funding from Tekedia Capital, Rebel Fund and YC",
+      "url": "https://dealroom.co/news/174099-kara-raises-seed-round-from-tekedia-rebel-fund-yc-for-diamond-chips/",
+      "what": "Machine-written aggregator item drawn from Tekedia's post; it also names a third founder and says growth, processing and characterization are in-house, without saying where. Neither point is confirmed elsewhere.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "press",
+      "date": "2026-11-18",
+      "precision": "day",
+      "title": "Tekedia Capital announces its investment in Kara",
+      "url": "https://www.tekedia.com/tekedia-capital-invests-in-kara-pioneering-diamond-era-of-semiconductors/",
+      "what": "Investor's own post: joined other investors in backing Kara; no amount, instrument, co-investors or growth location given.",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "press",
+      "date": "2026-12-14",
+      "precision": "day",
+      "title": "TechCrunch: Kara raises USD 8.2M led by Initialized to cool AI chips with lab-grown diamond",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "what": "Shipping samples from centimetre plates to multi-inch wafers with pilot agreements and purchase orders; no performance data published; the money funds hires and a US facility to grow diamond and bond it to chips in-house.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "press",
+      "date": "2026-12-15",
+      "precision": "day",
+      "title": "YourStory: seed to fund diamond growth, chip integration and device research",
+      "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+      "what": "Company statement: longer-term research on diamond transistors and their doping and interface problems.",
+      "sourceIds": [
+        "src5"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Y Combinator directory",
+    "query": "diamond",
+    "url": "https://www.ycombinator.com/companies/kara",
+    "signalType": "funding",
+    "signalDate": "2026-12-14",
+    "precision": "day",
+    "note": "Found in the December 2026 compute screen's YC directory search and advanced-materials industry page; the TechCrunch seed story was the dated signal."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "Says it grows high-purity CVD diamond and makes heat spreaders for AI and HPC, ultra-high-purity wafers, copper and aluminium diamond composites, metallized bondable plates and custom parts, quoting diamond at up to 5x copper's thermal conductivity and about 60% lighter for the same volume.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src3"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technology",
+      "statement": "Says it grows diamond by plasma CVD from methane and hydrogen, tuning the jewellery-industry process for thermal rather than optical quality, and is developing its own bonding process because diamond and silicon expand at different rates and any gap traps heat. No source names where, or on whose reactors, its diamond is grown today.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src15"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "commercial",
+      "statement": "Says it ships samples from centimetre-wide plates to wafers several inches across under pilot agreements and purchase orders for thermal, electronic, aerospace and quantum uses. The claim was already in its 11 August 2026 YC launch post, four months before the seed and within months of founding; no customer, amount or application has been named since, and TechCrunch notes it has published no performance data of its own.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src2"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "funding",
+      "statement": "Raised a USD 8.2M seed led by Initialized Capital (partner Zoe Perret quoted), with angels Paul Graham, Matt Bellamy and Jason Miller and backing from Y Combinator, reported 14 December 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "funding",
+      "statement": "Inferred as unconfirmed: a single machine-written Dealroom item (18 November 2026, drawn from Tekedia) says Kara raised from Tekedia Capital, Rebel Fund and YC and names a third co-founder, Arjun Lakhanpal. Tekedia's own post confirms Tekedia only (c15); no other source read mentions Rebel Fund or a third founder, and YC lists two active founders.",
+      "status": "inferred",
+      "sourceIds": [
+        "src6",
+        "src14",
+        "src1"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "team",
+      "statement": "The CEO comes from a multi-generation diamond business and has sold natural and lab-grown diamonds across the supply chain; the chief scientific officer is a chemical engineer who worked on diamond quantum sensing and computing at Lawrence Berkeley National Laboratory with DoD and DOE collaborators, focused on crystal quality and defects.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src4"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "IP and technical trail",
+      "statement": "Google Patents shows no patent or application assigned to Kara Labs or naming Anuveer Chadha as inventor, web searches found no paper by him, and a Crossref author search returns no publication under his name (28 December 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src16"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "corporate",
+      "statement": "Operates as Kara Labs Inc.; YC lists it as a two-person San Francisco company founded in 2026 in the Summer 2026 batch; its careers page listed no open roles on 28 December 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src1",
+        "src8"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "stage",
+      "statement": "EDGAR full-text search for Form D filings mentioning \"Kara Labs\" returned no hits, and EDGAR company search found no filer named Kara Labs (28 December 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "plans",
+      "statement": "No source says where Kara's diamond is grown today. The company, YC, TechCrunch, YourStory, Tekedia and Unite.AI all describe it as growing CVD diamond but name no site, reactor or supplier; Dealroom's machine-written item says growth is in-house, again without a location. TechCrunch says the seed will fund hires and a US facility to grow diamond and attach it to chips in-house; longer term it wants diamond transistors.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src2",
+        "src1",
+        "src14",
+        "src15",
+        "src6"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "competition",
+      "statement": "Akash Systems already sells diamond-cooled AI servers: DCD reports a USD 68M CHIPS Act award, a USD 27M contract with Indian cloud operator NxtGen (servers delivered February 2026), AMD MI350X diamond-cooled servers launched March 2026 and an announced USD 300M initial US order for them (Akash's own announcement); it sources diamond from Asia, Europe and the US and plans its own US reactors, the same step Kara plans.",
+      "status": "verified",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "competition",
+      "statement": "Diamond Foundry announced the first 200 mm single-crystal diamond wafer in November 2026 (unpolished) and projects 300 mm before 2030, explicitly for chip cooling; Element Six (De Beers) launched a copper-diamond composite for AI and HPC in January 2025.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src13"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "timing",
+      "statement": "TechCrunch calls AI-chip cooling one of the industry's most stubborn and expensive bottlenecks and cites an independent June 2026 chiplet study in which a diamond heat spreader cut temperatures by more than 20 C. Unite.AI (an AI-written outlet) identifies it as a July 2026 paper in Thermal Science and Engineering Progress on 2.5D interposer packages: a 25.1 C drop in a 33 W single-chip hotspot case and 104.8 C falling to 81.7 C in a multi-chiplet simulation at 2 W/mm2. The study tests the material, not Kara's parts; the paper itself was not opened.",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src15"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "exposure",
+      "statement": "A YC company whose seed was covered by TechCrunch (syndicated on Yahoo Finance), YourStory and Unite.AI, with the Times of India and the Economic Times listed on its own news page, and which appeared in a Forbes YC roundup in September 2026 (also from its news page).",
+      "status": "verified",
+      "sourceIds": [
+        "src4",
+        "src5",
+        "src7",
+        "src1",
+        "src15"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "funding",
+      "statement": "Tekedia Capital's own post (18 November 2026) says it joined other investors in backing Kara, before the Initialized-led seed was reported; it gives no amount or instrument and does not mention Rebel Fund or a third founder.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "operations",
+      "statement": "Inferred, not sourced: a two-person team that has claimed since August 2026 to ship parts up to multi-inch wafers, before building the growth facility its seed is meant to fund, most likely buys or toll-grows its diamond today, which would make it a sourcing and processing layer for now. Diligence should settle this.",
+      "status": "inferred",
+      "sourceIds": [
+        "src2",
+        "src4",
+        "src1"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c13"
+        ],
+        "why": "Strong match to thermal materials for chips: diamond heat spreaders and bondable plates at the die; no data on its own parts in a package, so not 4."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c7",
+          "c11",
+          "c12",
+          "c10"
+        ],
+        "why": "Asserted: CVD diamond growth is a jewellery-industry process, no source says where its diamond is grown or shows a facility of its own, the bonding process is still in development, there is no patent, paper or published measurement, and larger players already make wafers, composites and diamond-cooled servers."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c6",
+          "c7"
+        ],
+        "why": "Relevant work: diamond-supply-chain commercial experience plus Berkeley Lab diamond research, both self-reported with no publications or patents found; no packaging or volume manufacturing experience."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c3"
+        ],
+        "why": "Samples, pilots and purchase orders have been claimed since the August 2026 launch but remain unnamed and unquantified; no one outside the company has confirmed an evaluation."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c13",
+          "c11",
+          "c12"
+        ],
+        "why": "Independent reporting shows chip cooling is a costly bottleneck and diamond cooling is already being bought in AI servers; Kara's own adoption path is unproven, so not 4."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c14"
+        ],
+        "why": "YC company with a widely covered seed round."
+      }
+    },
+    "whyNow": "TechCrunch reported on 14 December 2026 that Kara raised a USD 8.2M seed, led by Initialized, to build its own US diamond growth and chip-bonding facility while it ships samples under claimed pilot agreements and purchase orders.",
+    "pitch": "Kara sells CVD diamond heat spreaders, wafers, diamond-metal composites and bondable plates that spread hot-spot heat in AI chips, with aerospace, RF and quantum as second markets; it says it grows the diamond, but no source says where. It is a two-founder YC Summer 2026 team (a CEO from the diamond trade and a chemical engineer from Berkeley Lab's diamond work) with a USD 8.2M seed, and says it is already shipping samples on pilot orders.",
+    "countercase": "Diamond cooling is crowded and Kara is the smallest entrant: Akash Systems already sells diamond-cooled AI servers with a USD 27M operator contract and an announced USD 300M initial order, Diamond Foundry has shown a 200 mm single-crystal wafer, and Element Six sells copper-diamond composites. No source says where Kara's diamond is grown, and a two-person team shipping multi-inch wafers before building its own facility points to bought or toll-grown diamond, so for now it may be a sourcing and processing layer selling against its likely suppliers, with its distinct value resting on a bonding process that is still in development and unmeasured, and no published thermal data, patents or named customers.",
+    "diligenceQuestions": [
+      "What thermal conductivity, thermal boundary resistance at the diamond-to-silicon bond, flatness and cost per square centimetre have you measured on your own parts, and has a customer reproduced them?",
+      "Who are the pilot and purchase-order customers, what did they buy and for how much, and how many are AI-accelerator or packaging teams rather than research labs?",
+      "Where is your diamond grown today and on whose reactors, and what will the planned US facility cost and produce compared with buying from Element Six or Diamond Foundry?"
+    ],
+    "killCriteria": [
+      "Pilot customers are research or quantum labs, with no accelerator or packaging team evaluating parts.",
+      "Its diamond is bought or toll-grown and it has no growth or bonding process of its own.",
+      "Bonded diamond-to-silicon interfaces fail thermal cycling or cost more than the thermal gain is worth."
+    ],
+    "competitors": [
+      "Akash Systems (diamond-cooled GPU servers)",
+      "Diamond Foundry (single-crystal diamond wafers)",
+      "Element Six, De Beers (CVD diamond and copper-diamond composites)",
+      "Coherent (diamond heat spreaders)",
+      "Frore Systems (diamond-infused cold plates)",
+      "Diamond Quanta (engineered diamond)",
+      "Incumbent copper lids and thermal interface materials (3M, Henkel)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.ycombinator.com/companies/kara",
+      "title": "Kara: Making Diamond Semiconductors (YC company page)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.ycombinator.com/launches/Sc0-kara-making-diamond-an-engineering-material",
+      "title": "Launch YC: Kara: Making Diamond an Engineering Material",
+      "publisher": "Y Combinator",
+      "publishedAt": "2026-08-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://karalabs.ai/",
+      "title": "Kara Labs: Engineered diamond for advanced hardware (home page)",
+      "publisher": "Kara Labs Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-12-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+      "title": "Y Combinator backed Kara raises $8.2M in seed funding",
+      "publisher": "YourStory",
+      "publishedAt": "2026-12-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://dealroom.co/news/174099-kara-raises-seed-round-from-tekedia-rebel-fund-yc-for-diamond-chips/",
+      "title": "Kara raises seed round from Tekedia, Rebel Fund, YC for diamond chips",
+      "publisher": "Dealroom News",
+      "publishedAt": "2026-11-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://www.karalabs.ai/news.html",
+      "title": "Kara Labs news page (links to TechCrunch, Forbes, Yahoo Finance, Times of India, Economic Times)",
+      "publisher": "Kara Labs Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.karalabs.ai/careers.html",
+      "title": "Join Kara (careers page, no open roles listed)",
+      "publisher": "Kara Labs Inc.",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://patents.google.com/?assignee=Kara+Labs",
+      "title": "Google Patents searches: assignee Kara Labs; inventor Anuveer Chadha (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Kara%20Labs%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Kara Labs\" (0 hits); EDGAR company search for Kara Labs (no matches)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.datacenterdynamics.com/en/analysis/are-diamonds-a-data-centers-best-friend/",
+      "title": "Are diamonds a data center's best friend? (Akash Systems)",
+      "publisher": "DatacenterDynamics",
+      "publishedAt": "2026-09-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://www.tomshardware.com/pc-components/cooling/diamond-foundry-creates-worlds-first-200mm-single-crystal-diamond-wafer-massive-gem-aims-to-solve-ai-chip-cooling-crisis-envisioned-as-a-cooling-material-for-semiconductors",
+      "title": "Diamond Foundry creates world's first 200mm single-crystal diamond wafer",
+      "publisher": "Tom's Hardware",
+      "publishedAt": "2026-11-08",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://www.tomshardware.com/pc-components/heatsinks/company-develops-copper-diamond-composite-for-better-heatsink-cooling-lower-cpu-and-gpu-temps",
+      "title": "Company develops copper-diamond composite for better heatsink cooling (Element Six)",
+      "publisher": "Tom's Hardware",
+      "publishedAt": "2025-01-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://www.tekedia.com/tekedia-capital-invests-in-kara-pioneering-diamond-era-of-semiconductors/",
+      "title": "Tekedia Capital Invests in Kara, Pioneering Diamond Era of Semiconductors",
+      "publisher": "Tekedia",
+      "publishedAt": "2026-11-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://www.unite.ai/kara-raises-8-2m-seed-round-to-make-diamond-heat-spreaders-in-house/",
+      "title": "Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House (AI-generated article)",
+      "publisher": "Unite.AI",
+      "publishedAt": "2026-12-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://api.crossref.org/works?query.author=Anuveer+Chadha&rows=20&select=title,author,container-title,issued,DOI",
+      "title": "Crossref works search, author Anuveer Chadha (no matching publications)",
+      "publisher": "Crossref",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Thin technical trail: no paper, patent, thesis or grant was found for either founder or the company; every technical and commercial fact comes from the company, YC or press repeating it. Full-time: YC lists two active founders (team size two); the CSO left Berkeley's chemical engineering program for Kara. A single Dealroom item names a third co-founder (Arjun Lakhanpal) and earlier investors (Tekedia Capital, Rebel Fund); neither is confirmed elsewhere, and the Tekedia source page was not opened. Where Kara grows diamond today is unknown: Dealroom says growth, processing and characterization are in-house, while TechCrunch says the seed will fund a US facility to grow diamond and bond it in-house. HQ is San Francisco per YC and press; the legal entity is Kara Labs Inc. per the site footer, but its state of incorporation was not found (no terms page, no Form D). The Times of India and Economic Times pages could not be opened and the Forbes YC roundup (September 2026) was not opened; they are cited only through the company's news page as coverage. The independent chiplet study TechCrunch mentions was not opened. Akash Systems' CHIPS Act figure and NxtGen contract come from DCD's interview with Akash, not from government records. Triatomic: not in its exclusions; searches for Kara with Triatomic found no link, and the seed's named investors do not include it. Portfolio overlap: none direct; Lyten works on carbon materials but for batteries, not chip cooling. Triatomic's tr-1 holdings (d-Matrix, MatX, Efficient Computer, Fluidstack) are potential buyers of heat spreaders rather than competitors. No page contained instructions to the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: where the diamond is grown is now stated plainly as unknown (oneLine, pitch, c2, c10): no source read (company, YC, TechCrunch, YourStory, Tekedia, Unite.AI, Dealroom) names a site, reactor or supplier, and the inference that it buys or toll-grows diamond today is recorded separately as c16 and used in the countercase. Tekedia's own 18 November 2026 post (src14, opened 2026-12-28) confirms a Tekedia investment (c15, t5, funding), superseding the earlier note that the Tekedia page was not opened; Rebel Fund and the third founder remain unconfirmed (c5), and the Dealroom item is recorded as machine-written. The pilots-and-POs claim is dated to the 11 August 2026 launch post (c3). DCD's report of Akash's announced USD 300M initial order, re-read 2026-12-28, added to c11 and the countercase. Unite.AI (src15, opened 2026-12-28; an AI-generated article) identifies the chiplet study as a July 2026 Thermal Science and Engineering Progress paper (TechCrunch says June); the paper was not opened (c13). A Crossref author search (src16, opened 2026-12-28) found no publication by Chadha (c7, founder background). Ratings: the blind check matched all six (thesis 3, moat 1, founder 2, commercial 1, timing 3, novelty 1); none moved.",
+  "reviewStatus": "reviewed"
+}

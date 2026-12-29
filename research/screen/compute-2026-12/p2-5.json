@@ -1,0 +1,2622 @@
+{
+  "themeId": "p2-5",
+  "researchedAt": "2026-12-24",
+  "searchLog": [
+    {
+      "source": "Primary article",
+      "query": "p2-5 section: software for the flow of tokens",
+      "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+      "result": "Read. Incumbents named: NVIDIA (TensorRT-LLM, Dynamo), Together/Fireworks/Baseten, vLLM and SGLang, Modular. Negatives used: inference API resellers, generic MLOps, Standard Kernel, Gimlet Labs."
+    },
+    {
+      "source": "Primary portfolio page",
+      "query": "infrastructure portfolio",
+      "url": "https://www.primary.vc/portfolio-specialization/infrastructure-6229v",
+      "result": "Read. No overlap with any candidate below."
+    },
+    {
+      "source": "WebSearch",
+      "query": "\"Primary Venture Partners\" + candidate names (2 combined queries: Infinity, Hoid, Kernelize, OpenRelay, RightNow, Overshoot, OneTriangle, Systalyze, Not Diamond, Neurometric, Yotta Labs)",
+      "url": "",
+      "result": "No Primary investment found for any candidate."
+    },
+    {
+      "source": "Compute 100 list",
+      "query": "research/origin-stories/compute100-private.json",
+      "url": "",
+      "result": "50 names; Standard Kernel, Gimlet Labs, Modal, Together, Fireworks, Baseten excluded from this theme."
+    },
+    {
+      "source": "Y Combinator directory (Algolia index behind ycombinator.com/companies)",
+      "query": "~35 keyword queries: inference compiler, GPU kernel, CUDA, ML compiler, compiler, LLM router, model routing, router, inference optimization, inference engine, kernels, disaggregated, AMD GPU, Triton, LLM gateway, MLIR, on-device, GPU utilization, TPU, tokens, inference cost",
+      "url": "https://www.ycombinator.com/companies?query=inference%20compiler",
+      "result": "Surfaced RightNow, OpenRelay, Overshoot, OneTriangle, Velum Labs, RunAnywhere, Magnitude, Conifer, Ambral, RouterPlus, dari.dev, SF Tensor, ByteAsk, Cumulus Labs, isoquant, Orchestra, Nodus Compute, Weave, Codag, Luminal, Wafer; foreign: .Wave, RunLocal, Expanse, Lucebox."
+    },
+    {
+      "source": "Y Combinator directory (Algolia, batch filter)",
+      "query": "all companies in batches Winter 2025 to Winter 2027 (636 companies) filtered by keywords inference/GPU/token/kernel/compiler/router",
+      "url": "https://www.ycombinator.com/companies",
+      "result": "No additional direct-fit company beyond those above; Touchmark and Stoa (compute markets, p2-8), Tokenless (RL evals), Chamber (GPU ops)."
+    },
+    {
+      "source": "Y Combinator company pages",
+      "query": "year_founded, founders, batch, location for shortlisted YC companies",
+      "url": "https://www.ycombinator.com/companies/rightnow",
+      "result": "Founding years and SF locations confirmed for RightNow, OpenRelay, Overshoot, OneTriangle, Velum Labs, RunAnywhere, SF Tensor, ByteAsk, RouterPlus, Magnitude."
+    },
+    {
+      "source": "Hacker News (Algolia API)",
+      "query": "15 Launch HN / Show HN queries since 2025-01-01: GPU, inference, compiler, kernels, router, inference engine any hardware, LLM router",
+      "url": "https://hn.algolia.com/",
+      "result": "Luminal Show HN 2025-08-20; IonRouter (Cumulus Labs) 2026-03-12; RunAnywhere 2026-03-10 and TrnRT 2026-11-17; Magnitude 2026-09-30; Tokenless 2026-07-29; Speko (voice router); Expanse; Chamber; Stoa; individual projects (AMDA, kernel optimizer agent)."
+    },
+    {
+      "source": "arXiv search",
+      "query": "kernel generation LLM GPU (100 newest results; affiliations read from HTML versions)",
+      "url": "https://arxiv.org/search/?query=kernel+generation+LLM+GPU&searchtype=all&abstracts=show&order=-announced_date_first&size=100",
+      "result": "Startup affiliations: Gimlet Labs (excluded), RadixArk (Detent paper), Lemurian Labs (Certunda), RightNow (AutoKernel 2603.21331), Makora (2602.11000), Ashiba Research (Kernel Contracts 2604.22032). Rest academic or big-company (NVIDIA, Red Hat, Argonne, Duke SamePath, TCD Assay, Stanford/EPFL)."
+    },
+    {
+      "source": "GitHub",
+      "query": "repository search 'kernel generation agent' created after 2025-01-01; awesome-kernel-agent README institutions",
+      "url": "https://raw.githubusercontent.com/youyve/awesome-kernel-agent/main/README.md",
+      "result": "Industry institutions listed: RightNow AI, Makora, DeepReinforce (Chinese-affiliated authors), harnets.ai (unknown entity), Unity Vector (internal Unity team), Ashiba Research, Weco AI (UK), others. Repo search otherwise academic and contest entries."
+    },
+    {
+      "source": "GitHub organisation",
+      "query": "kernelize-ai",
+      "url": "https://github.com/kernelize-ai",
+      "result": "triton-tenstorrent, triton-cpu, knexus repos; last update 2026-12-20 (activity confirmed)."
+    },
+    {
+      "source": "OpenAlex",
+      "query": "works filter title.search:kernel generation, from 2025-01-01; institution type company",
+      "url": "https://api.openalex.org/works?filter=title.search:kernel%20generation,from_publication_date:2025-01-01&select=title,publication_date&per-page=5",
+      "result": "Shared daily budget exhausted after ~2 queries (rate limit). First query returned only Visa/Perplexity/Nutanix papers. Switched to arXiv."
+    },
+    {
+      "source": "SBIR.gov API",
+      "query": "inference compiler",
+      "url": "https://api.www.sbir.gov/public/api/awards?keyword=inference%20compiler&rows=50",
+      "result": "403 Forbidden. Not bypassed."
+    },
+    {
+      "source": "NSF awards API",
+      "query": "\"large language model\" inference GPU, SBIR, since 2024-01-01 (plus compiler/kernel variants)",
+      "url": "https://api.nsf.gov/services/v1/awards.json?keyword=%22large%20language%20model%22%20inference%20GPU&dateStart=01/01/2024",
+      "result": "Keyword matching loose; only relevant hit: Yotta Labs SBIR Phase I award 2527080 (2025-09-04, $296,736, Bellevue WA)."
+    },
+    {
+      "source": "NSF / Start2 STRIDE AI Efficiency Challenge",
+      "query": "teams selected 2026-10-14",
+      "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+      "result": "Nine teams: Makora (Fast Track), UCSD-Systalyze, UW SyFI Lab, Rice TRASE (p2-6), two Berkeley teams, BitRipple (networking), HPE Project SWIFT, MLCommons."
+    },
+    {
+      "source": "NSF TIP news",
+      "query": "NSF announces teams selected to accelerate efficiency gains",
+      "url": "https://www.nsf.gov/tip/updates/nsf-announces-teams-selected-accelerate-efficiency-gains-us",
+      "result": "Confirms the STRIDE selection as an NSF TIP program."
+    },
+    {
+      "source": "SEC EDGAR full-text search",
+      "query": "Form D for: Luminal, Hoid, Systalyze, Overshoot, OneTriangle, Velum, TensorZero, Neurometric, Inferact, RadixArk, Kernelize, and others",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Kernelize%22&forms=D",
+      "result": "Hit: Luminal AI, Inc. Form D 2026-10-07 (San Francisco). No hits for the others; several queries returned errors (likely rate limits). Form D coverage is thin."
+    },
+    {
+      "source": "WebSearch",
+      "query": "startup compiler run any model on any accelerator AMD NVIDIA TPU raises seed 2026",
+      "url": "",
+      "result": "Leads: Infinity (opened), Hoid (opened), ZML (Paris, excluded)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "AI compiler startup seed round 2026 \"any chip\" OR \"any accelerator\" inference kernels",
+      "url": "",
+      "result": "Leads: Attestable (Israel, excluded), Infinity, Luminal."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Kernelize Triton compiler new AI hardware startup (2 queries)",
+      "url": "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat",
+      "result": "Kernelize launch by Open Core Ventures, 2025-04-30 (opened)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Mako GPU kernel generation startup funding MakoGenerate; Makora Series A (3 queries)",
+      "url": "https://www.news.cornell.edu/stories/2025/08/mako-faculty-led-startup-based-cornell-tech-raises-85-million",
+      "result": "Makora $8.5M seed (opened). Series A reported only by Caplight (not verified). Also surfaced Not Diamond, Martian, Lemurian Labs."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Not Diamond; Martian router funding (2 queries)",
+      "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+      "result": "Not Diamond pre-seed and IBM/SAP round (opened). Martian $9M 2023 (opened); its site now presents it as an interpretability research lab."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Systalyze funding / MIT spinout (3 queries)",
+      "url": "https://boldstart.vc/companies/systalyze/",
+      "result": "Boldstart page: Boston, first check 2024-11-13 (opened). No Series A found."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Wafer / Herdora funding",
+      "url": "https://www.wing.vc/content/investing-in-wafer",
+      "result": "Wafer (formerly Herdora) $40M Series A (opened): excluded."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Inferact vLLM company seed funding valuation; RadixArk SGLang funding",
+      "url": "https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/",
+      "result": "Inferact $150M seed (opened). RadixArk reported $400M valuation led by Accel (search lead only). Also surfaced TrustedRouter."
+    },
+    {
+      "source": "WebSearch",
+      "query": "RightNow AI kernels; Fondo coverage",
+      "url": "https://fondo.com/blog/rightnow-puts-its-gpu-kernel-work-behind-an-open-model-inference-service",
+      "result": "RightNow launched an open-model inference service 2026-11-18 (opened)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "prefill decode disaggregation startup raises seed inference scheduling 2026",
+      "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+      "result": "Inco AI $45M seed (opened); Callosum (London, excluded). No US pure-play PD-disaggregation startup found besides OneTriangle (YC)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "heterogeneous routing startup; Semafor OpenRouter challenger",
+      "url": "https://semafor.com/article/10/16/2026/openrouter-challenger-closes-seed-round",
+      "result": "TrustedRouter $6M seed (opened); OpenRouter acquisition by Stripe reported (context)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Yotta Labs funding; tiny corp funding (2); TensorZero seed",
+      "url": "https://www.yottalabs.ai/post/nsf-sbir-decentralized-artificial-intelligence-os",
+      "result": "Yotta SBIR post (opened); Yotta seed size only in secondary sources (not verified). tinygrad.org opened. TensorZero $7.3M seed (lead; excluded on theme)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "numerical verification of inference across hardware startup; bit-exact inference paper; Attestable",
+      "url": "https://arxiv.org/abs/2604.22032",
+      "result": "Verification work is mostly academic (Duke SamePath, Lemurian Certunda, BitExact, ICML workshop paper); only commercial trace is Ashiba Research (solo lab) and Infinity's company-reported bit-for-bit checks."
+    },
+    {
+      "source": "WebSearch",
+      "query": "parallelism planner startup; automatic partitioning LLM startup",
+      "url": "",
+      "result": "Nothing: no standalone US parallelism/partitioning planner startup found."
+    },
+    {
+      "source": "WebSearch",
+      "query": "Neurometric; Overshoot; OneTriangle; Velum Labs; Ashiba; Unity Vector; harnets.ai; Katanemo; Nunchux",
+      "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/",
+      "result": "Neurometric $4M pre-seed (opened). Katanemo and Nunchux: nothing usable. harnets.ai: entity unclear. Unity Vector: internal team of Unity."
+    },
+    {
+      "source": "WebSearch",
+      "query": "OpenRelay $10M seed Uncork inference delivery network",
+      "url": "https://dealroom.co/news/172565-openrelay-raises-10m-seed-to-route-ai-inference-across-any-chip/",
+      "result": "OpenRelay $10M seed (opened). Also surfaced OpenInfer (VentureBeat, opened)."
+    },
+    {
+      "source": "WebSearch",
+      "query": "\"Systems for Future Intelligence\" lab University of Washington",
+      "url": "https://syfi.cs.washington.edu/people/",
+      "result": "UW SyFI Lab people and blog (opened)."
+    },
+    {
+      "source": "Company sites (browser)",
+      "query": "infinity.inc, kernelize.ai, openrelay.inc, overshoot.ai, onetriangle.ai, velum-labs.com, systalyze.com, makora.com, notdiamond.ai, withmartian.com, tinygrad.org, ashibaresearch.pages.dev, magnitude.dev",
+      "url": "https://infinity.inc",
+      "result": "Product descriptions and activity checked. hoid.ai and mako.dev did not resolve."
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Infinity Inc.",
+      "kind": "company",
+      "website": "https://infinity.inc",
+      "oneLine": "Ignition: an agent-built 'universal compiler' that generates kernels and inference libraries so any model runs on any AI chip.",
+      "foundBy": {
+        "source": "WebSearch then SiliconANGLE",
+        "query": "startup compiler run any model on any accelerator AMD NVIDIA TPU raises seed 2026",
+        "url": "https://siliconangle.com/2026/07/20/infinity-raises-15m-run-ai-inference-chipset/",
+        "signalType": "funding",
+        "signalDate": "2026-07-20",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Neutral cross-hardware compiler plus AI-generated kernels, with company-reported bit-for-bit accuracy checking across chips; Ignition announced 2026-12-17 covering 9 chips (TPU v6e, Trainium2, B300, MI300X, Tenstorrent and others)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (company_reported: careers section says roles are on-site in San Francisco)",
+        "url": "https://infinity.inc"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: USD 15M seed led by Touring Capital, with Principal VC and angels, announced 2026-07-20 (SiliconANGLE, TechCrunch); post-money ~USD 100M per press (company_reported).",
+        "url": "https://techcrunch.com/2026/07/20/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers/"
+      },
+      "founded": "2025 (TechCrunch, July 2026: 'launched last year')",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 4,
+        "novelty": 1,
+        "notes": "Closest match to 'the compiler for tokens': one toolchain, many chips, correctness checks, chip-vendor partners (d-Matrix). Founder Jeremy Nixon (ex-Google Brain, AGI House). Worries: widely covered and priced (~USD 100M post); revenue ('millions of ARR', ~26 staff) and gain-share pricing (~20% of savings) are company-reported; performance claims on non-NVIDIA chips not independently benchmarked."
+      },
+      "urls": [
+        "https://siliconangle.com/2026/07/20/infinity-raises-15m-run-ai-inference-chipset/",
+        "https://techcrunch.com/2026/07/20/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers/",
+        "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/",
+        "https://infinity.inc"
+      ]
+    },
+    {
+      "name": "Hoid Inc.",
+      "kind": "company",
+      "website": "https://runhoid.com",
+      "oneLine": "Agentic AI compiler that automatically tunes any model for any chip, starting with NVIDIA and AMD.",
+      "foundBy": {
+        "source": "WebSearch then SiliconANGLE",
+        "query": "startup compiler run any model on any accelerator AMD NVIDIA TPU raises seed 2026",
+        "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+        "signalType": "funding",
+        "signalDate": "2026-12-07",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Agent-driven compilation and kernel tuning per model and per accelerator, aimed at non-NVIDIA chips."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (company_reported; The Recursive says 'Belgrade and San Francisco-based')",
+        "url": "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: EUR 6.7M (USD 7.8M) seed led by Inovo.vc with a16z Speedrun, Triatomic and angels, announced 2026-12-07.",
+        "url": "https://therecursive.com/serbian-founded-ai-startup-hoid-raises-eur6-7m-seed-led-by-inovo-vc"
+      },
+      "founded": "2026 (June, per The Recursive)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Geography passes on company-reported SF base; engineering appears to sit partly in Belgrade, worth confirming the legal HQ."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "Founders include two ex-Tenstorrent compiler engineers (Pavle Pađin, Vladimir Zeljković) and an ex-Databricks CEO (Momčilo Mrkaić): strong founder-market fit for the non-NVIDIA compiler problem. Worries: 6 months old; '3 large enterprise deals' and expected 7-figure Q1 2027 revenue are company-reported via Forbes (not opened); stated plan to build a full-stack inference platform could drift toward provider."
+      },
+      "urls": [
+        "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+        "https://therecursive.com/serbian-founded-ai-startup-hoid-raises-eur6-7m-seed-led-by-inovo-vc",
+        "https://thenextweb.com/news/hoid-ai-compiler-7-8m-seed-inovo"
+      ]
+    },
+    {
+      "name": "Kernelize Inc.",
+      "kind": "company",
+      "website": "https://kernelize.ai",
+      "oneLine": "Triton compiler backends that let existing PyTorch/Triton models run on alternative accelerators, with continuous verification.",
+      "foundBy": {
+        "source": "WebSearch then Open Core Ventures",
+        "query": "Kernelize Triton compiler new AI hardware startup",
+        "url": "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat",
+        "signalType": "launch",
+        "signalDate": "2025-04-30",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Neutral cross-hardware compiler (Triton backends for Tenstorrent, CPU and other non-NVIDIA chips), hardware recommendation and correctness verification (Navigator product)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (Built In company profile; Greenhouse roles remote, US-preferred)",
+        "url": "https://builtin.com/company/kernelize"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "company_reported: launched and backed by Open Core Ventures (amount not disclosed). No Form D found.",
+        "url": "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Founder/CTO Simon Waters previously led AMD's Triton team; open-source-first approach is the most genuinely neutral layer found (GitHub active to 2026-12-20; Tenstorrent partnership). Worries: very small (Built In lists 4 employees), funding undisclosed, open-core monetisation unproven; depends on Triton remaining the portable kernel layer."
+      },
+      "urls": [
+        "https://kernelize.ai",
+        "https://opencoreventures.com/insights/kernelize-inc-launches-to-bridge-the-cuda-moat",
+        "https://builtin.com/company/kernelize",
+        "https://github.com/kernelize-ai",
+        "https://job-boards.greenhouse.io/kernelize"
+      ]
+    },
+    {
+      "name": "OpenRelay",
+      "kind": "company",
+      "website": "https://www.openrelay.inc",
+      "oneLine": "Inference delivery network that routes each request to the cheapest accelerator (NVIDIA, TPU, Trainium, AMD, spare capacity) meeting latency targets.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "router / inference optimization (Algolia)",
+        "url": "https://www.ycombinator.com/companies/openrelay",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Router that schedules each request onto the cheapest heterogeneous hardware that meets latency targets."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/openrelay"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: USD 10M seed led by Uncork with Eniac and Standard Capital (Dealroom news, 2026-11-13). YC S26.",
+        "url": "https://dealroom.co/news/172565-openrelay-raises-10m-seed-to-route-ai-inference-across-any-chip/"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 2,
+        "notes": "The only US 'router for tokens' that routes across hardware types, not just models. Founders Jaden Wang (ex-Voltage Park, TensorDock) and Prashant Patel (Amazon Bedrock founding team, Voltage Park). ~USD 10M annualised revenue within 5 months is company-reported (arr.club). Worry: it sells an inference API and GPU VMs (formerly VectorLay), so it may be a reseller/neocloud rather than neutral software."
+      },
+      "urls": [
+        "https://www.openrelay.inc",
+        "https://www.ycombinator.com/companies/openrelay",
+        "https://dealroom.co/news/172565-openrelay-raises-10m-seed-to-route-ai-inference-across-any-chip/",
+        "https://www.arr.club/signal/openrelay-reached-10m-annualized-revenue-in-under-five-months-raising-10m-seed"
+      ]
+    },
+    {
+      "name": "RightNow",
+      "kind": "company",
+      "website": "https://www.rightnowai.co",
+      "oneLine": "Agent that optimises any Hugging Face model down to the GPU kernel and checks outputs match the stock engine.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "GPU kernel (Algolia)",
+        "url": "https://www.ycombinator.com/companies/rightnow",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "AI-generated kernels with output-equivalence checks (open-source AutoKernel, arXiv 2603.21331; AutoMegaKernel, 2606.09682)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/rightnow"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F26 (standard YC investment); no priced round found.",
+        "url": "https://www.ycombinator.com/companies/rightnow"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Founders Jaber Jaber and Osama Jaber; real open-source and paper trail in kernel agents. Worry: on 2026-11-18 it launched an open-model inference service (Fondo), the same drift toward being an inference provider seen at Wafer and Makora."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/rightnow",
+        "https://www.rightnowai.co",
+        "https://fondo.com/blog/rightnow-puts-its-gpu-kernel-work-behind-an-open-model-inference-service",
+        "https://arxiv.org/a/jaber_j_1"
+      ]
+    },
+    {
+      "name": "Overshoot",
+      "kind": "company",
+      "website": "https://overshoot.ai",
+      "oneLine": "Builds custom inference stacks and kernels per customer workload and hardware, paid only if the performance target is met.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference optimization (Algolia)",
+        "url": "https://www.ycombinator.com/companies/overshoot",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Per-workload, per-hardware kernel and serving-stack optimisation (e.g. custom Gemma 4 attention kernels, Oct 2026 blog)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/overshoot"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W26. Aggregators (CB Insights, not opened) report ~USD 500K seed with Pioneer Fund and Factorial: unverified.",
+        "url": "https://www.ycombinator.com/companies/overshoot"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "Founders Zakaria El hjouji (ex-Uber pricing, Meta GPU kernels) and Younes El hjouji (ex-Intel). Outcome-based pricing is interesting. Worry: reads as a services-heavy optimisation shop; unclear whether there is a reusable compiler/product layer."
+      },
+      "urls": [
+        "https://overshoot.ai",
+        "https://www.ycombinator.com/companies/overshoot"
+      ]
+    },
+    {
+      "name": "OneTriangle",
+      "kind": "company",
+      "website": "https://onetriangle.ai",
+      "oneLine": "Prefill optimisation: a small model runs prefill and hands its KV cache to a larger model for decode.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "disaggregated / inference optimization (Algolia)",
+        "url": "https://www.ycombinator.com/companies/onetriangle",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Prefill/decode disaggregation across models via KV-cache transfer (company claims ~10x lower time to first token)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/onetriangle"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26; Dealroom lists USD 125K from YC. No priced round found.",
+        "url": "https://app.dealroom.co/companies/onetriangle"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "Founders Hannah Chung (MIT, ex-Virtu) and Medha Venkatapathy (MIT); pivoted from EvalAI/TrustAI. Only US startup found working on PD-disaggregation as its core idea. Worries: very early, recent pivot, 10x TTFT claim is company-reported; KV-cache mechanism overlaps p2-6."
+      },
+      "urls": [
+        "https://onetriangle.ai",
+        "https://www.ycombinator.com/companies/onetriangle",
+        "https://app.dealroom.co/companies/onetriangle"
+      ]
+    },
+    {
+      "name": "Systalyze",
+      "kind": "company",
+      "website": "https://systalyze.com",
+      "oneLine": "MIT CSAIL spinout offering real-time performance intelligence that tunes training and inference to model, hardware and traffic.",
+      "foundBy": {
+        "source": "NSF/Start2 STRIDE AI Efficiency Challenge",
+        "query": "teams selected",
+        "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+        "signalType": "grant",
+        "signalDate": "2026-10-14",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Automatic parallelism/configuration tuning and GPU-utilisation analysis for inference (closest thing found to a partitioning/parallelism planner)."
+      },
+      "hq": {
+        "value": "Boston, MA, US (Boldstart portfolio page)",
+        "url": "https://boldstart.vc/companies/systalyze/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "company_reported (investor page): inception round with GV, Boldstart and E14; Boldstart first check 2024-11-13. No Series A found (Caplight lists a seed 2024-10-22, not opened in full).",
+        "url": "https://boldstart.vc/companies/systalyze/"
+      },
+      "founded": "2024",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "Founder Manya Ghobadi (MIT professor, networking/systems for ML). STRIDE selection (UCSD-Systalyze team) is an external validation. Worries: also runs a public inference API (provider drift); 'founded' year inferred from first funding; tier-one investors already in."
+      },
+      "urls": [
+        "https://systalyze.com",
+        "https://boldstart.vc/companies/systalyze/",
+        "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/"
+      ]
+    },
+    {
+      "name": "Not Diamond",
+      "kind": "company",
+      "website": "https://www.notdiamond.ai",
+      "oneLine": "Intelligent model router that picks the best, cheapest model per prompt, now focused on coding agents.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "Mako GPU kernel generation startup funding MakoGenerate (incidental) then company blog",
+        "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+        "signalType": "launch",
+        "signalDate": "2024-07-30",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Router sending each request to the cheapest model that meets quality (model-level, not hardware-level, routing)."
+      },
+      "hq": {
+        "value": "San Francisco, CA and New York, NY, US (company_reported: 'offices in SF and NY')",
+        "url": "https://notdiamond.notion.site/Not-Diamond-open-roles-10ec0792ca6e8027a809cc19b420284e"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "company_reported: USD 2.3M pre-seed led by Defy at launch (2024-07-30); later strategic investment from IBM Ventures and SAP.iO (2025, amount undisclosed). No priced Series A found.",
+        "url": "https://www.ibm.com/think/insights/why-ibm-ventures-invested-in-not-diamond"
+      },
+      "founded": "2023 (first visible: notdiamond-0001 blog post, Dec 2023)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 1,
+        "notes": "Active (blog post 2026-12-21; 'Not Diamond Code' for coding agents, Aug 2026). Founders Tomás Hernando Kofman, Tze-Yang Tung, Jeffrey Akiki. Worries: routes between model APIs, not hardware; crowded with gateways; well known (IBM, SAP, AWS Marketplace)."
+      },
+      "urls": [
+        "https://www.notdiamond.ai/blog",
+        "https://www.notdiamond.ai/blog/launching-not-diamond",
+        "https://www.ibm.com/think/insights/why-ibm-ventures-invested-in-not-diamond",
+        "https://notdiamond.notion.site/Not-Diamond-open-roles-10ec0792ca6e8027a809cc19b420284e"
+      ]
+    },
+    {
+      "name": "Neurometric",
+      "kind": "company",
+      "website": "https://neurometric.ai",
+      "oneLine": "Automated 'token engineering' platform that routes each agent call to the cheapest model meeting an accuracy bar.",
+      "foundBy": {
+        "source": "WebSearch then AlleyWatch",
+        "query": "Neurometric token engineering",
+        "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/",
+        "signalType": "funding",
+        "signalDate": "2026-06",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Cost-aware model routing plus automatic small-model substitution (Auto-SLM) for agent workloads."
+      },
+      "hq": {
+        "value": "New York, NY, US (AlleyWatch)",
+        "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/"
+      },
+      "stage": {
+        "value": "pre-seed",
+        "evidence": "verified: USD 4M pre-seed (Betaworks, ex/ante, Everywhere and others), reported June 2026.",
+        "url": "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "CEO Rob May (serial founder/investor). Worry: model-level routing for agents; little hardware awareness; overlaps generic LLM-cost tooling."
+      },
+      "urls": [
+        "https://alleywatch.com/2026/06/neurometric-token-engineering-agentic-ai-cost-optimization-model-routing-automation-platform-rob-may/"
+      ]
+    },
+    {
+      "name": "Yotta Labs",
+      "kind": "company",
+      "website": "https://www.yottalabs.ai",
+      "oneLine": "Orchestration OS that schedules AI workloads across geo-distributed, heterogeneous GPUs and silicon.",
+      "foundBy": {
+        "source": "NSF awards API",
+        "query": "\"large language model\" inference GPU SBIR since 2024",
+        "url": "https://www.yottalabs.ai/post/nsf-sbir-decentralized-artificial-intelligence-os",
+        "signalType": "grant",
+        "signalDate": "2025-09-04",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Scheduling and placement of inference across mixed hardware and clouds (multi-silicon orchestration blog, Feb 2026)."
+      },
+      "hq": {
+        "value": "Bellevue, WA, US (NSF award record; press release datelined Palo Alto)",
+        "url": "https://www.yottalabs.ai/post/nsf-sbir-decentralized-artificial-intelligence-os"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "verified: NSF SBIR Phase I award 2527080, USD 296,736, start 2025-09-04 (grant, not equity). Secondary sources report a USD 3.5-3.8M seed with crypto-linked investors: not verified. No Series A found.",
+        "url": "https://www.yottalabs.ai/post/nsf-sbir-decentralized-artificial-intelligence-os"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": "Recency passes on SBIR award (2025) and Feb 2026 product blog; founding year not found."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 3,
+        "notes": "PI Da Li. SBIR is an early, under-covered signal. Worries: 'decentralized' framing and crypto-linked investors (unverified) may mean a compute marketplace rather than a token router; a Dublin Built In listing suggests a non-US presence to check."
+      },
+      "urls": [
+        "https://www.yottalabs.ai/post/nsf-sbir-decentralized-artificial-intelligence-os",
+        "https://www.yottalabs.ai/post/multi-cloud-multi-silicon-orchestration"
+      ]
+    },
+    {
+      "name": "Velum Labs",
+      "kind": "company",
+      "website": "https://www.velum-labs.com",
+      "oneLine": "Self-hosted inference control plane with portable, composable KV cache and resumable inference in your own cloud.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference engine (Algolia)",
+        "url": "https://ycombinator.com/companies/velum-labs",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Inference scheduling/control plane; core mechanism is KV-cache portability (p2-6)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://ycombinator.com/companies/velum-labs"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W26; no priced round found.",
+        "url": "https://ycombinator.com/companies/velum-labs"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 3,
+        "notes": "Waitlist stage; pivoted from a data-quality product. Better scored under p2-6 (KV cache / agent state)."
+      },
+      "urls": [
+        "https://www.velum-labs.com",
+        "https://ycombinator.com/companies/velum-labs"
+      ]
+    },
+    {
+      "name": "Magnitude",
+      "kind": "company",
+      "website": "https://magnitude.dev",
+      "oneLine": "Open-source engine running large open models on hardware you own by spreading weights across GPU, RAM and SSD.",
+      "foundBy": {
+        "source": "Hacker News",
+        "query": "Launch HN inference engine any hardware",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "signalType": "launch",
+        "signalDate": "2026-09-30",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Hardware-portable inference engine and memory-tier partitioning across Apple, NVIDIA, AMD and Intel."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/magnitude"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S25; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/magnitude"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Local/on-prem engine, not a data-centre compiler or router; weak commercial signal so far."
+      },
+      "urls": [
+        "https://magnitude.dev",
+        "https://github.com/magnitudedev/magnitude",
+        "https://www.ycombinator.com/companies/magnitude"
+      ]
+    },
+    {
+      "name": "dari.dev",
+      "kind": "company",
+      "website": "https://dari.dev",
+      "oneLine": "Routing layer for AI agents.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "router (Algolia)",
+        "url": "https://www.ycombinator.com/companies/daridev",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Request routing across models for agent workloads."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/daridev"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F25; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/daridev"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Thin public detail; model routing only. Worry: indistinguishable from gateways."
+      },
+      "urls": [
+        "https://dari.dev",
+        "https://www.ycombinator.com/companies/daridev"
+      ]
+    },
+    {
+      "name": "SF Tensor",
+      "kind": "company",
+      "website": "https://www.ycombinator.com/companies/sf-tensor",
+      "oneLine": "Infrastructure for AI labs: finds the cheapest GPUs across clouds and automatically optimises kernels.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "AMD GPU / CUDA (Algolia)",
+        "url": "https://www.ycombinator.com/companies/sf-tensor",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Automatic kernel optimisation plus cheapest-hardware placement, but focused on training."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/sf-tensor"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F25; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/sf-tensor"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Koska brothers. Training-side, so off the token-flow centre of the thesis."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/sf-tensor"
+      ]
+    },
+    {
+      "name": "ByteAsk",
+      "kind": "company",
+      "website": "https://byteask.ai",
+      "oneLine": "Software factory (agent) for high-performance C, C++ and CUDA code.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "CUDA (Algolia)",
+        "url": "https://www.ycombinator.com/companies/byteask",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "AI-generated performance code including CUDA kernels; not inference-specific."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/byteask"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F26; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/byteask"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "eligible",
+        "reason": ""
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "General HPC code agent; weak tie to token flow."
+      },
+      "urls": [
+        "https://byteask.ai",
+        "https://www.ycombinator.com/companies/byteask"
+      ]
+    },
+    {
+      "name": "Makora (formerly Mako)",
+      "kind": "company",
+      "website": "https://www.makora.com",
+      "oneLine": "AI-generated GPU kernels across NVIDIA, AMD, TPU v7 and Trainium2; now also markets a fast inference service.",
+      "foundBy": {
+        "source": "WebSearch then Cornell Chronicle",
+        "query": "Mako GPU kernel generation startup funding MakoGenerate",
+        "url": "https://www.news.cornell.edu/stories/2025/08/mako-faculty-led-startup-based-cornell-tech-raises-85-million",
+        "signalType": "funding",
+        "signalDate": "2025-08-25",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Automatic kernel generation and tuning across accelerators (arXiv 2602.11000)."
+      },
+      "hq": {
+        "value": "New York, NY, US (Cornell Tech; Cornell Chronicle)",
+        "url": "https://www.news.cornell.edu/stories/2025/08/mako-faculty-led-startup-based-cornell-tech-raises-85-million"
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "verified: USD 8.5M seed led by M13 (2025-08-25). Caplight reports a Series A on 2026-06-29 with conflicting amounts/leads: not verified and not on Makora's blog. NSF STRIDE Fast Track award (2026-10-14) is a grant.",
+        "url": "https://www.makora.com/blog/makora-wins-multi-million-dollar-nsf-grant"
+      },
+      "founded": "2024 (inferred; seed 2025)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Unknown stage with evidence of a later round (unverified Series A report); also now markets itself as an inference provider."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 1,
+        "notes": "Co-founders Waleed Atallah and Mohamed Abdelfattah (Cornell). Strong technical fit, but likely already Series A and drifting toward provider (claims #1 output speed)."
+      },
+      "urls": [
+        "https://www.makora.com",
+        "https://www.makora.com/blog",
+        "https://www.makora.com/blog/makora-wins-multi-million-dollar-nsf-grant",
+        "https://www.news.cornell.edu/stories/2025/08/mako-faculty-led-startup-based-cornell-tech-raises-85-million"
+      ]
+    },
+    {
+      "name": "Inco AI",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Autonomous optimisation agents that continuously retune serving stacks, quantisation and placement in live inference traffic.",
+      "foundBy": {
+        "source": "WebSearch then SiliconANGLE",
+        "query": "prefill decode disaggregation startup raises seed inference scheduling 2026",
+        "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/",
+        "signalType": "funding",
+        "signalDate": "2026-12-08",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Agent-driven system-level optimisation from hardware to request orchestration; DFlash speculative decoding."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: USD 45M seed led by B Capital, E14 and Tectonic (SiliconANGLE, 2026-12-08). Seed above USD 20M: novelty capped at 1.",
+        "url": "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "HQ not found. CEO speaks of optimising 'all of our endpoints', which suggests an inference provider (excluded category) rather than neutral software."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 1,
+        "notes": "Co-founders Lucas Liebenwein (CEO) and Zhijian Liu. Large seed; likely a provider with an optimisation engine."
+      },
+      "urls": [
+        "https://siliconangle.com/2026/12/08/inco-ai-raises-30m-to-automate-ai-inference-optimization-at-scale/"
+      ]
+    },
+    {
+      "name": "TrustedRouter",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Model router (OpenRouter-style) with confidential computing for private requests.",
+      "foundBy": {
+        "source": "WebSearch then Semafor",
+        "query": "Semafor OpenRouter challenger",
+        "url": "https://semafor.com/article/10/16/2026/openrouter-challenger-closes-seed-round",
+        "signalType": "funding",
+        "signalDate": "2026-10-16",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Request routing across model providers with confidential-compute guarantees."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: USD 1.25M (Axios, 2026-08-31), then USD 6M seed led by Sierra (Semafor, 2026-10-16).",
+        "url": "https://semafor.com/article/10/16/2026/openrouter-challenger-closes-seed-round"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "HQ not found; business looks close to an inference API reseller (negative)."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "CEO Joseph Perla. Routing is hot (Stripe agreed to buy OpenRouter), but this is model-API brokerage, not hardware-aware routing."
+      },
+      "urls": [
+        "https://axios.com/2026/08/31/exclusive-ai-startup-trustedrouter-raises-125-million",
+        "https://semafor.com/article/10/16/2026/openrouter-challenger-closes-seed-round"
+      ]
+    },
+    {
+      "name": "RunAnywhere",
+      "kind": "company",
+      "website": "https://www.ycombinator.com/companies/runanywhere",
+      "oneLine": "Inference engines and kernels across chips (trnRT for Trainium, on-device SDKs), sold through its own API.",
+      "foundBy": {
+        "source": "Y Combinator directory and Hacker News",
+        "query": "inference optimization (Algolia); Launch HN",
+        "url": "https://www.ycombinator.com/companies/runanywhere",
+        "signalType": "launch",
+        "signalDate": "2026-11-17",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Cross-hardware inference runtimes (Trainium runtime TrnRT, HN 2026-11-17)."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/runanywhere"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W26; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/runanywhere"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Sells inference through its own 'Wally' API: may be an inference provider (excluded category). Needs a call on product vs. provider."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 2,
+        "notes": "Interesting Trainium work; YC one-liner 'Inference research at the frontier' reads like a provider/neolab."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/runanywhere"
+      ]
+    },
+    {
+      "name": "Tiny Corp (tinygrad)",
+      "kind": "company",
+      "website": "https://tinygrad.org",
+      "oneLine": "tinygrad, a minimal cross-hardware ML framework and compiler; also sells tinybox AMD/NVIDIA machines.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "tiny corp funding (2 queries)",
+        "url": "https://tinygrad.org",
+        "signalType": "open-source",
+        "signalDate": "2022-11-05",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Neutral compiler targeting many backends (AMD, NVIDIA, Apple, Qualcomm and others)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 5.1M raised 2023-05-24 (Wikipedia, George Hotz article). No later round found.",
+        "url": "https://en.wikipedia.org/wiki/George_Hotz"
+      },
+      "founded": "2022",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "HQ (San Diego) only from aggregators. Revenue now mainly hardware (tinybox); founder-led company with famously idiosyncratic financing."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 0,
+        "notes": "Very well known; included for completeness."
+      },
+      "urls": [
+        "https://tinygrad.org",
+        "https://en.wikipedia.org/wiki/George_Hotz"
+      ]
+    },
+    {
+      "name": "Ashiba Research",
+      "kind": "team",
+      "website": "https://ashibaresearch.pages.dev",
+      "oneLine": "Solo research lab on numerical-correctness contracts for kernels across silicon; offers an ashiba-verify tool and services.",
+      "foundBy": {
+        "source": "arXiv / awesome-kernel-agent",
+        "query": "kernel generation LLM GPU",
+        "url": "https://arxiv.org/abs/2604.22032",
+        "signalType": "paper",
+        "signalDate": "2026-04-23",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Verification of numerical correctness of kernels across hardware (Kernel Contracts)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "No funding found; site offers services and a tool (commercialisation hint).",
+        "url": "https://ashibaresearch.pages.dev/services.html"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team to watch, not a verified company; location unknown; offerings on the site keep shifting."
+      },
+      "firstLook": {
+        "thesisFit": 2,
+        "novelty": 4,
+        "notes": "Researcher Cooper Veit. The only commercial-leaning trace of the 'verification' mechanism found. Very early; may never become a company."
+      },
+      "urls": [
+        "https://arxiv.org/abs/2604.22032",
+        "https://ashibaresearch.pages.dev/",
+        "https://ashibaresearch.pages.dev/services.html"
+      ]
+    },
+    {
+      "name": "UW SyFI Lab (Systems for Future Intelligence)",
+      "kind": "team",
+      "website": "https://syfi.cs.washington.edu",
+      "oneLine": "University of Washington systems lab building cross-vendor megakernels (VibeSys) and silent-error diagnosis for LLM inference.",
+      "foundBy": {
+        "source": "NSF/Start2 STRIDE AI Efficiency Challenge",
+        "query": "teams selected",
+        "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+        "signalType": "grant",
+        "signalDate": "2026-10-14",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "AI-generated megakernels across NVIDIA, AMD and AWS Trainium (VibeSys blogs 2026-11-04 and 2026-11-30) plus numerical silent-error diagnosis (Ekka, ICML 2026)."
+      },
+      "hq": {
+        "value": "Seattle, WA, US (University of Washington)",
+        "url": "https://syfi.cs.washington.edu/people/"
+      },
+      "stage": {
+        "value": "grant-only",
+        "evidence": "Selected for NSF TIP / Start2 STRIDE AI Efficiency Challenge (2026-10-14). No company found.",
+        "url": "https://www.nsf.gov/tip/updates/nsf-announces-teams-selected-accelerate-efficiency-gains-us"
+      },
+      "founded": "n/a (lab)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Team to watch: no company. Commercialisation signal is the NSF TIP STRIDE selection (translational program); no stated spinout plan found."
+      },
+      "firstLook": {
+        "thesisFit": 3,
+        "novelty": 3,
+        "notes": "Directors Baris Kasikci and Stephanie Wang; affiliated Luis Ceze, Arvind Krishnamurthy, Simon Peter, Banghua Zhu. Covers three p2-5 mechanisms at once (kernels, cross-vendor portability, correctness). Watch for a spinout."
+      },
+      "urls": [
+        "https://syfi.cs.washington.edu",
+        "https://syfi.cs.washington.edu/people/",
+        "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/"
+      ]
+    },
+    {
+      "name": "Ambral",
+      "kind": "company",
+      "website": "https://www.ycombinator.com/companies/ambral",
+      "oneLine": "Evaluate, fine-tune and serve AI models on your workloads, moving tasks to cheaper models that meet quality.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference cost / router (Algolia)",
+        "url": "https://www.ycombinator.com/companies/ambral",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Routing work to the cheapest adequate (often fine-tuned) model."
+      },
+      "hq": {
+        "value": "New York, NY, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/ambral"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S25; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/ambral"
+      },
+      "founded": "2025",
+      "gate": {
+        "theme": "unknown",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Theme fit uncertain: may be a generic eval/fine-tune/serve platform (generic MLOps is a negative) with routing as a feature."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Not stretched into the theme; needs a product look."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/ambral"
+      ]
+    },
+    {
+      "name": "Conifer",
+      "kind": "company",
+      "website": "https://www.ycombinator.com/companies/conifer",
+      "oneLine": "'Intelligent decisions for critical AI operations': an AI gateway with cost-weighted model routing.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "router (Algolia)",
+        "url": "https://www.ycombinator.com/companies/conifer",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Cost-aware model routing inside a gateway."
+      },
+      "hq": {
+        "value": "Princeton, NJ, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/conifer"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/conifer"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "unknown",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Theme fit uncertain: gateway products sit close to the generic-MLOps negative."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Little public detail."
+      },
+      "urls": [
+        "https://www.ycombinator.com/companies/conifer"
+      ]
+    },
+    {
+      "name": "RouterPlus",
+      "kind": "company",
+      "website": "https://routerplus.com",
+      "oneLine": "Marketplace for AI inference where providers compete: the right model at the best price.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "router (Algolia)",
+        "url": "https://www.ycombinator.com/companies/routerplus",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Price-based routing across inference providers."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/routerplus"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F26; no priced round found.",
+        "url": "https://www.ycombinator.com/companies/routerplus"
+      },
+      "founded": "2026",
+      "gate": {
+        "theme": "unknown",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "review",
+        "reason": "Likely an inference API reseller/marketplace (negative)."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 2,
+        "notes": "Routing by price, not by hardware correctness."
+      },
+      "urls": [
+        "https://routerplus.com",
+        "https://www.ycombinator.com/companies/routerplus"
+      ]
+    },
+    {
+      "name": "OpenInfer",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Device-agnostic inference engine for running large models on edge devices and local hardware.",
+      "foundBy": {
+        "source": "WebSearch then VentureBeat",
+        "query": "OpenRelay $10M seed Uncork inference delivery network (incidental)",
+        "url": "https://venturebeat.com/business/openinfer-raises-8m-for-ai-inference-at-the-edge",
+        "signalType": "funding",
+        "signalDate": "2025-02-20",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Hardware abstraction layer for inference across edge SoCs (edge, not data-centre token flow)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "USD 8M funding (round type not stated) announced 2025-02-20; investors include Brave Capital and Gokul Rajaram.",
+        "url": "https://venturebeat.com/business/openinfer-raises-8m-for-ai-inference-at-the-edge"
+      },
+      "founded": "2024 (VentureBeat Feb 2025: founded 'six months ago')",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "review",
+        "reason": "HQ not found; activity in the last 12 months not checked; edge focus is at the edge of this theme."
+      },
+      "firstLook": {
+        "thesisFit": 1,
+        "novelty": 1,
+        "notes": "Founders Behnam Bastani and Reza Nourai (ex-Meta Reality Labs, Roblox). Found late; not researched beyond the funding article."
+      },
+      "urls": [
+        "https://venturebeat.com/business/openinfer-raises-8m-for-ai-inference-at-the-edge"
+      ]
+    },
+    {
+      "name": "Luminal",
+      "kind": "company",
+      "website": "https://luminal.com",
+      "oneLine": "ML compiler that searches for fast kernels across hardware; now also runs an inference cloud.",
+      "foundBy": {
+        "source": "Y Combinator directory / Hacker News",
+        "query": "ML compiler (Algolia); Show HN 2025-08-20",
+        "url": "https://datacenterdynamics.com/en/news/ai-cloud-startup-luminal-secures-25m-in-series-a-funding",
+        "signalType": "funding",
+        "signalDate": "2026-11-16",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Search-based cross-hardware compiler."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (Form D, 2026-10-07)",
+        "url": "https://efts.sec.gov/LATEST/search-index?q=%22Luminal%22&forms=D"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "verified: USD 25M Series A led by Standard Capital (DCD, 2026-11-16); earlier USD 5.3M seed led by Felicis (TechCrunch, 2025-11-17).",
+        "url": "https://datacenterdynamics.com/en/news/ai-cloud-startup-luminal-secures-25m-in-series-a-funding"
+      },
+      "founded": "unknown (YC S25)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Priced Series A (Nov 2026)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://datacenterdynamics.com/en/news/ai-cloud-startup-luminal-secures-25m-in-series-a-funding",
+        "https://techcrunch.com/2025/11/17/luminal-raises-5-3-million-to-build-a-better-gpu-code-framework/"
+      ]
+    },
+    {
+      "name": "Wafer (formerly Herdora)",
+      "kind": "company",
+      "website": "https://www.ycombinator.com/companies/wafer",
+      "oneLine": "'AI that makes AI fast': kernel optimisation agents, including AMD performance work.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "GPU kernel (Algolia)",
+        "url": "https://www.wing.vc/content/investing-in-wafer",
+        "signalType": "funding",
+        "signalDate": "2026-09",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "AI-generated kernels."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/wafer"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "verified: USD 40M Series A co-led by Marathon and Chemistry (Wing VC post).",
+        "url": "https://www.wing.vc/content/investing-in-wafer"
+      },
+      "founded": "unknown (YC S25)",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Priced Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.wing.vc/content/investing-in-wafer"
+      ]
+    },
+    {
+      "name": "Lemurian Labs",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Hardware-agnostic AI model compiler focused on efficiency.",
+      "foundBy": {
+        "source": "arXiv (Certunda paper affiliation) / WebSearch",
+        "query": "kernel generation LLM GPU",
+        "url": "https://siliconangle.com/2025/12/03/lemurian-labs-raises-28m-efficiency-optimized-ai-model-compiler/",
+        "signalType": "funding",
+        "signalDate": "2025-12-03",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Cross-hardware compiler; Certunda verification work."
+      },
+      "hq": {
+        "value": "Santa Clara, CA, US (SiliconANGLE)",
+        "url": "https://siliconangle.com/2025/12/03/lemurian-labs-raises-28m-efficiency-optimized-ai-model-compiler/"
+      },
+      "stage": {
+        "value": "series-a-or-later",
+        "evidence": "verified: USD 28M Series A (SiliconANGLE, 2025-12-03).",
+        "url": "https://siliconangle.com/2025/12/03/lemurian-labs-raises-28m-efficiency-optimized-ai-model-compiler/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "fail",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Priced Series A."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://siliconangle.com/2025/12/03/lemurian-labs-raises-28m-efficiency-optimized-ai-model-compiler/"
+      ]
+    },
+    {
+      "name": "Inferact",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Company commercialising vLLM.",
+      "foundBy": {
+        "source": "WebSearch then TechCrunch",
+        "query": "Inferact vLLM company seed funding valuation",
+        "url": "https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/",
+        "signalType": "funding",
+        "signalDate": "2026-01-22",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Neutral serving engine (vLLM)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: USD 150M seed at USD 800M valuation (TechCrunch, 2026-01-22).",
+        "url": "https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "vLLM is named by Primary as an incumbent; USD 150M seed is far beyond seed-stage sourcing."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/"
+      ]
+    },
+    {
+      "name": "RadixArk",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Company commercialising SGLang.",
+      "foundBy": {
+        "source": "arXiv (Detent paper affiliation 'RadixArk, Palo Alto, CA') / WebSearch",
+        "query": "RadixArk SGLang funding",
+        "url": "",
+        "signalType": "paper",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Neutral serving engine (SGLang)."
+      },
+      "hq": {
+        "value": "Palo Alto, CA, US (paper affiliation)",
+        "url": ""
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Search summaries report a USD 400M valuation round led by Accel (not opened).",
+        "url": ""
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "SGLang is named by Primary as an incumbent; reported valuation far beyond seed-stage sourcing."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Martian",
+      "kind": "company",
+      "website": "https://withmartian.com",
+      "oneLine": "Formerly an LLM router; its site now presents an interpretability research lab ('Understanding Intelligence').",
+      "foundBy": {
+        "source": "WebSearch then TechCrunch",
+        "query": "Martian router funding",
+        "url": "https://techcrunch.com/2023/11/15/martians-tool-automatically-switches-between-llms-to-reduce-costs/",
+        "signalType": "funding",
+        "signalDate": "2023-11-15",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Model routing (historical)."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "verified: USD 9M from NEA, Prosus, Carya and General Catalyst (TechCrunch, 2023-11-15).",
+        "url": "https://techcrunch.com/2023/11/15/martians-tool-automatically-switches-between-llms-to-reduce-costs/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Current site (checked 2026-12-24) is about interpretability research, not routing."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://withmartian.com",
+        "https://techcrunch.com/2023/11/15/martians-tool-automatically-switches-between-llms-to-reduce-costs/"
+      ]
+    },
+    {
+      "name": "Cumulus Labs (IonRouter)",
+      "kind": "company",
+      "website": "https://cumuluslabs.io",
+      "oneLine": "GPU cloud for inference and rentals 'from rack to token'; launched IonRouter.",
+      "foundBy": {
+        "source": "Y Combinator directory / Hacker News",
+        "query": "router; Launch HN 2026-03-12",
+        "url": "https://www.ycombinator.com/companies/cumulus-labs",
+        "signalType": "launch",
+        "signalDate": "2026-03-12",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Router on its own GPU cloud."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/cumulus-labs"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W26.",
+        "url": "https://www.ycombinator.com/companies/cumulus-labs"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "GPU cloud / inference provider (excluded category)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/cumulus-labs"
+      ]
+    },
+    {
+      "name": "isoquant",
+      "kind": "company",
+      "website": "https://isoquant.ai",
+      "oneLine": "'Neolab serving the fastest inference for consumer AI'.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference (Algolia)",
+        "url": "https://www.ycombinator.com/companies/isoquant",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Fast inference serving."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/isoquant"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F26.",
+        "url": "https://www.ycombinator.com/companies/isoquant"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Inference provider (excluded category)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://isoquant.ai/"
+      ]
+    },
+    {
+      "name": "Orchestra",
+      "kind": "company",
+      "website": "https://orchestra.ai",
+      "oneLine": "'Self-optimizing neocloud that cuts LLM costs by 100x'.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference cost (Algolia)",
+        "url": "https://www.ycombinator.com/companies/orchestra",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Self-optimising serving on its own cloud."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/orchestra"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26.",
+        "url": "https://www.ycombinator.com/companies/orchestra"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Neocloud / inference provider (excluded category)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://orchestra.ai/"
+      ]
+    },
+    {
+      "name": "Callosum",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Orchestrates AI workloads across different chips.",
+      "foundBy": {
+        "source": "WebSearch then Fortune",
+        "query": "prefill decode disaggregation startup raises seed inference scheduling 2026",
+        "url": "https://fortune.com/2026/02/26/startup-callosum-cambridge-trained-neuroscientists-raises-10-million-venture-funding-orchestrate-ai-workloads-different-chips/",
+        "signalType": "funding",
+        "signalDate": "2026-02-26",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Heterogeneous-hardware workload orchestration."
+      },
+      "hq": {
+        "value": "London, UK (Fortune)",
+        "url": "https://fortune.com/2026/02/26/startup-callosum-cambridge-trained-neuroscientists-raises-10-million-venture-funding-orchestrate-ai-workloads-different-chips/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 10M (Fortune, 2026-02-26).",
+        "url": "https://fortune.com/2026/02/26/startup-callosum-cambridge-trained-neuroscientists-raises-10-million-venture-funding-orchestrate-ai-workloads-different-chips/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ (London)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://fortune.com/2026/02/26/startup-callosum-cambridge-trained-neuroscientists-raises-10-million-venture-funding-orchestrate-ai-workloads-different-chips/"
+      ]
+    },
+    {
+      "name": "ZML",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Runs LLMs on any chip (NVIDIA, AMD, TPU, Trainium) with one inference stack.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "startup compiler run any model on any accelerator AMD NVIDIA TPU raises seed 2026",
+        "url": "https://dealroom.co/news/137921-zml-raises-20m-to-run-llms-on-any-chip/",
+        "signalType": "funding",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Cross-hardware inference stack."
+      },
+      "hq": {
+        "value": "Paris, France (Dealroom; search lead)",
+        "url": "https://dealroom.co/news/137921-zml-raises-20m-to-run-llms-on-any-chip/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 20M reported (Dealroom headline).",
+        "url": "https://dealroom.co/news/137921-zml-raises-20m-to-run-llms-on-any-chip/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ (Paris)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://dealroom.co/news/137921-zml-raises-20m-to-run-llms-on-any-chip/"
+      ]
+    },
+    {
+      "name": "Attestable",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Verifiable (zero-knowledge) inference: proofs that a given model produced a given output.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "AI compiler startup seed round 2026 any chip / verifiable inference",
+        "url": "https://thesaasnews.com/news/attestable-raises-20m-seed",
+        "signalType": "funding",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Verification of inference outputs."
+      },
+      "hq": {
+        "value": "Israel (search lead and Dealroom)",
+        "url": "https://dealroom.co/companies/attestable/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 20M seed reported.",
+        "url": "https://thesaasnews.com/news/attestable-raises-20m-seed"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ (Israel)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://thesaasnews.com/news/attestable-raises-20m-seed"
+      ]
+    },
+    {
+      "name": "Expanse",
+      "kind": "company",
+      "website": "",
+      "oneLine": "'Twice the work from the GPUs you already own'.",
+      "foundBy": {
+        "source": "Y Combinator directory / Hacker News",
+        "query": "GPU (Algolia); Launch HN",
+        "url": "https://www.ycombinator.com/companies/expanse",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "GPU utilisation/scheduling."
+      },
+      "hq": {
+        "value": "London, UK (YC profile)",
+        "url": "https://www.ycombinator.com/companies/expanse"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC Spring 2026.",
+        "url": "https://www.ycombinator.com/companies/expanse"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ (London)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/expanse"
+      ]
+    },
+    {
+      "name": "RunLocal",
+      "kind": "company",
+      "website": "",
+      "oneLine": "AI agent that optimises inference for embedded compute such as Jetson.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference optimization (Algolia)",
+        "url": "https://www.ycombinator.com/companies",
+        "signalType": "accelerator",
+        "signalDate": "2024",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Automated inference optimisation for edge hardware."
+      },
+      "hq": {
+        "value": "London, UK (YC directory)",
+        "url": "https://www.ycombinator.com/companies"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S24.",
+        "url": "https://www.ycombinator.com/companies"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "unknown",
+        "status": "excluded",
+        "reason": "Foreign HQ (London)."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": ".Wave",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Inference for real-time AI.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "inference engine (Algolia)",
+        "url": "https://www.ycombinator.com/companies/dotwave",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Low-latency inference."
+      },
+      "hq": {
+        "value": "Paris, France (YC profile)",
+        "url": "https://www.ycombinator.com/companies/dotwave"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W25.",
+        "url": "https://www.ycombinator.com/companies/dotwave"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "fail",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Foreign HQ (Paris)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/dotwave"
+      ]
+    },
+    {
+      "name": "TensorZero",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Open-source LLM gateway, observability and optimisation stack.",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "TensorZero seed funding LLM gateway optimization New York",
+        "url": "https://firstmark.com/story/tensorzero-nabs-7-3m-seed-to-solve-the-messy-world-of-enterprise-llm-development/",
+        "signalType": "funding",
+        "signalDate": "2025-08",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Gateway with model selection."
+      },
+      "hq": {
+        "value": "New York, NY, US (AlleyWatch, search lead)",
+        "url": "https://alleywatch.com/2025/08/tensorzero-open-source-llm-stack-gateway-observability-ai-infrastructure-platform-gabriel-bianconi/"
+      },
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 7.3M seed led by FirstMark (Aug 2025).",
+        "url": "https://firstmark.com/story/tensorzero-nabs-7-3m-seed-to-solve-the-messy-world-of-enterprise-llm-development/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Generic LLMOps/gateway (negative), not hardware-aware compilation or routing."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://firstmark.com/story/tensorzero-nabs-7-3m-seed-to-solve-the-messy-world-of-enterprise-llm-development/"
+      ]
+    },
+    {
+      "name": "Weave",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Engineering analytics: models to observe and route token spend for engineering teams.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "router (Algolia)",
+        "url": "https://www.ycombinator.com/companies/weave-3",
+        "signalType": "accelerator",
+        "signalDate": "2025",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Token-spend routing feature."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/weave-3"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W25.",
+        "url": "https://www.ycombinator.com/companies/weave-3"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Engineering analytics product; routing is a side feature."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/weave-3"
+      ]
+    },
+    {
+      "name": "Codag",
+      "kind": "company",
+      "website": "",
+      "oneLine": "AI gateway for cheaper, faster, permissioned agents.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "CUDA / router (Algolia)",
+        "url": "https://www.ycombinator.com/companies/codag",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Gateway."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/codag"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26.",
+        "url": "https://www.ycombinator.com/companies/codag"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Generic agent gateway (negative)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/codag"
+      ]
+    },
+    {
+      "name": "Chamber",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Infra layer that makes fragmented GPU resources feel like one pool (GPU operations).",
+      "foundBy": {
+        "source": "Y Combinator directory / Hacker News",
+        "query": "GPU (Algolia); Launch HN",
+        "url": "https://www.ycombinator.com/companies/chamber",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "GPU cluster operations."
+      },
+      "hq": {
+        "value": "Seattle, WA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/chamber"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC W26.",
+        "url": "https://www.ycombinator.com/companies/chamber"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "GPU-ops/cluster management, not token compilation or routing; may suit another theme."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/chamber"
+      ]
+    },
+    {
+      "name": "Nodus Compute",
+      "kind": "company",
+      "website": "",
+      "oneLine": "'Maximize the AI you get from your infrastructure': GPU virtualisation.",
+      "foundBy": {
+        "source": "Y Combinator directory",
+        "query": "GPU utilization (Algolia)",
+        "url": "https://www.ycombinator.com/companies/nodus-compute",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "GPU virtualisation."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/nodus-compute"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC F26.",
+        "url": "https://www.ycombinator.com/companies/nodus-compute"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "GPU virtualisation, outside p2-5 mechanisms."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/nodus-compute"
+      ]
+    },
+    {
+      "name": "Touchmark",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Market for future inference capacity.",
+      "foundBy": {
+        "source": "Y Combinator directory (batch sweep)",
+        "query": "inference",
+        "url": "https://www.ycombinator.com/companies/touchmark",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-8",
+        "fit": "adjacent",
+        "mechanism": "Compute capacity market."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/touchmark"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26.",
+        "url": "https://www.ycombinator.com/companies/touchmark"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Belongs to p2-8 (compute markets/finance), not p2-5."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/touchmark"
+      ]
+    },
+    {
+      "name": "Stoa",
+      "kind": "company",
+      "website": "",
+      "oneLine": "'The market behind AI hardware'.",
+      "foundBy": {
+        "source": "Y Combinator directory / Hacker News",
+        "query": "GPU",
+        "url": "https://www.ycombinator.com/companies/stoa",
+        "signalType": "accelerator",
+        "signalDate": "2026",
+        "precision": "year"
+      },
+      "themeFit": {
+        "themeId": "p2-8",
+        "fit": "adjacent",
+        "mechanism": "Hardware market."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/stoa"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26.",
+        "url": "https://www.ycombinator.com/companies/stoa"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Belongs to p2-8, not p2-5."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/stoa"
+      ]
+    },
+    {
+      "name": "Tokenless",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Finds flaws in RL environments and evals (pivoted away from token cost).",
+      "foundBy": {
+        "source": "Hacker News",
+        "query": "Launch HN 2026-07-29",
+        "url": "https://www.ycombinator.com/companies/tokenless",
+        "signalType": "launch",
+        "signalDate": "2026-07-29",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "None current."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (YC profile)",
+        "url": "https://www.ycombinator.com/companies/tokenless"
+      },
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26.",
+        "url": "https://www.ycombinator.com/companies/tokenless"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "pass",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Pivoted to RL evals."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://www.ycombinator.com/companies/tokenless"
+      ]
+    },
+    {
+      "name": "Speko",
+      "kind": "company",
+      "website": "https://speko.ai",
+      "oneLine": "'OpenRouter for voice AI'.",
+      "foundBy": {
+        "source": "Hacker News",
+        "query": "Launch HN router",
+        "url": "https://speko.ai/",
+        "signalType": "launch",
+        "signalDate": "2026-08-17",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "adjacent",
+        "mechanism": "Voice-model API routing."
+      },
+      "hq": null,
+      "stage": {
+        "value": "undisclosed",
+        "evidence": "YC S26.",
+        "url": "https://speko.ai/"
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "Voice API aggregator/reseller (negative)."
+      },
+      "firstLook": null,
+      "urls": [
+        "https://speko.ai/"
+      ]
+    },
+    {
+      "name": "Gimlet Labs",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Heterogeneous inference and kernel work (arXiv 2612.15895).",
+      "foundBy": {
+        "source": "arXiv",
+        "query": "kernel generation LLM GPU",
+        "url": "https://arxiv.org/search/?query=kernel+generation+LLM+GPU&searchtype=all&abstracts=show&order=-announced_date_first&size=100",
+        "signalType": "paper",
+        "signalDate": "2026-12",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "Cross-hardware inference."
+      },
+      "hq": {
+        "value": "San Francisco, CA, US (paper affiliation)",
+        "url": ""
+      },
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched: on Compute 100.",
+        "url": ""
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "pass",
+        "stage": "unknown",
+        "portfolio": "fail",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "On the Compute 100 and named as a negative in Primary's article."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Standard Kernel",
+      "kind": "company",
+      "website": "",
+      "oneLine": "AI-generated GPU kernels.",
+      "foundBy": {
+        "source": "Primary article / Compute 100",
+        "query": "negatives list",
+        "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups",
+        "signalType": "other",
+        "signalDate": "2026-11-09",
+        "precision": "day"
+      },
+      "themeFit": {
+        "themeId": "p2-5",
+        "fit": "direct",
+        "mechanism": "AI-generated kernels."
+      },
+      "hq": null,
+      "stage": {
+        "value": "unknown",
+        "evidence": "Not researched: on Compute 100.",
+        "url": ""
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "pass",
+        "geography": "unknown",
+        "stage": "unknown",
+        "portfolio": "fail",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "On the Compute 100 and named as a negative in Primary's article."
+      },
+      "firstLook": null,
+      "urls": []
+    },
+    {
+      "name": "Tensormesh",
+      "kind": "company",
+      "website": "",
+      "oneLine": "Company behind LMCache (KV-cache layer for inference engines).",
+      "foundBy": {
+        "source": "WebSearch",
+        "query": "prefill decode disaggregation / KV cache startups",
+        "url": "",
+        "signalType": "funding",
+        "signalDate": "2026-05",
+        "precision": "month"
+      },
+      "themeFit": {
+        "themeId": "p2-6",
+        "fit": "adjacent",
+        "mechanism": "KV-cache sharing and offload."
+      },
+      "hq": null,
+      "stage": {
+        "value": "seed",
+        "evidence": "USD 20M seed extension reported by Axios (May 2026; search lead, not opened).",
+        "url": ""
+      },
+      "founded": "unknown",
+      "gate": {
+        "theme": "fail",
+        "geography": "unknown",
+        "stage": "pass",
+        "portfolio": "pass",
+        "recency": "pass",
+        "status": "excluded",
+        "reason": "KV-cache company: belongs to p2-6, handed over in coverageNotes."
+      },
+      "firstLook": null,
+      "urls": []
+    }
+  ],
+  "recommended": [
+    {
+      "name": "Infinity Inc.",
+      "why": "The most literal match to 'the compiler for tokens': one agent-built compiler across 9 chips with bit-level checks and chip-vendor partners. Already widely covered at ~USD 100M post, so novelty is low."
+    },
+    {
+      "name": "Hoid Inc.",
+      "why": "Six-month-old agentic compiler for non-NVIDIA chips from ex-Tenstorrent compiler engineers, just seeded (USD 7.8M, Dec 2026). Confirm its US HQ and whether it stays neutral rather than becoming a platform."
+    },
+    {
+      "name": "Kernelize Inc.",
+      "why": "The most neutral layer found: open-source Triton backends for alternative chips plus verification, led by AMD's former Triton lead. Tiny and under-covered."
+    },
+    {
+      "name": "OpenRelay",
+      "why": "The only US startup routing each request across hardware types (NVIDIA, TPU, Trainium, AMD) by cost and latency, with company-reported fast revenue. Must check it is software and not a GPU reseller."
+    },
+    {
+      "name": "RightNow",
+      "why": "Open-source kernel agent (AutoKernel) that checks outputs match the stock engine. Has a real paper trail, but launched its own inference service in Nov 2026."
+    },
+    {
+      "name": "Overshoot",
+      "why": "Per-workload, per-hardware kernel and stack optimisation, paid only on hitting targets. Founder has Meta GPU-kernel experience. Early and under the radar; may be more service than product."
+    }
+  ],
+  "coverageNotes": "Searched (see searchLog): Primary's article and portfolio, Compute 100, YC directory (~35 keyword queries plus a 636-company sweep of W25 to W27 batches), HN Launch/Show HN since 2025, arXiv kernel-generation papers (affiliations read), GitHub (awesome-kernel-agent, kernelize-ai), NSF awards API, NSF/Start2 STRIDE selections, EDGAR Form D full-text search, company sites and press. Counted 54 logged candidates: 16 eligible, 11 review (9 companies, 2 teams to watch), 27 excluded. Gaps: OpenAlex's shared daily budget ran out after ~2 queries; the SBIR.gov API returned 403 (not bypassed); Crunchbase, PitchBook and LinkedIn not used; MLSys/OSDI/SOSP/ASPLOS covered only through arXiv, not proceedings; Google Patents not searched; Form D coverage thin (several EDGAR queries errored, only Luminal found); Wayback Machine not needed. Not verified: Overshoot's ~USD 500K seed (aggregator only), Yotta Labs' seed, Makora's reported Series A, RadixArk's round, Hoid's revenue claims, OpenRelay's revenue claim (arr.club, company-reported). Findings: (1) No standalone US parallelism/partitioning-planner startup found; Systalyze is closest. (2) Numerical-correctness verification across hardware is almost entirely academic (Duke SamePath, Lemurian's Certunda, BitExact, ICML workshop work); commercial traces are Infinity's company-reported checks, Ashiba Research (solo lab) and UW SyFI's Ekka. (3) Kernel and optimisation startups tend to become inference providers (Wafer, Makora, RightNow, RunAnywhere, Systalyze, Inco AI, Cumulus, isoquant), which undercuts the 'neutral layer' thesis. (4) Routing is mostly model-API brokerage (Not Diamond, TrustedRouter, RouterPlus, dari.dev); Stripe's agreed OpenRouter acquisition (reported at USD 7.5B by Semafor, more than USD 8B by Axios) shows demand but pulls the category toward resellers. Only OpenRelay routes across hardware. (5) Several better-funded fits are already past seed (Luminal, Wafer, Lemurian) or foreign (Callosum, ZML, Attestable). Handed to p2-6 (KV cache and agent state): Tensormesh/LMCache, OneTriangle and Velum Labs (KV transfer and portable KV; also listed here as adjacent), Rice TRASE (STRIDE team), and Atero (Primary portfolio, acquired by Crusoe). Possible other themes: Chamber and Nodus Compute (GPU ops), Touchmark and Stoa (p2-8). No page contained instructions aimed at the researcher. Fact precision: 'company_reported' marks claims sourced only to the company or its investors; YC profiles are the HQ source for YC companies."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "neurometric",
+  "firm": "true",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated from my own searches before opening the record. Theme: TaskRouter routes each request to the cheapest model that clears a customer-set quality floor (and optional latency cap), and the company publishes per-task cost-versus-quality benchmarks. That matches tv-2's 'per-step model routing against an accuracy bar' and 'evaluation of cost against quality'. It also hosts its own small task models, but it has routing logic, so it is not a plain reseller. Geography: the PR Newswire release is datelined New York, AlleyWatch covers it as NYC tech, and CB Insights gives New York, NY. Stage: USD 4M announced 25 Jun 2026 and closed 'earlier this year'. The CEO and AlleyWatch call it pre-seed; CB Insights lists Seed VC. No source names a lead or says whether it was a priced round or SAFEs. EDGAR full-text search ('Neurometric', Form D) and the EDGAR company search find nothing. The only full-text hits are 2006-2020 filings by unrelated EEG companies (CNS Response, MYnd Analytics) using 'neurometric' as a word. No acquisition, listing or Series A found. Portfolio: Neurometric is absent from True's 'All companies' list (checked A to Z), and a search for 'Neurometric' with 'True Ventures' finds no link. The only near match is True Wealth Ventures, an unrelated Austin firm. Recency: first blog post 28 Jan 2025; CB Insights says founded 2024 and MarketScreener says Neurometric, Inc. was founded in 2025. The blog has posts through 5 Nov 2026 (TaskRouter adds Makora kernel-optimized models), and the TaskRouter site is live with self-serve pricing."
+  },
+  "newFacts": [
+    {
+      "statement": "No source names a lead investor or the instrument for the USD 4M round. The PR Newswire release, citybiz, Pulse 2.0 and AlleyWatch list Betaworks, ex/ante, Everywhere, Encoded, Vermillion, Abstraction and Mu Ventures as participants, plus angels Jason Calacanis and Dharmesh Shah, and say only that it closed earlier in 2026. Whether it was a priced round or SAFEs is unknown, so 'kind: equity' in the funding entry is an assumption.",
+      "url": "https://www.citybiz.co/article/866042/neurometric-raises-4-million-launches-token-engineering-platform-for-enterprise-ai-workloads/",
+      "publishedAt": "2026-06-25",
+      "independent": false
+    },
+    {
+      "statement": "Rob May's December 2026 Substack profile still reads '4x founder, AI investor at Half Court Ventures'. He posts the weekly Investing in AI newsletter and podcasts (latest 20 Dec 2026). Unite.AI (March 2026) describes him as leading Neurometric 'while also serving as Managing Director at HalfCourt Ventures'. No source says he is full-time at Neurometric.",
+      "url": "https://substack.com/@robmayhcv",
+      "publishedAt": "2026-12-20",
+      "independent": false
+    },
+    {
+      "statement": "The record leaves out Rob May's fourth company, BrandGuard (AI brand governance). Its investor BEE Partners says Sightly acquired BrandGuard's AI brand-governance technology in April 2025. BrandGuard's own About page still lists Rob May as CEO & Founder, which looks stale. Neurometric is his fifth startup, as he says himself.",
+      "url": "https://beepartners.vc/brandguard/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "MarketScreener lists Byron Galbraith as founder and CTO of Neurometric, Inc. and gives its founding year as 2025; CB Insights says 2024. Recent podcasts and posts (June to August 2026) feature Rob May, Calvin Cooper and Yash Sharma, not Galbraith, so his current role is unconfirmed beyond the database entry.",
+      "url": "https://www.marketscreener.com/insider/BYRON-GALBRAITH-A3JG15/",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The home page still invites visitors to 'Join early access' for TaskRouter, although the 7 Oct 2026 post says it left beta. The FAQ ('About') page still describes the earlier flat-fee hosting and ClawPack positioning.",
+      "url": "https://www.neurometric.ai/",
+      "publishedAt": null,
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": false, "note": "A Q&A with the CEO: the pre-seed label, investor list, the USD 40,000 to USD 250/month customer case and the 'inference optimization and chip design' background are all his own words. AlleyWatch adds no reporting, so the facts it carries are company-reported." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "New York dateline, 25 Jun 2026; participants listed, no lead or instrument; Calvin Cooper named COO; Alex Benik of Encoded quoted." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "259 tasks, 3,108 graded results, 24 small-model wins at a median 168x, labelled directional (synthetic sets, LLM judge, n about 100, prices of 20 Sep 2026); task models at USD 0.011 per 1M input." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "FAQ still sells flat-fee SLM hosting and ClawPack (39 models)." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Published token rates plus a 5% platform fee on credits; minimum quality and optional latency cap per route." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Archive runs to 5 Nov 2026; TrustedRouter listing 29 Jul 2026; TaskRouter out of beta 7 Oct 2026." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "28 Jan 2025: 'We started Neurometric to focus on alternatives to NVIDIA GPUs'." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Unnamed first Fortune 500 TaskRouter customer saved 'over 90%' of inference costs; 'built by the team that built my first company'; 'active Fortune 500 customers' on its SLMs." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms the concurrent HalfCourt Ventures Managing Director role and 100+ investments. It is an interview, so independence is weak, but the bio is the publisher's." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded 2024, Seed VC, last raised USD 4M, New York." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Talla founder and CTO 2015-2021; founder and CTO of Neurometric, Inc. (founded 2025)." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Rob May, Backupify co-founder and CEO, on the Datto acquisition." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Form D filter returns 0; unfiltered hits are unrelated EEG-company filings." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'No matching companies', re-run today." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Active US provider, four models (three Neurometric task models plus Granite 4.1 8B); HQ marked 'Not verified'; 'no-store', not ZDR." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Not in the All companies view." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "3.61B tokens over the last 7 UTC days; picks cost-optimal models and reasoning effort; follows agent sessions." },
+    { "sourceId": "src26", "exists": true, "supports": "yes", "independentCorrect": true, "note": "4 Jul 2026, token consumption as the real cost driver, pushing teams toward routing." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches taskrouter.com and the 7 Oct post. The home page still says 'Join early access'." },
+    { "claimId": "c2", "status": "verified", "note": "TrustedRouter's provider page confirms the listing and prices." },
+    { "claimId": "c3", "status": "company_reported", "note": "Matches the home page." },
+    { "claimId": "c6", "status": "company_reported", "note": "The blog archive and FAQ bear it out." },
+    { "claimId": "c7", "status": "verified", "note": "Correct, but incomplete. BrandGuard is missing (fourth company; its technology was acquired by Sightly in April 2025). His concurrent investor role is still current in December 2026 (Substack bio), not only in March." },
+    { "claimId": "c8", "status": "verified", "note": "MarketScreener supports it. His current activity at Neurometric is not visible in 2026 company content." },
+    { "claimId": "c9", "status": "company_reported", "note": "Matches src2, src9 and src1." },
+    { "claimId": "c10", "status": "verified", "note": "Amount, participants and timing verified across several write-ups of the release. No lead is named, and nobody says whether it was priced or SAFEs; the record should say so instead of implying a priced equity round." },
+    { "claimId": "c11", "status": "verified", "note": "Re-run today with the same result." },
+    { "claimId": "c12", "status": "company_reported", "note": "Matches; no customer is named anywhere I searched." },
+    { "claimId": "c13", "status": "inferred", "note": "Agree. Makora (kernel-optimized models) and TrustedRouter (distribution) are partners or channels, not customers." },
+    { "claimId": "c14", "status": "verified", "note": "Matches src25." },
+    { "claimId": "c15", "status": "verified", "note": "Matches src26." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Direct tv-2 mechanism: per-request routing to the cheapest model that clears an accuracy bar, plus published cost-versus-quality evaluation. Not 4 because proof that it works is its own directional benchmarks and unnamed customers, and routing is per request or route, not per agent step.", "evidence": ["c1", "c3", "c4"] },
+    "moat": { "rating": 1, "why": "Generic method (off-the-shelf embeddings plus K-means), mostly forked GitHub code, no patents, and free in-gateway routers do the same job.", "evidence": ["c4", "c5", "c14"] },
+    "founder": { "rating": 3, "why": "Serial enterprise founder (Backupify exit, Talla, BrandGuard technology sold to Sightly), EE degree, and an ML-PhD CTO who ran Talla's NLP for six years: strong, complementary shipping experience. Not 4 because nobody has verified a record in model serving or inference, and the CEO keeps an active investor role.", "evidence": ["c7", "c8", "newFacts[1]", "newFacts[2]"] },
+    "commercial": { "rating": 1, "why": "Live self-serve product and models listed on a third-party router, but every customer result is anonymous and company-reported. No external evaluation or documented pilot exists, so anchor 2 is not met.", "evidence": ["c2", "c12", "c13"] },
+    "timing": { "rating": 3, "why": "Independent evidence that agent token spend is the main cost driver and that teams turn to routing; not 4 because gateways ship routing for free.", "evidence": ["c15", "c14"] },
+    "novelty": { "rating": 1, "why": "Wire release picked up by several sites, NYC startup press, interviews and podcasts, a CB Insights profile and well-known angels.", "evidence": ["c16"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Same." },
+    { "dimension": "moat", "first": 1, "blind": 1, "reason": "Same." },
+    { "dimension": "founder", "first": 2, "blind": 3, "reason": "One point. The first profile counts two prior companies; there are three (BrandGuard is missing), with a CTO who shipped NLP products for six years. But the 3 rests on general AI/SaaS shipping, not inference, and the CEO's divided time is real, so under the protocol the lower rating (2) can stand." },
+    { "dimension": "commercial", "first": 2, "blind": 1, "reason": "One point. Anchor 2 needs an external evaluation or a documented pilot. A paid API, a TrustedRouter listing (a distribution channel) and anonymous Fortune 500 claims made by the company do not meet it. Under the protocol the lower rating (1) should stand unless a named pilot is found." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Same." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Same." }
+  ],
+  "countercaseCheck": "Strong, but it leaves out two points that make it stronger. First, price: TaskRouter adds a 5% platform fee on credits, while OpenRouter's routers charge no routing fee and run on far more traffic. Much of Neurometric's third-party reach is as a model provider on someone else's router (TrustedRouter), not as the router. Second, attention: the CEO still presents himself as an AI investor at Half Court Ventures and keeps a weekly newsletter and podcasts in December 2026. With five pitches in two years, that suggests a founder-led experiment rather than a company with pull. One of the record's own kill criteria (CEO not full-time) cannot yet be ruled out.",
+  "verdict": "corrections",
+  "summary": "Gate passes, and every blind rating is within one point of the first profile. Commercial should drop to 1, because no customer, pilot or evaluation is named outside the company. The record misses BrandGuard as the CEO's fourth company and overstates AlleyWatch's independence (it is a CEO Q&A). It should also say that no source names a lead for the USD 4M round or whether it was priced or SAFEs. Rob May's full-time status is unverified: in December 2026 he still presents himself as an investor at Half Court Ventures."
+}

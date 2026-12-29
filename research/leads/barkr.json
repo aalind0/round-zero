@@ -1,0 +1,770 @@
+{
+  "id": "barkr",
+  "name": "Barkr",
+  "kind": "company",
+  "aliases": [
+    "Barker (name until 2026)",
+    "The Barker Price (2023 site)",
+    "Project Barker, Inc. (member of Barkr Insurance Solutions LLC, Florida registry)"
+  ],
+  "website": "https://barkr.ai/",
+  "oneLine": "AI valuations of hard-asset loan collateral, including GPUs, with a price warranty that Munich Re indemnifies.",
+  "hq": {
+    "city": "Not settled: New York or Miami in press; New Hampshire principal address on the Florida filing",
+    "region": null,
+    "country": "US",
+    "sourceIds": [
+      "src3",
+      "src10",
+      "src14"
+    ]
+  },
+  "founded": {
+    "date": "2023",
+    "precision": "year",
+    "sourceIds": [
+      "src10",
+      "src12"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Thomas Galbraith",
+      "role": "CEO and co-founder",
+      "background": "Press says he appraised art and luxury goods for a global insurer in the early 2000s. A 2010 trade notice names a Thomas Galbraith, fine-art expert at AXA Art Insurance (US; helped start its Canadian operations), the Art Loss Register and Chartis Private Client Group, as director of Fine Art Services at a Palm Beach insurance agency; that this is the same person is our inference. No data-center, GPU or structured-credit role found.",
+      "sourceIds": [
+        "src10",
+        "src9",
+        "src11"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-8",
+      "fit": "direct",
+      "mechanism": "GPU valuation plus risk transfer: a residual-value warranty on GPU loan collateral, indemnified by Munich Re's aiSure cover.",
+      "rationale": "It marks GPU collateral and pays part of the shortfall if a defaulted cluster sells below the mark, and USD.AI requires it on its non-investment-grade and on-demand GPU loans. GPUs are one of 13+ asset classes, and the cover is suspended in a market-wide shock."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src3",
+      "src10"
+    ],
+    "note": "USD 3.5M led by Walkabout VC, announced 2025-11-18; instrument not stated. No priced Series A found; no Form D found."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "seed",
+      "amount": 3500000,
+      "currency": "USD",
+      "date": "2025-11-18",
+      "precision": "day",
+      "investors": [
+        "Walkabout VC (lead)"
+      ],
+      "sourceIds": [
+        "src3"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "press",
+      "date": "2010-01-14",
+      "precision": "day",
+      "title": "A Thomas Galbraith, fine-art insurance expert, joins a Palm Beach agency as director of Fine Art Services",
+      "url": "https://www.insurancejournal.com/news/southeast/2010/01/14/106621.htm",
+      "what": "Lists prior roles at AXA Art Insurance (US and its Canadian start-up), the Art Loss Register and Chartis Private Client Group. Identity with Barkr's CEO is inferred, not confirmed.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "company_web",
+      "date": "2023-03-19",
+      "precision": "day",
+      "title": "The Barker Price: price warranties for sellers of luxury watches",
+      "url": "https://web.archive.org/web/20230319061257/https://www.thebarkerprice.com/",
+      "what": "Earliest archived site: machine-learning valuations with a warranty that pays sellers the difference if an asset sells below the mark, starting with watches, said to be vetted by A-rated carriers. A consumer resale product, not lending.",
+      "sourceIds": [
+        "src12",
+        "src13"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "press",
+      "date": "2025-11-18",
+      "precision": "day",
+      "title": "USD 3.5M led by Walkabout VC; Munich Re aiSure backing; asset-backed lending focus",
+      "url": "https://www.citybiz.co/article/773635/barker-raises-3-5-million/",
+      "what": "Company release: valuations for collateral from jets and art to equipment and GPUs, warrantied with Munich Re's aiSure cover since Q1 2025; USD 2B of valuations; bank clients unnamed. Munich Re's head of Insure AI is quoted.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "customer",
+      "date": "2026-02-06",
+      "precision": "day",
+      "title": "USD.AI announces Barker value warranty on its GPU loans",
+      "url": "https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage",
+      "what": "USD.AI's announcement; as first reported, the warranty applied to all new GPU loans. The post was revised in October 2026 (see t9).",
+      "sourceIds": [
+        "src7",
+        "src4"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "press",
+      "date": "2026-03-04",
+      "precision": "day",
+      "title": "Reinsurance News: USD.AI and Barker launch insured GPU loan coverage backed by Munich Re",
+      "url": "https://www.reinsurancene.ws/usd-ai-barker-launch-insured-gpu-loan-coverage-backed-by-munich-re/",
+      "what": "Trade press: all new USD.AI GPU loans to get Barker valuations and a value warranty fully reinsured by Munich Re (Great Lakes Insurance SE); USD.AI's COO calls it 100% coverage against loss given default.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2026-05-19",
+      "precision": "day",
+      "title": "Press profile: Miami-based Barkr, about USD 200M of GPU-backed financing in six months",
+      "url": "https://www.itiger.com/news/1197557618",
+      "what": "CEO says a lender asked it to price GPUs about six months earlier; it had facilitated about USD 200M of GPU-backed financing and expected USD 300M more by year-end; 14 employees; met NVIDIA staff, who he says introduced lenders.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2026-06-25",
+      "precision": "day",
+      "title": "barkr.ai first archived (rebrand from Barker)",
+      "url": "https://barkr.ai/",
+      "what": "New site under the Barkr name, for financial institutions; quotes from Macquarie, NVIDIA, Munich Re and USD.AI staff.",
+      "sourceIds": [
+        "src20",
+        "src1"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "customer",
+      "date": "2026-10",
+      "precision": "month",
+      "title": "USD.AI's revised standards require a residual-value warranty where the offtaker is not investment grade",
+      "url": "https://usd.ai/blog/usdai-underwriting-and-risk-management",
+      "what": "The revised text (after mid-October 2026, under a post dated 15 May 2026) makes the warranty a condition for deals with a non-investment-grade offtaker or on-demand revenue, not for every loan.",
+      "sourceIds": [
+        "src8",
+        "src23"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "customer",
+      "date": "2026-10",
+      "precision": "month",
+      "title": "USD.AI revises the warranty terms",
+      "url": "https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage",
+      "what": "Revised post and borrower docs: the warranty applies only where a deal includes it, covers part of the shortfall below an agreed floor, is suspended during a market-wide shock, and does not cover a sale of the SPV.",
+      "sourceIds": [
+        "src7",
+        "src6"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "filing",
+      "date": "2026-12-07",
+      "precision": "day",
+      "title": "Barkr Insurance Solutions LLC registered in Florida",
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inquiryType=EntityName&searchNameOrder=BARKR&searchTerm=BARKR",
+      "what": "A Delaware LLC registers to do business in Florida; its member is Project Barker, Inc. and its managers include Thomas Galbraith. Purpose not stated.",
+      "sourceIds": [
+        "src14"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Reinsurance News (via WebSearch)",
+    "query": "GPU residual value insurance startup underwriting AI infrastructure; Barkr GPU valuation guarantee startup",
+    "url": "https://www.reinsurancene.ws/usd-ai-barker-launch-insured-gpu-loan-coverage-backed-by-munich-re/",
+    "signalType": "press",
+    "signalDate": "2026-03-04",
+    "precision": "day",
+    "note": "Surfaced from trade press on the USD.AI partnership. USD.AI's own announcement came a month earlier (2026-02-06); the company's lending pivot was public from its November 2025 funding release."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "Values hard-to-price collateral with a domain-specific small language model and resale datasets, and can guarantee the value: its FAQ says it pays when a defaulted asset sells below its valuation due to an error in Barkr's valuation, up to the first 85% of the gap. It reports USD 4.5B+ of valuations, USD 400M+ of guaranteed valuations and 13+ asset classes.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src1",
+        "src24"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "risk transfer",
+      "statement": "Munich Re's own aiSure page says Munich Re covers Barkr's warranty by indemnifying Barkr for its liabilities under it (described there for luxury and alternative assets, with no mention of GPUs). Trade press said the USD.AI coverage was fully reinsured by Munich Re through Great Lakes Insurance SE; USD.AI's October 2026 revisions name only an unnamed A-rated reinsurer.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src4",
+        "src7"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "counterparty",
+      "statement": "The lender holds Barkr's warranty, and Munich Re reimburses Barkr if Barkr's valuation was wrong rather than insuring the lender; no rating for Barkr is published. This rests on Munich Re's wording, which a competitor's comparison also states.",
+      "status": "inferred",
+      "sourceIds": [
+        "src5",
+        "src15"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "customer",
+      "statement": "USD.AI, a GPU lender, announced in February 2026 that Barker's valuations and value warranty would apply to all new GPU loans on its protocol, with its COO calling it 100% coverage against loss given default.",
+      "status": "verified",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "customer",
+      "statement": "USD.AI narrowed the cover in its October 2026 revisions: the warranty is required only where the offtaker is not investment grade or compute is sold on demand, pays part of the shortfall below an agreed floor, is suspended during a market-wide shock, and does not apply to a sale of the SPV. The market-shock suspension is a contract term; no actual suspension has been reported.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src7",
+        "src8",
+        "src23"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "traction",
+      "statement": "The CEO said (reported May 2026) that Barkr had facilitated about USD 200M of GPU-backed financing in six months and expected about USD 300M more by year-end, with 14 employees. That exceeds the just over USD 100M that USD.AI, its only named GPU lender, said it had deployed by May 2026, so either other GPU clients are undisclosed or the figure counts deals not yet closed.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src10",
+        "src23"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "concentration",
+      "statement": "USD.AI is the only GPU lender publicly named as a client. Its site carries quotes from Macquarie, NVIDIA and Munich Re staff, and its release says bulge-bracket banks approved it but are confidential; none of these is a disclosed GPU contract.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "customer profile",
+      "statement": "USD.AI is a crypto-native GPU lender: its protocol was developed by Permian Labs, Inc. (Delaware), USD.AI Inc. is its service provider, and its lending entities sit under a Cayman Islands foundation; co-founders David Choi (CEO) and Conor Moore (COO). It raised a Series A led by Framework Ventures in August 2025, funds loans through its USDai and sUSDai synthetic dollars, and says it had originated USD 531M across 20 GPU financings by 3 November 2026; loans cover up to 80% of cost over three to five years inside an SPV.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src18",
+        "src8",
+        "src19"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "customer profile",
+      "statement": "USD.AI's deals are corroborated outside its own channels: its law firm describes a USD 128.9M GPU facility (October 2026), and press reports Silver Point Capital and Victory Park Capital joined its USD 106M NexGen Cloud financing.",
+      "status": "verified",
+      "sourceIds": [
+        "src21",
+        "src19"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "history",
+      "statement": "Began in 2023 as 'The Barker Price', a price warranty for sellers of luxury watches at resale, then moved to collateral valuations for lenders (cars, jets, art, equipment) and added GPUs in late 2025 after a lender asked.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src12",
+        "src13",
+        "src10"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "team",
+      "statement": "The CEO's stated background is appraising art and luxury goods for a global insurer in the early 2000s. A 2010 notice names a Thomas Galbraith with roles at AXA Art Insurance, the Art Loss Register and Chartis Private Client Group; the identity link is our inference from name and field.",
+      "status": "inferred",
+      "sourceIds": [
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "legal entity",
+      "statement": "Florida's registry shows Barkr Insurance Solutions LLC, a Delaware LLC, registered on 2026-12-07 with a New Hampshire principal address; its member is listed as Project Barker, Inc. (the site's terms say Project Barkr, Inc.) and its managers include Thomas Galbraith.",
+      "status": "verified",
+      "sourceIds": [
+        "src14",
+        "src27"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "market",
+      "statement": "Top-tier GPU debt is priced on offtaker credit and contract tenor, not GPU residual value, and deals are built to repay before used GPUs must be sold; unrated operators still pay far wider spreads. More than USD 20B of GPU-backed facilities had been announced by September 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "competition",
+      "statement": "In August 2026 NVIDIA said it may provide residual-value support for up to 25% of an opportunity in a USD 500B financing platform, project by project, under agreements not yet final and aimed at large platforms; TechCrunch notes such cover carries wrong-way risk because claims rise as demand weakens. That sits above Barkr's non-investment-grade segment, and NVIDIA staff are quoted on Barkr's site, so NVIDIA is as much a channel as a competitor.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src26",
+        "src1"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "competition",
+      "statement": "American Compute, a competing broker, sells GPU residual-value insurance written by a rated insurer and compares it with Barkr's warranty, Epoka's buyback guarantees and Arbol's parametric cover; its own resale index fell 22.1% in the year to August 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "exposure",
+      "statement": "The funding round went out on Business Wire and was syndicated; the USD.AI deal was covered by Reinsurance News; Fintech Times and a May 2026 press piece profiled the CEO.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "gate",
+      "statement": "No Form D found: EDGAR full-text search for 'Barkr' and 'Project Barker' returned nothing relevant, 'Barker' Form D hits are unrelated entities, and EDGAR company search shows no Barker or Barkr issuer. The instrument behind the USD 3.5M may not have required one.",
+      "status": "inferred",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "customer",
+      "statement": "At USD.AI the warranty costs 150 bps a year, deducted from the loan's interest income rather than charged to the borrower, so the lender side pays Barkr.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "traction",
+      "statement": "Barkr's reported valuation totals disagree across sources: USD 2B (Nov 2025 release and USD.AI's Feb 2026 post), USD 4.5B+ with USD 400M+ guaranteed (its site) and about USD 10B (USD.AI's revised post, which names Qumulus AI as the first loan under the warranty).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src2",
+        "src25"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c4",
+          "c5"
+        ],
+        "why": "Strong match to GPU valuation and risk transfer, live on a GPU lender's book; not 4 because the cover was narrowed, can be suspended in a market-wide shock, insures valuation error rather than market decline, and has no claims history."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c2",
+          "c3",
+          "c1"
+        ],
+        "why": "Munich Re backing is real but aiSure backs many startups; no patents found, and the warranty sits on an unrated startup balance sheet."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c11",
+          "c10"
+        ],
+        "why": "Long valuation and art-insurance background fits warrantied valuations; no GPU, data-center or structured-credit experience found."
+      },
+      "commercial": {
+        "rating": 3,
+        "claimIds": [
+          "c4",
+          "c5",
+          "c6",
+          "c7",
+          "c18"
+        ],
+        "why": "A named GPU lender requires it on its riskier loans (USD.AI confirms); GPU volume is company-reported and the lender side is one client."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c13",
+          "c14",
+          "c8"
+        ],
+        "why": "GPU-backed lending is scaling and residual value is the open risk for non-investment-grade deals; NVIDIA's conditional support for large platforms shows demand above Barkr's segment."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c16"
+        ],
+        "why": "Widely announced: wire release, reinsurance trade press and fintech profiles."
+      }
+    },
+    "whyNow": "USD.AI's October 2026 revisions made Barkr's residual-value warranty a condition of its non-investment-grade and on-demand GPU loans, paid from loan interest, and a new Barkr insurance entity was registered in Florida on 7 December 2026.",
+    "pitch": "Barkr marks hard-asset loan collateral with its own AI model and warrants the price, so if a defaulted GPU cluster sells below the mark it pays part of the gap, with Munich Re indemnifying Barkr. It is one of the few live products moving GPU residual-value risk off a lender's book, required by USD.AI on its riskier GPU loans.",
+    "countercase": "Barkr insures its own model error, not GPU market risk: it pays shortfalls due to an error in its valuation, Munich Re reimburses Barkr if its valuation was wrong, and USD.AI's terms suspend the cover in a market-wide shock, so the correlated GPU price fall lenders fear most is the case least covered. Lenders hold an unrated startup's promise, the only named GPU client cut the cover from all new loans to its riskier deals, and Barkr's reported GPU volume exceeds that client's whole book with no other lender named.",
+    "diligenceQuestions": [
+      "On a GPU claim, what does Munich Re's aiSure cover actually pay (limits, deductible, the market-shock suspension), what capital sits at Barkr in front of it, and what is the new Barkr Insurance Solutions LLC for?",
+      "What share of revenue and guaranteed GPU volume is USD.AI, and which other GPU lenders have signed a paid warranty?",
+      "How have Barkr's GPU marks compared with realised resale prices since late 2025, and has any warranty claim been made or paid?"
+    ],
+    "killCriteria": [
+      "The market-shock suspension or Munich Re's limits leave most of a correlated GPU price fall uncovered.",
+      "USD.AI is effectively the only GPU client and moves to insurer-written or NVIDIA-style cover.",
+      "Barkr's GPU marks have materially overstated realised resale prices."
+    ],
+    "competitors": [
+      "NVIDIA residual-value backstops (up to 25% in its USD 500B program)",
+      "American Compute (GPU residual-value insurance from a rated insurer)",
+      "Arbol (parametric cover on a GPU rental index)",
+      "Epoka (buyback guarantees)",
+      "appraisers and ITAD firms",
+      "lenders' in-house valuation and underwriting (for example USD.AI's Compute IQ)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://barkr.ai/",
+      "title": "Barkr | AI Asset Valuation for Financial Institutions",
+      "publisher": "Barkr",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://barkr.ai/about-us",
+      "title": "About Us",
+      "publisher": "Barkr",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://www.citybiz.co/article/773635/barker-raises-3-5-million/",
+      "title": "Barker Raises $3.5 Million (company release)",
+      "publisher": "citybiz",
+      "publishedAt": "2025-11-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://www.reinsurancene.ws/usd-ai-barker-launch-insured-gpu-loan-coverage-backed-by-munich-re/",
+      "title": "USD.AI & Barker launch insured GPU loan coverage backed by Munich Re",
+      "publisher": "Reinsurance News",
+      "publishedAt": "2026-03-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.item-ea29e63f8c56c76faa0442fe64ecafa3.html",
+      "title": "aiSure: More AI Opportunity. Less AI Risk (case studies incl. Barkr)",
+      "publisher": "Munich Re",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://docs.usd.ai/borrower/partners",
+      "title": "Partners (borrower documentation)",
+      "publisher": "USD.AI",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src7",
+      "url": "https://usd.ai/blog/usdai-barker-insured-gpu-loan-coverage",
+      "title": "USD.AI and Barkr Add Residual Value Protection to GPU Loans (revised October 2026)",
+      "publisher": "USD.AI",
+      "publishedAt": "2026-02-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://usd.ai/blog/usdai-underwriting-and-risk-management",
+      "title": "USD.AI Underwriting Standards: How GPU Loans Are Scored, Secured and Monitored",
+      "publisher": "USD.AI",
+      "publishedAt": "2026-05-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://thefintechtimes.com/in-profile-thomas-galbraith-at-barker/",
+      "title": "In Profile: Thomas Galbraith at Barker (interview, mostly the CEO's own statements)",
+      "publisher": "The Fintech Times",
+      "publishedAt": "2025-11-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://www.itiger.com/news/1197557618",
+      "title": "Fintech Firm Establishes AI Chips as Viable Collateral, Securing NVIDIA's Backing",
+      "publisher": "Deep News (via Tiger Brokers)",
+      "publishedAt": "2026-05-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.insurancejournal.com/news/southeast/2010/01/14/106621.htm",
+      "title": "Fine Arts Expert Galbraith Joins Bruce Gendelman Insurance Services",
+      "publisher": "Insurance Journal",
+      "publishedAt": "2010-01-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://web.archive.org/web/20230319061257/https://www.thebarkerprice.com/",
+      "title": "Barker Price home page (archived 2023-03-19)",
+      "publisher": "Barker, via Internet Archive",
+      "publishedAt": "2023-03-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://barker-valuation-services.gitbook.io/barker-price-warranty",
+      "title": "Barker: Valuation Warranties, overview (GitBook)",
+      "publisher": "Barker",
+      "publishedAt": "2023",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?inquiryType=EntityName&searchNameOrder=BARKR&searchTerm=BARKR",
+      "title": "Barkr Insurance Solutions LLC (document M26000019772), Florida Division of Corporations",
+      "publisher": "Florida Department of State",
+      "publishedAt": "2026-12-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://www.amcompute.com/gpu-residual-value-guarantee-vs-insurance",
+      "title": "Epoka, Barkr, and Arbol vs residual value insurance",
+      "publisher": "American Compute (a competitor)",
+      "publishedAt": "2026-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://techcrunch.com/2026/08/13/nvidias-new-500b-plan-is-risky-but-brilliant-especially-for-aging-gpus/",
+      "title": "Nvidia's new $500B plan is risky but brilliant, especially for aging GPUs",
+      "publisher": "TechCrunch",
+      "publishedAt": "2026-08-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://www.wing.vc/content/how-the-gpu-became-collateral",
+      "title": "How the GPU Became Collateral",
+      "publisher": "Wing VC (Chris Zeoli)",
+      "publishedAt": "2026-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://usd.ai/blog/usdai-raises-13M-to-scale-ai-infra",
+      "title": "USD.AI Raises $13.4M to Scale AI Infrastructure",
+      "publisher": "USD.AI",
+      "publishedAt": "2025-08-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://business-news-today.com/usd-ai-has-originated-531m-in-gpu-loans-can-wall-street-turn-ai-chips-into-a-new-securities-market/",
+      "title": "USD.AI has originated $531m in GPU loans. Can Wall Street turn AI chips into a new securities market?",
+      "publisher": "Business News Today",
+      "publishedAt": "2026-11-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://web.archive.org/cdx/search/cdx?url=barkr.ai&limit=5&fl=timestamp,original,statuscode",
+      "title": "Wayback Machine capture index for barkr.ai",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.bennettjones.com/news/client-work/2026/10/usdai-announces-us128-9m-gpu-financing-facility",
+      "title": "USD.AI Announces US$128.9M GPU Financing Facility",
+      "publisher": "Bennett Jones",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Barkr%22",
+      "title": "EDGAR full-text and company searches for Barkr, Barker (Form D) and Project Barker",
+      "publisher": "US SEC",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://usd.ai/blog/usdai-underwriting-and-risk-management-chn",
+      "title": "USD.AI underwriting and risk management (Chinese version, revised October 2026 for Barkr's terms)",
+      "publisher": "USD.AI",
+      "publishedAt": "2026-05-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://barkr.ai/contact-us",
+      "title": "Contact and FAQ",
+      "publisher": "Barkr",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src25",
+      "url": "https://usd.ai/blog/upgrading-fully-insured-susdai",
+      "title": "Upgrading to fully insured sUSDai (revised October 2026)",
+      "publisher": "USD.AI",
+      "publishedAt": "2026-02-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src26",
+      "url": "https://blogs.nvidia.com/blog/nvidia-ai-factory-compute/",
+      "title": "NVIDIA AI factory compute financing platform",
+      "publisher": "NVIDIA",
+      "publishedAt": "2026-08-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://barkr.ai/terms-and-conditions",
+      "title": "Terms and conditions",
+      "publisher": "Barkr",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Id 'barkr' (current brand) to avoid the common name Barker. Gate: US on every source (New York dateline on the funding release; 'Miami-based' in May 2026 press; the Florida registry lists a principal address in New Hampshire, not recorded here), so geography passes but the city is unresolved; a Fintech Times tag reads 'UK & Europe', which we treat as the article's section, not HQ. Founded 2023 per press and the first archived site (March 2023); an aggregator snippet says 2022, not used. Seed USD 3.5M (Walkabout VC lead), instrument unknown; no priced round, no Form D under Barkr, Barker or Project Barker. Not in Primary's portfolio or the Compute 100 file; a search for Barkr with Primary found nothing. Munich Re's role is confirmed on Munich Re's own aiSure page, but that page describes luxury and alternative assets, not GPUs; the GPU link to Munich Re (Great Lakes Insurance SE) rests on Reinsurance News and USD.AI. Munich Re's limits for this cover are not public. The May 2026 press piece is an aggregator reprint (Deep News on Tiger Brokers) of unknown original; it spells NVIDIA's VP 'Nico Kappes' while Barkr's site says 'Nico Caprez'. Barkr's 'GPU Market Report' PDF triggered a download and was not read. No patents found for Project Barker or the CEO; the 2023 site's 'patent-pending' claim is unverified. The identity link between the CEO and the 2010 fine-art insurance notice is inferred. American Compute is a competitor; its claims about Barkr are used only where USD.AI or Munich Re say the same. The purpose of Barkr Insurance Solutions LLC is unknown. No instructions aimed at AI agents were seen on the pages read; the Wayback Machine was intermittently offline. | Reconciled 2026-12-24 after blind verification (verdict: corrections). All six blind ratings matched. Re-dated the narrowing of the cover and the non-investment-grade condition to USD.AI's October 2026 revisions (not May 2026); made clear the market-shock suspension is a contract term and no suspension has been reported; softened NVIDIA's 25% support to its own 'may provide' wording; corrected the USD.AI entity description; added the FAQ's valuation-error limit, the 150 bps paid from interest (c18), conflicting valuation totals (c19), the New Hampshire address and Barker/Barkr spelling on the Florida filing, and marked the Fintech Times interview not independent.",
+  "reviewStatus": "reviewed"
+}

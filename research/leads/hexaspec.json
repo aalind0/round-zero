@@ -1,0 +1,711 @@
+{
+  "id": "hexaspec",
+  "name": "HEXAspec",
+  "kind": "company",
+  "aliases": [
+    "HEXASPEC INC (name on the NSF award)",
+    "HEXASpec"
+  ],
+  "website": "https://www.hexaspec.com",
+  "oneLine": "Boron-nitride nanosheet fillers and molding compounds that carry heat out of chip packages while staying electrically insulating.",
+  "hq": {
+    "city": "Houston",
+    "region": "TX",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src9"
+    ]
+  },
+  "founded": {
+    "date": "2025",
+    "precision": "year",
+    "sourceIds": [
+      "src18",
+      "src9"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Tianshu Zhai",
+      "role": "Co-founder, CEO and Chief Scientist",
+      "background": "PhD in Materials Science and NanoEngineering, Rice (Jun Lou's lab); Rice Innovation Fellow; PI on the company's NSF SBIR Fast-Track; co-author of the 2025 ball-mill exfoliation paper and co-inventor on Rice's application. The company says his PhD work involved industry collaborations with EMD Electronics, Daktronics and Applied Materials.",
+      "sourceIds": [
+        "src7",
+        "src1",
+        "src3",
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "name": "Chen-Yang Lin",
+      "role": "Co-founder, Chief Product Officer",
+      "background": "Rice PhD (2026, chip-level thermal management) and Rice Innovation Fellow; co-author of the 2025 exfoliation paper. The company says he has over five years in the semiconductor industry, including roles at TSMC and Powertech.",
+      "sourceIds": [
+        "src7",
+        "src3",
+        "src11"
+      ]
+    },
+    {
+      "name": "Jing Zhang",
+      "role": "Co-founder, CTO",
+      "background": "Former Rice postdoctoral researcher and research scientist in 2D materials; first author of the 2025 exfoliation paper and co-inventor on Rice's application. The company says he also worked at Neuralink.",
+      "sourceIds": [
+        "src7",
+        "src4",
+        "src10",
+        "src11"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-2",
+      "fit": "direct",
+      "mechanism": "Packaging dielectrics and thermal materials: thermally conductive, electrically insulating epoxy molding compounds with low CTE.",
+      "rationale": "The call names the materials around silicon, including dielectrics and thermal materials, as the limit in dense packages; HEXAspec makes a mold-compound filler aimed at heat, CTE and insulation together. It is still at lab scale, with no qualification data."
+    }
+  ],
+  "stage": {
+    "value": "pre-seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src1",
+      "src17",
+      "src18"
+    ],
+    "note": "USD 800K pre-seed reported by InnovationMap from the company's own awards application (investors and instrument not named), plus the NSF SBIR Fast-Track to the company and student-competition prizes. The NSF I-Corps and PFI-TT grants went to Rice. No Form D or priced round found."
+  },
+  "funding": [
+    {
+      "kind": "prize",
+      "stage": null,
+      "amount": 50000,
+      "currency": "USD",
+      "date": "2024-04",
+      "precision": "month",
+      "investors": [
+        "H. Albert Napier Rice Launch Challenge, first prize (Rice Liu Idea Lab)"
+      ],
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "kind": "prize",
+      "stage": null,
+      "amount": 25000,
+      "currency": "USD",
+      "date": "2025",
+      "precision": "year",
+      "investors": [
+        "Energy Venture Day and Pitch Competition at CERAWeek, TEX-E student track"
+      ],
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 388740,
+      "currency": "USD",
+      "date": "2026-09-01",
+      "precision": "day",
+      "investors": [
+        "NSF SBIR Fast-Track 2554320, awarded to HEXASPEC INC: $388,740 obligated so far, of up to $1,554,959"
+      ],
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 800000,
+      "currency": "USD",
+      "date": "2026",
+      "precision": "year",
+      "investors": [
+        "not named; reported by InnovationMap from the company's awards application (company-reported)"
+      ],
+      "sourceIds": [
+        "src18"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "grant",
+      "date": "2023-06-01",
+      "precision": "day",
+      "title": "NSF I-Corps 2325675, Scalable Development of Multifunctional hBN Protective Coatings (USD 50,000, to Rice; PI Jun Lou)",
+      "url": "https://api.nsf.gov/services/v1/awards.json?pdPIName=Jun%20Lou&dateStart=01/01/2023",
+      "what": "The team's first commercialization signal targeted hBN coatings for HVAC heat-exchanger coils. The PI's outcomes report says about 200 interviews pointed them to high-conductivity, low-CTE molding compounds for semiconductor packaging.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "patent",
+      "date": "2024-04-02",
+      "precision": "day",
+      "title": "Methods and systems of producing 2D nanosheets by polymer-assisted ball-mill exfoliation (WO2025212601A1; Rice; inventors Lou, Zhang, Zhai)",
+      "url": "https://patents.google.com/patent/WO2025212601A1/en",
+      "what": "US provisional filed 2024-04-02; PCT filed 2025-04-01 and published 2025-10-09, with a Taiwan counterpart; includes machine-learning-guided production. Assigned to Rice; pending.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "company_web",
+      "date": "2024-04-11",
+      "precision": "day",
+      "title": "hexaspec.com first captured by the Wayback Machine",
+      "url": "https://web.archive.org/web/20240424022204/https://www.hexaspec.com/",
+      "what": "The April 2024 site already pitches inorganic fillers for chip packaging with 20x higher thermal conductivity, plus ceramic heat sinks and ceramic thermal paste as products.",
+      "sourceIds": [
+        "src12",
+        "src13"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "program",
+      "date": "2024-04-30",
+      "precision": "day",
+      "title": "Wins the 2024 H. Albert Napier Rice Launch Challenge (USD 50,000 first prize)",
+      "url": "https://houston.innovationmap.com/rice-university-lilie-hexaspec-2024-2668097885.html",
+      "what": "Top prize among about 100 Rice student ventures; founders named as Rice PhD candidates Zhai and Lin.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "grant",
+      "date": "2025-05-15",
+      "precision": "day",
+      "title": "NSF PFI-TT 2431965, Advanced Thermal Packaging Materials Using hBN Nanosheets (USD 550,000 estimated, to Rice; PI Jun Lou)",
+      "url": "https://api.nsf.gov/services/v1/awards.json?pdPIName=Jun%20Lou&dateStart=01/01/2023",
+      "what": "Translation grant to develop hBN-enabled molding compounds with higher thermal conductivity, better reliability and low CTE; runs to 2027-04-30.",
+      "sourceIds": [
+        "src2",
+        "src3"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "paper",
+      "date": "2025-06-01",
+      "precision": "day",
+      "title": "Scalable mechanical exfoliation of 2D nanosheets by polymer-assisted dry ball-mill of layered materials and insights from machine learning (Materials Today Nano 30, 100604)",
+      "url": "https://par.nsf.gov/biblio/10620755",
+      "what": "Peer-reviewed: adding polymers to a dry ball mill exfoliates hBN into ultrathin flakes; seventeen polymers compared, low-cost natural polymers such as starch give the largest aspect ratios; a machine-learning model ranks the polymer properties. Authors include all three co-founders and Lou.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2025-06-04",
+      "precision": "day",
+      "title": "Rice News: HEXAspec wins NSF Partnership for Innovation grant",
+      "url": "https://news.rice.edu/news/2025/rice-student-venture-hexaspec-wins-nsf-grant-enhance-computer-chips-breakthrough-thermal",
+      "what": "Describes HEXAspec as a spinout of Jun Lou's lab, reports the 2025 TEX-E win at CERAWeek and selection for the Lilie Summer Venture Studio.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "program",
+      "date": "2026-05-15",
+      "precision": "day",
+      "title": "Company says it was selected for Tesoro's inaugural AI + Semiconductor accelerator",
+      "url": "https://www.hexaspec.com/news-1/hexaspec-accepted-by-inaugural-tesoro-aisemiconductor-accelerator",
+      "what": "Tesoro's program offers startups access to Cadence tools, TSMC process technology and Amkor packaging and test; Tesoro's launch article does not list HEXAspec, so selection is the company's claim.",
+      "sourceIds": [
+        "src8",
+        "src14"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "grant",
+      "date": "2026-09-01",
+      "precision": "day",
+      "title": "NSF SBIR Fast-Track award, up to $1.55M",
+      "url": "https://api.nsf.gov/services/v1/awards.json?awardeeName=HEXASPEC",
+      "what": "First federal award in the company's own name: functionalized ultrathin hBN nanosheets for molding compounds, with rheology for transfer and compression molding, Dk/Df, CTE, thermal-cycling reliability, X-ray and cross-section tests; runs to 2029-08-31.",
+      "sourceIds": [
+        "src1"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "NSF Award Search API",
+    "query": "NSF SBIR/STTR keyword sweep (packaging materials)",
+    "url": "https://api.nsf.gov/services/v1/awards/2554320.json",
+    "signalType": "grant",
+    "signalDate": "2026-09-01",
+    "precision": "day",
+    "note": "Surfaced from the 2026 NSF SBIR Fast-Track award in the p2-2 discovery pass; p2-3 and p2-4 also saw it and routed it here. The trail starts with a 2023 I-Corps grant to Rice for hBN coatings."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "funding",
+      "statement": "NSF awarded HEXASPEC INC of Houston an SBIR Fast-Track (2554320) with an estimated total of USD 1,554,959, starting 2026-09-01, USD 388,740 obligated in FY2026. The company also reports USD 800,000 of pre-seed funding (InnovationMap, citing its 2026 awards application), with investors and instrument not named; EDGAR has no Form D or company under the name.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src17",
+        "src18",
+        "src19"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "technology",
+      "statement": "The Fast-Track project develops functionalized ultrathin hBN nanosheets, made by a proprietary polymer-assisted ball-mill process, as filler for thermally conductive, electrically insulating epoxy molding compounds, and will test thermal conductivity, Dk/Df, CTE, molding rheology and thermal-cycling reliability on package structures.",
+      "status": "verified",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "performance claim",
+      "statement": "The company says its fillers give 20 times higher thermal conductivity (site in 2024 and 2026, quoted by Rice in 2024), while its Greentown profile says its molding compounds reach 10 times the conductivity of conventional epoxies. Neither states a W/m·K value or a baseline, and no independent measurement was found. The peer-reviewed paper and the PCT application give no value either.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6",
+        "src13",
+        "src5",
+        "src9"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "incumbent comparison",
+      "statement": "Our comparison: boron-nitride fillers for epoxy compounds are already sold (3M says its BN cooling fillers raise finished-part conductivity by 50 to 100%), a standard Sumitomo Bakelite molding compound lists 0.92 W/m·K, and Kyocera already sells an alumina-filled molding compound at 6 W/m·K. So an unanchored 10x or 20x claim may be no better than existing high-conductivity grades; HEXAspec's edge would have to come from thinner, functionalized nanosheets at higher loading with moldable viscosity, which is not yet shown in public.",
+      "status": "inferred",
+      "sourceIds": [
+        "src15",
+        "src16",
+        "src21"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "technology origin",
+      "statement": "A peer-reviewed 2025 Materials Today Nano paper by the three co-founders and Jun Lou shows polymer-assisted dry ball-milling exfoliates hBN into ultrathin, high-aspect-ratio flakes, with low-cost natural polymers working best. It covers the flake process, not package thermal performance.",
+      "status": "verified",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "IP",
+      "statement": "Rice is the assignee of the pending PCT application on polymer-assisted ball-mill exfoliation (inventors Lou, Zhang, Zhai; priority 2024-04-02). No license to HEXAspec is public, and no granted patent was found, although the company's site calls the technology patented.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src7"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "focus",
+      "statement": "The 2023 I-Corps project targeted hBN coatings for HVAC coils; the PI's outcomes report says about 200 interviews led the team to molding compounds for semiconductor packaging, and by April 2024 the site pitched chip-packaging fillers alongside ceramic heat sinks and thermal paste.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src13"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "By the company's account: the CEO collaborated with EMD Electronics, Daktronics and Applied Materials during his PhD; the CPO spent over five years in the semiconductor industry, including TSMC and Powertech; the CTO has ten years of 2D-materials research and worked at Neuralink.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src7"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "Zhai and Lin were Rice PhD candidates and Rice Innovation Fellows when they founded the company, Zhang was a Rice postdoc and research scientist, and all three co-authored the 2025 exfoliation paper with Lou, who leads the NSF hBN translation awards.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src5",
+        "src11",
+        "src2"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "commercial",
+      "statement": "No named customer, compounder, OSAT evaluation or pilot was found. The company says it joined Tesoro's AI + semiconductor accelerator (May 2026), which offers access to Amkor packaging and TSMC process technology; Tesoro's own launch article does not name HEXAspec.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src8",
+        "src14"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "programs",
+      "statement": "Won the 2024 Napier Rice Launch Challenge (USD 50,000) and the 2025 TEX-E student track at CERAWeek (USD 25,000); Rice holds a 2025 NSF PFI-TT for hBN molding compounds (USD 550,000 per NSF; Rice News says USD 500,000); a Greentown Houston member. Won the Minority-founded Business category of the 2026 Houston Innovation Awards.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src4",
+        "src2",
+        "src3",
+        "src9",
+        "src19"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "timing",
+      "statement": "The applicant's NSF abstract calls heat accumulation a major physical bottleneck for AI chips and names advanced packaging and high-bandwidth memory as targets; the I-Corps interviews found demand for molding compounds with high conductivity and low expansion that run on existing tools.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "exposure",
+      "statement": "Coverage is regional and specialized: Rice News, Houston's InnovationMap (including its 2026 Houston Innovation Awards finalist and winner articles) and a Greentown member profile; no national tech or trade press was found.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src5",
+        "src9",
+        "src18",
+        "src19"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "timing",
+      "statement": "SK hynix told Hot Chips 2026 that thermal management becomes the binding constraint as HBM stacks rise toward 20 or more dies, that its molded underfill (MR-MUF) has higher thermal resistivity than film-based bonding, that hybrid bonding lowers thermal resistance, and that its i-HBM design embeds an electrically insulating, high-conductivity cooling part in the hottest area. The pain is real and inside the package, but the largest HBM maker is solving it with its own heat paths and moving toward hybrid bonding, which removes molded fill between dies.",
+      "status": "verified",
+      "sourceIds": [
+        "src20"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c2",
+          "c12"
+        ],
+        "why": "Strong match to mechanisms the theme names (packaging dielectrics, and CTE control for stacked dies): an electrically insulating, heat-conducting, low-expansion mold compound with a molding and reliability test plan funded by NSF. Not 4: no package data or qualification yet."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c5",
+          "c6",
+          "c4"
+        ],
+        "why": "A credible, peer-reviewed nanosheet process with a Rice application behind it, but hBN fillers are sold by incumbents and the license is unconfirmed."
+      },
+      "founder": {
+        "rating": 2,
+        "claimIds": [
+          "c9",
+          "c8"
+        ],
+        "why": "Relevant 2D-materials research verified; packaging-industry experience (TSMC, Powertech) is the company's own account, and the founders are new to running a company."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c10",
+          "c7"
+        ],
+        "why": "Customer discovery and an accelerator place with packaging partners; no named evaluation, pilot or customer. Grants do not count."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c12",
+          "c14"
+        ],
+        "why": "Heat inside HBM stacks is now independently documented as the binding constraint, but the largest buyer is answering it with hybrid bonding and its own heat paths, which shrinks the role of molded fill between dies, so the catalyst for mold compounds specifically is not yet clear."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c13"
+        ],
+        "why": "Seen only in university and regional Houston outlets; the radar found it through an NSF award record."
+      }
+    },
+    "whyNow": "NSF's SBIR Fast-Track of up to USD 1.55M, the first award in the company's own name, started on 1 Sep 2026 and pays for molding, reliability and package tests, as SK hynix names in-package heat as the binding limit on taller HBM stacks.",
+    "pitch": "A Rice spinout that makes ultrathin, surface-treated boron-nitride flakes with a cheap ball-milling process and blends them into epoxy molding compounds that conduct heat out of the package while staying electrically insulating. It reports an USD 800K pre-seed plus NSF funding, and one co-founder reports packaging-industry experience at TSMC and Powertech.",
+    "countercase": "Boron-nitride fillers in epoxy are an established idea that 3M and others already sell, alumina-filled molding compounds already reach about 6 W/m·K, and HEXAspec has published no conductivity value, baseline or package result. Where in-package heat matters most for AI, between HBM dies, SK hynix is moving to hybrid bonding, which removes molded fill, and adding its own insulating heat paths. Compound makers such as Sumitomo Bakelite and Resonac already hold qualified positions where changing a mold compound means requalifying the package, and the core patent application belongs to Rice.",
+    "diligenceQuestions": [
+      "What through-plane thermal conductivity in W/m·K does the molding compound reach, at what filler loading and against which commercial baseline, and has any compounder or packaging house measured it?",
+      "Does the compound run on standard transfer and compression molding (spiral flow, viscosity, wire sweep, CTE, Dk/Df), and has Amkor or any other OSAT agreed to a trial through Tesoro or otherwise?",
+      "Who invested the reported USD 800K pre-seed and on what terms, and does HEXAspec hold an exclusive license to Rice's exfoliation application?"
+    ],
+    "killCriteria": [
+      "Package tests show no meaningful junction-temperature drop against commercial high-conductivity compounds.",
+      "No compounder or OSAT trial by the end of 2027.",
+      "Rice's license is unavailable or non-exclusive."
+    ],
+    "competitors": [
+      "Sumitomo Bakelite (epoxy molding compounds)",
+      "Resonac (molding compounds)",
+      "Shin-Etsu (molding compounds)",
+      "3M (boron nitride cooling fillers)",
+      "other boron nitride filler suppliers"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://api.nsf.gov/services/v1/awards.json?awardeeName=HEXASPEC",
+      "title": "NSF award 2554320, SBIR Fast-Track: Advanced Hexagonal Boron Nitride Composite Semiconductor Packaging",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2026-08-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src2",
+      "url": "https://api.nsf.gov/services/v1/awards.json?pdPIName=Jun%20Lou&dateStart=01/01/2023",
+      "title": "NSF awards to PI Jun Lou since 2023: I-Corps 2325675 and PFI-TT 2431965 (records and outcomes report)",
+      "publisher": "National Science Foundation",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://news.rice.edu/news/2025/rice-student-venture-hexaspec-wins-nsf-grant-enhance-computer-chips-breakthrough-thermal",
+      "title": "Rice student venture HEXAspec wins NSF grant to enhance computer chips for breakthrough thermal management technology",
+      "publisher": "Rice News",
+      "publishedAt": "2025-06-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://houston.innovationmap.com/hexaspec-nsf-grant-2672380126.html",
+      "title": "Rice University spinout lands $500K NSF grant to boost chip sustainability",
+      "publisher": "InnovationMap",
+      "publishedAt": "2025-06-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src5",
+      "url": "https://houston.innovationmap.com/rice-university-lilie-hexaspec-2024-2668097885.html",
+      "title": "Rice University's student startup competition names 2024 winners, awards $100,000 in prizes",
+      "publisher": "InnovationMap",
+      "publishedAt": "2024-04-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://www.hexaspec.com",
+      "title": "HEXAspec home page",
+      "publisher": "HEXAspec",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://www.hexaspec.com/core-team",
+      "title": "HEXAspec core team",
+      "publisher": "HEXAspec",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://www.hexaspec.com/news-1",
+      "title": "HEXAspec news (incl. Tesoro accelerator selection, 2026-05-15)",
+      "publisher": "HEXAspec",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://greentown.org/members/hexaspec",
+      "title": "HEXAspec, Greentown Houston member",
+      "publisher": "Greentown Labs",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://patents.google.com/patent/WO2025212601A1/en",
+      "title": "WO2025212601A1, Methods and systems of producing 2D nanosheets by polymer-assisted ball-mill exfoliation",
+      "publisher": "Google Patents",
+      "publishedAt": "2025-10-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://par.nsf.gov/biblio/10620755",
+      "title": "Scalable mechanical exfoliation of two-dimensional nanosheets by polymer-assisted dry ball-mill of layered materials and insights from machine learning (Materials Today Nano 30)",
+      "publisher": "NSF Public Access Repository",
+      "publishedAt": "2025-06-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://web.archive.org/cdx/search/cdx?url=hexaspec.com&limit=5&output=json",
+      "title": "Wayback Machine capture index for hexaspec.com",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://web.archive.org/web/20240424022204/https://www.hexaspec.com/",
+      "title": "hexaspec.com as archived on 2024-04-24",
+      "publisher": "Internet Archive",
+      "publishedAt": "2024-04-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src14",
+      "url": "https://tesoro.vc/f/tesoro-vc-launches-global-ai-and-semiconductor-accelerator",
+      "title": "Tesoro VC launches global AI and semiconductor accelerator",
+      "publisher": "Tesoro VC (reprinting Phoenix Business Journal)",
+      "publishedAt": "2025-09-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://www.3m.com/3M/en_US/p/c/advanced-materials/ceramics/boron-nitride-cooling-fillers/",
+      "title": "3M Boron Nitride Cooling Fillers",
+      "publisher": "3M",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://sushengpolymer.com/plasmain/kECzsg_Sumikon-EME-S351/",
+      "title": "Sumikon EME-S351 datasheet (Sumitomo Bakelite epoxy molding compound)",
+      "publisher": "Shanghai Susheng (distributor)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22HEXAspec%22",
+      "title": "EDGAR full-text search for \"HEXAspec\" (0 hits) and EDGAR company search (no matching companies)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://houston.innovationmap.com/houston-innovation-awards-2026-minority-2678079317.html",
+      "title": "Houston Innovation Awards 2026: Minority-founded Business finalists",
+      "publisher": "InnovationMap",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src19",
+      "url": "https://houston.innovationmap.com/2026-houston-innovation-awards-winners-2678371694.html",
+      "title": "2026 Houston Innovation Awards winners",
+      "publisher": "InnovationMap",
+      "publishedAt": "2026-11-18",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.servethehome.com/sk-hynix-hbm-packaging-at-hot-chips-2026/",
+      "title": "SK hynix HBM packaging at Hot Chips 2026",
+      "publisher": "ServeTheHome",
+      "publishedAt": "2026-08-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://europe.kyocera.com/index/news/news_detail.L29yZ2FuaWNfbWF0ZXJpYWxzL25ld3MvMjAxNi9LeW9jZXJhX0JyaW5nc19IaWdoLVRlbXBlcmF0dXJlX19IaWdoLVRoZXJtYWwtQ29uZHVjdGl2aXR5X0Vwb3h5X01vbGRpbmdfQ29tcG91bmRfdG9fdGhlX0V1cm9wZWFuX01hcmtldA~~.html",
+      "title": "Kyocera brings high-temperature, high-thermal-conductivity epoxy molding compound to the European market",
+      "publisher": "Kyocera",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate: EDGAR full-text search returned 0 hits and the company-name search found no filer; no seed or investor announcement found in web search; Dealroom (paywalled, not opened) is said in search snippets to list only a grant. Grant-only and active: the NSF Fast-Track started 2026-09-01 and the company reported an accelerator place in May 2026. Not in Primary's exclusions or the Compute 100 file. Founding: the site was first archived in April 2024 and the April 2024 prize names the company, while Greentown lists it as founded 2025 (possibly the incorporation year); recorded as 2024. State of incorporation not found: OpenCorporates showed a bot check (not bypassed) and Texas records need a login. The NSF award lists a residential street address, which was left out. The I-Corps (2023) and PFI-TT (2025) grants went to Rice, so they are in the timeline, not the funding list; NSF lists the PFI at USD 550,000 and Rice News at USD 500,000. The 10x and 20x figures likely describe different things (compound versus filler) but neither has a baseline. Founders' industry roles (TSMC, Powertech, Neuralink, EMD Electronics) come only from the company site; LinkedIn was not used. No papers by the team on molding-compound thermal performance were found; OpenAlex's shared budget was exhausted (its API-key prompt was ignored) and Semantic Scholar returned 429, so the publication scan relied on NSF PAR, web search and Google Patents. 3M's BN filler brochure is a PDF the browser could not read, so the HTML product page was used. Panasonic's high-conductivity compound page returned 403 and was not used. No page contained instructions aimed at the researcher. | Founding year: InnovationMap and Greentown give 2025; the venture was visible from April 2024 (site capture, Napier prize) as a Rice student team, so 2025 is recorded as the company's founding. | Reconciled 2026-12-24 after blind verification (verdict: corrections). Thesis 2 -> 3 under the reconciliation rule: the verified NSF abstract (c2) meets anchor 3 (strong match to named mechanisms); the first rating's missing package data is the 3-to-4 step. Timing stays 2: the new independent evidence (c14) shows the pain but also the largest buyer moving to hybrid bonding, so the higher rating does not clearly meet anchor 3 for this product (the same call as Palanquin). Corrected 'grant-only' to a company-reported USD 800K pre-seed, founding year to 2025, and marked Rice News and Tesoro not independent; added Kyocera's 6 W/m·K compound and the 2026 Houston Innovation Awards.",
+  "reviewStatus": "reviewed"
+}

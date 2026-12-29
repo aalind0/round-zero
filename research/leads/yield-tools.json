@@ -1,0 +1,653 @@
+{
+ "id": "yield-tools",
+ "name": "Yield Tools",
+ "kind": "company",
+ "aliases": [
+  "yTools, Inc. (Delaware corporation, EDGAR CIK 2139284)",
+  "Ytools Inc (patent applicant name)"
+ ],
+ "website": "https://yieldtools.com/",
+ "oneLine": "Soft X-ray scatterometry tools, built around accelerator light sources and AI physics models, for measuring buried features in leading-edge transistors.",
+ "hq": {
+  "city": "Capitola",
+  "region": "CA",
+  "country": "US",
+  "sourceIds": [
+   "src5",
+   "src6"
+  ],
+  "note": "Form D gives Capitola, CA as the principal place of business; Deep Tech Week lists Palo Alto (and San Francisco)."
+ },
+ "founded": {
+  "date": "2024",
+  "precision": "year",
+  "sourceIds": [
+   "src6"
+  ],
+  "note": "Year of incorporation (Delaware) on the Form D."
+ },
+ "founders": [
+  {
+   "name": "Will Schumaker",
+   "role": "Founder and CEO",
+   "background": "Inventor on KLA applications for laser-produced and laser-sustained plasma light sources (2019 priority) and on xLight Inc. patents for accelerator-based light sources (2022 and 2023 priority). The company says he co-founded xLight, designed and built KLA's first laser-based soft X-ray metrology tool, led laser and X-ray research at Stanford and Michigan, and holds a Michigan PhD in nuclear engineering.",
+   "sourceIds": [
+    "src1",
+    "src9",
+    "src10"
+   ]
+  },
+  {
+   "name": "Osman Sorkhabi",
+   "role": "Co-founder and CTO (listed on the site after July 2026)",
+   "background": "Co-inventor with Lam Research and NIST's X-ray scattering scientists of a granted patent on small-angle X-ray scattering of high-aspect-ratio structures (2018 priority), and of Lam filings on machine-learning optical metrology and in-situ etch endpoint detection (to 2025 priority); co-inventor on a 2010 University of California laser-ablation spectroscopy filing. The company says nearly 15 years at Lam, rising to Director of Engineering for CD-SAXS, OCD and thin-film metrology applications, and a UC Davis PhD in physical chemistry.",
+   "sourceIds": [
+    "src1",
+    "src11",
+    "src12",
+    "src2"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "themeId": "p2-1",
+   "fit": "adjacent",
+   "mechanism": "Non-destructive X-ray measurement of buried nanoscale features, applied to front-end transistors rather than stacked dies.",
+   "rationale": "Its patent filings target critical-dimension small-angle X-ray scattering of recessed features in gate-all-around and forksheet transistors. Nothing mentions hybrid bonding, TSVs, microbumps or packages, so it fits the theme's non-destructive buried-feature measurement only by analogy."
+  }
+ ],
+ "stage": {
+  "value": "safe",
+  "asOf": "2026-12-24",
+  "sourceIds": [
+   "src6"
+  ],
+  "note": "Form D (filed 2026-06-15): S.A.F.E. offering of USD 3,000,000, of which USD 50,000 had been sold to 14 investors, first sale 2026-04-03. No priced round found."
+ },
+ "funding": [
+  {
+   "kind": "safe",
+   "stage": null,
+   "amount": 50000,
+   "currency": "USD",
+   "date": "2026-04-03",
+   "precision": "day",
+   "investors": [
+    "14 investors, not named (Form D; USD 3M offering, USD 2.95M unsold at filing)"
+   ],
+   "sourceIds": [
+    "src6"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "id": "t1",
+   "type": "patent",
+   "date": "2018-07-31",
+   "precision": "day",
+   "title": "Lam Research and NIST: determining tilt in high-aspect-ratio arrays by small-angle X-ray scattering (US 11,181,489 B2; Sorkhabi co-inventor)",
+   "url": "https://patents.google.com/patent/US11181489B2/en",
+   "what": "Priority date of a SAXS metrology method co-invented with NIST's CD-SAXS scientists; granted Nov 2021.",
+   "sourceIds": [
+    "src12"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "patent",
+   "date": "2019-02-25",
+   "precision": "day",
+   "title": "KLA application on pumping laser-sustained plasma (WO 2020/176370; Schumaker inventor)",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3D%22William%20Schumaker%22%26oq%3Dinventor%3A%22William%20Schumaker%22&exp=",
+   "what": "Light-source work at KLA.",
+   "sourceIds": [
+    "src10"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "patent",
+   "date": "2019-11-01",
+   "precision": "day",
+   "title": "KLA application: laser-produced plasma illuminator with liquid sheet jet target (WO 2021/086799; Schumaker inventor)",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3D%22William%20Schumaker%22%26oq%3Dinventor%3A%22William%20Schumaker%22&exp=",
+   "what": "A second KLA light-source filing.",
+   "sourceIds": [
+    "src10"
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "patent",
+   "date": "2022-10-06",
+   "precision": "day",
+   "title": "xLight Inc.: polarization-multiplexed radiator and light source system (US 12,022,599 B2; Schumaker inventor)",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3DSchumaker%26q%3D(X-ray)%26after%3Dpriority%3A20220101&exp=",
+   "what": "Accelerator light-source work at xLight; a second xLight filing has 2023 priority.",
+   "sourceIds": [
+    "src9"
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "filing",
+   "date": "2024",
+   "precision": "year",
+   "title": "yTools, Inc. incorporated in Delaware",
+   "url": "https://www.sec.gov/Archives/edgar/data/2139284/000213928426000003/xslFormDX01/primary_doc.xml",
+   "what": "Year of incorporation stated on the Form D.",
+   "sourceIds": [
+    "src6"
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "patent",
+   "date": "2024-09-27",
+   "precision": "day",
+   "title": "Priority date: Soft x-ray tools for semiconductor metrology applications (Ytools Inc; PCT filed 2025-05-13)",
+   "url": "https://patents.google.com/patent/WO2026169270A2/en",
+   "what": "Conditioning optics that pick one soft X-ray wavelength from an accelerator source and focus it on a wafer for CD-SAXS of gate-all-around and forksheet features.",
+   "sourceIds": [
+    "src7"
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "patent",
+   "date": "2025-02-07",
+   "precision": "day",
+   "title": "Priority date: Out-coupling techniques for accelerator-based light sources in semiconductor metrology and inspection (Ytools Inc; US filed 2025-07-09)",
+   "url": "https://patents.google.com/patent/US20260235966A1/en",
+   "what": "Optics that pick off harmonics of an accelerator-based EUV or soft X-ray source for metrology and inspection.",
+   "sourceIds": [
+    "src8"
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "program",
+   "date": "2026",
+   "precision": "year",
+   "title": "Listed as a startup in the Deep Tech Week organization directory",
+   "url": "https://www.deep-tech-week.com/organizations/yield-tools",
+   "what": "Self-description: X-ray metrology tools with patented hardware and an AI physics model, claiming over 1000x the capability of existing metrology.",
+   "sourceIds": [
+    "src4"
+   ]
+  },
+  {
+   "id": "t13",
+   "type": "patent",
+   "date": "2026-04-02",
+   "precision": "day",
+   "title": "First public description of the approach: US 2026/0092883 A1 published (soft X-ray scatterometry for gate-all-around and forksheet transistors, using an external accelerator-based source)",
+   "url": "https://patents.google.com/patent/US20260092883A1/en",
+   "what": "The US counterpart of the September 2024 PCT filing, published four months before the PCT itself.",
+   "sourceIds": [
+    "src15"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "filing",
+   "date": "2026-04-03",
+   "precision": "day",
+   "title": "First sale in a USD 3M SAFE offering (Form D filed 2026-06-15)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2139284/000213928426000003/xslFormDX01/primary_doc.xml",
+   "what": "USD 50,000 sold to 14 investors at filing.",
+   "sourceIds": [
+    "src6"
+   ]
+  },
+  {
+   "id": "t10",
+   "type": "company_web",
+   "date": "2026-07-31",
+   "precision": "day",
+   "title": "yieldtools.com first archived as the company's site, listing Schumaker only",
+   "url": "https://web.archive.org/web/20260731182326/https://yieldtools.com/",
+   "what": "Earlier captures of the domain (2001-2024) belong to previous owners or a parked page.",
+   "sourceIds": [
+    "src2",
+    "src3"
+   ]
+  },
+  {
+   "id": "t11",
+   "type": "patent",
+   "date": "2026-08-13",
+   "precision": "day",
+   "title": "PCT application (WO 2026/169270 A2) and the US out-coupling application (US 2026/0235966 A1) published",
+   "url": "https://patents.google.com/patent/WO2026169270A2/en",
+   "what": "First public technical description of the company's approach.",
+   "sourceIds": [
+    "src7",
+    "src8"
+   ]
+  },
+  {
+   "id": "t12",
+   "type": "hire",
+   "date": "2026-12-24",
+   "precision": "day",
+   "title": "Site lists Osman Sorkhabi as co-founder and CTO",
+   "url": "https://yieldtools.com/",
+   "what": "Added after the 31 Jul 2026 capture, which showed only the CEO.",
+   "sourceIds": [
+    "src1",
+    "src2"
+   ]
+  }
+ ],
+ "discovery": {
+  "source": "Deep Tech Week organization directory",
+  "query": "X-ray metrology startup semiconductor",
+  "url": "https://www.deep-tech-week.com/organizations/yield-tools",
+  "signalType": "program",
+  "signalDate": "2026",
+  "precision": "year",
+  "note": "Surfaced in the p2-1 screen from a Deep Tech Week listing with no founders named. The profile found the legal entity (yTools, Inc.) through Ytools patent filings, then its Form D. The earliest company signal is a patent priority date of 27 Sep 2024."
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "field": "technology",
+   "statement": "Its PCT application describes soft X-ray (about 1-20 nm) conditioning optics that select one wavelength from an accelerator-based source and focus it on a wafer for CD-SAXS, aimed at recessed nanoscale features in gate-all-around and forksheet transistors that optical metrology cannot resolve and electron microscopy measures too slowly or destructively.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src7"
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "technology",
+   "statement": "A second application covers picking off harmonics of an accelerator-based EUV or soft X-ray light source for metrology and inspection. The website claims atomic-scale precision at production speed, and the Deep Tech Week listing claims more than 1000x the capability of existing metrology. The listing says \"patented hardware\", but both applications are still pending and no granted patent is assigned to the company.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src8",
+    "src1",
+    "src4"
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "entity and funding",
+   "statement": "yTools, Inc. is a Delaware corporation incorporated in 2024 with its principal place of business in Capitola, CA; its only Form D (filed 15 Jun 2026) reports a USD 3M SAFE offering with USD 50,000 sold to 14 investors since 3 Apr 2026, Schumaker as its only named officer and director.",
+   "status": "verified",
+   "sourceIds": [
+    "src5",
+    "src6"
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "team",
+   "statement": "Schumaker is an inventor on KLA plasma light-source applications (2019 priority) and on xLight patents for accelerator-based light sources (2022 and 2023 priority). He does not appear on xLight's current About page.",
+   "status": "verified",
+   "sourceIds": [
+    "src9",
+    "src10",
+    "src13"
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "team",
+   "statement": "Sorkhabi co-invented, with Lam Research and NIST's X-ray scattering scientists, a granted method for characterizing high-aspect-ratio structures by small-angle X-ray scattering, and is named on Lam metrology filings with priority dates up to 2025.",
+   "status": "verified",
+   "sourceIds": [
+    "src11",
+    "src12"
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "team",
+   "statement": "The company says Schumaker built KLA's first laser-based soft X-ray metrology tool and founded xLight, and that Sorkhabi spent nearly 15 years at Lam leading CD-SAXS, OCD and thin-film metrology applications.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src1"
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "commercial",
+   "statement": "Our finding: no customer, pilot, partner or tool demonstration is public, and no measurement has been published. The June 2026 Form D does report revenue in the USD 1 to 1M range; its source (services, a contract or a grant) is not stated.",
+   "status": "inferred",
+   "sourceIds": [
+    "src1",
+    "src4",
+    "src6"
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "competition",
+   "statement": "Invisix, an ASML spinout, raised a EUR 20M seed in Jun 2026 for soft X-ray metrology of 3D chip structures with a high-harmonic laser source. It licensed over a decade of ASML soft X-ray technology, showed measurements on gate-all-around transistors with Intel and imec in 2023, and an unnamed tier-1 chipmaker joined the round.",
+   "status": "verified",
+   "sourceIds": [
+    "src14"
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "timing",
+   "statement": "Independent press ties the need for soft X-ray metrology to 2 nm yields at a tier-1 chipmaker and says optical tools no longer resolve the 3D structures, which supports buyer pain for X-ray dimensional metrology of gate-all-around devices.",
+   "status": "verified",
+   "sourceIds": [
+    "src14"
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "exposure",
+   "statement": "Our finding: no press coverage; the company is visible only through a Deep Tech Week listing, a Dealroom profile (behind a bot check), a Form D and two patent publications.",
+   "status": "inferred",
+   "sourceIds": [
+    "src4",
+    "src6",
+    "src7"
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Our inference: both applications are written around accelerator-based sources, so the speed advantage depends on such a source being available to the fab; neither filing nor the website describes a compact laboratory-source version.",
+   "status": "inferred",
+   "sourceIds": [
+    "src7",
+    "src8"
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "team",
+   "statement": "Parts of the founders' record are independently confirmed: Berkeley Lab's 2012 R&D 100 release names Sorkhabi, then already at Lam Research, on the LAMIS team; Schumaker is an inventor on granted KLA patents whose stated field is X-ray metrology with a soft X-ray laser-produced-plasma source. Building KLA's first such tool, founding xLight and the job titles remain company-stated, and xLight's own team pages do not list him.",
+   "status": "verified",
+   "sourceIds": [
+    "src16",
+    "src17",
+    "src13"
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "technology dependency",
+   "statement": "Both applications are written around an accelerator-based light source, and the out-coupling application takes harmonics off a beam whose fundamental continues, which fits sharing a lithography free-electron laser. xLight's FEL is still a prototype backed by a non-binding NIST letter of intent (December 2025). Inference: the tool's throughput case depends on a source class no fab hosts today.",
+   "status": "inferred",
+   "sourceIds": [
+    "src8",
+    "src18"
+   ]
+  }
+ ],
+ "gate": {
+  "theme": "pass",
+  "geography": "pass",
+  "stage": "pass",
+  "portfolio": "pass",
+  "recency": "pass",
+  "status": "eligible",
+  "reason": ""
+ },
+ "assessment": {
+  "ratings": {
+   "thesis": {
+    "rating": 1,
+    "claimIds": [
+     "c1",
+     "c2"
+    ],
+    "why": "Adjacent: X-ray dimensional metrology of buried features in front-end transistors, not buried defects in stacked dies or bonds, which is the bottleneck Primary names."
+   },
+   "moat": {
+    "rating": 1,
+    "claimIds": [
+     "c1",
+     "c2",
+     "c11"
+    ],
+    "why": "Specific but unproven: two pending applications and no measurement; patents alone are not a moat, and the speed edge depends on an accelerator source."
+   },
+   "founder": {
+    "rating": 3,
+    "claimIds": [
+     "c4",
+     "c5",
+     "c6"
+    ],
+    "why": "Exceptional, complementary experience in X-ray and accelerator light sources (KLA, xLight) and in SAXS and OCD metrology at Lam with NIST, verified through patents; the shipping record is company-stated, so not 4."
+   },
+   "commercial": {
+    "rating": null,
+    "claimIds": [],
+    "why": "Unknown: no customer, pilot or demonstration found."
+   },
+   "timing": {
+    "rating": 3,
+    "claimIds": [
+     "c9",
+     "c8"
+    ],
+    "why": "Clear catalyst with buyer pain: a tier-1 chipmaker is backing soft X-ray metrology for 2 nm yields; an adoption path for Yield Tools' source-dependent design is not shown."
+   },
+   "novelty": {
+    "rating": 3,
+    "claimIds": [
+     "c10",
+     "c3"
+    ],
+    "why": "Early signal from the technical ecosystem: a Form D, patent publications and a directory listing, with no press."
+   }
+  },
+  "whyNow": "Its approach first became public in a patent application on 2 Apr 2026, it opened a USD 3M SAFE round the next day (Form D in June) with only USD 50K reported sold, and a Lam metrology veteran joined as CTO after July 2026, so the round and first tool design are being set now.",
+  "pitch": "The physicist behind KLA's laser-plasma light sources and xLight's accelerator light sources has started a company to measure buried features in gate-all-around transistors with soft X-ray scattering, joined by a Lam veteran who co-developed X-ray scattering metrology with NIST. It is a strong team in front-end X-ray metrology, but its link to 3D-packaging bottlenecks is indirect.",
+  "countercase": "It measures front-end transistor dimensions, not buried defects in stacked dies, so for this thesis it is adjacent at best, and in that niche it competes on KLA's home turf. Its throughput case rests on an accelerator-based source that no fab hosts today, while Invisix ships a self-contained source with EUR 20M, licensed ASML technology, gate-all-around results with Intel and imec and a tier-1 chipmaker investor; Yield Tools reports USD 50K raised and no demonstration.",
+  "diligenceQuestions": [
+   "Which source does the first tool use (an accelerator or free-electron laser, a laser-plasma or high-harmonic lab source, or a beamline), and what wafer throughput does that give?",
+   "Is any measurement planned for 3D-integration structures (hybrid-bond interfaces, TSVs, HBM stacks), or is the market strictly front-end CD metrology?",
+   "What is the relationship with xLight (IP, source supply, shared investors), and how much of the USD 3M SAFE round has closed?"
+  ],
+  "killCriteria": [
+   "The tool needs an accelerator source that no fab will host.",
+   "No path to beat Invisix or incumbent X-ray CD metrology on throughput.",
+   "Freedom-to-operate problems with KLA or xLight filings."
+  ],
+  "competitors": [
+   "Invisix (ASML spinout, soft X-ray metrology)",
+   "KLA",
+   "Nova",
+   "Onto Innovation",
+   "Bruker",
+   "Rigaku"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src1",
+   "url": "https://yieldtools.com/",
+   "title": "Yield Tools home page (leadership: Will Schumaker, Osman Sorkhabi)",
+   "publisher": "Yield Tools",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src2",
+   "url": "https://web.archive.org/web/20260731182326/https://yieldtools.com/",
+   "title": "yieldtools.com as archived 2026-07-31 (leadership: Will Schumaker only)",
+   "publisher": "Internet Archive",
+   "publishedAt": "2026-07-31",
+   "retrievedAt": "2026-12-24",
+   "kind": "other",
+   "independent": true
+  },
+  {
+   "id": "src3",
+   "url": "https://web.archive.org/cdx/search/cdx?url=yieldtools.com&output=txt&fl=timestamp,original,statuscode,digest&collapse=digest&limit=200",
+   "title": "Wayback Machine capture index for yieldtools.com (2001-2026; the 2024 capture redirects to a parked-domain lander)",
+   "publisher": "Internet Archive",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "other",
+   "independent": true
+  },
+  {
+   "id": "src4",
+   "url": "https://www.deep-tech-week.com/organizations/yield-tools",
+   "title": "Yield Tools, organization page",
+   "publisher": "Deep Tech Week",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "program",
+   "independent": false
+  },
+  {
+   "id": "src5",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=ytools&owner=exclude&action=getcompany",
+   "title": "EDGAR company record: yTools, Inc. (CIK 2139284; state of incorporation DE; located CA)",
+   "publisher": "SEC EDGAR",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "registry",
+   "independent": true
+  },
+  {
+   "id": "src6",
+   "url": "https://www.sec.gov/Archives/edgar/data/2139284/000213928426000003/xslFormDX01/primary_doc.xml",
+   "title": "Form D, yTools, Inc. (S.A.F.E.; USD 3,000,000 offered, USD 50,000 sold, 14 investors)",
+   "publisher": "SEC EDGAR",
+   "publishedAt": "2026-06-15",
+   "retrievedAt": "2026-12-24",
+   "kind": "registry",
+   "independent": true
+  },
+  {
+   "id": "src7",
+   "url": "https://patents.google.com/patent/WO2026169270A2/en",
+   "title": "WO 2026/169270 A2: Soft x-ray tools for semiconductor metrology applications (Ytools Inc; inventor William A. Schumaker)",
+   "publisher": "Google Patents (WIPO)",
+   "publishedAt": "2026-08-13",
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": false
+  },
+  {
+   "id": "src8",
+   "url": "https://patents.google.com/patent/US20260235966A1/en",
+   "title": "US 2026/0235966 A1: Out-coupling techniques for accelerator-based light sources in semiconductor metrology and inspection applications (Ytools Inc)",
+   "publisher": "Google Patents (USPTO)",
+   "publishedAt": "2026-08-13",
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": false
+  },
+  {
+   "id": "src9",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3DSchumaker%26q%3D(X-ray)%26after%3Dpriority%3A20220101&exp=",
+   "title": "Google Patents query: inventor Schumaker, X-ray, priority after 2022 (two xLight Inc. and two Ytools Inc filings)",
+   "publisher": "Google Patents",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src10",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3D%22William%20Schumaker%22%26oq%3Dinventor%3A%22William%20Schumaker%22&exp=",
+   "title": "Google Patents query: inventor \"William Schumaker\" (two KLA Corporation applications, 2019 priority)",
+   "publisher": "Google Patents",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src11",
+   "url": "https://patents.google.com/xhr/query?url=inventor%3D%22Osman%20Sorkhabi%22%26oq%3Dinventor%3A%22Osman%20Sorkhabi%22&exp=",
+   "title": "Google Patents query: inventor \"Osman Sorkhabi\" (Lam Research, University of California and Applied Spectra filings)",
+   "publisher": "Google Patents",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src12",
+   "url": "https://patents.google.com/patent/US11181489B2/en",
+   "title": "US 11,181,489 B2: Determining tilt angle in patterned arrays of high aspect-ratio structures by small-angle X-ray scattering (Lam Research; NIST)",
+   "publisher": "Google Patents (USPTO)",
+   "publishedAt": "2021-11-23",
+   "retrievedAt": "2026-12-24",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src13",
+   "url": "https://www.xlight.com/about",
+   "title": "xLight About page (board and leadership; Schumaker not listed)",
+   "publisher": "xLight",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": true
+  },
+  {
+   "id": "src14",
+   "url": "https://www.techzine.com/news/infrastructure/141724/asml-spinout-invisix-raises-e20-million-to-inspect-chips-using-x-ray-technology/",
+   "title": "ASML spinout Invisix raises EUR 20 million to inspect chips using X-ray technology",
+   "publisher": "Techzine Global",
+   "publishedAt": "2026-06-01",
+   "retrievedAt": "2026-12-24",
+   "kind": "press",
+   "independent": true
+  },
+  {
+   "id": "src15",
+   "retrievedAt": "2026-12-24",
+   "url": "https://patents.google.com/patent/US20260092883A1/en",
+   "title": "US 2026/0092883 A1: soft X-ray tools for semiconductor metrology (Ytools; filed 13 May 2025, published 2 Apr 2026)",
+   "publisher": "Google Patents",
+   "publishedAt": "2026-04-02",
+   "kind": "patent",
+   "independent": false
+  },
+  {
+   "id": "src16",
+   "retrievedAt": "2026-12-24",
+   "url": "https://newscenter.lbl.gov/2012/06/20/berkeley-lab-wins-four-2012-rd-100-awards/",
+   "title": "Berkeley Lab wins four 2012 R&D 100 awards (LAMIS team names Osman Sorkhabi, now with Lam Research)",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "publishedAt": "2012-06-20",
+   "kind": "government",
+   "independent": true
+  },
+  {
+   "id": "src17",
+   "retrievedAt": "2026-12-24",
+   "url": "https://patents.google.com/patent/US11259394B2/en",
+   "title": "US 11,259,394 B2: laser-produced plasma illuminator with liquid sheet jet target (KLA; Schumaker inventor; X-ray metrology field)",
+   "publisher": "Google Patents",
+   "publishedAt": "2022-02-22",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src18",
+   "retrievedAt": "2026-12-24",
+   "url": "https://www.nist.gov/news-events/news/2025/12/department-commerce-and-nist-announce-chips-research-and-development-letter",
+   "title": "Commerce and NIST announce CHIPS R&D letter of intent (xLight free-electron laser prototype)",
+   "publisher": "NIST",
+   "publishedAt": "2025-12-01",
+   "kind": "government",
+   "independent": true
+  }
+ ],
+ "confidence": "medium",
+ "researchNotes": "Gate settled. The legal entity is yTools, Inc. (Delaware, incorporated 2024, Capitola, CA), found through two Ytools Inc patent applications by Schumaker and then an EDGAR company search; EDGAR full-text search returned HTTP 500 for every query, and a company search for 'yield tools' found nothing. Its only Form D (15 Jun 2026) is a SAFE offering, so stage passes; the reported USD 50,000 from 14 investors is as filed and may reflect an early close. The Dealroom page (founded 2024, Capitola, 'seed') is behind a bot check and was not opened; the Form D confirms the year and city. The California and Delaware registries were not used (California's bizfile is behind an Imperva bot check). Target: the filings and website point to leading-edge front-end fabs (gate-all-around and forksheet transistors, CD-SAXS), not stacked dies, hybrid bonding or packaging, so theme fit is adjacent. Founders: KLA, xLight and Lam roles are evidenced by patents; titles, the 'first laser-based SXR metrology tool' and degrees are company-stated. xLight is on the Compute 100 list, but Yield Tools is a separate company and is not; no investment by xLight or any link to Primary was found. Wayback: the domain had earlier owners (2001-2014) and pointed to a parked lander in 2024; the first company capture is 31 Jul 2026. Street addresses on the Form D were not recorded. No page contained instructions aimed at the researcher. Blind verification (2026-12-24): all six ratings matched (1/1/3/null/3/3). Corrections applied: the approach was first public on 2 Apr 2026 (US counterpart), not 13 Aug; Form D reports revenue of USD 1 to 1M; founder record partly confirmed independently (LBNL 2012, granted KLA X-ray metrology patents); \"patented hardware\" is pending applications; the accelerator-source dependency added to the countercase. The Wayback CDX shows the domain parked into 2025, not only 2024.",
+ "reviewStatus": "reviewed"
+}

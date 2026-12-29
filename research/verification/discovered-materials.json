@@ -1,0 +1,104 @@
+{
+  "id": "discovered-materials",
+  "firm": "triatomic",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: AI agents plus ML potentials and DFT to find thermal interface materials and thermally conductive low-k dielectrics for 3D-stacked chips (company site, benchmark, TechCrunch, Entrackr). That is a direct fit to tr-4 and to two named mechanisms ('AI-driven materials discovery', 'thermal and dielectric materials for chips'). Geography: the terms page says the site is run by Matforge Inc., a Delaware corporation whose principal place of business is 319 N Bernardo Ave, Mountain View, CA. YC lists San Francisco, and TechCrunch, citybiz, Inc42 and Semiecosystem say San Francisco. The Lightspeed India lead, Indian press and a Bengaluru chemist opening point to Indian operations, but I found no Indian entity, and Inc42 (2026-09-16) calls India a future market, with customers in the US. US HQ passes. Stage: USD 9M seed announced 2026-08-10 (Lightspeed India lead, with YC, Peak XV and angels). EDGAR full-text search for both 'Discovered Materials' and 'Matforge' (all forms) found no Form D, and EDGAR company search has no 'Matforge' filer. The only hit is Robinhood Ventures Fund II's 10-Q, which lists a USD 250,000 SAFE in Matforge, Inc. acquired 2026-06-01. So the seed was at least partly on SAFEs. Not acquired, not public. Portfolio: neither name appears on triatomic.ai, and a search for either name with 'Triatomic' found nothing linking them. Firm-specific note: Triatomic owns Edison Scientific (a general AI-scientist company that names materials science), Chemify and Radical Numerics. That is adjacent, not a gate failure. Recency: YC says founded 2026 (Spring 2026 batch; Launch YC post 2026-04-21). Active: prize challenges (TechCrunch, 2026-11-05), GitHub repo updated 2026-11-09, terms updated 2026-11-05, two open roles on YC."
+  },
+  "newFacts": [
+    {
+      "statement": "Robinhood Ventures Fund II's 10-Q for the quarter ended 2026-09-30 lists a SAFE in 'Matforge, Inc.': USD 250,000 principal, acquired 2026-06-01, fair value USD 250,000. So equity came in on SAFEs before the seed was announced, from an investor the press does not name. It also means EDGAR is not empty for 'Matforge', although there is no Form D.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131040/000213104026000013/rvii-20260930.htm",
+      "publishedAt": "2026-11-12",
+      "independent": true
+    },
+    {
+      "statement": "Ramdas was also first author of an earlier conference version of the interconnect screen: 'A Multi-Objective Approach for Rapid Identification of Post-Cu Interconnect Candidates' (VLSI-TSA 2022, with Evan Antoniuk and Evan Reed). On arXiv he is second author of a 2023 Bayesian-algorithm-execution materials-discovery paper (with Ermon, Dionne, da Jornada and Neiswanger) and of a 2025 paper on machine-learned interatomic potentials. That is direct AI-for-materials background, not only interconnect work.",
+      "url": "https://api.crossref.org/works?query.author=Akash+Ramdas&rows=25&select=title,author,container-title,issued,DOI",
+      "publishedAt": "2022-04-18",
+      "independent": true
+    },
+    {
+      "statement": "Business Standard (and citybiz) swap the founders' backgrounds: they give Sridhar the Stanford materials PhD and give Ramdas CMU and Luma Labs. Citybiz also calls Ramdas CEO, while YC lists Sridhar as Founder/CTO and Ramdas as Co-Founder. YC, TechCrunch and the company site are consistent with each other, so these two outlets should not be cited for founder facts.",
+      "url": "https://www.citybiz.co/article/886927/discovered-materials-secures-9m-to-find-new-materials-for-semiconductor-chips/",
+      "publishedAt": "2026-08-11",
+      "independent": true
+    },
+    {
+      "statement": "An Inc42 feature says the company is 'in talks with several potential customers', mostly in the US, and has not disclosed names or commercial status. It says the business model (IP-led) is still taking shape, and that Ramdas called synthesis routes the startup's biggest technical limitation. It also restates that only one of 500+ benchmark candidates had a plausible synthesis path.",
+      "url": "https://inc42.com/startups/semiconductor-chips-have-an-elemental-problem-and-discovered-materials-wants-it-fixed/",
+      "publishedAt": "2026-09-16",
+      "independent": true
+    },
+    {
+      "statement": "The benchmark's acknowledgements name individual reviewers and 'research partners': Zsolt Tokei and Geoffrey Pourtois (IMEC), Daniel Edelstein (IBM), Gurtej Sandhu (Micron), Krishna Saraswat (Stanford, a co-author of the NbP paper), Judith MacManus-Driscoll (Cambridge) and others. These are individuals, not company agreements.",
+      "url": "https://discoveredmaterials.com/benchmark/",
+      "publishedAt": "2026-08-10",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded 2026, Spring 2026, team of 4, San Francisco, Sridhar 'Founder/CTO', Ramdas 'Co-Founder'. The Intel and TSMC roadmap sentence is there. Two Founding Organic Chemist roles, in Mountain View and in Bengaluru." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Anthropic models in a custom harness, trained physics models, Mohapatra led the round, patent-and-license plan, no AI-found material at commercial scale, and the lead's commoditization view. All confirmed." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Launch letter: USD 9M seed, the TIM claim from the YC batch, ~140 W/cm2, benchmark experts from IBM, IMEC, Stanford and Cambridge." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Matforge Inc., Delaware corporation, principal place of business 319 N Bernardo Ave, Mountain View, CA. Last updated 2026-11-05. Santa Clara County venue." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "526 downloadable materials, seven models, thresholds of kappa > 20 W/m-K and eps0 < 10, only one plausible synthesis recipe. The acknowledgements include Gurtej Sandhu (Micron), so the record's 'Micron' reviewer is supported." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Five challenges with a USD 1M commitment. #02 covers semiconductor interfaces and #05 covers heat transport across interfaces; they are dated Nov and Dec 2026." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Unnamed research partnerships with 'chip giants'. Sridhar now expects industrially useful materials in under a year. Felipe Jornada (Stanford) is quoted." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 2026-04-21 (time element), posted by Sridhar. It asks for introductions to packaging and thermal engineers and says the agents synthesize and test in physical labs." },
+    { "sourceId": "src9", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports the round, investors, the Lightspeed 'very urgent wedge' quote and Ramdas's TIM quote. Bengaluru dateline, 2026-08-10. But it swaps the founders' backgrounds, so it should not be cited for either founder (the record cites it for Ramdas). Most of the text follows the press release." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Seed, investors, Ramdas quote, CuspAI USD 450M and its Foundry members, the Orbital USD 50M Series B (written as 'Orbital Industries'), SandboxAQ." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Ramdas is quoted as a doctoral student and co-author; the paper appeared in Science on 2025-01-03. Khan is first author and Pop senior author. The article does not support the 'most popular story of 2025' claim; that is the company's." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Small, 2024-04-09. Ramdas is first author with Hinkle, Reed and da Jornada. Over 15,000 materials screened; CoPt validated by ab initio and experimental transport." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-run across all forms: 86 unrelated hits for 'Discovered Materials' (Symyx and others) and no Form D. For 'Matforge', the only hits are Robinhood Ventures Fund II filings (see newFacts). Company search for Matforge finds nothing." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One repo, dm_qe (GPL-2.0 Fortran), updated 2026-11-09T18:35Z. No public members." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "36x DFPT and 9x hybrid-DFT speedups, the company's own figures. No date shown on the page." },
+    { "sourceId": "src16", "exists": null, "supports": "partly", "independentCorrect": true, "note": "Google Patents would not render (stuck spinner). Justia has no inventor page for 'Akash Ramdas' (404), and its search was behind a bot check, so I did not use it. Web search found no Matforge or Ramdas filing. The absence is consistent, but I could not re-check it directly." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 70M, 2025-12-18; materials science is named among the uses. Edison Scientific is in Triatomic's portfolio." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "The harness and physics models are confirmed by TechCrunch from the founders. That it tests in its own lab is the company's statement; no lab location or equipment is public." },
+    { "claimId": "c2", "status": "company_reported", "note": "Confirmed on the benchmark page and by Inc42." },
+    { "claimId": "c3", "status": "company_reported", "note": "Confirmed as a claim in the release, TechCrunch and Business Standard. No measured values, material names or third-party tests are published. 'Match' an incumbent is not 'beat' one." },
+    { "claimId": "c4", "status": "company_reported", "note": "Confirmed (TechCrunch, 2026-08-10 and 2026-11-05; Entrackr). The 'CTO' is Sridhar per YC." },
+    { "claimId": "c5", "status": "verified", "note": "Absence holds in what I could check (Justia inventor 404, web search). Google Patents did not render for me." },
+    { "claimId": "c6", "status": "verified", "note": "Confirmed. Add the first-author VLSI-TSA 2022 paper and two AI-for-materials co-authorships (newFacts)." },
+    { "claimId": "c7", "status": "company_reported", "note": "Agree; no Intel or TSMC source found. The papers are Stanford, IBM and Penn State research, not fab adoption." },
+    { "claimId": "c8", "status": "company_reported", "note": "Confirmed on YC, the site and TechCrunch. Business Standard and citybiz swap the backgrounds; do not cite them for this." },
+    { "claimId": "c9", "status": "verified", "note": "Confirmed. Add the USD 250,000 SAFE held by Robinhood Ventures Fund II (acquired 2026-06-01). CB Insights' 'USD 9.5M total' could reflect pre-seed SAFEs, but I did not open it." },
+    { "claimId": "c10", "status": "company_reported", "note": "Confirmed. Add the Bengaluru chemist opening as a sign of an Indian team presence." },
+    { "claimId": "c11", "status": "verified", "note": "Confirmed: no Form D under either name. Refine: 'Matforge' does appear on EDGAR in Robinhood Ventures Fund II's schedules of investments." },
+    { "claimId": "c12", "status": "inferred", "note": "Agree. Inc42 adds 'in talks with several potential customers' (unnamed, mostly US), which is still pre-pilot." },
+    { "claimId": "c13", "status": "verified", "note": "Confirmed (TechCrunch 2026-11-05, Grand Challenges page, GitHub 2026-11-09, YC jobs)." },
+    { "claimId": "c14", "status": "verified", "note": "Confirmed in src10 and src2." },
+    { "claimId": "c15", "status": "verified", "note": "Confirmed. Edison Scientific is a Triatomic portfolio company, a firm-specific overlap worth flagging in fit.json." },
+    { "claimId": "c16", "status": "verified", "note": "Confirmed in src2." },
+    { "claimId": "c17", "status": "company_reported", "note": "Confirmed: 140 W/cm2 is the company's figure, and the 'urgent wedge' is the lead investor's quote (Business Standard)." },
+    { "claimId": "c18", "status": "verified", "note": "Wide exposure is verified, but 'the Economic Times and CNBC' are in no cited source and I found neither. Replace them with Inc42, Entrackr, YourStory, citybiz and Entrepreneur India." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "AI-driven discovery aimed at thermal TIMs and thermally conductive low-k dielectrics for 3D stacks hits two named tr-4 mechanisms. No material has measured data in a chip or package, so not 4.", "evidence": ["c1", "c2", "c3", "c17"] },
+    "moat": { "rating": 1, "why": "The differentiation is asserted. The agents run on commercial frontier models with public MLIPs and DFT, there is no published IP, and the lab results are unpublished. The lead investor expects prediction to commoditize, and the company's own benchmark shows synthesis is the bottleneck.", "evidence": ["c1", "c3", "c5", "c16", "c2"] },
+    "founder": { "rating": 3, "why": "Ramdas has first-author interconnect screening with experimental validation (Small 2024, VLSI-TSA 2022) plus AI-for-materials co-authorships, paired with an agent engineer. The Intel and TSMC adoption claim is unverified, and nobody on the team has fab qualification or licensing experience.", "evidence": ["c6", "c7", "c8", "Crossref/arXiv (newFacts)"] },
+    "commercial": { "rating": 1, "why": "Unnamed research projects with chip companies, unnamed 'talks' with potential customers and individual reviewers from IMEC, IBM and Micron. That is credible early interest, with no documented pilot, customer or licensee.", "evidence": ["c12", "c3", "Inc42 2026-09-16"] },
+    "timing": { "rating": 2, "why": "AI-chip heat and 3D stacking are a real and growing need, but the urgency cited is the company's and its investor's, and new materials take years to qualify in fabs and OSATs. The adoption path is unproven.", "evidence": ["c17", "c16", "c4"] },
+    "novelty": { "rating": 1, "why": "A YC company (capped at 1) with a seed covered by TechCrunch twice and by Indian and trade press.", "evidence": ["c18", "src1"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 1, "blind": 1, "reason": "Agree. It moves to 2 only if measured lab data or filed IP appear." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree. Add the VLSI-TSA 2022 and AI-for-materials papers, and drop Business Standard (src9) from Ramdas's sources because it swaps the backgrounds." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree. Inc42's 'talks with potential customers' does not lift it." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree. Fix the unsourced ET and CNBC mentions in c18." }
+  ],
+  "countercaseCheck": "Close to the strongest. Two sharpeners. First, the one hard result the company cites, TIMs that 'match' incumbent products, is unpublished. Matching a commodity TIM is not a reason for a chipmaker to qualify a new supplier, and the AI-found dielectrics have reached a synthesis attempt for only one candidate. Second, the IP plan depends on research projects with unnamed chip companies whose IP terms are unknown, so the most valuable discoveries may belong to partners. For Triatomic specifically, it already owns Edison Scientific (an AI scientist that names materials), Chemify and Radical Numerics, so overlap should be checked.",
+  "verdict": "corrections",
+  "summary": "Gate passes: Matforge Inc. is a Delaware corporation based in Mountain View, CA, with a USD 9M seed and no Form D. All six blind ratings match the first profile exactly. Corrections: add the USD 250K SAFE that Robinhood Ventures Fund II holds in Matforge (acquired 2026-06-01, per its 10-Q), stop citing Business Standard for founder facts because it swaps the two founders' backgrounds, and remove the unsourced Economic Times and CNBC mentions from c18."
+}

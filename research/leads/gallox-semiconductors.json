@@ -1,0 +1,1002 @@
+{
+  "id": "gallox-semiconductors",
+  "name": "Gallox Semiconductors",
+  "kind": "company",
+  "aliases": [
+    "Gallox Semiconductors Inc. (name on the NSF and Air Force awards)",
+    "Gallox Semiconductor, Inc. (2024 website footer)"
+  ],
+  "website": "https://www.galloxsemi.com/",
+  "oneLine": "Vertical, normally-off gallium oxide diodes and transistors (2-20 kV) for megawatt converters, starting with solid-state transformers for AI data centers.",
+  "hq": {
+    "city": "Ithaca",
+    "region": "NY",
+    "country": "US",
+    "sourceIds": [
+      "src2",
+      "src3",
+      "src9"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src4",
+      "src17"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Jon (Jonathan) McCandless",
+      "role": "Founder and CEO",
+      "background": "Undergraduate degree from Case Western Reserve University; researcher at the Air Force Research Laboratory (2016 to 2017) and co-author of AFRL's 2016 normally-off Ga2O3 fin transistor paper (over 600 V breakdown). PhD at Cornell (2023) under Debdeep Jena with an NSF Graduate Research Fellowship, publishing on Ga2O3 molecular-beam epitaxy with the Schlom, Jena and Xing groups. Cornell Ignite Fellow (2023 to 2024); Breakthrough Energy Fellow (2024) and Activate Fellow (2025). Named inventor on a Cornell Ga2O3 thermal-management patent application.",
+      "sourceIds": [
+        "src4",
+        "src14",
+        "src6",
+        "src15",
+        "src8",
+        "src11"
+      ]
+    },
+    {
+      "name": "Debdeep Jena",
+      "role": "Co-founder (faculty inventor), now advisor",
+      "background": "Cornell professor; Cornell names him Gallox's faculty inventor and co-founder. Co-author of the group's 2018 vertical enhancement-mode Ga2O3 transistor and co-inventor on Cornell's vertical Ga2O3 power FET patent.",
+      "sourceIds": [
+        "src6",
+        "src13",
+        "src12",
+        "src1"
+      ]
+    },
+    {
+      "name": "Huili Grace Xing",
+      "role": "Co-founder, now advisor",
+      "background": "Cornell professor; co-inventor on Cornell's vertical Ga2O3 power FET patent (priority 2018) and the thermal-management application with the CEO. Her group reported enhancement-mode vertical Ga2O3 transistors above 1 kV in 2018.",
+      "sourceIds": [
+        "src12",
+        "src13",
+        "src11",
+        "src4"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-4",
+      "fit": "direct",
+      "mechanism": "Ga2O3 power devices for data-center power, aimed at the medium-voltage solid-state transformers that feed 800 V DC distribution.",
+      "rationale": "Both Ga2O3 devices and SSTs are named mechanisms. Its 2-20 kV parts belong at the grid-to-rack stage (MV input to 800 V DC), not in rack-to-board or package conversion, and data centers became the lead market only in 2026."
+    }
+  ],
+  "stage": {
+    "value": "grant-only",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src2",
+      "src3",
+      "src18",
+      "src1"
+    ],
+    "note": "Non-dilutive only: NSF STTR Phase I (USD 305K), an Air Force Research Laboratory R&D contract (USD 139,726) and fellowship support from Breakthrough Energy and Activate. The website's backers are all non-dilutive. No Form D and no equity round found."
+  },
+  "funding": [
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2024-10",
+      "precision": "month",
+      "investors": [
+        "Breakthrough Energy Fellows, cohort 4 (amount not disclosed)"
+      ],
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 305000,
+      "currency": "USD",
+      "date": "2025-01-21",
+      "precision": "day",
+      "investors": [
+        "NSF STTR Phase I, award 2451404 (Cornell co-PI)"
+      ],
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2025-07-07",
+      "precision": "day",
+      "investors": [
+        "Activate Fellowship, Cohort 2025 (amount not disclosed)"
+      ],
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": 139726.05,
+      "currency": "USD",
+      "date": "2026-03-11",
+      "precision": "day",
+      "investors": [
+        "US Air Force, AFRL: R&D contract FA237726PB002, Field Management for High-Voltage Gallium Oxide Devices (non-dilutive)"
+      ],
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": null,
+      "precision": null,
+      "investors": [
+        "New York State Empire State Development and Cornell, listed as backers on the company site; form and amounts not stated (company-reported)"
+      ],
+      "sourceIds": [
+        "src1"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2016",
+      "precision": "year",
+      "title": "Enhancement-mode Ga2O3 wrap-gate fin field-effect transistors on native (100) beta-Ga2O3 substrate with high breakdown voltage (Chabak et al., AFRL, Applied Physics Letters 109)",
+      "url": "https://oa.tib.eu/renate/items/3ba2f729-fec2-463a-b086-77250a0c3df5",
+      "what": "AFRL's normally-off lateral Ga2O3 fin transistor with over 600 V breakdown; the future CEO is a co-author.",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "patent",
+      "date": "2018-03-28",
+      "precision": "day",
+      "title": "Cornell provisional for vertical Ga2O3 power FETs (later US11715774B2; Hu, Nomoto, Xing, Jena, Li)",
+      "url": "https://patents.google.com/patent/US11715774B2/en",
+      "what": "Fin- or nanowire-channel vertical Ga2O3 transistor; granted 2023-08-01 to Cornell, with a continuation granted in 2025.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2018-04-25",
+      "precision": "day",
+      "title": "Enhancement-Mode Ga2O3 Vertical Transistors With Breakdown Voltage >1 kV (Hu et al., IEEE Electron Device Letters)",
+      "url": "https://news.cornell.edu/stories/2018/06/vertical-gallium-oxide-transistor-high-power-efficiency",
+      "what": "The Jena-Xing group's record vertical, normally-off Ga2O3 transistor, the device lineage Gallox commercializes. The CEO is not an author.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "paper",
+      "date": "2022-03",
+      "precision": "month",
+      "title": "Extending the kinetic and thermodynamic limits of MBE using suboxide sources (Vogt et al., Physical Review Applied), with McCandless",
+      "url": "https://par.nsf.gov/search/author:%22McCandless,%20Jonathan%20P%22",
+      "what": "Part of the CEO's PhD work on Ga2O3 growth by molecular-beam epitaxy (with 2021 and 2023 APL Materials papers).",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "thesis",
+      "date": "2023",
+      "precision": "year",
+      "title": "CEO completes Cornell PhD under Debdeep Jena",
+      "url": "https://news.cornell.edu/stories/2024/10/ignite-alum-gallox-semiconductors-joins-breakthrough-energy-fellows",
+      "what": "PhD 2023; he then spent about 15 months as a Cornell Ignite Fellow building the startup with Jena.",
+      "sourceIds": [
+        "src6",
+        "src4"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "program",
+      "date": "2024-04-27",
+      "precision": "day",
+      "title": "Pitches Gallox at Cornell's Green Technology Innovation Fellows showcase",
+      "url": "https://news.cornell.edu/stories/2024/10/ignite-alum-gallox-semiconductors-joins-breakthrough-energy-fellows",
+      "what": "Earliest dated public appearance of the company name found; he also took ARPA-E hybrid I-Corps.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "patent",
+      "date": "2024-07-05",
+      "precision": "day",
+      "title": "Cornell provisional: Group III oxide temperature management (McCandless, Jena, Huang, Xing)",
+      "url": "https://patents.google.com/patent/WO2026011150A1/en",
+      "what": "Priority date for a heat-removal structure aimed at Ga2O3's low thermal conductivity; PCT filed 2025-07-03.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2024-08-28",
+      "precision": "day",
+      "title": "galloxsemi.com first captured by the Wayback Machine",
+      "url": "https://web.archive.org/cdx/search/cdx?url=galloxsemi.com&output=json&limit=40&fl=timestamp,original,statuscode&collapse=timestamp:6",
+      "what": "First trace of the company website; full pages captured from October 2024.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "program",
+      "date": "2024-10-02",
+      "precision": "day",
+      "title": "Breakthrough Energy Fellowship (cohort 4)",
+      "url": "https://jena-xing.engineering.cornell.edu/2024/10/02/jon-mccandless-and-gallox-semiconductors-were-awarded-a-breakthrough-energy-fellowship",
+      "what": "Announced by the Jena-Xing lab; Cornell's 23 October story says Gallox would leave the Ignite program for independent operation with Breakthrough Energy and other funding.",
+      "sourceIds": [
+        "src7",
+        "src6"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "company_web",
+      "date": "2024-11-05",
+      "precision": "day",
+      "title": "Website lists data centers, drones and aircraft, satellites and EV charging as markets",
+      "url": "https://web.archive.org/web/20241105153206/https://www.galloxsemi.com/",
+      "what": "Early positioning: data centers are one of four markets, beside defense and EV uses; the site mentions vertical diodes and transistors and thermal management.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "press",
+      "date": "2024-11-11",
+      "precision": "day",
+      "title": "Semiecosystem: Gallox is the first US startup focused on commercializing Ga2O3 devices",
+      "url": "https://marklapedus.substack.com/p/what-ever-happened-to-gallium-oxide",
+      "what": "Trade analysis that also lays out Ga2O3's problems (poor thermal conductivity, no intrinsic p-type doping) and Japanese competitors.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "tlo",
+      "date": "2024-11-25",
+      "precision": "day",
+      "title": "Cornell Center for Technology Licensing lists Gallox Semiconductors, Inc. as a Cornell startup",
+      "url": "https://ctl.cornell.edu/about/startups/gallox-semiconductors/",
+      "what": "Tech-transfer listing; it does not state which patents are licensed or on what terms.",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "grant",
+      "date": "2025-01-21",
+      "precision": "day",
+      "title": "NSF STTR Phase I: Harnessing Gallium Oxide for High-Efficiency Power Conversion in Data Centers (USD 305,000)",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2451404",
+      "what": "Improve scaled-up Ga2O3 devices and test them in industry-relevant circuits; the abstract's named uses are EV charging, solar, industrial and defense.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "program",
+      "date": "2025-06-10",
+      "precision": "day",
+      "title": "Wins Hello Tomorrow Global Challenge 2025, Advanced Computing and Electronics",
+      "url": "https://compoundsemiconductor.net/article/121898/Gallox_wins_and_Hello_Tomorrowand__prize",
+      "what": "Coverage at the time framed the uses as data centers and EV chargers (Compound Semiconductor) or space, aviation and EV charging (Semiconductor Today).",
+      "sourceIds": [
+        "src8",
+        "src24"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "program",
+      "date": "2025-07-07",
+      "precision": "day",
+      "title": "Activate Fellowship, Cohort 2025",
+      "url": "https://activate.org/news/activate-welcomes-47-new-fellows-to-cohort-2025",
+      "what": "CEO selected among 47 fellows.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "press",
+      "date": "2025-10-15",
+      "precision": "day",
+      "title": "Named in Cleantech Group's 2025 50 to Watch (energy-efficient compute)",
+      "url": "https://cleantech.com/release/despite-global-headwinds-innovation-thrives-in-the-2025-cleantech-50-to-watch/",
+      "what": "Listed with Palanquin Power, SEMRON and Neuralwatt.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "patent",
+      "date": "2026-01-08",
+      "precision": "day",
+      "title": "WO2026011150A1 published: Group III oxide temperature management (Cornell)",
+      "url": "https://patents.google.com/patent/WO2026011150A1/en",
+      "what": "Ga2O3 layer with cylindrical cavities whose sidewalls are coated with a thermal conductor, to pull heat out of a material rated at about 15 W/m-K.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "grant",
+      "date": "2026-03-11",
+      "precision": "day",
+      "title": "AFRL contract: Field Management for High-Voltage Gallium Oxide Devices (USD 139,726)",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA237726PB002_9700_-NONE-_-NONE-/",
+      "what": "Six-month Air Force R&D contract (March to September 2026) on electric-field management, the edge-termination problem behind multi-kV ratings.",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "t19",
+      "type": "press",
+      "date": "2026-07-14",
+      "precision": "day",
+      "title": "Berlin epi-wafer maker NextGO Epi names Gallox among its collaborators",
+      "url": "https://www.ibbventures.de/en/news/europes-only-gallium-oxide-semiconductor-manufacturer-secures-eu2-million",
+      "what": "Third-party mention of a supply-chain partnership, in NextGO Epi's funding release.",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t20",
+      "type": "press",
+      "date": "2026-11-16",
+      "precision": "day",
+      "title": "Power Electronics News: Gallox targets engineering samples in the first half of 2027",
+      "url": "https://www.powerelectronicsnews.com/the-race-to-commercialize-gallium-oxide-wafers-and-devices/",
+      "what": "Roadmap: engineering samples 1H 2027, commercial-fab packaged samples late 2027, modules 2028; devices above 2,000 V and 100 A; data centers, SSTs, AC-DC and defense as drivers.",
+      "sourceIds": [
+        "src9"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "NSF STTR (Awards API)",
+    "query": "\"gallium oxide\" STTR awards since 2024",
+    "url": "https://api.nsf.gov/services/v1/awards/2451404.json",
+    "signalType": "grant",
+    "signalDate": "2025-01-21",
+    "precision": "day",
+    "note": "Surfaced on the STTR rerun of the NSF keyword scan (the first pass had filtered to SBIR only). The earliest public signals are older: a Cornell showcase pitch in April 2024 and Cornell's provisional patent with the CEO as inventor in July 2024."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Builds vertical, normally-off Ga2O3 diodes and transistors, with electric-field control, its own thermal management, and processes meant for commercial fabs and standard packages. The 2-20 kV range appears only on its site; the trade-press target is above 2,000 V and 100 A, and no device at any rating has been published.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src9"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "position in the power chain",
+      "statement": "Targets the grid-to-rack stage: the company's lead example is a 4 MW solid-state transformer feeding an AI data center, where it claims 25% less loss than SiC at 98.5% efficiency; trade press adds SSTs, AC-DC converters and defense. Multi-kV devices do not address rack-to-board or package conversion.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src9"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "roadmap",
+      "statement": "Plans engineering samples of discrete diodes and transistors in the first half of 2027, packaged samples from commercial fabs in late 2027 and modules in 2028, aiming for devices above 2,000 V and 100 A with on-resistance below SiC; samples are made today in Cornell's nanofabrication facility and research fabs.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "market focus",
+      "statement": "Data centers have been Gallox's first-named market since at least January 2025: its NSF STTR Phase I is titled for power conversion in data centers, June 2025 trade coverage and Cornell's August 2025 story name data centers first, and the 2026 site says it is starting with AI data centers. The 2024 site listed data centers as one of four markets, beside drones and aircraft, satellites and EV charging.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src24",
+        "src26",
+        "src16",
+        "src1"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "technology origin",
+      "statement": "Cornell's Jena-Xing group reported enhancement-mode vertical Ga2O3 transistors with over 1 kV breakdown in IEEE EDL (April 2018), and Cornell holds US11715774B2 on vertical Ga2O3 power FETs (priority March 2018, granted August 2023) with Xing and Jena among the inventors.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src12"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "IP",
+      "statement": "Cornell's PCT application WO2026011150A1 (priority July 2024, published January 2026) names the CEO, Jena, Hsin Wei Huang and Xing as inventors of a heat-removal structure for Ga2O3, whose thermal conductivity the filing puts at about 15 W/m-K.",
+      "status": "verified",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "IP",
+      "statement": "Cornell says the founders licensed the technology from its Center for Technology Licensing to found Gallox; which patents, which fields and whether the license is exclusive are not stated. The source is the licensor. Cornell also names Gallox as an industry partner in NORDTECH, the DoD-funded microelectronics hub.",
+      "status": "verified",
+      "sourceIds": [
+        "src25",
+        "src21"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "The CEO co-authored AFRL's 2016 normally-off Ga2O3 fin transistor (over 600 V; 9th of 15 authors), then did a Cornell PhD (2023) under Jena on Ga2O3 growth by MBE with an NSF Graduate Research Fellowship. The site's claim that he led a process later transferred to a commercial fab is unverified.",
+      "status": "verified",
+      "sourceIds": [
+        "src14",
+        "src6",
+        "src15",
+        "src8"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "Advisors include Navitas co-founder Nick Fichtenbaum, AgileSwitch co-founder Rob Weber (later ran Microchip's SiC module line) and Bruce Fishbein (formerly AMD); co-founders Jena and Xing are now listed as advisors, and the company is hiring a senior power device engineer.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "funding",
+      "statement": "Holds NSF STTR Phase I 2451404 (USD 305,000, January 2025 to September 2026, with Cornell power-converter researcher Khurram Afridi as co-PI) and an AFRL R&D purchase order FA237726PB002 (USD 139,726, March to September 2026, won against 13 offers under a small-business set-aside) on field management for high-voltage Ga2O3 devices. No NSF Phase II found. These are R&D funds, not sales.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src3"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "programs",
+      "statement": "Went through Cornell Ignite (2023-2024), Breakthrough Energy Fellows cohort 4 (October 2024) and Activate Cohort 2025, won Hello Tomorrow's 2025 Advanced Computing and Electronics track and was named to Cleantech Group's 2025 50 to Watch.",
+      "status": "verified",
+      "sourceIds": [
+        "src6",
+        "src5",
+        "src8",
+        "src19"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "stage",
+      "statement": "EDGAR full-text search for Form D filings mentioning \"Gallox\" returned no results on 24 December 2026, and no equity round was found in any source.",
+      "status": "verified",
+      "sourceIds": [
+        "src18"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "commercial",
+      "statement": "Inferred from absence: no customer, pilot, OEM or hyperscaler evaluation, design partner or LOI is named in any source read; the CEO says only that Gallox works with partners from wafers to fabs to back-end and shapes its roadmap around customers.",
+      "status": "inferred",
+      "sourceIds": [
+        "src9",
+        "src1"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "supply chain",
+      "statement": "NextGO Epi, a Berlin Ga2O3 epi-wafer maker, lists Gallox among its collaborators (July 2026), and Power Electronics News presents Gallox as one of the North American device developers Japan's NCT supplies with epi-wafers.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src9"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "physics",
+      "statement": "Ga2O3 has poor thermal conductivity and no intrinsic p-type doping, and as of late 2024 no Ga2O3 power product had reached production.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src11",
+        "src29"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "competition",
+      "statement": "Ga2O3 rivals are ahead on material and devices: NCT began shipping 150 mm substrates to partners in March 2026 with mass production planned for 2029, NCT and Mitsubishi work on 3.3 kV transistors, and Flosfia supplies alpha-Ga2O3 devices in Japan and has shown a p-type normally-off MOSFET.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src10"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "competition",
+      "statement": "SiC already serves the same stage: Wolfspeed has sampled the first commercial 10 kV SiC MOSFET since March 2026, pitched for solid-state transformers at the AI data-center grid interface, and in December 2026 DOE and PowerAmerica funded a single-stage 10 kV SiC 6 kV-to-800 Vdc converter for 800 V data centers (University of Arkansas). None of the 24 DOE projects uses Ga2O3.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src27"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "timing",
+      "statement": "NVIDIA's 800 VDC architecture (announced May 2025, from 2027) converts 13.8 kV AC to 800 VDC at the facility edge, the medium-voltage stage where multi-kV devices and SSTs sit; the same post says NVIDIA is still weighing SSTs against conventional transformers with rectifiers.",
+      "status": "verified",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "exposure",
+      "statement": "Covered by Compound Semiconductor, Semiconductor Today, Power Electronics News and the Semiecosystem newsletter, and listed by Breakthrough Energy, Activate, Hello Tomorrow and Cleantech Group.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src24",
+        "src9",
+        "src10",
+        "src19"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "competition",
+      "statement": "Shanghai's Jiachi Power claims the first ampere-level enhancement-mode vertical Ga2O3 MOSFET (over 1 A, over 900 V; October 2026). Gallox's 2027 sample target of 100 A or more above 2,000 V is about 100 times that current at twice the voltage, from a team that has published no device data of its own.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src28",
+        "src9"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c2",
+          "c4",
+          "c18"
+        ],
+        "why": "Strong match to two named mechanisms (Ga2O3 devices for data-center power, SSTs) at the grid-to-rack stage, with data centers its first-named market since its January 2025 NSF award; no device shown in a data-center converter, so not 4."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c5",
+          "c6",
+          "c7",
+          "c15"
+        ],
+        "why": "Hard process and Cornell's vertical-device and thermal IP, licensed from Cornell with the CEO as an inventor; license scope and exclusivity are unknown and Gallox has published no device results of its own."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c8",
+          "c9"
+        ],
+        "why": "CEO has hands-on Ga2O3 device (AFRL) and growth (Cornell PhD) experience, with the field's leading Cornell group as co-founders; volume-shipping experience sits with advisors, not the team."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c3",
+          "c13",
+          "c14"
+        ],
+        "why": "Pre-sample: engineering samples are planned for 2027 and no customer, pilot or LOI is named; supplier collaborations and federal R&D money are not commercial validation."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c18",
+          "c16",
+          "c17",
+          "c20"
+        ],
+        "why": "800 VDC and SSTs create a real need, but 10 kV SiC is already sampling for that stage, NVIDIA has not chosen SSTs, and Ga2O3 wafer volume is planned for 2029, so the adoption path is uncertain."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c19",
+          "c11"
+        ],
+        "why": "Widely announced through fellowships, competitions, a Cleantech list and several trade-press features."
+      }
+    },
+    "whyNow": "Power Electronics News reported on 16 November 2026 that Gallox will sample its first Ga2O3 devices in the first half of 2027 and commercial-fab parts in late 2027, and it has raised no priced round.",
+    "pitch": "A Cornell spinout led by a Ga2O3 researcher from AFRL and the Jena-Xing lab, building vertical, normally-off gallium oxide diodes and transistors (2-20 kV) to make megawatt solid-state transformers for 800 V DC AI data centers smaller and lower-loss than silicon carbide allows. Trade press calls it the first US startup dedicated to Ga2O3 power devices; it is grant-funded and about six months from engineering samples.",
+    "countercase": "The incumbent is already where Gallox wants to be: Wolfspeed's 10 kV SiC MOSFET has been sampling since March 2026 for AI data-center solid-state transformers, and DOE-funded 6 kV-to-800 Vdc designs use it. The best reported vertical Ga2O3 transistor is about 1 A at 900 V, while Gallox targets 100 A or more above 2 kV in 2027 from a university cleanroom with no published device data. Ga2O3 has no usable p-type doping, so no rugged body diode, and conducts heat poorly (about 15 W/m-K), which cuts against its air-cooling pitch; NVIDIA has not even settled on SSTs.",
+    "diligenceQuestions": [
+      "What breakdown voltage, on-resistance, current and junction temperature has Gallox measured on its own packaged vertical normally-off devices, and how do they compare with 3.3 kV and 10 kV SiC in an SST switching cell?",
+      "Which Cornell patents does Gallox license, exclusively or not and in which fields, and what does it own outright?",
+      "Which SST or power-supply maker will test the 2027 engineering samples, and what did the STTR's circuit tests show against SiC?"
+    ],
+    "killCriteria": [
+      "Packaged devices cannot reach SiC-level reliability or thermal limits at multi-kV ratings.",
+      "No SST or power-supply maker commits to evaluate samples in 2027.",
+      "Gallox lacks exclusive rights to the Cornell vertical-device IP."
+    ],
+    "competitors": [
+      "Wolfspeed, onsemi, Infineon and STMicroelectronics (SiC, including 3.3-10 kV)",
+      "Navitas and Infineon (GaN and SiC for 800 V data centers)",
+      "Vertical Semiconductor (vertical GaN, seed-funded)",
+      "Novel Crystal Technology with Mitsubishi Electric, and Flosfia (Ga2O3, Japan)",
+      "PowerCubeSemi (Ga2O3, Korea)",
+      "Jiachi Power (vertical Ga2O3, China)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.galloxsemi.com/",
+      "title": "Gallox Semiconductors home page (technology, team, backers, news)",
+      "publisher": "Gallox Semiconductors",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2451404",
+      "title": "STTR Phase I: Harnessing Gallium Oxide for High-Efficiency Power Conversion in Data Centers (award 2451404)",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2025-01-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src3",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA237726PB002_9700_-NONE-_-NONE-/",
+      "title": "Contract FA237726PB002: Field Management for High-Voltage Gallium Oxide Devices (AFRL)",
+      "publisher": "USAspending.gov",
+      "publishedAt": "2026-03-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://activate.org/gallox-semiconductors",
+      "title": "Gallox Semiconductors, Activate Fellow profile",
+      "publisher": "Activate",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://activate.org/news/activate-welcomes-47-new-fellows-to-cohort-2025",
+      "title": "Activate Welcomes 47 New Fellows to Cohort 2025",
+      "publisher": "Activate",
+      "publishedAt": "2025-07-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://news.cornell.edu/stories/2024/10/ignite-alum-gallox-semiconductors-joins-breakthrough-energy-fellows",
+      "title": "Ignite alum Gallox Semiconductors joins Breakthrough Energy Fellows",
+      "publisher": "Cornell Chronicle",
+      "publishedAt": "2024-10-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://jena-xing.engineering.cornell.edu/2024/10/02/jon-mccandless-and-gallox-semiconductors-were-awarded-a-breakthrough-energy-fellowship",
+      "title": "Jon McCandless and Gallox Semiconductors were awarded a Breakthrough Energy Fellowship",
+      "publisher": "Jena-Xing Laboratory, Cornell",
+      "publishedAt": "2024-10-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://compoundsemiconductor.net/article/121898/Gallox_wins_and_Hello_Tomorrowand__prize",
+      "title": "Gallox wins 'Hello Tomorrow' prize",
+      "publisher": "Compound Semiconductor",
+      "publishedAt": "2025-06-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://www.powerelectronicsnews.com/the-race-to-commercialize-gallium-oxide-wafers-and-devices/",
+      "title": "The Race to Commercialize Gallium Oxide Wafers and Devices",
+      "publisher": "Power Electronics News",
+      "publishedAt": "2026-11-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://marklapedus.substack.com/p/what-ever-happened-to-gallium-oxide",
+      "title": "What Ever Happened To Gallium Oxide Power Semis?",
+      "publisher": "Semiecosystem (Mark LaPedus)",
+      "publishedAt": "2024-11-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://patents.google.com/patent/WO2026011150A1/en",
+      "title": "WO2026011150A1: Group III oxide temperature management (Cornell University)",
+      "publisher": "Google Patents (WIPO)",
+      "publishedAt": "2026-01-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://patents.google.com/patent/US11715774B2/en",
+      "title": "US11715774B2: Vertical gallium oxide (Ga2O3) power FETs (Cornell University)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2023-08-01",
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://news.cornell.edu/stories/2018/06/vertical-gallium-oxide-transistor-high-power-efficiency",
+      "title": "Vertical gallium oxide transistor high in power, efficiency",
+      "publisher": "Cornell Chronicle",
+      "publishedAt": "2018-06-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://oa.tib.eu/renate/items/3ba2f729-fec2-463a-b086-77250a0c3df5",
+      "title": "Enhancement-mode Ga2O3 wrap-gate fin field-effect transistors on native (100) beta-Ga2O3 substrate with high breakdown voltage (Applied Physics Letters 109, 2016)",
+      "publisher": "TIB open-access repository (AIP article)",
+      "publishedAt": "2016",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://par.nsf.gov/search/author:%22McCandless,%20Jonathan%20P%22",
+      "title": "NSF Public Access Repository: works by Jonathan P. McCandless",
+      "publisher": "National Science Foundation",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://web.archive.org/web/20241105153206/https://www.galloxsemi.com/",
+      "title": "galloxsemi.com, Wayback capture of 5 November 2024",
+      "publisher": "Internet Archive",
+      "publishedAt": "2024-11-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://web.archive.org/cdx/search/cdx?url=galloxsemi.com&output=json&limit=40&fl=timestamp,original,statuscode&collapse=timestamp:6",
+      "title": "Wayback Machine capture index for galloxsemi.com",
+      "publisher": "Internet Archive",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Gallox%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Gallox\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://cleantech.com/release/despite-global-headwinds-innovation-thrives-in-the-2025-cleantech-50-to-watch/",
+      "title": "Despite Global Headwinds, Innovation Thrives in the 2025 Cleantech 50 to Watch",
+      "publisher": "Cleantech Group",
+      "publishedAt": "2025-10-15",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.ibbventures.de/en/news/europes-only-gallium-oxide-semiconductor-manufacturer-secures-eu2-million",
+      "title": "Europe's Only Gallium Oxide Semiconductor Manufacturer Secures EUR 2 Million (NextGO Epi)",
+      "publisher": "IBB Ventures",
+      "publishedAt": "2026-07-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://ctl.cornell.edu/about/startups/gallox-semiconductors/",
+      "title": "Gallox Semiconductors, Inc., Cornell startup listing",
+      "publisher": "Cornell Center for Technology Licensing",
+      "publishedAt": "2024-11-25",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://semiconductor-today.com/news_items/2026/dec/poweramerica-071226.shtml",
+      "title": "PowerAmerica and DOE award $20.8m for 24 wide-bandgap technology manufacturing projects",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2026-12-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/",
+      "title": "NVIDIA 800 VDC Architecture Will Power the Next Generation of AI Factories",
+      "publisher": "NVIDIA Technical Blog",
+      "publishedAt": "2025-05-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://semiconductor-today.com/news_items/2025/jun/gallox-110625.shtml",
+      "title": "Gallox Semiconductors wins 2025 Hello Tomorrow Global Challenge award",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2025-06-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://news.cornell.edu/stories/2025/06/cornell-emerges-leader-semiconductor-innovation",
+      "title": "Cornell emerges as a leader in semiconductor innovation",
+      "publisher": "Cornell Chronicle",
+      "publishedAt": "2025-06-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src26",
+      "url": "https://news.cornell.edu/stories/2025/08/cornell-incubator-startups-become-activate-fellows",
+      "title": "Cornell incubator startups become Activate fellows",
+      "publisher": "Cornell Chronicle",
+      "publishedAt": "2025-08-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src27",
+      "url": "https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/",
+      "title": "Wolfspeed introduces industry's first commercially available 10,000 V silicon carbide power MOSFET",
+      "publisher": "Wolfspeed",
+      "publishedAt": "2026-03-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://www.trendforce.com/news/2026/10/27/news-worlds-first-ampere-level-vertical-gallium-oxide-mosfet-developed/",
+      "title": "World's first ampere-level vertical gallium oxide MOSFET developed",
+      "publisher": "TrendForce",
+      "publishedAt": "2026-10-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://www.semiconductor-today.com/news_items/2019/jan/nrl_170119.shtml",
+      "title": "NRL review of gallium oxide for power electronics",
+      "publisher": "Semiconductor Today",
+      "publishedAt": "2019-01-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Stage pinning: at 2-20 kV, the devices belong in medium-voltage conversion (SST input, MV AC to 800 V DC), the grid-to-rack stage. Ga2O3 offers little at 48 V-to-1 V, so this is not package-level conversion. The SST claims on the website (25% less loss, 40% smaller, 50% lower chip, driver and cooling spend than SiC) are company modeling, not measurements. Founding date conflicts: Activate says the founders launched Gallox in 2024, the Semiecosystem newsletter says 2023, and Cornell says the CEO built the startup over about 15 months as an Ignite Fellow before October 2024; recorded as 2024. The New York or Delaware incorporation record was not checked. The website shows New York State (Empire State Development) as a backer, but no award was found. Dealroom and PitchBook snippets mention a USD 100K accelerator deal and USD 200K of Activate support; these pages were not opened and are not used. The AFRL contract is recorded as non-dilutive R&D money; whether it is an SBIR/STTR Phase I is not stated on USAspending. No project outcomes report was posted for the STTR, which ended 30 September 2026, so the circuit-test results are unknown. The Breakthrough Energy lookbook page redirected to a newsletter page; Breakthrough is cited through Cornell. OpenAlex and Semantic Scholar returned 429 rate limits and DTIC was down for maintenance, so the paper trail uses Cornell, NSF PAR and TIB pages; the CEO's dissertation record was not found. The countercase draws on the Semiecosystem analysis (thermal conductivity, no p-type doping) and Cornell's own patent text; SiC and vertical GaN competition comes from the December 2026 PowerAmerica awards and the p2-4 discovery file (Vertical Semiconductor's USD 11M seed). No Primary link and no Compute 100 match found. No page contained instructions to the researcher. | Reconciled 2026-12-24 after blind verification (verdict: corrections). All six blind ratings matched. Corrected c4 (data centers have been the first-named market since the Jan 2025 NSF STTR, not only in 2026) and moved c7 to verified (Cornell Chronicle confirms a CTL license; scope unknown). Added the competed AFRL purchase order, the NSF co-PI and no Phase II, Wolfspeed's 10 kV SiC sampling, Jiachi's ~1 A vertical Ga2O3 device (c20), NY ESD and Cornell as unquantified backers, and marked the Cornell Chronicle not independent of company claims (Cornell is the licensor). The Nov 2024 Wayback capture could not be replayed (503) by the verifier.",
+  "reviewStatus": "reviewed"
+}

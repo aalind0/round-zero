@@ -1,0 +1,977 @@
+{
+  "id": "systalyze",
+  "name": "Systalyze",
+  "kind": "company",
+  "aliases": [
+    "Systalyze Inc. (patent assignee)",
+    "UCSD-Systalyze (NSF STRIDE team name)"
+  ],
+  "website": "https://systalyze.com",
+  "oneLine": "MIT CSAIL spinout that tunes AI serving per model, GPU and traffic, sold as on-prem software and its own inference API.",
+  "hq": {
+    "city": "Boston",
+    "region": "MA",
+    "country": "US",
+    "sourceIds": [
+      "src8",
+      "src9",
+      "src27"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src8",
+      "src9",
+      "src12"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Manya Ghobadi",
+      "role": "Founder and CEO",
+      "background": "Associate professor in MIT EECS and CSAIL working on efficient systems for machine learning and cloud infrastructure; earlier at Microsoft Research and Google (co-author of Google's TIMELY data-center congestion control, SIGCOMM 2015); PhD University of Toronto. Sloan Fellowship, NSF CAREER, ACM SIGCOMM Rising Star, MLSys 2021 best paper. Still listed as an MIT associate professor.",
+      "sourceIds": [
+        "src2",
+        "src20"
+      ]
+    },
+    {
+      "name": "Sudarsanan Rajasekaran",
+      "role": "Co-founder",
+      "background": "MIT EECS PhD (February 2025) under Ghobadi on communication-aware scheduling for distributed DNN training and fine-tuning; first author of Cassini (NSDI 2024), MLTCP (HotNets 2024) and Congestion Control in ML Clusters (HotNets 2022). Named inventor on the company's patent application.",
+      "sourceIds": [
+        "src2",
+        "src11",
+        "src20",
+        "src21",
+        "src22"
+      ]
+    },
+    {
+      "name": "Armin Ghobadi",
+      "role": "Co-founder",
+      "background": "Described by MIT CSAIL as a multi-time startup CTO; his earlier companies were not verified. Named inventor on the company's patent application.",
+      "sourceIds": [
+        "src2",
+        "src11",
+        "src22"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tr-1",
+      "fit": "direct",
+      "mechanism": "Inference infrastructure: a performance layer that composes kernels, quantization, speculative decoding, batching and parallelism per model, GPU and live traffic.",
+      "rationale": "It sells the speed layer every inference workload pays for, and Artificial Analysis ranks its endpoints fastest per task on two frontier open models. Gaps against the theme: all published gains are on NVIDIA GPUs (no model-to-chip portability shown), and since 2026 half the business is its own token API, which competes with the inference providers and neoclouds it could otherwise sell to."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src8",
+      "src9",
+      "src10",
+      "src26",
+      "src27"
+    ],
+    "note": "One disclosed equity round: an inception (seed) round with GV, Boldstart and MIT's E14 Fund in late 2024 (Caplight dates it 2024-10-22, MGMT Boston 2024-11-12; Boldstart's first check 2024-11-13); amount undisclosed. No Series A found in searches, Caplight and MGMT Boston still list seed as the last round, and EDGAR has no Form D or filer named Systalyze. NSF STRIDE money is non-dilutive and not counted; STRIDE lists the team as a UC San Diego university team, so the award may run through UCSD rather than the company."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": null,
+      "currency": "USD",
+      "date": "2024-10-22",
+      "precision": "day",
+      "investors": [
+        "GV",
+        "Boldstart Ventures (first check 2024-11-13)",
+        "The E14 Fund (MIT)"
+      ],
+      "sourceIds": [
+        "src9",
+        "src8",
+        "src2",
+        "src27"
+      ]
+    },
+    {
+      "kind": "grant",
+      "stage": null,
+      "amount": null,
+      "currency": "USD",
+      "date": "2026-10-14",
+      "precision": "day",
+      "investors": [
+        "NSF TIP / Start2 STRIDE AI Efficiency Challenge, UCSD-Systalyze team (up to USD 3.5M per project over two years; STRIDE counts it among the UC San Diego university teams, so the money may go to UCSD; Systalyze's share not stated)"
+      ],
+      "sourceIds": [
+        "src18",
+        "src19"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2021",
+      "precision": "year",
+      "title": "In-network Aggregation for Shared Machine Learning Clusters (Gebara, Costa, Ghobadi), MLSys 2021 best paper",
+      "url": "https://people.csail.mit.edu/ghobadi/",
+      "what": "Early work from the CEO's MIT group on making shared ML clusters faster through the network.",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2022",
+      "precision": "year",
+      "title": "Congestion Control in Machine Learning Clusters (Rajasekaran, Ghobadi, Kumar, Akella), ACM HotNets 2022",
+      "url": "https://people.csail.mit.edu/ghobadi/papers/unfairness_hotnets_2022.pdf",
+      "what": "Shows that deliberately unfair bandwidth sharing can speed up every competing training job; the seed idea of the co-founder's thesis.",
+      "sourceIds": [
+        "src20",
+        "src7"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "paper",
+      "date": "2024",
+      "precision": "year",
+      "title": "Cassini: Network-Aware Job Scheduling in Machine Learning Clusters (Rajasekaran, Ghobadi, Akella), USENIX NSDI 2024",
+      "url": "https://people.csail.mit.edu/ghobadi/papers/cassini_nsdi_2024.pdf",
+      "what": "Interleaves the communication phases of jobs sharing a link; training-cluster scheduling rather than inference serving.",
+      "sourceIds": [
+        "src20",
+        "src7"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "filing",
+      "date": "2024-10-22",
+      "precision": "day",
+      "title": "Seed round recorded by Caplight (Boldstart, GV, E14)",
+      "url": "https://www.caplight.com/company/systalyze",
+      "what": "Earliest dated company signal; amount hidden behind Caplight's paywall.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "press",
+      "date": "2024-11-13",
+      "precision": "day",
+      "title": "Boldstart's first check, at inception with GV",
+      "url": "https://boldstart.vc/companies/systalyze/",
+      "what": "Investor page gives Boston as headquarters.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "patent",
+      "date": "2025-01-15",
+      "precision": "day",
+      "title": "US provisional 63/745,443: Full lifecycle AI workload orchestration and cost optimization through performance prediction",
+      "url": "https://patents.google.com/patent/US20260203106A1/en",
+      "what": "Priority date of the company's only patent filing found.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "thesis",
+      "date": "2025-02",
+      "precision": "month",
+      "title": "Rajasekaran PhD thesis: Accelerating Distributed DNN Training and Fine-Tuning Through Resource Interleaving (MIT)",
+      "url": "https://dspace.mit.edu/entities/publication/20777caa-ddab-4592-8ca7-2e1a42078a0e",
+      "what": "Cassini and MLTCP improve average iteration times by up to 1.6x and 1.9x on an A100 testbed.",
+      "sourceIds": [
+        "src21"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "customer",
+      "date": "2025-08-18",
+      "precision": "day",
+      "title": "MIT CSAIL Alliances: NTT DATA names Systalyze a standout partnership",
+      "url": "https://cap.csail.mit.edu/ntt-data-collaborating-csail-alliances-co-innovation",
+      "what": "An NTT DATA GenAI architect is quoted praising cost savings without loss of performance or security.",
+      "sourceIds": [
+        "src13"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2026-02-23",
+      "precision": "day",
+      "title": "MIT CSAIL Alliances profile: How CSAIL spinout Systalyze is democratizing access to efficient AI",
+      "url": "https://cap.csail.mit.edu/how-csail-spinout-systalyze-democratizing-access-efficient-ai",
+      "what": "Positions the product as a private, on-prem AI deployment and optimization platform; names the co-founders and the Bayer work.",
+      "sourceIds": [
+        "src11"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "customer",
+      "date": "2026-03-16",
+      "precision": "day",
+      "title": "MIT CSAIL Alliances Bayer case study: Systalyze to become a core technology partner",
+      "url": "https://cap.csail.mit.edu/how-bayer-leverages-mit-csail-deliver-ai-leadership",
+      "what": "Work with multiple Bayer teams since 2024; regulatory document generation cut from 4-6 weeks to days.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "open_source",
+      "date": "2026-04-20",
+      "precision": "day",
+      "title": "Utilyze released: open-source GPU utilization monitor",
+      "url": "https://github.com/systalyze/utilyze",
+      "what": "Reads GPU performance counters to show useful work rather than busy time; NVIDIA Ampere or newer only.",
+      "sourceIds": [
+        "src23",
+        "src25"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "patent",
+      "date": "2026-07-16",
+      "precision": "day",
+      "title": "US20260203106A1 published (Systalyze Inc.; PCT/US2026/011304 also filed)",
+      "url": "https://patents.google.com/patent/US20260203106A1/en",
+      "what": "Pending: a predictive engine for the cheapest, fastest deployment plus fine-grained GPU monitoring and placement adjustments.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "product",
+      "date": "2026-09-25",
+      "precision": "day",
+      "title": "Benchmark post: up to 10x faster serving than stock vLLM",
+      "url": "https://systalyze.com/blog/systalyze-achieves-10x-faster-serving",
+      "what": "Gemma 4, Nemotron and Qwen3-32B on three NVIDIA platforms; reproducible containers published.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "press",
+      "date": "2026-09-29",
+      "precision": "day",
+      "title": "MGMT Boston Big Board profile (news item 2026-09-25: tops Artificial Analysis speed benchmarks, opens hosted API)",
+      "url": "https://mgmtboston.com/companies/systalyze",
+      "what": "Boston startup-media profile: Cambridge HQ, founded 2025, one seed round (2024-11-12, amount undisclosed); first of 11 DeepSeek V4 Pro providers on output speed in September 2026.",
+      "sourceIds": [
+        "src27"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "patent",
+      "date": "2026-10-11",
+      "precision": "day",
+      "title": "Assignment of US20260203106A1 to Systalyze, Inc. recorded",
+      "url": "https://patents.google.com/patent/US20260203106A1/en",
+      "what": "All three inventors assigned the pending application to the company.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "grant",
+      "date": "2026-10-14",
+      "precision": "day",
+      "title": "UCSD-Systalyze selected for the NSF TIP / STRIDE AI Efficiency Challenge",
+      "url": "https://www.nsf.gov/tip/updates/nsf-announces-teams-selected-accelerate-efficiency-gains-us",
+      "what": "One of eight solution teams (with Makora, UW SyFI, Rice TRASE and others); up to USD 3.5M per project over two years.",
+      "sourceIds": [
+        "src19",
+        "src18"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "press",
+      "date": "2026-12-09",
+      "precision": "day",
+      "title": "MIT CSAIL Alliances: Systalyze takes first in inference speed and wins NSF backing",
+      "url": "https://cap.csail.mit.edu/systalyze-takes-first-inference-speed-wins-nsf-backing",
+      "what": "Affiliated MIT story; adds Archive as a named user (about 1 trillion tokens a month, close to 2x speedup on some large workflows, per its CEO).",
+      "sourceIds": [
+        "src28"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "product",
+      "date": "2026-12-22",
+      "precision": "day",
+      "title": "GLM-5.4 launched on Systalyze's public API",
+      "url": "https://systalyze.com/blog/glm-5-4-on-systalyze",
+      "what": "Served on its own stack with an in-house speculative decoder and custom kernels; Artificial Analysis ranks it first of 14 GLM-5.4 providers on time per task.",
+      "sourceIds": [
+        "src5",
+        "src17"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "NSF/Start2 STRIDE AI Efficiency Challenge",
+    "query": "teams selected 2026-10-14",
+    "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+    "signalType": "grant",
+    "signalDate": "2026-10-14",
+    "precision": "day",
+    "note": "Surfaced in the December 2026 compute screen (p2-5) from the STRIDE selection list (UCSD-Systalyze team). Older public signals exist: a late-2024 seed round with GV and Boldstart, and MIT CSAIL stories on Bayer and NTT DATA."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Sells a 'performance intelligence' layer that profiles each model, GPU and live traffic and composes optimizations across kernels, model execution, decoding, batching, caching, parallelism, routing and scaling, delivered three ways: inside the customer's cloud or on-prem (Sovereign AI), on dedicated infrastructure it manages, or through an OpenAI-compatible public API.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "business model",
+      "statement": "Systalyze now runs its own public inference API (serverless and dedicated endpoints): Artificial Analysis lists it as a provider serving Kimi K3.1 Pro and GLM-5.4, and its 22 December 2026 post says GLM-5.4 runs on its own stack with an in-house trained speculative decoder and custom kernels. In 2025 and early 2026 MIT CSAIL and Google Cloud described it as a private, on-prem deployment platform.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src5",
+        "src3",
+        "src11",
+        "src14"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "performance",
+      "statement": "On 28 December 2026 Artificial Analysis ranked Systalyze first on time per Intelligence Index task for Kimi K3.1 Pro (3.5 minutes, against 4.2 for Fireworks Ultrafast, across 24 endpoints from 19 providers) and for GLM-5.4 (3.7 minutes, against 4.5 for Modal, across 14 providers), with endpoint accuracy within the reference. It is not the cheapest: on cost per task it ranks 5th of 24 Kimi K3.1 Pro endpoints (USD 3.92) and 7th of 14 GLM-5.4 providers (USD 6.46 against USD 3.86 for the lowest).",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src17",
+        "src15"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "performance",
+      "statement": "Its September 2026 benchmark reports up to 8.9-10.2x better p99 inter-token latency than stock vLLM and 69-73% lower cost per output token on 8x RTX PRO 4500 boxes, but only 16-34% lower cost on 8x H200. All published results are on NVIDIA GPUs; the gains come from composing known techniques (NVFP4 quantization, kernel tuning and fusion, speculative decoding with a DSpark-recipe drafter).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "technology origin",
+      "statement": "The research behind the company is the CEO's MIT group's work on networking and scheduling for ML clusters: MLSys 2021 best paper on in-network aggregation, HotNets 2022 on deliberate unfairness in congestion control, Cassini (NSDI 2024), MLTCP (HotNets 2024) and Checkmate (NSDI 2026). It is mostly about training clusters; the inference-serving product is newer.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src21",
+        "src7"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "IP",
+      "statement": "Systalyze Inc. owns pending application US20260203106A1 (provisional 15 January 2025, filed 14 January 2026, published 16 July 2026, with a PCT filing), naming Manya Ghobadi, Sudarsanan Rajasekaran and Armin Ghobadi as inventors, on predicting the lowest-cost, highest-performance deployment and adjusting placement from fine-grained GPU utilization data; the inventors' assignment to the company was recorded on 11 October 2026. No granted patent and no MIT license was found.",
+      "status": "verified",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "open source",
+      "statement": "Released Utilyze (Apache-2.0, April 2026), a GPU monitor that reads performance counters to show useful work rather than busy time; it supports NVIDIA Ampere or newer only and had 389 GitHub stars and 27 forks on 28 December 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src23",
+        "src25"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "Founded by MIT associate professor Manya Ghobadi (CEO; earlier Microsoft Research and Google; Sloan Fellow, NSF CAREER, MLSys best paper) with her former PhD student Sudarsanan Rajasekaran (MIT PhD February 2025 on communication-aware scheduling of distributed training) and Armin Ghobadi, whom MIT CSAIL calls a multi-time startup CTO.",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src11",
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "The CEO is still an MIT associate professor (MIT homepage and the company's own About page); no source says whether she is full-time at Systalyze or on leave. Her MIT page lists no teaching after Fall 2024, which is consistent with (not proof of) a reduced load. No source states the full-time status of the other two co-founders either. Caplight counts about 14 employees (October 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src2",
+        "src20",
+        "src9"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "funding",
+      "statement": "One equity round: an inception (seed) round with GV, Boldstart and MIT's E14 Fund, dated 22 October 2024 by Caplight and 12 November 2024 by MGMT Boston; Boldstart's first check is dated 13 November 2024. The amount is not public.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src8",
+        "src2",
+        "src27"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "stage",
+      "statement": "No Series A found: EDGAR full-text search returned no Form D mentioning Systalyze and EDGAR has no filer by that name (28 December 2026), web searches found no later round, and Caplight still lists the October 2024 seed as the last round.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src26",
+        "src9"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "programs",
+      "statement": "The UCSD-Systalyze team was selected on 14 October 2026 as one of eight solution teams in NSF TIP's STRIDE AI Efficiency Challenge, which pays up to USD 3.5 million per project over two years and pairs teams with problem owners that must deploy and report measured gains. STRIDE counts the team among the five university teams (University of California, San Diego), so the money may flow to UCSD rather than the company; which problem owner works with Systalyze, and Systalyze's share of the money, are not stated.",
+      "status": "verified",
+      "sourceIds": [
+        "src18",
+        "src19"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "commercial",
+      "statement": "MIT CSAIL Alliances' Bayer case study (March 2026) says Systalyze has worked with several Bayer teams since 2024, cut regulatory document generation in a radiology use case from 4-6 weeks to a few days, and that Bayer plans to make it a core technology partner; the February 2026 Systalyze story quotes a Bayer principal scientist. The publisher is the industry program of the CEO's employer, though named Bayer staff are quoted. Contract value and whether it is paid are not stated, and the cost figure differs between sources (1,000x lower in the Bayer story, 50x on the company site).",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src11",
+        "src4"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "commercial",
+      "statement": "MIT CSAIL Alliances (August 2025) calls Systalyze a standout partnership for NTT DATA and quotes an NTT DATA GenAI architect on cost savings; the company site says NTT DATA partners with it to offer private AI to clients.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src4"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "commercial",
+      "statement": "The company says Visa used it to automate hyperparameter tuning and GPU orchestration for training, 8x faster than Ray and 7.4x faster than Run:AI, worth tens of millions of dollars in savings; MIT CSAIL Alliances (December 2026) also lists Visa as a collaborator, again from the company side. No Visa-published source was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src24",
+        "src28"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "commercial",
+      "statement": "A Google Cloud customer case study (undated) says Systalyze runs on GKE, is listed on Google Cloud Marketplace and serves healthcare, finance and IT-services customers. Google is GV's parent, so this is not independent.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src14"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "competition",
+      "statement": "The same Artificial Analysis pages list many providers serving the same models, including Fireworks, Baseten, Modal, Databricks, Nebius, Amazon, Wafer, Inco and Multiverse Computing; the speed lead is measured on a live leaderboard that rivals can overtake as they tune.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src17"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "timing",
+      "statement": "NSF TIP launched the STRIDE AI Efficiency Challenge (October 2026) because efficiency gains cut training and inference cost and ease near-term data-center capacity limits. The problem owners committed to deploying selected technologies, listed by STRIDE (not on the NSF page), include Amazon, AMD, Google, Microsoft and NVIDIA, and also inference providers Modal, DigitalOcean and Databricks, which compete with Systalyze for the same buyers.",
+      "status": "verified",
+      "sourceIds": [
+        "src18",
+        "src19"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "exposure",
+      "statement": "Inferred from searches: no funding announcement or national press coverage was found. Public exposure is MIT CSAIL Alliances stories (including a December 2026 piece) and a podcast, a Google Cloud case study, the Boldstart portfolio, a MGMT Boston Big Board profile and news item (September 2026), the NSF and STRIDE team lists and Artificial Analysis listings.",
+      "status": "inferred",
+      "sourceIds": [
+        "src11",
+        "src14",
+        "src8",
+        "src18",
+        "src15",
+        "src27",
+        "src28"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "location",
+      "statement": "Boldstart gives Boston as headquarters; Caplight and MGMT Boston give Cambridge, Massachusetts; Google Cloud gives United States.",
+      "status": "verified",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src14",
+        "src27"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "pricing",
+      "statement": "The company's Public Inference page claims \"the fastest and cheapest tokens\", and its CEO told MIT CSAIL in December 2026 that it shows customers need not choose between fast and cheap. Artificial Analysis does not support the cheapest part: on 28 December 2026 it ranks Systalyze first on time per task but 5th of 24 on cost per task for Kimi K3.1 Pro and 7th of 14 for GLM-5.4.",
+      "status": "contradicted",
+      "sourceIds": [
+        "src3",
+        "src28",
+        "src16",
+        "src17"
+      ]
+    },
+    {
+      "id": "c22",
+      "field": "commercial",
+      "statement": "MIT CSAIL Alliances (9 December 2026) quotes the CEO of Archive, an AI creator-marketing company processing about 1 trillion tokens a month, saying Systalyze gave close to a 2x overall speedup while cutting costs on some of its largest workflows; the same piece lists collaborations with Bayer, Visa, NTT DATA and Google. Affiliated publisher; no contract terms stated.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src28"
+      ]
+    },
+    {
+      "id": "c23",
+      "field": "performance",
+      "statement": "Artificial Analysis lists Systalyze on two models today (Kimi K3.1 Pro and GLM-5.4), while the company home page still shows Artificial Analysis charts for Gemma 4, DeepSeek V4 Pro and Flash, GLM-5.2 and 5.3 and Muse Glimmer from earlier listings; MGMT Boston reported it first of 11 DeepSeek V4 Pro providers on output speed in September 2026. Its \"first on every model entered\" record rests on the models it chooses to enter.",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src1",
+        "src27"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3"
+        ],
+        "why": "Strong match to inference infrastructure, with independent benchmarks showing its endpoints fastest (not cheapest) per task; not 4 because all gains are on NVIDIA (no model-to-chip portability) and half the business is now a token API with provider economics rather than a tool every workload buys."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c3",
+          "c4",
+          "c5",
+          "c6",
+          "c23"
+        ],
+        "why": "Credible, independently measured speed lead and an owned pending application, but the gains compose known techniques, the filing covers deployment prediction rather than the speed stack, and live-leaderboard leads are easy to lose."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c8",
+          "c9",
+          "c5"
+        ],
+        "why": "Exceptional ML-systems research (MIT professor, ex-Google and Microsoft Research; co-founder's PhD on ML-cluster scheduling); shipping record of the CTO co-founder unverified and the CEO's full-time status unknown."
+      },
+      "commercial": {
+        "rating": 3,
+        "claimIds": [
+          "c13",
+          "c14",
+          "c2",
+          "c15",
+          "c22"
+        ],
+        "why": "Bayer is a named partner across several teams that plans to make Systalyze a core technology partner (published by MIT CSAIL Alliances, the CEO's employer's program, quoting named Bayer staff), NTT DATA and Archive are named users and the public API is live; payment and contract sizes are undisclosed and Visa is company-reported, so not 4."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c18",
+          "c3",
+          "c13"
+        ],
+        "why": "Clear buyer pain (GPU cost and capacity, slow agentic tasks) and an NSF program built to deploy efficiency tools at hyperscalers; not 4 because the token market it now sells into is crowded and price-falling."
+      },
+      "novelty": {
+        "rating": 2,
+        "claimIds": [
+          "c19",
+          "c12"
+        ],
+        "why": "No funding press found; visible through MIT CSAIL pages, a Google Cloud case study, a MGMT Boston Big Board profile, NSF and STRIDE lists and benchmark leaderboards, with GV and Boldstart already in."
+      }
+    },
+    "whyNow": "On 22 December 2026 Systalyze put GLM-5.4 on its own API and Artificial Analysis now ranks it fastest per task for GLM-5.4 and Kimi K3.1 Pro, while its only disclosed equity is a late-2024 inception round.",
+    "pitch": "An MIT CSAIL spinout led by ML-systems professor Manya Ghobadi that profiles each model, GPU and live traffic and composes serving optimizations per workload, sold as software inside enterprise clouds and, since 2026, as its own public inference API. Artificial Analysis ranks its endpoints fastest (though not cheapest) per task on two frontier open models, Bayer and NTT DATA are named partners, and the only disclosed equity is a 2024 inception round with GV and Boldstart.",
+    "countercase": "Inference speed leads are rented, not owned: Fireworks, Baseten, Modal, Together and optimizers like Inco and Wafer tune the same open models on the same NVIDIA GPUs, Systalyze's edge over vLLM shrinks to a 16-34% cost cut on H200-class hardware, its \"first on every model entered\" record rests on picking which models to enter (Artificial Analysis lists it on two today), and its \"cheapest tokens\" claim is already false there (5th and 7th on cost per task). Its public token API brings provider economics and puts it against the providers it could sell to, three of which (Modal, DigitalOcean, Databricks) are problem owners in its own NSF program, while its CEO remains an MIT professor and no named enterprise deal has a disclosed contract value.",
+    "diligenceQuestions": [
+      "How is revenue split between the public API, managed dedicated capacity and Sovereign AI software, who owns the GPUs behind the public API, and what is the gross margin per million tokens?",
+      "Are the Bayer, NTT DATA and Visa engagements paid production contracts or pilots, at what annual value, and which STRIDE problem owner is deploying the UCSD-Systalyze work?",
+      "Why does Artificial Analysis now list it on only two models, how much of its lead holds on H200 and B200 and on non-NVIDIA chips, and what in the stack is proprietary beyond composing vLLM, quantization and speculative decoding?"
+    ],
+    "killCriteria": [
+      "The public API is a low-margin token business on rented GPUs with no path to software margins.",
+      "Named enterprise customers turn out to be unpaid pilots or CSAIL Alliances collaborations.",
+      "The speed lead disappears within a quarter as providers tune the same models."
+    ],
+    "competitors": [
+      "Inference providers: Fireworks AI, Baseten, Together AI, Modal, Databricks, Nebius, Amazon Bedrock",
+      "Fast-inference hardware: Groq, Cerebras, SambaNova",
+      "Optimization startups drifting to providers: Inco AI, Wafer, Makora, Infinity",
+      "Serving stacks: NVIDIA Dynamo and TensorRT-LLM, vLLM (Inferact), SGLang (RadixArk)",
+      "Training orchestration (for the Visa use case): Ray/Anyscale, NVIDIA Run:ai"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://systalyze.com/",
+      "title": "Systalyze home page: Performance intelligence for AI",
+      "publisher": "Systalyze",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://systalyze.com/about",
+      "title": "Systalyze: About (founding team, backers)",
+      "publisher": "Systalyze",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://systalyze.com/public-inference",
+      "title": "Systalyze Public Inference: The World's Fastest Inference",
+      "publisher": "Systalyze",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://systalyze.com/customers",
+      "title": "Systalyze: Customers (Bayer, Visa, NTT DATA)",
+      "publisher": "Systalyze",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://systalyze.com/blog/glm-5-4-on-systalyze",
+      "title": "Z.ai Made GLM-5.4 Smart. We Made It Fast.",
+      "publisher": "Systalyze",
+      "publishedAt": "2026-12-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://systalyze.com/blog/systalyze-achieves-10x-faster-serving",
+      "title": "Systalyze Pushes the LLM Inference Frontier: Up to 10x Faster Serving",
+      "publisher": "Systalyze",
+      "publishedAt": "2026-09-25",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://systalyze.com/research",
+      "title": "Systalyze: Research (papers and benchmarks)",
+      "publisher": "Systalyze",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://boldstart.vc/companies/systalyze/",
+      "title": "Systalyze, boldstart ventures portfolio page",
+      "publisher": "boldstart ventures",
+      "publishedAt": "2024-11-13",
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://www.caplight.com/company/systalyze",
+      "title": "Systalyze Valuation & Funding History",
+      "publisher": "Caplight",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Systalyze%22&forms=D",
+      "title": "EDGAR full-text search, Form D, \"Systalyze\" (0 hits)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://cap.csail.mit.edu/how-csail-spinout-systalyze-democratizing-access-efficient-ai",
+      "title": "How CSAIL Spinout Systalyze is Democratizing Access to Efficient AI",
+      "publisher": "MIT CSAIL Alliances",
+      "publishedAt": "2026-02-23",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://cap.csail.mit.edu/how-bayer-leverages-mit-csail-deliver-ai-leadership",
+      "title": "How Bayer Leverages MIT CSAIL to Deliver AI Leadership",
+      "publisher": "MIT CSAIL Alliances",
+      "publishedAt": "2026-03-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://cap.csail.mit.edu/ntt-data-collaborating-csail-alliances-co-innovation",
+      "title": "NTT DATA: Collaborating with CSAIL Alliances for Co-Innovation",
+      "publisher": "MIT CSAIL Alliances",
+      "publishedAt": "2025-08-18",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://cloud.google.com/customers/systalyze?hl=en",
+      "title": "Systalyze case study: Systalyze cuts AI costs by 90%",
+      "publisher": "Google Cloud",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src15",
+      "url": "https://artificialanalysis.ai/providers/systalyze",
+      "title": "Systalyze: Models Intelligence, Performance & Price",
+      "publisher": "Artificial Analysis",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro/providers",
+      "title": "Kimi K3.1 Pro: API Provider Performance Benchmarking & Price Analysis",
+      "publisher": "Artificial Analysis",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://artificialanalysis.ai/models/glm-5-4/providers",
+      "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis",
+      "publisher": "Artificial Analysis",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://stride-ventures.com/start2-groups-initiative-funded-by-u-s-national-science-foundation-identifies-nine-teams-to-accelerate-efficiency-gains-in-u-s-super-intelligence-infrastructure/",
+      "title": "Start2 Group's Initiative Funded by U.S. National Science Foundation Identifies Nine Teams to Accelerate Efficiency Gains in U.S. Super Intelligence Infrastructure",
+      "publisher": "STRIDE Ventures (Start2 Group)",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://www.nsf.gov/tip/updates/nsf-announces-teams-selected-accelerate-efficiency-gains-us",
+      "title": "NSF announces teams selected to accelerate efficiency gains in U.S. super intelligence infrastructure",
+      "publisher": "National Science Foundation",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-12-28",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://people.csail.mit.edu/ghobadi/",
+      "title": "Home page of Manya Ghobadi (bio and publications)",
+      "publisher": "MIT CSAIL",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://dspace.mit.edu/entities/publication/20777caa-ddab-4592-8ca7-2e1a42078a0e",
+      "title": "Accelerating Distributed Deep Neural Network Training and Fine-Tuning Through Resource Interleaving (Rajasekaran, PhD thesis)",
+      "publisher": "DSpace@MIT",
+      "publishedAt": "2025-02",
+      "retrievedAt": "2026-12-28",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://patents.google.com/patent/US20260203106A1/en",
+      "title": "US20260203106A1: Full Lifecycle AI Workload Deployment with Cost and Performance Optimization Through Performance Prediction (Systalyze Inc.)",
+      "publisher": "Google Patents (USPTO)",
+      "publishedAt": "2026-07-16",
+      "retrievedAt": "2026-12-28",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://github.com/systalyze/utilyze",
+      "title": "systalyze/utilyze: GPU utilization monitor (Apache-2.0)",
+      "publisher": "GitHub",
+      "publishedAt": "2026-04-20",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://systalyze.com/case-studies/visa",
+      "title": "Systalyze: Visa case study",
+      "publisher": "Systalyze",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src25",
+      "url": "https://systalyze.com/blog",
+      "title": "Systalyze blog index",
+      "publisher": "Systalyze",
+      "publishedAt": "2026-12-22",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src26",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=systalyze&type=D&dateb=&owner=include&count=40",
+      "title": "EDGAR company search, \"systalyze\" (no matching companies)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src27",
+      "url": "https://mgmtboston.com/companies/systalyze",
+      "title": "Systalyze (Boston Tech Big Board profile and news item)",
+      "publisher": "MGMT Boston",
+      "publishedAt": "2026-09-29",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://cap.csail.mit.edu/systalyze-takes-first-inference-speed-wins-nsf-backing",
+      "title": "Systalyze Takes First in Inference Speed & Wins NSF Backing",
+      "publisher": "MIT CSAIL Alliances",
+      "publishedAt": "2026-12-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "university",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Series A check: none found. Two web searches for a round, Caplight (last round seed, 2024-10-22; amount, valuation and its filings list paywalled and not used), EDGAR full-text and company search (no Form D, no filer) and Boldstart's page all point to a single inception round; a later unannounced round cannot be ruled out. Public API drift: confirmed. Systalyze sells serverless and dedicated endpoints through console.systalyze.com and is listed as a provider by Artificial Analysis; in 2025 and early 2026 MIT CSAIL and Google Cloud described an on-prem, private deployment and optimization platform, so the public API is a 2026 addition. For Triatomic this is not the 'GPU resellers' negative as written (it sells tokens on its own stack, not GPU capacity), but it has provider economics; I capped thesis fit at 3 for that and for the NVIDIA-only evidence. Ratings and the Artificial Analysis ranks are a 28 December 2026 snapshot of a live leaderboard. HQ: Boston (Boldstart) versus Cambridge, MA (Caplight); both MA. Founded: recorded as 2024 from the October-November 2024 seed and Bayer's 2024 introduction; Caplight says 2025, which conflicts with its own 2024 seed date. Incorporation state not checked (Massachusetts and Delaware registries not searched). MIT CSAIL Alliances sources are marked independent because neither the company nor its investors wrote them, but MIT is the CEO's employer and Alliances promotes CSAIL spinouts; Bayer's and NTT DATA's staff are quoted there. Bayer figures differ (1,000x lower cost in the March 2026 Bayer story versus 50x on the company site). The Visa video on the case-study page was not visible in the browser and no Visa source was found. The two-page overview PDF and the CSAIL podcast were not read. No MIT tech-transfer license found or searched in depth. Who is full-time is not stated anywhere read; the CEO is still an MIT associate professor. Portfolio check: Systalyze is not in Triatomic's exclusions, and searches for \"Systalyze\" with \"Triatomic\" and \"Triatomic Capital\" found no link. Overlap with Triatomic's portfolio: closest to Gimlet Labs (heterogeneous inference and kernel work, per the December 2026 compute screen; not researched here) and to Hoid (agentic compiler, in Triatomic's December 2026 round); Systalyze's NVIDIA-tuned stack is not a natural fit for d-Matrix, MatX or Efficient Computer silicon today, though a hardware-neutral optimizer could become a channel for them; its public API competes for the same buyers as Fluidstack-hosted providers. STRIDE amounts are a program cap per project shared with UC San Diego; Systalyze's share is unknown. No Wayback Machine used. No page contained instructions aimed at the researcher. Reconciled 2026-12-28 with the blind verification (verdict: corrections). Applied: src11 (the CSAIL Alliances spinout profile) re-marked not independent (MIT employs the CEO and its E14 Fund is an investor); added MGMT Boston's Big Board profile (src27, Cambridge HQ, seed dated 2024-11-12, founded 2025) and the 9 December 2026 CSAIL Alliances story (src28, not independent; Archive as a named user, c22), both opened 2026-12-28; new claim c21 marks the company's \"fastest and cheapest tokens\" line contradicted (Artificial Analysis: first on time per task, 5th of 24 and 7th of 14 on cost per task), and c3 now gives both cost ranks; c23 records that Artificial Analysis lists it on two models today while its site shows charts from earlier listings; c12 and the grant entry note that STRIDE lists UCSD-Systalyze as a UC San Diego university team, so the money may go to UCSD (the verification gave no separate UCSD listing URL, so none was added); c18 now cites STRIDE, not NSF, for the problem owners and adds Modal, DigitalOcean and Databricks; patent assignment recorded 2026-10-11 (c6, t17); Ghobadi's MIT page shows no teaching after Fall 2024 (c9); c19 exposure list widened; countercase sharpened with model selection, the false cheapest claim and the rival problem owners. MGMT Boston also reported Systalyze first on blended price for DeepSeek V4 Pro in September 2026, a model Artificial Analysis no longer lists for it, so that cannot be checked today. Founding year: Caplight and MGMT Boston both say 2025, which conflicts with the 2024 seed; the record keeps 2024. Ratings: the blind check matched all six (thesis 3, moat 2, founder 3, commercial 3, timing 3, novelty 2); none moved.",
+  "reviewStatus": "reviewed"
+}

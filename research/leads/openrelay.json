@@ -1,0 +1,844 @@
+{
+  "id": "openrelay",
+  "name": "OpenRelay",
+  "kind": "company",
+  "aliases": [
+    "OpenRelay Incorporated (legal name in an SEC filing)",
+    "Open Relay",
+    "VectorLay (former name, per Dealroom)"
+  ],
+  "website": "https://www.openrelay.inc",
+  "oneLine": "A distributed GPU cloud and inference API that sends each request to a site in its network by latency, cost and capacity.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src1"
+    ],
+    "note": "YC lists San Francisco. RuntimeWire (Aug 2026) called it Seattle-based, and the seed post (Nov 2026) says it is opening a San Francisco office; open roles are listed in Argentina. US either way."
+  },
+  "founded": {
+    "date": "2026-06",
+    "precision": "month",
+    "sourceIds": [
+      "src7",
+      "src1"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Jaden Wang",
+      "role": "Founder and CEO",
+      "background": "Lead Engineer at TensorDock (a GPU cloud marketplace) after Voltage Park acquired it in March 2025; ran virtualization and helped stand up HPC at Voltage Park; earlier founded Heaviside Compute and built a half-megawatt data center; left the University of Washington.",
+      "sourceIds": [
+        "src20",
+        "src1"
+      ]
+    },
+    {
+      "name": "Prashant Patel",
+      "role": "Founder and CTO",
+      "background": "Founding member of Amazon Bedrock at AWS, where he led Custom Model Import and wrote Trainium kernels; then Staff Engineer at Voltage Park on managed inference and orchestration software; MS in computer science from NYU. Authors the company's engineering posts and its public serving recipes.",
+      "sourceIds": [
+        "src1",
+        "src12"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-5",
+      "fit": "adjacent",
+      "mechanism": "Routing requests to the cheapest hardware that meets a latency target, plus prefill/decode disaggregation and agent-aware scheduling, inside its own network.",
+      "rationale": "It does route and schedule tokens across sites and chips, but as the provider of record: it sells per-token inference and GPU hours on its own and third-party capacity, which is closer to the theme's excluded inference resellers than to a neutral router. Routing beyond NVIDIA and AMD is claimed, not shown."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src13",
+      "src7",
+      "src17"
+    ],
+    "note": "USD 10M seed led by Uncork Capital (announced 2026-11-12), after Y Combinator S26 and a USD 350K SAFE from Robinhood Ventures Fund II (2026-08-19). No priced Series A found. No Form D found."
+  },
+  "funding": [
+    {
+      "kind": "safe",
+      "stage": "pre-seed",
+      "amount": 350000,
+      "currency": "USD",
+      "date": "2026-08-19",
+      "precision": "day",
+      "investors": [
+        "Robinhood Ventures Fund II (SAFE in OpenRelay Incorporated, carried at cost)"
+      ],
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "kind": "unknown",
+      "stage": "seed",
+      "amount": 10000000,
+      "currency": "USD",
+      "date": "2026-11-12",
+      "precision": "day",
+      "investors": [
+        "Uncork Capital (lead)",
+        "Eniac Ventures",
+        "Standard Capital"
+      ],
+      "sourceIds": [
+        "src7",
+        "src13"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "hire",
+      "date": "2025-03-26",
+      "precision": "day",
+      "title": "Voltage Park acquires TensorDock; Jaden Wang promoted to Lead Engineer at TensorDock",
+      "url": "https://www.voltagepark.com/blog/tensordock-joins-voltage-park-a-new-chapter-begins",
+      "what": "The CEO's prior job was engineering a GPU cloud marketplace that aggregates third-party hosts, the same model OpenRelay later built.",
+      "sourceIds": [
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "company_web",
+      "date": "2026-06-06",
+      "precision": "day",
+      "title": "OpenRelay is backed by Y Combinator (company blog)",
+      "url": "https://openrelay.inc/blog/openrelay-backed-by-y-combinator",
+      "what": "Describes a distributed GPU overlay that aggregates idle data-center and consumer GPUs and rents H100s and A100s at 73-79% below major clouds. No mention of TPUs or Trainium.",
+      "sourceIds": [
+        "src8"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "product",
+      "date": "2026-06-08",
+      "precision": "day",
+      "title": "Dashboard, API and billing live at openrelay.inc",
+      "url": "https://openrelay.inc/updates",
+      "what": "Launch of the paid service: fund an account, browse the GPU catalog and launch a VM.",
+      "sourceIds": [
+        "src26"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "company_web",
+      "date": "2026-07-13",
+      "precision": "day",
+      "title": "Archived home page: 'Distributed GPU cloud for production inference'",
+      "url": "https://web.archive.org/web/20260713011249/https://openrelay.inc/",
+      "what": "Earliest archived site: hourly NVIDIA GPU rental (RTX 4090 to H100), an OpenAI-compatible endpoint, failover across nodes, 'up to 90% cheaper' than the big clouds. No cross-chip routing pitch yet.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "program",
+      "date": "2026-08-09",
+      "precision": "day",
+      "title": "YC S26 launch: the 'Inference Delivery Network'",
+      "url": "https://www.ycombinator.com/companies/openrelay",
+      "what": "Repositions as one endpoint across NVIDIA, TPU, Trainium and AMD; claims 100B tokens a week across 22 locations on 8 accelerator SKUs and up to 20% savings. Dealroom notes the company was formerly VectorLay.",
+      "sourceIds": [
+        "src1",
+        "src14"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "filing",
+      "date": "2026-08-19",
+      "precision": "day",
+      "title": "Robinhood Ventures Fund II buys a USD 350K SAFE in OpenRelay Incorporated (10-Q filed 2026-11-12)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131040/000213104026000013/rvii-20260930.htm",
+      "what": "An SEC filing confirms the legal entity and an early SAFE, held at cost on 30 Sep 2026.",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2026-08-29",
+      "precision": "day",
+      "title": "RuntimeWire: OpenRelay launches one inference API across GPUs, TPUs and Trainium",
+      "url": "https://runtimewire.com/article/openrelay-launches-hardware-agnostic-ai-inference-network",
+      "what": "Trade coverage of the YC launch; notes the operating figures are self-reported and calls the two-person company Seattle-based.",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "open_source",
+      "date": "2026-09-29",
+      "precision": "day",
+      "title": "inference-recipes repo and blog: Gemma 4 31B moved from B200 to AMD MI355X, 1.5x requests per GPU",
+      "url": "https://github.com/OpenRelayInc/inference-recipes",
+      "what": "Public serving recipe with a correctness gate (GSM8K unchanged) and an agent-driven tuning loop; the first working MI355X config took a day after moving off NVIDIA B200.",
+      "sourceIds": [
+        "src12",
+        "src9"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "press",
+      "date": "2026-11-12",
+      "precision": "day",
+      "title": "USD 10M seed led by Uncork; claims USD 10M+ run rate and 5T tokens a month",
+      "url": "https://openrelay.inc/blog/openrelay-raises-10m-seed",
+      "what": "Company post and Dealroom/ARR Club coverage: 20+ compute sites mixing its own deployments with other providers' capacity, its own tuned inference engine, and a run rate above USD 10M within five months.",
+      "sourceIds": [
+        "src7",
+        "src13",
+        "src15"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "product",
+      "date": "2026-11-17",
+      "precision": "day",
+      "title": "Kimi K3.1 Pro served on MI355X, with a prefill/decode split tested across two nodes",
+      "url": "https://openrelay.inc/blog/kimi-k3-1-pro-mi355x",
+      "what": "Serves a 2.8T-parameter model on one 8-GPU MI355X node with speculative decoding; reports that splitting prefill and decode over RDMA held decode at 6 to 8 ms per token under prefill load.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "paper",
+      "date": "2026-11-17",
+      "precision": "day",
+      "title": "Towards Fair Resource Sharing in Agentic LLM Serving (Duru), UIUC, arXiv 2611.23558",
+      "url": "https://arxiv.org/abs/2611.23558",
+      "what": "Academic scheduler that tracks each agent's slowdown across router and runtime. No OpenRelay author; OpenRelay later deployed it with the authors.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "product",
+      "date": "2026-12-21",
+      "precision": "day",
+      "title": "Duru scheduler in production with UIUC researchers",
+      "url": "https://openrelay.inc/blog/duru-in-production",
+      "what": "On live DeepSeek V4.1 Flash agent traffic, p95 queue wait fell from 1.79 s to 0.60 s and p95 time to first token from 3.52 s to 1.56 s, with caveats on traffic mix.",
+      "sourceIds": [
+        "src11"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Y Combinator directory",
+    "query": "router / inference optimization (Algolia index behind ycombinator.com/companies)",
+    "url": "https://www.ycombinator.com/companies/openrelay",
+    "signalType": "accelerator",
+    "signalDate": "2026-08-09",
+    "precision": "day",
+    "note": "Found in the YC S26 batch during the p2-5 sweep; the launch post is the first public signal of the cross-chip pitch (Dealroom logged it on 2026-08-09). Its earlier name was VectorLay."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "Sells four things on one account: a per-token inference API for open models (OpenAI- and Anthropic-compatible), hourly GPU VMs and pods, code sandboxes, and flat-rate GitHub Actions runners, plus USD 200 and USD 1,000 monthly flat plans.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src6"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "supply model",
+      "statement": "It is a two-sided marketplace: approved providers enroll NVIDIA (RTX 3090 to B300) or AMD Instinct nodes with one script and earn a revenue share; capacity spans its own servers, partner data centers and vetted providers, including consumer GPUs. The docs also document Intel Gaudi pods and let GPU containers rented from other marketplaces be onboarded as interruptible capacity, so part of the supply can be resold rental capacity.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src3",
+        "src4",
+        "src29",
+        "src30"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "cross-chip routing",
+      "statement": "Routing across NVIDIA, TPU, Trainium and AMD is claimed in the YC launch and seed coverage, but the GPU catalog, the provider program and the full documentation list NVIDIA, AMD and Intel Gaudi only; we found no public evidence that any model is served on TPU or Trainium today. The home-page hero graphic naming TPU and Trainium sites is not labelled illustrative; only the separate US map below it is.",
+      "status": "inferred",
+      "sourceIds": [
+        "src1",
+        "src5",
+        "src4",
+        "src2",
+        "src29"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "technology",
+      "statement": "Runs models on both NVIDIA B200 and AMD MI355X, ported Gemma 4 31B between them with a correctness gate, published the MI355X recipe, and tested prefill/decode disaggregation for Kimi K3.1 Pro across two MI355X nodes.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9",
+        "src10",
+        "src12"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "scheduling",
+      "statement": "Deployed Duru, a UIUC agent-fairness scheduler (arXiv, Nov 2026), on live traffic with the paper's authors; the paper is independent, the production results are the company's.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src11",
+        "src22"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "funding",
+      "statement": "Raised a USD 10M seed led by Uncork Capital with Eniac Ventures and Standard Capital, announced 12-13 Nov 2026; Tekedia Capital says it joined the round. One aggregator (FundedIQ, unsourced) instead lists a USD 9.0M seed dated Sep 2026.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src7",
+        "src33",
+        "src32"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "funding",
+      "statement": "Robinhood Ventures Fund II's 10-Q (period to 30 Sep 2026) lists a USD 350K SAFE in OpenRelay Incorporated acquired 19 Aug 2026; this is an SEC filing, but the filer is an investor.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src17"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "traction",
+      "statement": "Claims more than USD 10M annualized revenue run rate within five months of founding, over 5 trillion tokens a month and 20+ compute sites; ARR Club only restates this. The YC launch in August claimed 100B tokens a week. The one named customer is a testimonial on its own site from the CEO of CLEATUS, a small government-contracting AI startup founded in 2023, saying its inference bill fell 80%.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src7",
+        "src15",
+        "src1",
+        "src27",
+        "src28"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "team",
+      "statement": "The CEO was Lead Engineer at TensorDock, a GPU cloud marketplace, after its March 2025 sale to Voltage Park.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "team",
+      "statement": "The CTO was a founding member of Amazon Bedrock (led Custom Model Import, wrote Trainium kernels) and a staff engineer on managed inference at Voltage Park.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "pivot",
+      "statement": "The company began as VectorLay, a distributed NVIDIA GPU rental cloud first archived in April 2026, and became OpenRelay in June-July 2026; the 'every chip' inference-routing pitch first appears in the August YC launch. Its lead investor's job board still calls it a distributed GPU cloud for production inference.",
+      "status": "inferred",
+      "sourceIds": [
+        "src8",
+        "src19",
+        "src14",
+        "src31",
+        "src34"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "market",
+      "statement": "Stripe agreed in Aug 2026 to acquire OpenRouter, which routes requests across 400+ models from 80+ providers, showing demand for token routing; OpenRouter routes across providers' APIs rather than across chip types.",
+      "status": "verified",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "market",
+      "statement": "Getting a new model fast on non-NVIDIA hardware is slow: AMD took 26 days and 31 performance PRs to raise DeepSeek-V4-Pro throughput on MI355X about 110x (SemiAnalysis InferenceX, May 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src24"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "exposure",
+      "statement": "Launched publicly through YC and covered by Dealroom, ARR Club and RuntimeWire.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src14",
+        "src15",
+        "src16",
+        "src33"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Theme passes as an adjacent fit: it routes and schedules tokens inside its own network, but it is the provider of record. US HQ from YC; seed only; not in Primary's portfolio or the Compute 100; founded June 2026."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 2,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3",
+          "c4"
+        ],
+        "why": "Plausible match to routing and prefill/decode scheduling, but what it sells is GPU hours and tokens on its own network, not a neutral layer, and cross-chip routing beyond NVIDIA and AMD is unshown."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c4",
+          "c5"
+        ],
+        "why": "Competent but generic: the public work builds on vLLM, SGLang and AITER, the scheduler is UIUC's, and distributed GPU marketplaces are a crowded model; no owned, protected capability found."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c9",
+          "c10"
+        ],
+        "why": "A GPU-marketplace engineer paired with a Bedrock and Trainium inference engineer fits this business closely; only the CEO's role is independently confirmed."
+      },
+      "commercial": {
+        "rating": 3,
+        "claimIds": [
+          "c8",
+          "c1"
+        ],
+        "why": "A live self-serve paid service with a company-reported USD 10M+ run rate; the only named customer is a small startup in a testimonial on its own site, and there is no split between GPU rental and inference revenue, so not 4."
+      },
+      "timing": {
+        "rating": 3,
+        "claimIds": [
+          "c12",
+          "c13"
+        ],
+        "why": "Clear demand for token routing (the OpenRouter sale) and documented pain in moving models across chips; whether buyers want routing across chip types, not models, is still open."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c14"
+        ],
+        "why": "Widely announced through YC Demo Day and funding press."
+      }
+    },
+    "whyNow": "It closed a USD 10M Uncork-led seed on 12 Nov 2026 and claims a USD 10M+ run rate five months after founding, so the routing software is being built now on top of a fast-growing supply network.",
+    "pitch": "A YC S26 company that pools GPU capacity from its own sites, data centers and third-party hosts behind one OpenAI-compatible endpoint and routes each request by latency, cost and capacity. It is the only US startup we found pitching routing across chip types rather than across model APIs, and it already serves models on both NVIDIA B200 and AMD MI355X.",
+    "countercase": "Today it is a GPU marketplace and inference reseller, renting consumer and data-center GPUs (including capacity rented from other marketplaces) and selling tokens at 40-60% below OpenRouter, a reseller business rather than a neutral routing layer; the TPU and Trainium routing it pitches has no public evidence. The USD 10M+ run rate is only the company's figure and likely counts gross GPU-hour and token sales before providers' share, while the low prices and flat plans suggest thin margins that Vast.ai or SF Compute could match. Routing itself has no moat: OpenRouter already routes across 80+ providers and is being bought by Stripe, and clouds route inside their own fleets.",
+    "diligenceQuestions": [
+      "What share of the claimed USD 10M run rate is GPU-hour rental versus per-token inference, and what is gross margin after provider revenue share?",
+      "Which requests are served on TPU or Trainium today, through whose accounts, and what share of tokens runs on each chip family?",
+      "Would you sell the routing and scheduling control plane to an operator or enterprise without OpenRelay being the provider of record, and does anyone use it that way now?"
+    ],
+    "killCriteria": [
+      "Nearly all revenue is GPU rental or token resale on NVIDIA hardware, with routing used only internally.",
+      "No production traffic runs on non-GPU accelerators within the next year.",
+      "Gross margin looks like a reseller's, with supply easily switched to rival marketplaces."
+    ],
+    "competitors": [
+      "OpenRouter (being acquired by Stripe)",
+      "Inference providers: Together, Fireworks, Baseten, DeepInfra",
+      "GPU marketplaces: Vast.ai, TensorDock, Salad",
+      "Hyperscaler routing (AWS Bedrock cross-region inference, Google Vertex AI)",
+      "NVIDIA Dynamo",
+      "Not Diamond and other model routers"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.ycombinator.com/companies/openrelay",
+      "title": "OpenRelay: Distributed, hardware-agnostic AI inference (YC profile and launch post)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://openrelay.inc/",
+      "title": "OpenRelay: Inference, Compute and Execution (home page)",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://openrelay.inc/about",
+      "title": "About OpenRelay",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://openrelay.inc/providers",
+      "title": "Become a Compute Provider, Earn From Hardware",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://openrelay.inc/gpus",
+      "title": "Cloud GPU Rental: RTX 4090, H100, A100",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://docs.openrelay.inc/docs/inference/models",
+      "title": "Inference Models (API docs)",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://openrelay.inc/blog/openrelay-raises-10m-seed",
+      "title": "OpenRelay raises $10M for its Inference Delivery Network",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-11-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://openrelay.inc/blog/openrelay-backed-by-y-combinator",
+      "title": "OpenRelay is Backed by Y Combinator",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-06-06",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://openrelay.inc/blog/gemma-4-agentic-kernel-engineering",
+      "title": "Gemma 4 Optimization with Agentic Kernel Engineering",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-09-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://openrelay.inc/blog/kimi-k3-1-pro-mi355x",
+      "title": "Kimi K3.1 Pro is live on OpenRelay",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-11-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://openrelay.inc/blog/duru-in-production",
+      "title": "Duru keeps agents moving on busy GPUs",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-12-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://github.com/OpenRelayInc/inference-recipes",
+      "title": "OpenRelayInc/inference-recipes (Gemma 4 31B on MI355X recipe; commits 2026-09-29)",
+      "publisher": "GitHub (OpenRelay organisation)",
+      "publishedAt": "2026-09-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://dealroom.co/news/172565-openrelay-raises-10m-seed-to-route-ai-inference-across-any-chip/",
+      "title": "OpenRelay raises $10M seed to route AI inference across any chip",
+      "publisher": "Dealroom News",
+      "publishedAt": "2026-11-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://dealroom.co/news/143977-openrelay-launches-from-yc-s26-with-distributed-gpu-cloud-for-ai-inferen/",
+      "title": "OpenRelay launches from YC S26 with distributed GPU cloud for AI inference",
+      "publisher": "Dealroom News",
+      "publishedAt": "2026-08-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://www.arr.club/signal/openrelay-reached-10m-annualized-revenue-in-under-five-months-raising-10m-seed",
+      "title": "OpenRelay Reached $10M+ in Annualized Revenue in Under Five Months, Raising a $10M Seed Round (restates the company's seed post)",
+      "publisher": "ARR Club",
+      "publishedAt": "2026-11-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://runtimewire.com/article/openrelay-launches-hardware-agnostic-ai-inference-network",
+      "title": "OpenRelay launches one inference API across GPUs, TPUs and Trainium",
+      "publisher": "RuntimeWire",
+      "publishedAt": "2026-08-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2131040/000213104026000013/rvii-20260930.htm",
+      "title": "Robinhood Ventures Fund II, Form 10-Q for the period ended 30 Sep 2026 (schedule of investments)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": "2026-11-12",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": false
+    },
+    {
+      "id": "src18",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22OpenRelay%22",
+      "title": "EDGAR full-text search for \"OpenRelay\" (also \"OpenRelay Incorporated\", \"Open Relay\" with forms=D, and company-name search)",
+      "publisher": "SEC EDGAR",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://web.archive.org/web/20260713011249/https://openrelay.inc/",
+      "title": "openrelay.inc as archived on 13 Jul 2026",
+      "publisher": "Internet Archive Wayback Machine",
+      "publishedAt": "2026-07-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://www.voltagepark.com/blog/tensordock-joins-voltage-park-a-new-chapter-begins",
+      "title": "TensorDock Joins Voltage Park: A New Chapter Begins",
+      "publisher": "Voltage Park",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://markets.financialcontent.com/dowtheoryletters/article/bizwire-2025-3-26-voltage-park-acquires-tensordock-expanding-gpu-cloud-services-for-ai-and-machine-learning",
+      "title": "Voltage Park Acquires TensorDock, Expanding GPU Cloud Services for AI and Machine Learning (Business Wire)",
+      "publisher": "Business Wire via FinancialContent",
+      "publishedAt": "2025-03-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://arxiv.org/abs/2611.23558",
+      "title": "Towards Fair Resource Sharing in Agentic LLM Serving (Lee et al., UIUC)",
+      "publisher": "arXiv",
+      "publishedAt": "2026-11-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter",
+      "title": "Stripe agrees to acquire OpenRouter to help businesses optimize token routing and usage",
+      "publisher": "Stripe",
+      "publishedAt": "2026-08-19",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src24",
+      "url": "https://inferencex.semianalysis.com/blog/mi355x-deepseek-v4-pro-sglang-110x-in-26-days",
+      "title": "MI355X DeepSeek-V4-Pro on SGLang: 110.5x Throughput per GPU in 26 Days",
+      "publisher": "SemiAnalysis InferenceX",
+      "publishedAt": "2026-05-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://github.com/OpenRelayInc",
+      "title": "OpenRelay GitHub organisation (forks of vLLM and ROCm aiter, CLI, inference recipes, agent-fairness simulator)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src26",
+      "url": "https://openrelay.inc/updates",
+      "title": "OpenRelay product updates",
+      "publisher": "OpenRelay",
+      "publishedAt": "2026-06-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src27",
+      "url": "https://openrelay.inc/inference-catalog",
+      "title": "Inference catalog (with customer testimonial)",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src28",
+      "url": "https://technical.ly/entrepreneurship/cleatus-aims-to-be-the-ai-operating-system-for-govcon/",
+      "title": "CLEATUS aims to be the AI operating system for govcon",
+      "publisher": "Technical.ly",
+      "publishedAt": "2026-06-25",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src29",
+      "url": "https://docs.openrelay.inc/llms-full.txt",
+      "title": "OpenRelay documentation (full text)",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src30",
+      "url": "https://docs.openrelay.inc/docs/provider-nodes",
+      "title": "Provider nodes (including interruptible nodes)",
+      "publisher": "OpenRelay",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src31",
+      "url": "https://web.archive.org/web/20260411223313/https://www.vectorlay.com/",
+      "title": "vectorlay.com, Wayback Machine capture of 11 Apr 2026",
+      "publisher": "Internet Archive",
+      "publishedAt": "2026-04-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src32",
+      "url": "https://fundediq.co/openrelay-inc-openrelay-inc-funding/",
+      "title": "OpenRelay funding profile",
+      "publisher": "FundedIQ",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src33",
+      "url": "https://www.tekedia.com/tekedia-capital-joins-global-investors-to-back-openrelay-building-inference-native-infra-for-ai/",
+      "title": "Tekedia Capital joins global investors to back OpenRelay",
+      "publisher": "Tekedia Capital",
+      "publishedAt": "2026-11-17",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src34",
+      "url": "https://jobs.uncorkcapital.com/companies/open-relay",
+      "title": "OpenRelay on Uncork Capital's portfolio job board",
+      "publisher": "Uncork Capital",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "What it is: a two-sided GPU marketplace and inference provider (own sites plus enrolled third-party NVIDIA/AMD nodes, including consumer RTX cards), selling per-token inference, GPU VMs, sandboxes and CI runners; routing is by site health, proximity, cost and capacity inside its own network. Cross-chip routing to TPU/Trainium/Groq/Cerebras: claimed (YC launch, Dealroom, ARR Club says 'GPU and TPU sites') but not evidenced; the home-page site map with TPU and Trainium is labelled illustrative, and Amazon's Ergo and Cloudflare's Clef models in its catalog may be served by passing traffic to those vendors, which we could not confirm. Form D: EDGAR full-text search for 'OpenRelay' and 'OpenRelay Incorporated' returned only the Robinhood Ventures Fund II 10-Q; 'Open Relay' with forms=D returned two 2020-2021 filings by Open Relay LLC of Lenexa, Kansas, an unrelated company; EDGAR company-name search found nothing; 'VectorLay' full-text search errored (HTTP 500). The SAFE in the 10-Q may or may not be part of the USD 10M seed; the seed's instrument (SAFE or priced) is not stated. An aggregator search snippet mentioned a USD 9.0M seed in Sep 2026; not opened, not used. HQ conflict: YC says San Francisco, RuntimeWire said Seattle-based in Aug 2026, the seed post says an SF office is opening, open roles are in Argentina; all US-led. Wayback: openrelay.inc captures from 13 Jul 2026 opened; vectorlay.com showed only a redirect (Apr 2026); the Archive went offline (503) and later hung on the VectorLay URL listing, so the VectorLay site was not checked. Traction figures conflict in scale (100B tokens/week in Aug vs 5T/month in Nov) and are all company-reported. Primary check: no link to Primary found in search, themes.json exclusions or the Compute 100 file. No page contained instructions aimed at the researcher. A cookie banner on voltagepark.com was left untouched. | Reconciled 2026-12-24 after blind verification (verdict: corrections). All six blind ratings matched the first pass. Corrected 'no named customer' (a CLEATUS testimonial on the company site, company-reported), the illustrative-label wording on the home-page graphic, and ARR Club's independence (it restates the company post); added Intel Gaudi and interruptible resold capacity from the docs, the April 2026 VectorLay capture, Tekedia, Uncork's GPU-cloud framing and FundedIQ's conflicting USD 9.0M (low weight).",
+  "reviewStatus": "reviewed"
+}

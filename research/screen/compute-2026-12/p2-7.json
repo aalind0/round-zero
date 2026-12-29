@@ -1,0 +1,481 @@
+{
+  "themeId": "p2-7",
+  "researchedAt": "2026-12-24",
+  "searchLog": [
+    { "source": "Primary article", "query": "section 7, storing AI's data trail", "url": "https://www.primary.vc/articles/primarys-call-for-compute-startups", "result": "Read. Wants 'the archive for the AI era': medium, write/read systems, and software deciding what goes to the archive. Cites Microsoft Project Silica." },
+    { "source": "themes.json + compute100-private.json", "query": "p2-7 plan and exclusions", "url": "research/radar/themes.json", "result": "Loaded mechanisms, negatives (hot/warm arrays; backup software without new medium or AI-specific tiering) and exclusions. No archive company on the Compute 100 (VAST and Weka are hot storage)." },
+    { "source": "NSF awards API", "query": "keyword sweeps since 2023-01-01: \"optical data storage\", \"data storage\" glass, \"archival storage\", \"DNA data storage\", \"DNA storage\", \"molecular data storage\", \"optical storage\", \"holographic data storage\", \"femtosecond\" \"data storage\", \"ceramic\" \"data storage\"", "url": "https://api.nsf.gov/services/v1/awards.json?keyword=%22optical%20data%20storage%22&dateStart=01/01/2023", "result": "Holographic, femtosecond and ceramic: 0 hits. Relevant: Biostorex LLC STTR Phase I 2604929 (DNA write enzyme) and UChicago I-Corps 2632689 (optical memory in crystals). Other DNA-storage awards are academic research (UT Dallas, Stony Brook, ASU, NC State, MIT) with no company signal found." },
+    { "source": "NSF awards API", "query": "same vocabulary filtered to SBIR/STTR Phase I/II and I-Corps", "url": "https://api.nsf.gov/services/v1/awards/2604929.json", "result": "Only Biostorex (STTR) and UChicago (I-Corps). No NSF SBIR/STTR for glass, ceramic or fs-laser archival storage since 2023." },
+    { "source": "SBIR.gov", "query": "\"archival storage\", \"DNA data storage\", \"optical data storage\"", "url": "https://www.sbir.gov/awards?keywords=%22archival%20storage%22", "result": "Public API returned 403; the web search ignores quotes and is noisy. No 2024-2026 archival-media awards to new small businesses found. Found AtomICs' Army SBIR Phase II through press instead." },
+    { "source": "IARPA MIST", "query": "Molecular Information Storage program performers", "url": "https://www.iarpa.gov/research-programs/mist", "result": "Program has ended. 2019-era performers were Broad and GTRI teams with Twist, Roswell and UW. Twist's DNA-storage unit became Atlas Data Storage (now AtlasBase). No new US startups surfaced." },
+    { "source": "OpenAlex", "query": "archival optical / DNA data storage works since 2024", "url": "https://api.openalex.org/works", "result": "Two queries, then 'Rate limit exceeded'. Leads: MIT DNA proximity-graph archival storage (2026-10-14; no company signal), BYU permanent storage, UCLA diffractive optical storage, UCSD phase-change hydrogel. Optica/SPIE coverage is thin as a result." },
+    { "source": "Google Patents", "query": "glass voxel / femtosecond laser data storage, priority 2022+", "url": "https://patents.google.com/", "result": "Assignees are Microsoft, universities and foreign firms (Cerabyte, Southampton-linked). No new US small-company assignee." },
+    { "source": "Google Patents", "query": "optical archival storage; ceramic data storage; holographic storage; priority 2022+", "url": "https://patents.google.com/", "result": "Folio Photonics, Cerabyte, incumbents. Wave Domain LLC (Lippmann standing-wave patents US12080328B1, US12300291B2). Seurat Technologies light-valve storage application." },
+    { "source": "Google Patents", "query": "DNA data storage, priority 2022+", "url": "https://patents.google.com/patent/US20250336480A1/en", "result": "About 150 hits. Small assignees: Atlas Data Storage (US20260024623A1), Kern Systems, SemiconBio, Battelle, NC A&T 'Molecular file system' (US20250336480A1; university, NSF-funded, no company)." },
+    { "source": "Google Patents", "query": "AI training data / checkpoint archive tiering, priority 2022+", "url": "https://patents.google.com/", "result": "Incumbents only (cloud providers, storage vendors). No startup assignee." },
+    { "source": "SEC EDGAR full-text search", "query": "Form D 2022-2026 for SPhotonix, Atlas Data Storage, AtlasBase, Biostorex, Mimulus, Geyser Data, Savartus, Caeves, DNAli, Cerabyte, Iridia, Ewigbyte, HoloMem, Catalog, Roswell, Folio Photonics, Group 47", "url": "https://efts.sec.gov/LATEST/search-index?q=%22Caeves%22&forms=D&dateRange=custom&startdt=2022-01-01&enddt=2026-12-24", "result": "Folio Photonics: Form Ds 2026-02-25, 2026-04-15, 2026-10-21. 'Group 47' matched only an unrelated entity. All others: 0 Form Ds." },
+    { "source": "Y Combinator directory", "query": "archive; cold storage; data storage (batches F24-F26)", "url": "https://www.ycombinator.com/companies?query=archive", "result": "Kern Systems (S19, DNA, stale). Limnion (F26, observability telemetry storage; off theme). Archil (hot file system; off theme). No archival-media company." },
+    { "source": "Activate", "query": "companies index (262 companies), storage / optical / archive", "url": "https://activate-companies-index.softr.app/", "result": "No archival-storage company. Netpreme (optical memory) belongs to theme 6." },
+    { "source": "The Engine", "query": "portfolio and founders pages", "url": "https://engineventures.com/companies", "result": "No archival-storage company." },
+    { "source": "Library of Congress Designing Storage Architectures 2026", "query": "agenda, startup presenters", "url": "https://guides.loc.gov/digital-storage-meeting-2026", "result": "Startups and small firms: SPhotonix, Group 47, Cerabyte, Geyser Data, Keeper Tech, Atlas (AtlasBase), Genomika, Arcitecta, Digital Bedrock. Not gated (second pass): Keeper Tech, Genomika, Arcitecta, Digital Bedrock. Microsoft described Project Silica's research phase as complete." },
+    { "source": "Blocks & Files", "query": "'Optical upstarts chase century-long archive storage' (2025-12-15) and follow-ups", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734", "result": "Startups named: SPhotonix, Cerabyte, Folio, HoloMem, Optera, Ewigbyte. Gated below; all foreign or past seed except SPhotonix (review)." },
+    { "source": "DNA Data Storage Alliance", "query": "members page", "url": "https://dnastoragealliance.org/members/", "result": "Members are mostly incumbents and foreign firms. qs-2.com is a parked domain. US startups: Atlas/AtlasBase. Iridia and Catalog are past seed or acquired." },
+    { "source": "University tech transfer and news", "query": "UChicago PME optical memory; BYU permanent storage; Brown molecular storage", "url": "https://techtransfer.byu.edu/technologies/2023-053", "result": "UChicago Zhong lab (I-Corps 2026), BYU listing 2023-053, AtomICs (Brown spinout)." },
+    { "source": "WebSearch + StorageNewsletter + Blocks & Files", "query": "AI data tiering archive startup; cold data AI archive software", "url": "https://www.storagenewsletter.com/2026/04/07/it-press-tour-67-caeves-technology/", "result": "Mostly incumbents (Komprise, CTERA, Hammerspace, Veeam). Early-stage: Caeves Technology, Diskover Data, Clario. Gated below." },
+    { "source": "WebSearch + trade press", "query": "DNA data storage startup 2025 2026; molecular archive startup", "url": "https://www.blocksandfiles.com/file/2026/06/09/mimulus-molecular-dna-storage-project/5252656", "result": "Mimulus, AtlasBase, Biomemory/Catalog, Iridia, DNAli, Cache DNA (biosample storage, off theme), Scry Bio (Toronto), AtomICs." },
+    { "source": "Wayback Machine CDX", "query": "biostorex.com", "url": "https://web.archive.org/cdx/search/cdx?url=biostorex.com&output=json&limit=5", "result": "First capture 2024-11-14. The site is still a 'Coming Soon' placeholder." },
+    { "source": "Primary portfolio check", "query": "\"Primary Venture Partners\" plus each eligible/review name; primary.vc infrastructure page", "url": "https://www.primary.vc/portfolio-specialization/infrastructure-6229v", "result": "No overlap with any candidate." }
+  ],
+  "candidates": [
+    {
+      "name": "AtlasBase (formerly Atlas Data Storage)",
+      "kind": "company",
+      "website": "https://www.atlasbase.com/",
+      "oneLine": "DNA data storage and molecular compute: a bio-silicon synthesis chip (Thalia) writing DNA into archive capsules and cartridges.",
+      "foundBy": { "source": "Twist Bioscience press release", "query": "DNA data storage spinout", "url": "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-spins-out-dna-data-storage-independent-company", "signalType": "funding", "signalDate": "2025-05-05", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage (adjacent): semiconductor DNA-synthesis chip as the write system, DNA capsules as zero-power archive media" },
+      "hq": { "value": "South San Francisco, CA, US (all 7 open roles listed there; no explicit HQ statement found)", "url": "https://ats.rippling.com/atlas-data-storage/jobs" },
+      "stage": { "value": "seed", "evidence": "USD 155M seed (ARCH, Deerfield, Bezos Expeditions, Tao Capital, Earth Foundry, Rsquared VC, In-Q-Tel) at spinout, announced 2025-05-05. A March 2026 imec partnership makes imec a shareholder. No priced Series A found.", "url": "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-spins-out-dna-data-storage-independent-company" },
+      "founded": "2025",
+      "gate": { "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "eligible", "reason": "" },
+      "firstLook": { "thesisFit": 2, "novelty": 1, "notes": "The best-funded US archive startup in or near the theme. It owns Twist's DNA-storage IP and team (CTO Bill Banyai), has an imec chip partnership, and presented at the Library of Congress in March 2026. Novelty is capped at 1 by the seed above USD 20M, and the company is widely covered. Worries: DNA is the adjacent mechanism, not glass or optical; the CEO changed about seven months in (Varun Mehta to Jeff Treuhaft, rename March 2026); the pivot toward 'molecular compute' blurs the archive focus; Blocks & Files notes capacity claims without extraction or read details." },
+      "urls": [
+        "https://investors.twistbioscience.com/news-releases/news-release-details/twist-bioscience-spins-out-dna-data-storage-independent-company",
+        "https://www.blocksandfiles.com/data-protection/2026/09/23/atlasbase-makes-thalia-dna-computer-and-storage-chip/5298506",
+        "https://ats.rippling.com/atlas-data-storage/jobs",
+        "https://www.storagenewsletter.com/2025/12/02/atlas-data-storage-introduces-the-worlds-first-scalable-dna-data-storage-offering/",
+        "https://www.digitalpreservation.gov/meetings/DSA2026/0231_banyai_2026.03.10%20Atlas%20LOC%20v1.pdf",
+        "https://patents.google.com/patent/US20260024623A1/en"
+      ]
+    },
+    {
+      "name": "Mimulus Corp",
+      "kind": "company",
+      "website": "https://mimulus.co/",
+      "oneLine": "DNA-based 'Molecular Archive' and Glacier data storage cards, pitched as zero-watt archive for AI-era data.",
+      "foundBy": { "source": "PR Newswire", "query": "DNA data storage startup 2026", "url": "https://www.prnewswire.com/news-releases/mimulus-and-genscript-partner-to-scale-the-worlds-first-zero-watt-molecular-archive-infrastructure-for-the-ai-era-302738249.html", "signalType": "partnership", "signalDate": "2026-04-09", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage (adjacent) packaged as a zero-power molecular archive tier" },
+      "hq": { "value": "Los Angeles, CA, US (press release dateline)", "url": "https://www.prnewswire.com/news-releases/mimulus-and-genscript-partner-to-scale-the-worlds-first-zero-watt-molecular-archive-infrastructure-for-the-ai-era-302738249.html" },
+      "stage": { "value": "undisclosed", "evidence": "Described as venture-backed (NelGaard Capital, the founder's firm). No round amount and no Form D found.", "url": "https://www.blocksandfiles.com/file/2026/06/09/mimulus-molecular-dna-storage-project/5252656" },
+      "founded": "2023",
+      "gate": { "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "eligible", "reason": "" },
+      "firstLook": { "thesisFit": 2, "novelty": 2, "notes": "Explicitly positioned on AI-era archive power. Founded December 2023 by Todd R. Nelson PhD (former founder and chairman of Telesis Bio). A multi-year GenScript collaboration (2026-04-09) includes an option to an exclusive license to GenScript DNA-storage IP. Worries: Blocks & Files (2026-06-09) found no performance data, no public costs and inconsistent capacity claims (1 EB vs 2.4 EB), and judged it 'a very well-marketed tech demo'. Per the same article, the later co-founders are mostly part-time." },
+      "urls": [
+        "https://mimulus.co/",
+        "https://www.prnewswire.com/news-releases/mimulus-and-genscript-partner-to-scale-the-worlds-first-zero-watt-molecular-archive-infrastructure-for-the-ai-era-302738249.html",
+        "https://www.blocksandfiles.com/file/2026/06/09/mimulus-molecular-dna-storage-project/5252656",
+        "https://efts.sec.gov/LATEST/search-index?q=%22Mimulus%22&forms=D&dateRange=custom&startdt=2022-01-01&enddt=2026-12-24"
+      ]
+    },
+    {
+      "name": "Biostorex LLC",
+      "kind": "company",
+      "website": "https://biostorex.com/",
+      "oneLine": "Light-controlled enzymatic DNA synthesis (engineered polymerase) for wash-free, scalable DNA data writing.",
+      "foundBy": { "source": "NSF SBIR/STTR", "query": "\"DNA data storage\"", "url": "https://api.nsf.gov/services/v1/awards/2604929.json", "signalType": "grant", "signalDate": "2026-06-17", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage (adjacent): write-side chemistry, a light-responsive polymerase with an unnatural amino acid" },
+      "hq": { "value": "Columbus, OH, US", "url": "https://api.nsf.gov/services/v1/awards/2604929.json" },
+      "stage": { "value": "grant-only", "evidence": "NSF STTR Phase I award 2604929, USD 303,998, awarded 2026-06-17, runs 2027-01-01 to 2027-12-31, PI Vladimir Bogdanov. No equity round or Form D found.", "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2604929" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "eligible", "reason": "" },
+      "firstLook": { "thesisFit": 1, "novelty": 3, "notes": "A pure early technical signal: an STTR award to a small Ohio LLC whose site went up in November 2024 and still says 'Coming Soon'. Interesting because write cost and speed are DNA storage's bottleneck. Worries: a component for an adjacent mechanism; no team, partner or product visible beyond the award; founding year unknown (no state record checked); work starts only in January 2027." },
+      "urls": [
+        "https://api.nsf.gov/services/v1/awards/2604929.json",
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2604929",
+        "https://biostorex.com/",
+        "https://web.archive.org/cdx/search/cdx?url=biostorex.com&output=json&limit=5"
+      ]
+    },
+    {
+      "name": "SPhotonix",
+      "kind": "company",
+      "website": "https://sphotonix.com/",
+      "oneLine": "Femtosecond-laser '5D' nanostructured glass storage (FemtoEtch): write and read systems, media licensing, data-centre pilots targeted for 2028.",
+      "foundBy": { "source": "Blocks & Files", "query": "optical archive startups", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734", "signalType": "press", "signalDate": "2025-12-15", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "glass archival media with a femtosecond-laser write system and an optical read system" },
+      "hq": { "value": "Contested. Its site names 'SPhotonix Inc', Suite 208, 254 Chapman Rd, Newark, DE as headquarters, which appears to be a shared registered-agent suite (inference). All 4 open roles are at its R&D lab in Neuchâtel, Switzerland or remote with travel there. Press describes it as UK-linked.", "url": "https://www.5dmemorycrystal.com/contact" },
+      "stage": { "value": "pre-seed", "evidence": "USD 4.5M pre-seed led by Creator Fund and XTX Ventures, press release datelined Newark, Del., 2025-12-04. No Form D found.", "url": "https://www.prnewswire.com/news-releases/sphotonix-secures-4-5-million-pre-seed-investment-to-pioneer-the-future-of-5d-optical-memory-and-optics-302633275.html" },
+      "founded": "2024",
+      "gate": { "theme": "pass", "geography": "review", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "review", "reason": "Geography: a Delaware C-corp address is the only US footprint found; R&D, hiring and the founders' research base are in Switzerland and the UK. A US entity or mailing address is not a US headquarters. Needs incorporation and operating-location confirmation." },
+      "firstLook": { "thesisFit": 3, "novelty": 1, "notes": "The only seed-stage company building exactly what the theme names: fs-laser write and read systems for glass. Co-founder and CSO Peter Kazansky originated 5D glass storage research at Southampton's ORC. In February 2026 it hired Masaaki Sakakura from Microsoft Project Silica. Claims: 270 TB per 25 mm disc, about 4 MB/s write and 30 MB/s read, and a USD 6K reader targeted for July 2027 (all company claims via Blocks & Files). Worries: geography; throughput is orders of magnitude below tape; widely covered (low novelty)." },
+      "urls": [
+        "https://sphotonix.com/",
+        "https://sphotonix.com/careers",
+        "https://www.5dmemorycrystal.com/contact",
+        "https://www.prnewswire.com/news-releases/sphotonix-secures-4-5-million-pre-seed-investment-to-pioneer-the-future-of-5d-optical-memory-and-optics-302633275.html",
+        "https://www.datacenterdynamics.com/en/news/optical-data-storage-company-sphotonix-raises-45m/",
+        "https://www.storagenewsletter.com/2026/02/18/sphotonix-makes-two-senior-appointments-to-deliver-accelerated-growth/",
+        "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734",
+        "https://guides.loc.gov/digital-storage-meeting-2026"
+      ]
+    },
+    {
+      "name": "Caeves Technology",
+      "kind": "company",
+      "website": "https://caeves.com/",
+      "oneLine": "Azure-native file tiering (hot to archive) that keeps archived enterprise data searchable by Copilot and other AI tools.",
+      "foundBy": { "source": "StorageNewsletter (IT Press Tour 67)", "query": "AI data tiering archive startup", "url": "https://www.storagenewsletter.com/2026/04/07/it-press-tour-67-caeves-technology/", "signalType": "press", "signalDate": "2026-04-07", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "archive lifecycle and tiering software that keeps archived data accessible to AI" },
+      "hq": { "value": "Morristown, NJ, US (offices also in the Netherlands and India)", "url": "https://www.storagenewsletter.com/2026/04/07/it-press-tour-67-caeves-technology/" },
+      "stage": { "value": "undisclosed", "evidence": "No funding announcement and no Form D found.", "url": "https://efts.sec.gov/LATEST/search-index?q=%22Caeves%22&forms=D&dateRange=custom&startdt=2022-01-01&enddt=2026-12-24" },
+      "founded": "2024",
+      "gate": { "theme": "review", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "review", "reason": "Theme borderline: tiering software is the named mechanism, but Caeves tiers enterprise file shares to Azure cloud archive tiers. It adds no new medium and does not target AI-generated data (checkpoints, logs). That sits near the themes.json negative for software without a new medium." },
+      "firstLook": { "thesisFit": 1, "novelty": 2, "notes": "Team from Talon Storage (acquired by NetApp in 2020); CEO/CTO Shirish H. Phatak. Product GA February 2026 on the Azure Marketplace; one unnamed CIO testimonial. Interesting as the 'archive stays AI-readable' layer. Worries: Azure-only, a crowded category (Komprise, Nasuni, CTERA), and no AI-training-data focus." },
+      "urls": [
+        "https://www.storagenewsletter.com/2026/04/07/it-press-tour-67-caeves-technology/",
+        "https://caeves.com/"
+      ]
+    },
+    {
+      "name": "Savartus Inc.",
+      "kind": "company",
+      "website": "https://www.savartus.com/",
+      "oneLine": "Optical-disc archive libraries (ELS), SOPHIA lifecycle software and preservation-as-a-service; spun out of Rimage.",
+      "foundBy": { "source": "Active Archive Alliance blog", "query": "optical archive library lifecycle software", "url": "https://activearchive.com/blog/introducing-savartus-formerly-rimage-corp-data-lifecycle-management-solutions/", "signalType": "press", "signalDate": "2024-12", "precision": "month" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "optical archival media libraries plus archive lifecycle software" },
+      "hq": { "value": null, "url": "https://www.savartus.com/contact" },
+      "stage": { "value": "unknown", "evidence": "Corporate carve-out of Rimage (founded 1978). No funding round or Form D found.", "url": "https://activearchive.com/blog/introducing-savartus-formerly-rimage-corp-data-lifecycle-management-solutions/" },
+      "founded": "2024",
+      "gate": { "theme": "pass", "geography": "review", "stage": "review", "portfolio": "pass", "recency": "review", "status": "review", "reason": "HQ not stated (Rimage was Minnesota-based; not confirmed for Savartus). A spin-off of a mature company rather than a new venture: ownership and funding unknown, and 'formed 2024' may not reflect a genuinely new company. Recent activity confirmed: OAIS Cloud partnership with Savartus and Folio, 2026-08-28." },
+      "firstLook": { "thesisFit": 2, "novelty": 2, "notes": "Already ships optical archive libraries (Blu-ray and Folio media) and lifecycle software, so it could be a system integrator for new optical media. Worries: legacy business, unclear ownership, not venture-shaped." },
+      "urls": [
+        "https://www.savartus.com/",
+        "https://activearchive.com/blog/introducing-savartus-formerly-rimage-corp-data-lifecycle-management-solutions/",
+        "https://www.blocksandfiles.com/ai-ml/2024/02/05/data-steward-rimage-pivoting-from-optical-disk-publishing-to-data-lifecycle-management/1607728",
+        "https://www.storagenewsletter.com/2026/08/28/oais-cloud-announces-strategic-partnership-with-savartus-and-folio-photonics-to-deliver-next-generation-long-term-digital-preservation-infrastructure/"
+      ]
+    },
+    {
+      "name": "Geyser Data",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Tape-as-a-service: cloud-style access to LTO tape archives, built with Spectra Logic.",
+      "foundBy": { "source": "StorageNewsletter", "query": "cold storage startup", "url": "https://www.storagenewsletter.com/2024/04/16/start-up-profile-geyser-data/", "signalType": "press", "signalDate": "2024-04-16", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "cold-archive service for AI-era data, on incumbent tape media" },
+      "hq": { "value": "Tustin, CA, US", "url": "https://www.storagenewsletter.com/2024/04/16/start-up-profile-geyser-data/" },
+      "stage": { "value": "undisclosed", "evidence": "Self-funded as of April 2024. No Form D found.", "url": "https://www.storagenewsletter.com/2024/04/16/start-up-profile-geyser-data/" },
+      "founded": "2024",
+      "gate": { "theme": "review", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "review", "reason": "Theme: tape is the incumbent medium Primary wants to replace, so this is a service model, not a new archive medium. Presented at LOC DSA March 2026 (recency passes)." },
+      "firstLook": { "thesisFit": 1, "novelty": 2, "notes": "Founded January 2024 by Nelson Nahum (Zadara co-founder). Spectra Logic partnership and a London archive deployment. Could become a channel for new media later. Worries: tape economics, not the theme's mechanism." },
+      "urls": [
+        "https://www.storagenewsletter.com/2024/04/16/start-up-profile-geyser-data/",
+        "https://www.blocksandfiles.com/file/2024/05/15/spectra-logic-and-geyser-data-serve-up-tapas-tape-as-a-service/1603467",
+        "https://guides.loc.gov/digital-storage-meeting-2026"
+      ]
+    },
+    {
+      "name": "Diskover Data",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Unstructured-data indexing, curation for AI pipelines, and ROT elimination across storage tiers.",
+      "foundBy": { "source": "Blocks & Files", "query": "AI data tiering archive software", "url": "https://www.blocksandfiles.com/data-management/2026/07/08/diskover-finds-and-eliminates-rot-data/5268363", "signalType": "press", "signalDate": "2026-07-08", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "data lifecycle software (index, curate, move or delete) ahead of AI pipelines" },
+      "hq": { "value": "Reno, NV, US", "url": "https://www.cbinsights.com/company/diskover-data" },
+      "stage": { "value": "seed", "evidence": "USD 7.5M seed (Park Capital, The Hive, Snowflake Ventures, NetApp) with the CloudSoda acquisition, June 2025.", "url": "https://www.silicon.co.uk/press-release/unstructured-data-pioneer-diskover-unveils-7-5m-seed-round-investment-by-snowflake-ventures-netapp-and-cloudsoda-acquisition" },
+      "founded": "2016",
+      "gate": { "theme": "review", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "review", "reason": "Theme borderline: general unstructured-data management, not AI-specific archive tiering or a new medium. Recency passes only via the 2025 seed (founded 2016)." },
+      "firstLook": { "thesisFit": 1, "novelty": 1, "notes": "Has 130+ enterprise customers per its press, so it is real. A possible 'decide what goes to the archive' layer. Worries: an old company with a widely announced round; the category is crowded." },
+      "urls": [
+        "https://www.silicon.co.uk/press-release/unstructured-data-pioneer-diskover-unveils-7-5m-seed-round-investment-by-snowflake-ventures-netapp-and-cloudsoda-acquisition",
+        "https://www.blocksandfiles.com/data-management/2026/07/08/diskover-finds-and-eliminates-rot-data/5268363",
+        "https://www.cbinsights.com/company/diskover-data"
+      ]
+    },
+    {
+      "name": "AtomICs Inc.",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Small-molecule (non-DNA) molecular data storage; near-term product is anti-counterfeit molecular tags.",
+      "foundBy": { "source": "Orange County Business Journal", "query": "molecular data storage startup", "url": "https://www.ocbj.com/oc-homepage/atomics-develops-new-way-to-store-mountains-of-data/", "signalType": "press", "signalDate": "2025-09-22", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "molecular storage (adjacent to DNA storage)" },
+      "hq": { "value": "Irvine, CA, US (UCI Research Park)", "url": "https://www.ocbj.com/oc-homepage/atomics-develops-new-way-to-store-mountains-of-data/" },
+      "stage": { "value": "undisclosed", "evidence": "About USD 2.6M raised, including a USD 1.9M Army SBIR Phase II (Aug 2024, 'Sustainable Molecular Data Storage'), per OCBJ. Equity part undisclosed.", "url": "https://www.ocbj.com/oc-homepage/atomics-develops-new-way-to-store-mountains-of-data/" },
+      "founded": "2022",
+      "gate": { "theme": "review", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "review", "status": "review", "reason": "The near-term business is anti-counterfeit tags; archival storage is a long-term vision. No activity found after September 2025 (12-month window not confirmed)." },
+      "firstLook": { "thesisFit": 1, "novelty": 2, "notes": "Brown spinout (Rubenstein and Rosenstein labs; CEO Dana Biechele-Speziale, CTO Selahaddin Gumus). The Army SBIR Phase II is a real validation signal. Worries: drift from storage to tagging; no recent signal." },
+      "urls": [
+        "https://www.ocbj.com/oc-homepage/atomics-develops-new-way-to-store-mountains-of-data/",
+        "https://www.browndailyherald.com/article/2022/04/computing-startup-atomics-aims-to-revolutionize-data-storage",
+        "https://www.universitylabpartners.org/case-study-atomics"
+      ]
+    },
+    {
+      "name": "Zhong Lab, University of Chicago PME (defect-engineered optical memory)",
+      "kind": "team",
+      "website": "https://pme.uchicago.edu/news/terabytes-data-millimeter-crystal",
+      "oneLine": "Optically addressable defect-centre charge states in crystals as dense, power-free, extreme-environment archival memory.",
+      "foundBy": { "source": "NSF I-Corps", "query": "\"optical data storage\"", "url": "https://api.nsf.gov/services/v1/awards/2632689.json", "signalType": "grant", "signalDate": "2026-08-17", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "optical archival media (rare-earth and defect-engineered crystals, e.g. sapphire) with optical write and read" },
+      "hq": { "value": "Chicago, IL, US (lab)", "url": "https://api.nsf.gov/services/v1/awards/2632689.json" },
+      "stage": { "value": "unknown", "evidence": "No company found. NSF I-Corps award 2632689 (USD 50,000, 2026-09-01 to 2027-08-31, PI Tian Zhong) to study translation potential; the abstract cites AI and archival storage.", "url": "https://api.nsf.gov/services/v1/awards/2632689.json" },
+      "founded": null,
+      "lab": "Pritzker School of Molecular Engineering, University of Chicago: Asst. Prof. Tian Zhong (PI); postdoc Leonardo França (first author of the 2025 Nanophotonics paper on Pr-doped Y2O3 memory)",
+      "commercializationHint": "NSF I-Corps (customer-discovery program) started September 2026. No patent application or company found yet.",
+      "gate": { "theme": "pass", "geography": "pass", "stage": "unknown", "portfolio": "pass", "recency": "pass", "status": "review", "reason": "Team to watch, not a company; never counted as eligible." },
+      "firstLook": { "thesisFit": 3, "novelty": 3, "notes": "The strongest US glass/optical-media research signal found, at the exact moment (I-Corps) a team turns into a company. Prior result: the February 2025 'terabytes in a millimetre crystal' paper (Nanophotonics). Worries: lab-scale; write and read throughput unknown; the grant comes from a quantum program, so the team may pivot to quantum memory." },
+      "urls": [
+        "https://api.nsf.gov/services/v1/awards/2632689.json",
+        "https://pme.uchicago.edu/news/terabytes-data-millimeter-crystal",
+        "https://news.uchicago.edu/story/terabytes-data-tiny-crystal"
+      ]
+    },
+    {
+      "name": "Brigham Young University permanent high-density storage (tech-transfer 2023-053)",
+      "kind": "team",
+      "website": "https://techtransfer.byu.edu/technologies/2023-053",
+      "oneLine": "Human-readable, energy-beam-written permanent storage on polymer substrate, claimed to last 1,000+ years.",
+      "foundBy": { "source": "BYU Technology Transfer", "query": "permanent data storage university license", "url": "https://techtransfer.byu.edu/technologies/2023-053", "signalType": "tech-transfer listing", "signalDate": "2023", "precision": "year" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "durable archival media written by an energy beam (e.g. electron beam)" },
+      "hq": { "value": "Provo, UT, US (university)", "url": "https://techtransfer.byu.edu/technologies/2023-053" },
+      "stage": { "value": "unknown", "evidence": "No company found; available for license.", "url": "https://techtransfer.byu.edu/00000195-aa5f-d09f-ad9d-ffdfb3940002/2023-053-sell-sheet" },
+      "founded": null,
+      "lab": "BYU engineering. The listing names no inventors. The link to Barry M. Lunt's long-running permanent-storage work (2023 'permanent paper' talk, 2025 'Nano Libris' paper) is an inference.",
+      "commercializationHint": "Tech-transfer listing with a sell sheet (licensing sought).",
+      "gate": { "theme": "pass", "geography": "pass", "stage": "unknown", "portfolio": "pass", "recency": "pass", "status": "review", "reason": "Team to watch, not a company; low priority (human-readable density, not data-centre throughput)." },
+      "firstLook": { "thesisFit": 1, "novelty": 3, "notes": "A US academic permanent-media effort with a licensing intent. Worries: no visible founding team; the use case is preservation, not AI data volume." },
+      "urls": [
+        "https://techtransfer.byu.edu/technologies/2023-053",
+        "https://techtransfer.byu.edu/00000195-aa5f-d09f-ad9d-ffdfb3940002/2023-053-sell-sheet",
+        "https://fhtw.byu.edu/conf/2023/lunt-permanent-paper-fhtw2023.pdf"
+      ]
+    },
+    {
+      "name": "Folio Photonics",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Multi-layer fluorescent optical discs and drives for enterprise archive.",
+      "foundBy": { "source": "Blocks & Files", "query": "optical archive startups", "url": "https://www.blocksandfiles.com/data-protection/2026/06/05/folio-photonics-gets-a-round-cash-for-multi-layer-optical-disk-tech/5251482", "signalType": "funding", "signalDate": "2026-06-05", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "optical archival media and drives" },
+      "hq": { "value": "Solon, OH, US", "url": "https://nvca.org/startup-story/inside-folio-photonics-how-heartland-materials-science-and-venture-capital-are-solving-the-ai-eras-data-problem/" },
+      "stage": { "value": "series-a-or-later", "evidence": "Series A (June 2026) then USD 16M Series A-2 (December 2026). Form Ds filed 2026-02-25, 2026-04-15, 2026-10-21.", "url": "https://www.storagenewsletter.com/2026/12/18/folio-photonics-raises-16m-to-break-ais-data-storage-bottleneck/" },
+      "founded": "2012",
+      "gate": { "theme": "pass", "geography": "pass", "stage": "fail", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "Priced Series A and A-2; founded 2012 (CWRU)." },
+      "firstLook": null,
+      "urls": [
+        "https://www.storagenewsletter.com/2026/12/18/folio-photonics-raises-16m-to-break-ais-data-storage-bottleneck/",
+        "https://www.blocksandfiles.com/data-protection/2026/06/05/folio-photonics-gets-a-round-cash-for-multi-layer-optical-disk-tech/5251482",
+        "https://nvca.org/startup-story/inside-folio-photonics-how-heartland-materials-science-and-venture-capital-are-solving-the-ai-eras-data-problem/"
+      ]
+    },
+    {
+      "name": "Cerabyte",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Laser-written ceramic-coated glass tablets in robotic archive racks.",
+      "foundBy": { "source": "Blocks & Files", "query": "ceramic data storage", "url": "https://www.blocksandfiles.com/ai-ml/2025/03/25/cerabyte-gets-in-q-tel-cash-for-data-archiving/1595806", "signalType": "funding", "signalDate": "2025-03-25", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "ceramic-on-glass archival media with laser write" },
+      "hq": { "value": "Munich, Germany (US offices in Boulder, CO and Silicon Valley)", "url": "https://www.businesswire.com/news/home/20240715730109/en/Cerabyte-Unveils-Transformative-Ceramic-Based-Technology-for-Accessible-Permanent-Data-Storage-Expands-into-the-U.S" },
+      "stage": { "value": "undisclosed", "evidence": "Strategic investments from Pure Storage, Western Digital and In-Q-Tel, plus an EIC Accelerator grant.", "url": "https://www.munich-startup.de/en/news/cerabyte-receives-investment-from-pure-storage" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "fail", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "excluded", "reason": "Foreign HQ (Munich). US offices are a subsidiary footprint, not a US headquarters." },
+      "firstLook": null,
+      "urls": [
+        "https://www.businesswire.com/news/home/20240715730109/en/Cerabyte-Unveils-Transformative-Ceramic-Based-Technology-for-Accessible-Permanent-Data-Storage-Expands-into-the-U.S",
+        "https://www.munich-startup.de/en/news/cerabyte-receives-investment-from-pure-storage",
+        "https://www.blocksandfiles.com/ai-ml/2025/03/25/cerabyte-gets-in-q-tel-cash-for-data-archiving/1595806"
+      ]
+    },
+    {
+      "name": "Ewigbyte",
+      "kind": "company",
+      "website": "https://ewigbyte.com/",
+      "oneLine": "Laser-written glass optical archive storage.",
+      "foundBy": { "source": "Blocks & Files", "query": "optical archive startups", "url": "https://www.blocksandfiles.com/data-protection/2025/12/17/seeing-the-light-ewigbytes-optical-archive-storage-technology-and-strategy/1723143", "signalType": "press", "signalDate": "2025-12-17", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "glass archival media with laser write" },
+      "hq": { "value": "Munich, Germany", "url": "https://www.munich-startup.de/en/news/ewigbyte-secures-e1-6-million-for-innovative-glass-storage-technology" },
+      "stage": { "value": "pre-seed", "evidence": "EUR 1.6M pre-seed.", "url": "https://www.munich-startup.de/en/news/ewigbyte-secures-e1-6-million-for-innovative-glass-storage-technology" },
+      "founded": "2025",
+      "gate": { "theme": "pass", "geography": "fail", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "excluded", "reason": "Foreign HQ (Munich)." },
+      "firstLook": null,
+      "urls": [
+        "https://www.munich-startup.de/en/news/ewigbyte-secures-e1-6-million-for-innovative-glass-storage-technology",
+        "https://www.storagenewsletter.com/2026/01/23/startup-profile-ewigbyte/"
+      ]
+    },
+    {
+      "name": "HoloMem",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Holographic optical archive storage.",
+      "foundBy": { "source": "Blocks & Files", "query": "optical archive startups", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734", "signalType": "press", "signalDate": "2025-12-15", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "holographic optical archival media" },
+      "hq": { "value": "United Kingdom", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734" },
+      "stage": { "value": "unknown", "evidence": "Not researched past geography.", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "fail", "stage": "unknown", "portfolio": "pass", "recency": "unknown", "status": "excluded", "reason": "Foreign HQ (UK)." },
+      "firstLook": null,
+      "urls": ["https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734"]
+    },
+    {
+      "name": "Optera Data",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Multi-layer optical archive media.",
+      "foundBy": { "source": "Blocks & Files", "query": "optical archive startups", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734", "signalType": "press", "signalDate": "2025-12-15", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "optical archival media" },
+      "hq": { "value": "Australia / Singapore", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734" },
+      "stage": { "value": "unknown", "evidence": "Not researched past geography.", "url": "https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "fail", "stage": "unknown", "portfolio": "pass", "recency": "unknown", "status": "excluded", "reason": "Foreign HQ (Australia/Singapore)." },
+      "firstLook": null,
+      "urls": ["https://www.blocksandfiles.com/2025/12/15/optical-upstarts-chase-century-long-archive-storage/1712734"]
+    },
+    {
+      "name": "Biomemory",
+      "kind": "company",
+      "website": null,
+      "oneLine": "DNA data storage; acquired Catalog's assets in 2026.",
+      "foundBy": { "source": "TechRadar", "query": "DNA data storage startup 2026", "url": "https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal", "signalType": "press", "signalDate": "2026-03-07", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage" },
+      "hq": { "value": "France", "url": "https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal" },
+      "stage": { "value": "unknown", "evidence": "Not researched past geography.", "url": "https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "fail", "stage": "unknown", "portfolio": "pass", "recency": "pass", "status": "excluded", "reason": "Foreign HQ (France)." },
+      "firstLook": null,
+      "urls": ["https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal"]
+    },
+    {
+      "name": "Catalog Technologies",
+      "kind": "company",
+      "website": "https://www.catalogdna.com/",
+      "oneLine": "DNA data storage and computation; assets acquired by Biomemory.",
+      "foundBy": { "source": "TechRadar", "query": "DNA data storage startup 2026", "url": "https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal", "signalType": "press", "signalDate": "2026-03-07", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage" },
+      "hq": { "value": "Boston, MA, US", "url": "https://startupexchange.mit.edu/startup-features/catalog-dna" },
+      "stage": { "value": "acquired", "evidence": "Assets acquired by Biomemory (reported March 2026).", "url": "https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "pass", "stage": "fail", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "Assets acquired; pre-2022 company." },
+      "firstLook": null,
+      "urls": ["https://www.techradar.com/pro/we-intend-to-launch-our-first-end-to-end-commercial-dna-data-storage-solutions-before-the-end-of-2026-biomemory-outlines-its-dna-storage-roadmap-after-catalog-deal"]
+    },
+    {
+      "name": "Iridia",
+      "kind": "company",
+      "website": "http://iridia.com/",
+      "oneLine": "DNA-based memory chip (formerly Dodo Omnidata).",
+      "foundBy": { "source": "StorageNewsletter", "query": "DNA storage chip startup", "url": "https://www.storagenewsletter.com/2021/03/17/in-dna-chips-iridia-raises-24-million-in-series-b-funding/", "signalType": "funding", "signalDate": "2021-03-17", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage on chip" },
+      "hq": { "value": "San Diego area, CA, US", "url": "https://www.storagenewsletter.com/2021/03/17/in-dna-chips-iridia-raises-24-million-in-series-b-funding/" },
+      "stage": { "value": "series-a-or-later", "evidence": "USD 24M Series B (2021), about USD 40M total by December 2021.", "url": "https://www.storagenewsletter.com/2021/12/16/iridia-raises-6-million-and-now-total-at-40-million/" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "pass", "stage": "fail", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "Series B in 2021; pre-2022 company." },
+      "firstLook": null,
+      "urls": [
+        "https://www.storagenewsletter.com/2021/03/17/in-dna-chips-iridia-raises-24-million-in-series-b-funding/",
+        "https://www.storagenewsletter.com/2021/12/16/iridia-raises-6-million-and-now-total-at-40-million/"
+      ]
+    },
+    {
+      "name": "Group 47 (DOTS)",
+      "kind": "company",
+      "website": "https://group47.com/",
+      "oneLine": "DOTS: optically read, human-readable archival tape media.",
+      "foundBy": { "source": "Library of Congress DSA", "query": "2026 agenda", "url": "https://guides.loc.gov/digital-storage-meeting-2026", "signalType": "conference", "signalDate": "2026-03-09", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "optical archival media (phase-change tape)" },
+      "hq": { "value": "California, US (city not re-verified)", "url": "https://group47.com/" },
+      "stage": { "value": "unknown", "evidence": "No funding information found.", "url": "https://group47.com/" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "pass", "stage": "unknown", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "Presenting DOTS at the Library of Congress since at least 2018; not a 2022+ company and no recent seed round." },
+      "firstLook": null,
+      "urls": [
+        "https://group47.com/",
+        "https://digitalpreservation.gov/meetings/DSA2018/Day_2/1_AM_G47_DOTS_LoC_2018_Presentation.pdf"
+      ]
+    },
+    {
+      "name": "DNAli Data Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "NC State spinout from DNA data storage research; now focused on modified DNA oligos.",
+      "foundBy": { "source": "WebSearch", "query": "DNA data storage startup NC State", "url": "https://www.cbinsights.com/company/dnali-data-technologies", "signalType": "database", "signalDate": "2024", "precision": "year" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage (original focus)" },
+      "hq": { "value": "North Carolina, US (NC State spinout; city not verified)", "url": "https://www.cbinsights.com/company/dnali-data-technologies" },
+      "stage": { "value": "grant-only", "evidence": "NIH R41 STTR in 2024 for modified DNA oligos.", "url": "https://www.cbinsights.com/company/dnali-data-technologies/financials" },
+      "founded": "2021",
+      "gate": { "theme": "fail", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "Founded 2021 with no seed round since 2024, and current funded work has drifted from storage to oligo reagents." },
+      "firstLook": null,
+      "urls": ["https://www.cbinsights.com/company/dnali-data-technologies"]
+    },
+    {
+      "name": "Kern Systems",
+      "kind": "company",
+      "website": "https://www.kernsystems.com",
+      "oneLine": "DNA data storage (YC S19).",
+      "foundBy": { "source": "Y Combinator directory", "query": "data storage", "url": "https://www.ycombinator.com/companies/kern-systems", "signalType": "accelerator", "signalDate": "2019", "precision": "year" },
+      "themeFit": { "themeId": "p2-7", "fit": "adjacent", "mechanism": "DNA storage" },
+      "hq": { "value": "Boston, MA, US", "url": "https://www.ycombinator.com/companies/kern-systems" },
+      "stage": { "value": "unknown", "evidence": "YC S19; no later round found.", "url": "https://www.ycombinator.com/companies/kern-systems" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "pass", "stage": "unknown", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "2019 company with a team of 3 and the founder listed as former on YC; no recent activity." },
+      "firstLook": null,
+      "urls": ["https://www.ycombinator.com/companies/kern-systems"]
+    },
+    {
+      "name": "Wave Domain LLC",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Patent holder for Lippmann standing-wave optical data storage.",
+      "foundBy": { "source": "Google Patents", "query": "optical archival storage, priority 2022+", "url": "https://patents.google.com/patent/US12080328B1/en", "signalType": "patent", "signalDate": "2024", "precision": "year" },
+      "themeFit": { "themeId": "p2-7", "fit": "direct", "mechanism": "optical archival media (Lippmann interference recording)" },
+      "hq": { "value": null, "url": "https://patents.google.com/patent/US12080328B1/en" },
+      "stage": { "value": "unknown", "evidence": "No company site, funding or Form D found.", "url": "https://patents.google.com/patent/US12080328B1/en" },
+      "founded": null,
+      "gate": { "theme": "pass", "geography": "review", "stage": "unknown", "portfolio": "pass", "recency": "fail", "status": "excluded", "reason": "Not a verifiable operating company; same assignee held related patents in 2014-2016, so not a 2022+ formation." },
+      "firstLook": null,
+      "urls": [
+        "https://patents.google.com/patent/US12080328B1/en",
+        "https://patents.google.com/patent/US12300291B2/en"
+      ]
+    },
+    {
+      "name": "Clario",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Enterprise SaaS that finds and removes redundant, obsolete and trivial files before AI use.",
+      "foundBy": { "source": "Business Wire", "query": "AI data archive tiering startup", "url": "https://www.businesswire.com/news/home/20260617473639/en/Clario-Launches-with-%246M-Seed-Funding-to-Rid-Enterprises-of-Garbage-Data", "signalType": "funding", "signalDate": "2026-06-17", "precision": "day" },
+      "themeFit": { "themeId": "p2-7", "fit": "none", "mechanism": "data hygiene, not archive tiering or media" },
+      "hq": { "value": "Menlo Park, CA, US", "url": "https://www.businesswire.com/news/home/20260617473639/en/Clario-Launches-with-%246M-Seed-Funding-to-Rid-Enterprises-of-Garbage-Data" },
+      "stage": { "value": "seed", "evidence": "USD 6M seed, June 2026.", "url": "https://www.businesswire.com/news/home/20260617473639/en/Clario-Launches-with-%246M-Seed-Funding-to-Rid-Enterprises-of-Garbage-Data" },
+      "founded": null,
+      "gate": { "theme": "fail", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "excluded", "reason": "Theme: deletion and cleanup SaaS with no archive medium or archive tiering." },
+      "firstLook": null,
+      "urls": ["https://www.businesswire.com/news/home/20260617473639/en/Clario-Launches-with-%246M-Seed-Funding-to-Rid-Enterprises-of-Garbage-Data"]
+    },
+    {
+      "name": "Limnion",
+      "kind": "company",
+      "website": "https://limnion.ai",
+      "oneLine": "Storage for observability telemetry (YC F26).",
+      "foundBy": { "source": "Y Combinator directory", "query": "data storage, 2024-2026 batches", "url": "https://www.ycombinator.com/companies/limnion", "signalType": "accelerator", "signalDate": "2026", "precision": "year" },
+      "themeFit": { "themeId": "p2-7", "fit": "none", "mechanism": "hot/warm telemetry storage" },
+      "hq": { "value": "Seattle, WA, US", "url": "https://www.ycombinator.com/companies/limnion" },
+      "stage": { "value": "pre-seed", "evidence": "YC F26 batch.", "url": "https://www.ycombinator.com/companies/limnion" },
+      "founded": null,
+      "gate": { "theme": "fail", "geography": "pass", "stage": "pass", "portfolio": "pass", "recency": "pass", "status": "excluded", "reason": "Theme: observability data storage, not archive media or archive lifecycle." },
+      "firstLook": null,
+      "urls": ["https://www.ycombinator.com/companies/limnion"]
+    },
+    {
+      "name": "Seurat Technologies",
+      "kind": "company",
+      "website": null,
+      "oneLine": "Metal additive manufacturing company with a light-valve data-storage patent application.",
+      "foundBy": { "source": "Google Patents", "query": "optical archival storage, priority 2022+", "url": "https://ipqwery.com/ipowner/en/owner/ip/1704487-seurat-technologies-inc.html", "signalType": "patent", "signalDate": "2023", "precision": "year" },
+      "themeFit": { "themeId": "p2-7", "fit": "none", "mechanism": "side patent; core business is metal 3D printing" },
+      "hq": { "value": null, "url": "https://ipqwery.com/ipowner/en/owner/ip/1704487-seurat-technologies-inc.html" },
+      "stage": { "value": "unknown", "evidence": "Not researched: excluded on theme.", "url": "https://ipqwery.com/ipowner/en/owner/ip/1704487-seurat-technologies-inc.html" },
+      "founded": null,
+      "gate": { "theme": "fail", "geography": "unknown", "stage": "unknown", "portfolio": "pass", "recency": "unknown", "status": "excluded", "reason": "Not an archive company; data storage is a side patent application." },
+      "firstLook": null,
+      "urls": ["https://ipqwery.com/ipowner/en/owner/ip/1704487-seurat-technologies-inc.html"]
+    }
+  ],
+  "recommended": [
+    { "name": "AtlasBase (formerly Atlas Data Storage)", "why": "The only well-funded US company building a full archive stack (synthesis chip, capsules, cartridges) for zero-power storage, and active (imec, LOC, hiring). DNA is the adjacent mechanism, and the USD 155M seed caps novelty at 1." },
+    { "name": "SPhotonix", "why": "The closest fit to the theme: a pre-seed fs-laser glass write/read company that just hired from Microsoft Project Silica. Recommended only if the geography review confirms a real US headquarters; current evidence points to Switzerland/UK operations." },
+    { "name": "Zhong Lab, University of Chicago PME (defect-engineered optical memory)", "why": "Team to watch: the strongest US optical-media research signal, now in NSF I-Corps (from September 2026), the classic pre-company moment." },
+    { "name": "Mimulus Corp", "why": "A low-exposure LA DNA-archive startup pitched at AI-era power, with a GenScript IP-option partnership. Diligence should test Blocks & Files' scepticism about its claims first." },
+    { "name": "Biostorex LLC", "why": "An earliest-stage signal (NSF STTR, mid-2026) on the DNA write bottleneck, with no press at all. Worth a light-touch watch, not a meeting yet." }
+  ],
+  "coverageNotes": "Bottom line: no US company that passes the gate builds glass, ceramic or optical archival media. The three eligible companies are all DNA storage (the adjacent mechanism). Every glass/ceramic/optical startup found is foreign (Cerabyte and Ewigbyte in Munich, HoloMem in the UK, Optera in Australia/Singapore), past seed (Folio Photonics, Series A and A-2 in 2026), stale (Group 47), or geography-contested (SPhotonix: Delaware address, Swiss lab, UK roots). The strongest US glass/optical signal is a university team (UChicago Zhong lab, I-Corps 2026). Microsoft Project Silica published in Nature (February 2026). Trade-press reports say its research director described the research phase as complete at LOC DSA (March 2026), with no commercialization commitment. One Silica scientist (Masaaki Sakakura) joined SPhotonix. Watch for further Silica alumni spinouts; none found. Sources searched: NSF awards API (SBIR/STTR/I-Corps), SBIR.gov web search, IARPA MIST, OpenAlex, Google Patents, SEC EDGAR Form D full-text search, YC directory, Activate index, The Engine portfolio, LOC DSA 2026 agenda, DNA Data Storage Alliance, university tech-transfer pages, trade press (Blocks & Files, StorageNewsletter, DCD, TechRadar, Tom's Hardware), Wayback CDX. Blocked or thin: Crunchbase, PitchBook and LinkedIn not used. The SBIR.gov API returned 403 and its web search is noisy with incomplete FY25-26 data (DoD SBIR archival work may be missed). OpenAlex hit its rate limit after two queries, so Optica/SPIE papers were not swept directly; that is the main gap for finding glass/fs-laser founders early. HPCwire showed a Cloudflare bot check (not bypassed). The Register's tollbit page did not load. No state incorporation lookups (Ohio for Biostorex, Delaware for SPhotonix). Not gated, for a second pass: Keeper Tech, Genomika, Arcitecta and Digital Bedrock from the LOC DSA 2026 agenda. Page instructions: blocksandfiles.com redirects to tollbit.blocksandfiles.com, which displays article content together with a terminal-style panel addressed to AI agents. I read the article content and ignored the agent-directed instructions. Likely misses: stealth companies (including any Project Silica or Southampton alumni in the US), defense-funded archival work not on public award lists, and non-English sources."
+}

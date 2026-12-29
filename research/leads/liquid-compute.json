@@ -1,0 +1,637 @@
+{
+  "id": "liquid-compute",
+  "name": "Liquid Compute",
+  "kind": "company",
+  "aliases": [
+    "Strike (YC Winter 2025 name)",
+    "Pluto (name until September 2026)",
+    "PMEX Markets (applicant for CFTC designated contract market status)",
+    "PMEX Clearing, Inc. (applicant for CFTC clearing organization registration)"
+  ],
+  "website": "https://www.liquidcompute.com/",
+  "oneLine": "A GPU capacity marketplace with a daily price index, OTC desk and buyer financing, seeking CFTC approval to run a compute exchange and clearinghouse.",
+  "hq": {
+    "city": "New York",
+    "region": "NY",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src5"
+    ]
+  },
+  "founded": {
+    "date": "2024",
+    "precision": "year",
+    "sourceIds": [
+      "src1"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Ronit Jain",
+      "role": "Co-founder and CEO",
+      "background": "Met his co-founder as an engineering student at UC Berkeley. Forbes, as relayed by DeFi Rate, reports he worked on algorithmic trading research connected to Kalshi's early weather prediction markets while at Berkeley. Led the company through YC (as Strike), the Pluto name and the CFTC filings.",
+      "sourceIds": [
+        "src5",
+        "src9",
+        "src1"
+      ]
+    },
+    {
+      "name": "Aarav Patel",
+      "role": "Co-founder and CTO",
+      "background": "UC Berkeley engineering student when the founders met; YC lists him as Founder/CTO working on the derivatives exchange. No further professional history found in sources opened.",
+      "sourceIds": [
+        "src5",
+        "src1"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "tr-1",
+      "fit": "adjacent",
+      "mechanism": "Market infrastructure for buying AI compute: price index, matching and physical delivery of GPU capacity, buyer prepayment financing and a pending regulated exchange and clearinghouse. Not one of the theme's named mechanisms (compilers and inference infrastructure, power and cooling, alternative architectures).",
+      "rationale": "It serves the market for the compute every AI workload buys, so it touches the theme's 'infrastructure every AI workload has to buy', but it makes no hardware or software that runs AI. Its live business today is brokering GPU capacity on signed order forms, which sits close to the theme's stated negative, GPU resellers; the exchange that would differentiate it is not yet approved."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-28",
+    "sourceIds": [
+      "src5",
+      "src1",
+      "src9",
+      "src14"
+    ],
+    "note": "USD 15M seed co-led by FirstMark and Chemistry, announced 15 September 2026 (company release). Forbes, as relayed by DeFi Rate in February 2026, reported about USD 3M raised in 2025 as Pluto and a planned USD 7M round; whether those amounts are inside the USD 15M is not stated. No Form D found under Liquid Compute, PMEX, Pluto Markets or the founders' names. The USD 250M K8 prepayment facility lends to the company's buyers and is not company funding."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "seed",
+      "amount": null,
+      "currency": "USD",
+      "date": "2025",
+      "precision": "year",
+      "investors": [
+        "Undisclosed; Forbes reported about USD 3M raised in 2025 as Pluto, relayed by DeFi Rate (Forbes not opened; instrument unknown, may overlap the September 2026 round)"
+      ],
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 15000000,
+      "currency": "USD",
+      "date": "2026-09-15",
+      "precision": "day",
+      "investors": [
+        "FirstMark (co-lead)",
+        "Chemistry (co-lead)",
+        "K8 Capital",
+        "Night Capital",
+        "TrueBridge",
+        "Brainchild Holdings",
+        "UFO Holdings",
+        "Y Combinator",
+        "Angels including Dmitry Balyasny and Charlie Noyes"
+      ],
+      "sourceIds": [
+        "src5",
+        "src1",
+        "src3"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "program",
+      "date": "2024",
+      "precision": "year",
+      "title": "Company founded (per the YC directory)",
+      "url": "https://www.ycombinator.com/companies/liquid-compute",
+      "what": "YC lists 2024 as the founding year and New York as the location.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "program",
+      "date": "2025",
+      "precision": "year",
+      "title": "Y Combinator Winter 2025 batch, as Strike",
+      "url": "https://www.ycombinator.com/companies/strike",
+      "what": "The YC page for Strike now redirects to Liquid Compute (W25). The September 2026 release says W24; the YC directory is used.",
+      "sourceIds": [
+        "src16",
+        "src1",
+        "src9"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "filing",
+      "date": "2026-02-09",
+      "precision": "day",
+      "title": "PMEX Markets applies for CFTC designated contract market status; PMEX Clearing, Inc. applies for clearing organization registration",
+      "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/59665",
+      "what": "Both applications are still listed as pending on 28 December 2026.",
+      "sourceIds": [
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "press",
+      "date": "2026-02-12",
+      "precision": "day",
+      "title": "DeFi Rate ties PMEX to Pluto (formerly Strike)",
+      "url": "https://defirate.com/news/ai-focused-prediction-market-exchange-pmex-files-for-cftc-approval/",
+      "what": "CEO confirms PMEX is the company's exchange entity; the filed draft rulebook describes binary event contracts, a prediction-market structure.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "press",
+      "date": "2026-09-15",
+      "precision": "day",
+      "title": "Emerges from stealth as Liquid Compute with a USD 15M seed co-led by FirstMark and Chemistry",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-9-15-liquid-compute-launches-with-15m-to-build-a-regulated-exchange-for-ai-infrastructure",
+      "what": "Announces trading and data-licensing partnerships with Susquehanna Predictions, BGC Group and Wintermute, and hiring for compliance and market operations.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "product",
+      "date": "2026-10-06",
+      "precision": "day",
+      "title": "USD 250M prepayment facility for compute buyers, arranged with K8 Capital",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-10-6-liquid-compute-and-k8-capital-launch-first-of-its-kind-prepayment-facility-for-compute",
+      "what": "Lets qualifying buyers who contract through Liquid Compute finance operator deposits; K8 is also a seed investor; terms and draws undisclosed.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2026-11-17",
+      "precision": "day",
+      "title": "Compute Desk names Liquid Compute among its exchange partners",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3405131/0/en/correction-compute-desk-raises-45m-led-by-lightspeed-to-build-infrastructure-for-hedging-compute.html",
+      "what": "Third-party mention: Liquid Compute, Nodal Exchange and Architect Financial are pursuing approval to list compute futures and options on Compute Desk's indexes.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "company_web",
+      "date": "2026-12-10",
+      "precision": "day",
+      "title": "Publishes The Compute Channel Check, Volume 2",
+      "url": "https://liquidcompute.com/insights/the-compute-channel-check-volume-2",
+      "what": "Market note drawn partly from its own quote log; the disclosure says its book reflects small sample sizes. Further notes on 27 November and 14 December show ongoing activity.",
+      "sourceIds": [
+        "src15",
+        "src2"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch + Y Combinator directory",
+    "query": "site:ycombinator.com/companies GPU compute exchange marketplace financing",
+    "url": "https://www.ycombinator.com/companies/liquid-compute",
+    "signalType": "accelerator + press",
+    "signalDate": "2026-09-15",
+    "precision": "day",
+    "note": "Found in the December 2026 compute screen (compute financing lane) from its YC page and seed release; profiled for Triatomic as an adjacent fit. The earliest public trace of the exchange plan is the CFTC filing of 9 February 2026 under the PMEX name."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "product",
+      "statement": "Live today: a daily GPU reference price (the Liquid Compute Index) for A100, H100, H200, B200 and B300; a desk that quotes, matches and delivers GPU capacity under signed order forms, then invoices; an OTC desk for hedging; GPU testing; and lending against contracted compute. The regulated exchange and clearinghouse are marked as coming soon.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src3",
+        "src4"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "regulation",
+      "statement": "PMEX Markets has been a pending applicant for CFTC designated contract market status since 9 February 2026, and PMEX Clearing, Inc. a pending applicant for clearing organization registration since the same day; both are still pending on 28 December 2026. The CEO confirmed PMEX is the company's exchange entity.",
+      "status": "verified",
+      "sourceIds": [
+        "src7",
+        "src8",
+        "src9"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "history",
+      "statement": "The company went through YC Winter 2025 as Strike (YC's Strike page redirects to Liquid Compute), traded as Pluto, and relaunched as Liquid Compute in September 2026. DeFi Rate reported that the draft rulebook filed with the CFTC described binary event contracts, a prediction-market structure, with the CEO saying the exchange would start with GPUs and compute.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src5",
+        "src9"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "funding",
+      "statement": "Announced a USD 15M seed co-led by FirstMark and Chemistry, with K8 Capital, Night Capital, TrueBridge, Brainchild Holdings, UFO Holdings, Y Combinator and angels including Dmitry Balyasny, on 15 September 2026.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "funding",
+      "statement": "Forbes, as relayed by DeFi Rate (February 2026), reported about USD 3M raised in 2025 as Pluto and a planned USD 7M round at about a USD 60M valuation. EDGAR full-text search finds no Form D for Liquid Compute, PMEX, Pluto Markets or either founder.",
+      "status": "verified",
+      "sourceIds": [
+        "src9",
+        "src14"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "financing product",
+      "statement": "A USD 250M prepayment facility arranged with K8 Capital lets qualifying buyers who contract through Liquid Compute finance the deposits operators require; each draw is secured by the prepaid capacity and verified by Liquid Compute. K8 is a seed investor, and pricing, draws and conditions are not disclosed.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "partners",
+      "statement": "The company says it has signed trading and data-licensing partnerships with Susquehanna Predictions, BGC Group and Wintermute; BGC's head of strategy is quoted in the release confirming a data partnership for BGC's OTC compute market.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "third-party mention",
+      "statement": "Compute Desk's November 2026 funding release names Liquid Compute, with Nodal Exchange and Architect Financial, as an exchange partner going through the regulatory process to offer compute futures and options based on Compute Desk's indexes.",
+      "status": "verified",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "competition",
+      "statement": "Licensed incumbents are moving first: CME and Silicon Data announced H100 and B200 rental-index futures under NYMEX rules for 5 October 2026, pending regulatory review (CME's product page still says pending), and ICE Futures U.S. publishes specifications for cash-settled H100 futures on Ornn's Compute Price Index (symbol HPR), cleared at ICE Clear Europe.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src12",
+        "src13"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "competition",
+      "statement": "Compute Desk raised USD 45M led by Lightspeed (November 2026) for GPU price indexes distributed through Bloomberg, a market-access platform for trading firms, and Compute Clear, technology that lets exchanges and clearinghouses deliver physical compute: the same physical-settlement layer Liquid Compute is building, offered to every venue.",
+      "status": "verified",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "team",
+      "statement": "Founders Ronit Jain (CEO) and Aarav Patel (CTO) met as engineering students at UC Berkeley; YC lists a team of five and one open role (Head of GTM); Stanley Lee is Chief Product Officer.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src5",
+        "src1",
+        "src6"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "team",
+      "statement": "Forbes, as relayed by DeFi Rate, says Jain worked on algorithmic trading research connected to Kalshi's early weather prediction markets while at Berkeley; no prior exchange, clearing, commodity-trading or data-center operating role is documented for either founder.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "traction",
+      "statement": "The company's December 2026 market note says figures from its own book are indicative quotes and logged settled transactions that reflect small sample sizes; no volume, GPU-hours, revenue, named buyer or named seller is disclosed anywhere.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "timing",
+      "statement": "In 2026 CME (with Silicon Data) and ICE (with Ornn) moved to list compute futures and Compute Desk raised USD 45M, showing buyers, lenders and trading firms want tools to price and hedge compute; the same moves put licensed venues and well-funded rivals in the market before Liquid Compute's approval.",
+      "status": "verified",
+      "sourceIds": [
+        "src11",
+        "src13",
+        "src10"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "exposure",
+      "statement": "A YC company whose seed was syndicated on Business Wire and whose CFTC filing was covered by DeFi Rate and Forbes.",
+      "status": "verified",
+      "sourceIds": [
+        "src1",
+        "src5",
+        "src9"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": "Adjacent theme fit only, and its live brokerage business sits close to the theme's negative (GPU resellers); US (New York), seed, founded 2024, active in December 2026; no Triatomic link found."
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c13"
+        ],
+        "why": "Adjacent and weak: a market for the compute AI buys, not a named mechanism; today it brokers GPU capacity (close to the theme's GPU-reseller negative), and the exchange that would set it apart is unapproved."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c2",
+          "c9",
+          "c10",
+          "c8"
+        ],
+        "why": "Asserted: DCM and DCO licenses would be a barrier but are pending, CME and ICE already hold them, and Compute Desk sells physical-clearing technology to any venue; its index competes with three others."
+      },
+      "founder": {
+        "rating": 1,
+        "claimIds": [
+          "c11",
+          "c12"
+        ],
+        "why": "Generic on the evidence: recent Berkeley engineers whose relevant record is this company; no prior exchange, clearing, commodity-trading or GPU-operations experience is documented."
+      },
+      "commercial": {
+        "rating": 2,
+        "claimIds": [
+          "c7",
+          "c8",
+          "c6",
+          "c13"
+        ],
+        "why": "Named partners (BGC confirms a data partnership; Compute Desk names it an exchange partner) and a financing facility from an investor, but no named buyer or seller, no volumes, and its own book is a small sample."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c14",
+          "c9",
+          "c2"
+        ],
+        "why": "The 2026 rush to compute futures shows real demand for compute price tools, but the same catalyst lets licensed incumbents take the venue first while Liquid Compute's approval is pending, so it cuts both ways (capped at 2)."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c15",
+          "c4"
+        ],
+        "why": "A YC company with a syndicated USD 15M seed and press coverage of its CFTC filing: widely announced."
+      }
+    },
+    "whyNow": "Its CFTC exchange and clearing applications have been pending since 9 February 2026, and in the autumn it raised a USD 15M seed (15 September 2026) and announced a USD 250M buyer prepayment facility with K8 Capital (6 October 2026).",
+    "pitch": "A New York YC company (first Strike, then Pluto) building a market for GPU capacity: a daily GPU price index, a desk that matches and delivers capacity, buyer prepayment financing with K8 Capital, and a pending CFTC-regulated exchange and clearinghouse for cash and physically settled compute contracts. If compute trades like a commodity, the venue that clears physical delivery could become core plumbing for how AI capacity is priced and financed.",
+    "countercase": "Licensed incumbents got there first: ICE publishes specs for cash-settled H100 futures on Ornn's index and CME announced Silicon Data futures under NYMEX rules, while Compute Desk (USD 45M, Lightspeed) lists Liquid Compute as just one of three venues that would trade on Compute Desk's indexes and sells physical-delivery technology to all of them. Liquid Compute's own approval has been pending for more than ten months on a rulebook first written for binary event contracts, and its live business is brokering GPUs on signed order forms from what it calls a small sample of trades, with financing from one of its own investors.",
+    "diligenceQuestions": [
+      "Where do the PMEX applications stand with the CFTC after ten months, has the rulebook been amended from binary event contracts to cash and physically settled compute contracts, and what approval date do you plan around?",
+      "How many GPU-hours and what notional value has the desk matched and delivered since September, across how many distinct buyers and sellers, and at what take rate?",
+      "How much of the K8 USD 250M facility has been drawn, on what terms, and who bears the loss if a buyer defaults on prepaid capacity or an operator fails to deliver?"
+    ],
+    "killCriteria": [
+      "The CFTC applications stall or are withdrawn, leaving a GPU brokerage.",
+      "Liquidity in compute futures consolidates on ICE and CME, with Compute Desk or Silicon Data indexes as the reference price.",
+      "Desk volumes show a handful of trades and no repeat buyers or sellers."
+    ],
+    "competitors": [
+      "CME Group with Silicon Data (H100 and B200 rental-index futures, NYMEX rules)",
+      "ICE Futures U.S. with Ornn (OCPI H100 and B200 futures)",
+      "Compute Desk (indexes, Compute Trader, Compute Clear; USD 45M led by Lightspeed)",
+      "Architect Financial (AX) and Nodal Exchange (venues pursuing compute contracts)",
+      "SF Compute (GPU capacity marketplace)",
+      "GPU brokers and resellers"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.ycombinator.com/companies/liquid-compute",
+      "title": "Liquid Compute, Y Combinator company page (W25; founded 2024; team of 5; New York)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.liquidcompute.com/",
+      "title": "Liquid Compute home page",
+      "publisher": "Liquid Compute",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://liquidcompute.com/about",
+      "title": "About Liquid Compute (team, investors, LCI)",
+      "publisher": "Liquid Compute",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://liquidcompute.com/product",
+      "title": "Product: the compute capacity marketplace",
+      "publisher": "Liquid Compute",
+      "publishedAt": "2026",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-9-15-liquid-compute-launches-with-15m-to-build-a-regulated-exchange-for-ai-infrastructure",
+      "title": "Liquid Compute Launches with $15M to Build a Regulated Exchange for AI Infrastructure (Business Wire release)",
+      "publisher": "Liquid Compute via Business Wire (FinancialContent)",
+      "publishedAt": "2026-09-15",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-10-6-liquid-compute-and-k8-capital-launch-first-of-its-kind-prepayment-facility-for-compute",
+      "title": "Liquid Compute and K8 Capital Launch First-of-Its Kind Prepayment Facility for Compute (Business Wire release)",
+      "publisher": "Liquid Compute via Business Wire (FinancialContent)",
+      "publishedAt": "2026-10-06",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/59665",
+      "title": "Designated Contract Markets filing 59665: PMEX Markets (pending, 2026-02-09)",
+      "publisher": "Commodity Futures Trading Commission",
+      "publishedAt": "2026-02-09",
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src8",
+      "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/ClearingOrganizations?Show_All=1",
+      "title": "Derivatives Clearing Organizations list: PMEX Clearing, Inc. (pending registration, 2026-02-09)",
+      "publisher": "Commodity Futures Trading Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src9",
+      "url": "https://defirate.com/news/ai-focused-prediction-market-exchange-pmex-files-for-cftc-approval/",
+      "title": "AI-Focused Prediction Market Exchange PMEX Files for CFTC Approval",
+      "publisher": "DeFi Rate",
+      "publishedAt": "2026-02-12",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src10",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3405131/0/en/correction-compute-desk-raises-45m-led-by-lightspeed-to-build-infrastructure-for-hedging-compute.html",
+      "title": "CORRECTION: Compute Desk raises $45M led by Lightspeed to build infrastructure for hedging compute",
+      "publisher": "Compute Desk via GlobeNewswire",
+      "publishedAt": "2026-11-17",
+      "retrievedAt": "2026-12-28",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.cmegroup.com/media-room/press-releases/2026/8/11/cme-group-and-silicondatatolaunchcomputefuturesonoctober5tounloc.html",
+      "title": "CME Group and Silicon Data to Launch Compute Futures on October 5 to Unlock New Way to Hedge AI Risks",
+      "publisher": "CME Group",
+      "publishedAt": "2026-08-11",
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src12",
+      "url": "https://www.cmegroup.com/markets/energy/power/compute-futures.html",
+      "title": "Compute Futures product page (pending regulatory review)",
+      "publisher": "CME Group",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://www.ice.com/products/83050006/Ornn-Compute-Price-Index-OCPI-H100-Future",
+      "title": "Ornn Compute Price Index (OCPI) H100 Future, contract specifications",
+      "publisher": "Intercontinental Exchange",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Liquid%20Compute%22&forms=D",
+      "title": "EDGAR full-text search, Form D: \"Liquid Compute\", \"PMEX\", \"Pluto Markets\", \"Ronit Jain\", \"Aarav Patel\" (0 hits each)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://liquidcompute.com/insights/the-compute-channel-check-volume-2",
+      "title": "The Compute Channel Check, Volume 2",
+      "publisher": "Liquid Compute Research",
+      "publishedAt": "2026-12-10",
+      "retrievedAt": "2026-12-28",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://www.ycombinator.com/companies/strike",
+      "title": "Y Combinator company page for Strike (redirects to Liquid Compute)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "program",
+      "independent": false
+    },
+    {
+      "id": "src17",
+      "url": "https://www.triatomic.ai/#portfolio",
+      "title": "Triatomic Capital portfolio",
+      "publisher": "Triatomic Capital",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-28",
+      "kind": "investor",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Theme decision: adjacent, rated 1. It is market infrastructure for compute rather than infrastructure that runs AI, and the live product (desk quotes, signed order forms, provisioning, invoicing) is close to the theme's listed negative, GPU resellers; the coordinator may prefer to gate the theme as review. Portfolio: not on Triatomic's portfolio page and a web search for \"Liquid Compute\" \"Triatomic\" found nothing. Triatomic owns Fluidstack and Gimlet Labs (compute capacity providers), which would be natural sellers on such a market; no link between them and Liquid Compute was found. Stage and money: the USD 15M seed is from the company's own release and YC's page (both non-independent); no independent outlet carrying it was opened (HPCwire blocked with a bot check, not bypassed). The earlier about USD 3M (2025) comes from Forbes via DeFi Rate; Forbes was not opened. No Form D found. The K8 facility is credit for the company's buyers, recorded as a product, not company funding. YC batch conflict: the release says W24, the YC directory says W25; the directory is used. PMEX filings: the CFTC page lists a Form DCM cover page, core principles chart and exchange rules as PDFs; these were not opened, and the binary-event-contract description of the rulebook comes from DeFi Rate. Whether CME's compute futures began trading on 5 October 2026 was not confirmed (CME's product page still says pending); ICE's contract specification page is live, but no ICE volume data was checked. Competitor funding beyond Compute Desk (Ornn, Silicon Data, SF Compute) was not re-verified. Founders' backgrounds beyond Berkeley and the Kalshi research mention were not found on public pages; LinkedIn was not used. No Wayback Machine used. No page contained instructions to the researcher.",
+  "reviewStatus": "agent_draft"
+}

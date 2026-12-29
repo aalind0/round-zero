@@ -1,0 +1,122 @@
+{
+  "id": "brightlight-photonics",
+  "firm": "spc",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: direct to sp-2 (chip-scale lasers; SPC's vocabulary even names Ti:sapphire) and sp-3 (lasers for quantum systems). Every source names quantum, metrology/atomic clocks and biomedicine as markets, with chip inspection and spectroscopy as later uses (RBJ, Luminate page); no source names AI, data centers or optical interconnects. Geography: Brightlight Photonics, Inc. at 750 Main St, Cambridge MA (site), The Engine lists Cambridge HQ; the first NASA contract and the NSF STTR list Sugar Land, TX as place of performance, so it started in Texas; US either way. Stage: EDGAR company search for 'brightlight' (only Brightlight Capital entities) and 'bright light' (only Bright Lights SPAC entities) and full-text search for \"Brightlight Photonics\" (0 hits) show no Form D. Only equity-like money found is Luminate NY: USD 100K at cohort acceptance (Luminate's FAQ: up to USD 100K as a convertible note) and a USD 250K Distinguished Graduate follow-on investment on 30 Sep 2026. RBJ's Luminate-supplied profile mentions unnamed 'private and public investment'. Federal R&D: NASA SBIR Phase I USD 155,226 (2024), NASA SBIR Phase II USD 899,995 (Aug 2025 to Aug 2027), NSF STTR Phase I USD 275,000 (Harvard as research institution). Not acquired or listed. Portfolio: searched \"Brightlight Photonics\" \"South Park Commons\" with no link found; the SPC F26 Founder Fellowship page does not mention it or its founders. Recency: founded 2024 (SAM via GovCon, The Engine job board); Luminate cohort Apr-Sep 2026, RBJ profile Aug 2026, Optica talk Jul 2026, open engineering role posted about four months ago."
+  },
+  "newFacts": [
+    {
+      "statement": "Stanford OTL's FY2024 annual report article 'Tiny but Bright' says Yang's design 'includes technology licensed to Brightlight through OTL'. A licence from Stanford therefore exists; its scope, fields and exclusivity are not stated. It also calls Daniil Lukin 'a postdoctoral fellow at Harvard University', says Yang helped found Brightlight in summer 2024 after his PhD, and that Brightlight received a NASA contract in 2024 for optical atomic clocks on spacecraft.",
+      "url": "https://otl.stanford.edu/sites/g/files/sbiybj16766/files/media/file/tiny_but_bright-lasers_article_arfy24_links.pdf",
+      "publishedAt": "2024",
+      "independent": true
+    },
+    {
+      "statement": "Harvard SEAS's Laboratory for Nanoscale Optics lists Dr. Daniil Lukin as a current Postdoctoral Fellow in Electrical Engineering (PhD EE, Stanford, 2022). With the OTL article, this means the co-founder listed by The Engine holds a Harvard postdoc rather than a verified full-time role at Brightlight.",
+      "url": "https://nano-optics.seas.harvard.edu/people/daniil-lukin",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "SBIR.gov lists Alexander Place as the business contact on the 2024 NASA SBIR Phase I award (80NSSC24PB281), with a company email; Joshua Yang is PI and business contact on the later awards. This is the only source found that gives Place a company role. A Princeton PhD (2022, Houck lab, tantalum superconducting qubits) of the same name exists, but no source links him to Brightlight.",
+      "url": "https://www.sbir.gov/awards/212164",
+      "publishedAt": "2024-08-02",
+      "independent": true
+    },
+    {
+      "statement": "The NASA SBIR Phase II abstract says Phase I demonstrated a widely tunable, narrow-linewidth Ti:sapphire laser, and that Phase II adds Harvard nanophotonics researchers and Vescent (commercialization, ruggedization, miniaturization) to extend to frequency-doubled light, self-injection-locked lasers, amplifiers, combs and modulators; its stated target commercial market is deployable optical atomic clocks for GPS-independent navigation, with cold-atom quantum processors as a second market.",
+      "url": "https://www.sbir.gov/awards/220585",
+      "publishedAt": "2025-08-05",
+      "independent": false
+    },
+    {
+      "statement": "Luminate's own portfolio page lists only Joshua Yang (Co-Founder and CEO) as leadership, and describes a multi-wavelength laser platform for quantum developers with chip inspection, biomedical imaging and spectroscopy as later uses.",
+      "url": "https://luminate.org/brightlight-photonics/",
+      "publishedAt": "2026",
+      "independent": false
+    },
+    {
+      "statement": "Optica's Startup Program 2026 speaker page says Yang was named to the Forbes 30 Under 30 list (not checked against Forbes) and calls him an Activate Fellow.",
+      "url": "https://www.optica.org/events/topical_meetings/startup_and_entrepreneurship_program/speakers/speaker/dr_joshua_yang/",
+      "publishedAt": "2026-07",
+      "independent": false
+    },
+    {
+      "statement": "Laser Focus World (Aug 2024) quotes Yang, then a PhD student, saying he would work on Brightlight Photonics after graduating that summer to commercialize the amplifier and laser results.",
+      "url": "https://www.laserfocusworld.com/lasers-sources/article/55130333/tisapphire-lasers-go-chipscale",
+      "publishedAt": "2024-08-07",
+      "independent": true
+    },
+    {
+      "statement": "Stanford still lists docket S19-291 (chip-integrated Ti:sapphire laser) on TechFinder with a licensing contact; its innovators are Ahn, Lukin, Guidry, Vuckovic and Kiyoul Yang (the Harvard co-PI on the NSF STTR, not the CEO). The S23-369 amplifier listing URL now returns 404 and the S24-146 print page needs a Stanford login, so which dockets the Brightlight licence covers cannot be told from public pages.",
+      "url": "https://techfinder.stanford.edu/technology/chip-integrated-titaniumsapphire-laser",
+      "publishedAt": null,
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Specs, markets (biomedicine, metrology, quantum) and Cambridge address as stated." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists Josh Yang, Daniil Lukin, Alex Place under founders and leadership; tags computing, materials, robotics, quantum computing." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 275,000; start 15 Feb 2025, end 31 Jan 2026; co-PI Kiyoul Yang (Harvard); place of performance Sugar Land TX; outcomes report modified 19 Feb 2026 with no figures." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 899,995 obligated, USD 484,196 outlaid, 6 Aug 2025 to 5 Aug 2027, Cambridge MA." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 155,226, signed 2 Aug 2024; recipient and place of performance Sugar Land, TX." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "0 hits." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Only Brightlight Capital entities. A 'bright light' company search also finds nothing relevant." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CEO bio, markets quantum, biomedical, industrial." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 7 Jul 2025; Joshua Yang / Brightlight listed (Houston community per Activate's cohort page)." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'Special to the RBJ', reads as Luminate-supplied; quantum entry market, evaluation units in 2026, NASA/NSF/Army non-dilutive and unnamed private investment." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Cohort 9 page; leadership lists only Yang." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "18 Mar 2026; 138 applicants; USD 100K initial investment; Brightlight described for biomedicine, metrology, quantum." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 250K follow-on investment; 18-month Finger Lakes condition." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": false, "note": "FAQ says 'up to $100,000 in a convertible note'. Luminate is an investor in Brightlight, so it is not independent of the company (src11 from the same publisher is marked false)." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Yang, Van Gasse and Lukin marked as equal-contribution first authors; abstract confirms sub-mW threshold, 1.0 kW peak amplification, green-diode pumping and use as sole optical control in a cavity QED experiment. The 16% coupling and CW detail is not in the abstract (not checked in full text)." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "S19-291 still listed with licensing contact David Mallin; innovators exclude the CEO." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors Vuckovic, Joshua Yang, Lukin, Van Gasse; assignee Stanford; PCT filed 23 Apr 2025, pending." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Names quantum optics and multiphoton microscopy; also claims Forbes 30 Under 30." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded 2024, 1-10 employees, one role posted about four months ago." },
+    { "sourceId": "src30", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Yale press release: first chip-scale Ti:sapphire laser, Hong Tang group, Nature Photonics." },
+    { "sourceId": "src31", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No mention of Brightlight or its founders." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches the site's portfolio list." },
+    { "claimId": "c2", "status": "verified", "note": "Co-first authorship confirmed on PubMed." },
+    { "claimId": "c3", "status": "contradicted", "note": "Filings and inventors are right, but 'whether the company holds a licence ... is not stated anywhere' is wrong: Stanford OTL's FY2024 annual report says technology was licensed to Brightlight through OTL. Exclusivity, fields and which dockets are covered remain unknown." },
+    { "claimId": "c4", "status": "verified", "note": "No source names AI, data centers or interconnects; Luminate's page adds chip inspection as a later use." },
+    { "claimId": "c5", "status": "verified", "note": "" },
+    { "claimId": "c6", "status": "verified", "note": "Correct as far as it goes, but incomplete: Lukin is a Harvard SEAS postdoc (Harvard lab page; Stanford OTL FY2024), so not verifiably full-time; Place is the business contact on the 2024 NASA Phase I (SBIR.gov), the only role found for him. Only the CEO is verifiably full-time." },
+    { "claimId": "c7", "status": "verified", "note": "Amounts and dates match NSF and USAspending; total USD 1,330,221." },
+    { "claimId": "c8", "status": "verified", "note": "" },
+    { "claimId": "c9", "status": "verified", "note": "Also no hit for 'bright light'." },
+    { "claimId": "c10", "status": "inferred", "note": "No customer found. Vescent is named only as a Phase II SBIR partner, not as a customer." },
+    { "claimId": "c11", "status": "company_reported", "note": "" },
+    { "claimId": "c13", "status": "verified", "note": "" },
+    { "claimId": "c14", "status": "verified", "note": "" },
+    { "claimId": "c15", "status": "verified", "note": "Also Laser Focus World (Aug 2024) and an Optica claim of Forbes 30 Under 30." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 4, "why": "Direct match to sp-2's chip-scale lasers (SPC's own vocabulary names Ti:sapphire) and sp-3's lasers for quantum systems, with peer-reviewed evidence it works on that problem: a chip laser array was the sole optical control in a cavity QED experiment. No AI or compute market.", "evidence": ["c1", "c2", "c4"] },
+    "moat": { "rating": 3, "why": "Validated, differentiated thin-film Ti:sapphire process with founders as inventors and a Stanford licence documented by OTL; not 4 because exclusivity and scope are unknown, the 2019 docket is still publicly offered, and Yale showed chip-scale Ti:sapphire first.", "evidence": ["c2", "c3", "c13", "Stanford OTL FY2024 'Tiny but Bright'"] },
+    "founder": { "rating": 3, "why": "CEO co-led the defining Nature work and is PI on all awards; Lukin brings deep thin-film quantum photonics; but only the CEO is verifiably full-time (Lukin is a Harvard postdoc, Place's role only a 2024 business contact) and no shipping experience is shown.", "evidence": ["c5", "c6", "Harvard lab page", "SBIR.gov 212164"] },
+    "commercial": { "rating": 1, "why": "Prototype stage: evaluation units promised for 2026, no named customer or pilot; NASA/NSF awards and Luminate money are not customer validation.", "evidence": ["c10", "c7", "c8"] },
+    "timing": { "rating": 2, "why": "Plausible emerging need for compact multi-wavelength lasers in neutral-atom quantum computing and GPS-independent clocks, but quantum demand is early and better-funded rivals are ahead, so the catalyst cuts both ways.", "evidence": ["c4", "c12"] },
+    "novelty": { "rating": 1, "why": "Widely announced: Nature paper with broad press, Activate, The Engine, Luminate and New York State releases, Optica startup program.", "evidence": ["c15"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 4, "reason": "First profile holds back for unpublished wafer-scale results and no compute market; I credit the Nature demonstration in a quantum control experiment as evidence on sp-2/sp-3. One point apart; the lower stands unless the coordinator accepts the Nature QED demonstration as meeting the 4 anchor." },
+    { "dimension": "moat", "first": 2, "blind": 3, "reason": "The first profile's 'no licence is documented' is wrong: Stanford OTL says technology was licensed to Brightlight. With the licence documented, 'plausible protection' (3) is met; exclusivity is still unknown, so not 4." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree; add that Lukin is a current Harvard postdoc and Place's only documented role is the 2024 NASA business contact." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Mostly strong, but one leg is wrong: Brightlight's rights to Stanford's work are documented (OTL says technology was licensed to it), only the exclusivity is unknown. A stronger countercase: this is effectively a one-full-time-founder company (the second co-founder is a Harvard postdoc, the third's role is undocumented) with 1-10 staff and one open engineering role, now split between Cambridge and an 18-month Rochester commitment tied to Luminate money, while Beacon (USD 20M seed) and Monarch (USD 55M, USD 60M+ contracts) already sell into the same quantum laser slot; its published chips came from polished bulk crystal, Yale reached chip-scale Ti:sapphire first, and none of its markets is compute.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: US, founded 2024, no Form D (company-name and full-text EDGAR searches), only USD 350K of Luminate convertible-note money plus USD 1.33M NASA/NSF awards, no SPC link, AI not a stated market. Main correction: Stanford OTL's FY2024 report says technology was licensed to Brightlight, so c3, the moat reason, the countercase and a kill criterion are wrong on that point (moat 3 blind vs 2). Lukin is a current Harvard postdoc and Place appears only as the 2024 NASA business contact, so only the CEO is verifiably full-time."
+}

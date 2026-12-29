@@ -1,0 +1,125 @@
+{
+  "id": "euqlid",
+  "comparablesChecked": [
+    { "id": "k1", "ok": true, "note": "FEI release (27 Oct 2015): USD 160M all cash, DCG revenue USD 76M in the year to Jan 2015, more than 1,500 systems. FEI 8-K: closed 10 Dec 2015, net cash purchase price about USD 160M. Amount, date, type and basis confirmed." },
+    { "id": "k2", "ok": true, "note": "Nordson release (4 Jan 2018): terms not disclosed, not material to Nordson; Sonoscan founded 1974, about 85 staff. small_exit for an undisclosed sum is correct under the format." },
+    { "id": "k3", "ok": true, "note": "Zeiss release dated 13 June 2013 (Lab Manager reprint, 7 Jul 2013): purchase price kept confidential; Xradia described as medium-size with strong revenue and profit growth, so 'small' is a format label, not a size." },
+    { "id": "k4", "ok": true, "note": "Quantum Design release on The Quantum Insider (4 Jun 2026): no terms given. Confirmed undisclosed." },
+    { "id": "k5", "ok": true, "note": "Onto 10-K note 3: USD 25.0M cash, fourth quarter of 2024 (goodwill USD 14.2M). The cited 10-K does not give the month; the 31 Oct 2024 announcement (Nasdaq/TheFly, https://www.nasdaq.com/articles/innovation-acquires-lumina-instruments) confirms October and could be added as a source." },
+    { "id": "k6", "ok": true, "note": "Nova 6-K (27 Nov 2024): all-cash deal valued at about USD 60M for Sentronics Metrology GmbH (Mannheim). Basis could equally be 'filing'." },
+    { "id": "k7", "ok": true, "note": "Camtek 6-K (18 Sep 2023): USD 100M cash, subject to adjustments; a carve-out from FormFactor, expected to add over USD 30M revenue in 2024." },
+    { "id": "k8", "ok": true, "note": "Nordson 8-K Ex. 99.1 (8 Aug 2022): USD 54.00 a share, about USD 380M net of cash acquired; CyberOptics was public with about USD 100M revenue." },
+    { "id": "k9", "ok": true, "note": "Stock Analysis page: USD 3.80B market cap as of 24 Dec 2026 (down about 24% in a year)." }
+  ],
+  "missedComparables": [
+    {
+      "name": "Semilab International, materials analysis business",
+      "outcome": "acquisition by Onto Innovation, announced (USD 475M cash plus 706,215 shares)",
+      "amountUSD": 545000000,
+      "date": "2025-06-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312525152097/d28444dex991.htm",
+      "why": "Adjacent: inline contamination monitoring and materials-interface characterization with about USD 130M revenue in 2025. The largest recent process-control tuck-in, so it bounds the inline upside; it is far from EuQlid's failure-analysis job and is not a ceiling candidate. The researcher saw it and left it out deliberately (citing about USD 495M at closing); recording it would show Onto pays up for packaging and materials tools."
+    },
+    {
+      "name": "Oxford Instruments NanoScience",
+      "outcome": "acquisition by Quantum Design International, announced; GBP 60M total cash including up to GBP 3M deferred (original currency only, so amountUSD left null)",
+      "amountUSD": null,
+      "date": "2025-06-10",
+      "url": "https://thequantuminsider.com/2025/06/10/oxford-instruments-to-sell-its-nanoscience-business-to-quantum-design-international/",
+      "why": "Adjacent: a quantum-research instrument business (cryogenic systems), not sensing, sold at about 1x revenue (about GBP 59M revenue, GBP 1M adjusted operating profit). It shows what research-instrument lines fetch and that EuQlid's exclusive distributor is an active buyer of quantum instrument businesses (NanoScience, then Qnami), which supports both a cap and Quantum Design as a likely acquirer."
+    }
+  ],
+  "blind": {
+    "writtenBeforeOpeningBet": true,
+    "ceilingId": "k1",
+    "ceilingWhy": "DCG Systems is the closest job and buyer: electrical fault localization tools (optical, thermal, nano-probing) sold to semiconductor failure-analysis labs, bought by FEI for about USD 160M on USD 76M revenue. EuQlid's chip product does the same job (locating shorts and opens on powered parts) with a new sensor, and everything shown so far sits in offline failure analysis. The inline players (CyberOptics, Camtek, Semilab's materials-analysis unit) need an inline HBM product that is a goal, not a demonstration. At 10% ownership a DCG-size exit returns about 0.03x of the USD 625M fund: a small outcome.",
+    "path": "acquisition",
+    "likelyAcquirers": ["Thermo Fisher (FEI, owner of DCG's fault-isolation line)", "Quantum Design (its distributor; bought Qnami and Oxford Instruments NanoScience)", "Nordson", "Carl Zeiss", "Onto Innovation or Camtek only if an inline product emerges"],
+    "caps": [
+      "Magnetic imaging needs powered parts with electrical faults, which suits the failure-analysis lab rather than inline inspection; the lab buyer base is small.",
+      "QuantumDiamonds (EUR 15M equity plus EUR 76M aid, a unit at Eurofins EAG) and DiaSense sell the same physics to the same labs.",
+      "Its exclusive distributor, Quantum Design, owns a rival diamond-microscope maker (Qnami).",
+      "Research-instrument businesses sell at low multiples: Oxford Instruments sold NanoScience to Quantum Design for GBP 60M on about GBP 59M revenue."
+    ],
+    "proof": {
+      "technical": {
+        "rating": 1,
+        "why": "The chip use is shown by the team (CALCE talk, company figures) and in a poster co-authored with imec whose results are not public; no independent test of the chip product. Borderline: the geoscience instrument is a working product in outside use, confirmed by Curtin University's own lab page (a QDM.IO unit added in 2024), which would earn 2 if the lab microscope counts as the core technology.",
+        "claimIds": ["c1", "c2", "c12", "c13"],
+        "newEvidence": "https://geodynamics.curtin.edu.au/research/palaeomagnetism-laboratory/"
+      },
+      "commercial": {
+        "rating": 1,
+        "why": "imec is a named evaluation partner for the chip product. The USD 1.5M+ revenue and university customers are company-reported and come from geoscience and bio; Curtin's page confirms an installed QDM.IO unit but not a payment to EuQlid. No semiconductor customer is named.",
+        "claimIds": ["c2", "c4", "c5", "c8"]
+      }
+    },
+    "decidingRisk": {
+      "type": "competition",
+      "severity": "fatal",
+      "risk": "QuantumDiamonds, with about five times the equity plus EUR 76M of EU aid and a unit already at a major US failure-analysis lab, wins the failure-analysis lab market before EuQlid ships a semiconductor product on a USD 3M seed; with its distributor owning Qnami, EuQlid has no clear channel to chip buyers.",
+      "retiredBy": "Named paying semiconductor buyers (a failure-analysis lab, OSAT or chip maker) for Qu-MRI systems, and a Series A large enough to fund a direct semiconductor sales channel.",
+      "claimIds": ["c14", "c18", "c4", "c6"]
+    },
+    "otherRisks": [
+      { "type": "technical", "severity": "slowing", "risk": "Depth and speed claims (100 to 150 micrometres, 100x X-ray) stay company figures; no result on a real HBM or hybrid-bonded stack.", "claimIds": ["c12", "c13"] },
+      { "type": "dependency", "severity": "slowing", "risk": "Exclusive distribution through Quantum Design, which bought rival Qnami in June 2026.", "claimIds": ["c18"] }
+    ],
+    "milestone": {
+      "proves": "That Qu-MRI is a semiconductor product, not a geoscience instrument: two or three named paying semiconductor buyers beyond imec (failure-analysis labs, OSATs or memory makers), a published or customer-confirmed localization of a real defect in an HBM or hybrid-bonded stack at a stated depth and time per device, and semiconductor revenue of about USD 1M or more.",
+      "signs": "The ISTFA 2026 poster with imec (results not public) and the TechConnect 2026 abstract naming HBM targets. No named paying semiconductor customer found.",
+      "claimIds": ["c2", "c17", "c4"]
+    }
+  },
+  "review": [
+    {
+      "field": "outcome.ceilingId / path / fund tier",
+      "theirs": "k1 DCG Systems; acquisition",
+      "yours": "k1 DCG Systems; acquisition (about 0.03x of the fund at 10% ownership: small outcome)",
+      "evidence": "Agree. DCG's job (electrical fault localization for failure-analysis labs) and buyer match; FEI release and 8-K reopened."
+    },
+    {
+      "field": "outcome.ceilingWhy",
+      "theirs": "DCG sold to 'chipmaker, OSAT and service failure-analysis labs'.",
+      "yours": "Same conclusion, but the FEI release says 'semiconductor and electronics manufacturers' for process development, yield ramp and failure analysis; it does not name OSATs or service labs.",
+      "evidence": "https://www.globenewswire.com/news-release/2015/10/27/780561/0/en/FEI-Announces-Agreement-to-Acquire-DCG-Systems.html. Wording nit only."
+    },
+    {
+      "field": "outcome.likelyAcquirers",
+      "theirs": "FEI (now Thermo Fisher), Quantum Design, Carl Zeiss, Nordson",
+      "yours": "Same four, plus Onto Innovation or Camtek only if an inline product emerges",
+      "evidence": "Minor. Quantum Design's case is stronger than the bet states: it also bought Oxford Instruments NanoScience (GBP 60M, announced 10 Jun 2025) before Qnami."
+    },
+    {
+      "field": "proof.technical.why",
+      "theirs": "Rating 1; 'The research microscope is used at universities, but that is company-reported.'",
+      "yours": "Rating 1 (agree), but outside use is now independently confirmed: Curtin University's palaeomagnetism lab page says a Quantum Diamond Microscope from QDM.IO was added in 2024 and is in use.",
+      "evidence": "https://geodynamics.curtin.edu.au/research/palaeomagnetism-laboratory/. Does not change the rating, because the chip product has no independent test; the 'company-reported' wording should be corrected."
+    },
+    {
+      "field": "proof.commercial.why",
+      "theirs": "Rating 1",
+      "yours": "Rating 1 (agree). Curtin's page confirms a named installation but not a payment to EuQlid (the seller in 2024 was QDM.IO), so it does not reach 2.",
+      "evidence": "Same Curtin page; lead claims c4 and c8."
+    },
+    {
+      "field": "risks (deciding risk)",
+      "theirs": "Technical (fatal) listed first; competition (fatal) and dependency (slowing) follow.",
+      "yours": "Competition is the deciding risk (fatal); technical and dependency are slowing.",
+      "evidence": "Judgment call, both risks are in the bet. The physics works for several groups (MITRE/Harvard 2020 and 2022, Stuttgart 2021, MIT Lincoln Laboratory with Intel at ISTFA 2026; c10, c15), so who wins the failure-analysis labs, on USD 3M against QuantumDiamonds' EUR 15M equity plus EUR 76M aid and an installed unit at Eurofins EAG (c14), decides more than whether the method works. All three bet risks are specific, cite the right claims (c12, c13, c2, c14, c15, c11, c18) and build on the countercase and kill criteria without copying them."
+    },
+    {
+      "field": "milestone.proves",
+      "theirs": "Two or three paying semiconductor buyers beyond imec, a published fault-localization result on a real HBM or hybrid-bonded stack at stated depth and time per device versus lock-in thermography, and a clear licence to the Harvard and UMD patents.",
+      "yours": "Same buyers and demo, plus a revenue level (about USD 1M or more of semiconductor revenue); I did not include the licence.",
+      "evidence": "Minor. The bet's milestone is specific and supported (c2, c11, c4, c7). The signs line checks out: euqlid.io (reopened 24 Dec 2026) still lists only the Quantum Diamond Microscope as 'Available Now', sold through Quantum Design, with no news after the 2025 launch."
+    },
+    {
+      "field": "comparables (outcomes file)",
+      "theirs": "Nine comparables; Semilab's materials-analysis unit left out as farther from the job; no shutdowns found.",
+      "yours": "All nine check out. Two adjacent outcomes could be added: Semilab materials analysis to Onto (about USD 545M announced, 30 Jun 2025) and Oxford Instruments NanoScience to Quantum Design (GBP 60M, 10 Jun 2025). Neither changes the ceiling.",
+      "evidence": "Onto 8-K Ex. 99.1; Oxford Instruments release on The Quantum Insider. I also found no reported exit for Neocera's SQUID-based magnetic current imaging line (Magma), the closest earlier magnetic-imaging fault-isolation business; it was still marketed in late 2025. That suggests the magnetic-imaging niche has not produced a priced exit, which supports the bet's caps."
+    }
+  ],
+  "verdict": "minor"
+}

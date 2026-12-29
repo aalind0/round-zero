@@ -1,0 +1,597 @@
+{
+ "id": "quantum-metrology",
+ "name": "Quantum Metrology",
+ "kind": "company",
+ "aliases": [
+  "Quantum Metrology LLC (Oregon domestic LLC, registry no. 2270318-95)",
+  "qmetlab (web domain)"
+ ],
+ "website": "https://www.qmetlab.com/",
+ "oneLine": "Oregon LLC with one NSF Phase I grant to develop in-line quantum sensing of hidden subsurface defects in chips.",
+ "hq": {
+  "city": "Portland",
+  "region": "OR",
+  "country": "US",
+  "sourceIds": [
+   "src2",
+   "src3"
+  ],
+  "note": "Principal place of business Portland, OR (Oregon registry and NSF). NSF gives the place of performance as Eugene, OR."
+ },
+ "founded": {
+  "date": "2024-05-28",
+  "precision": "day",
+  "sourceIds": [
+   "src3"
+  ]
+ },
+ "founders": [
+  {
+   "name": "Mahmut Sami Kavrik",
+   "role": "Founder; sole listed manager and registered agent; principal investigator on the NSF award",
+   "background": "UC San Diego dissertation (2019) on suppressing electronic defects at buried oxide/SiGe interfaces, with first-author papers from Andrew Kummel's group (2018-2020); Lawrence Berkeley National Laboratory and UCSD affiliations on a 2022 Nature Communications paper mapping nanoscale electronic states with scanning tunnelling and electron energy-loss spectroscopy; Intel Components Research (Hillsboro, OR) co-author on 2D-transistor process papers in 2023-2024.",
+   "sourceIds": [
+    "src3",
+    "src2",
+    "src11",
+    "src10",
+    "src9",
+    "src12"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "themeId": "p2-1",
+   "fit": "adjacent",
+   "mechanism": "Non-destructive, in-line detection of hidden subsurface defects using an unstated quantum-sensing method.",
+   "rationale": "The NSF abstract matches Primary's ask for seeing buried defects quickly, but it names neither the physical signal nor the structures (it says 'complex chip designs', not stacked dies, bonds or TSVs), and nothing has been published since."
+  }
+ ],
+ "stage": {
+  "value": "grant-only",
+  "asOf": "2026-12-24",
+  "sourceIds": [
+   "src2",
+   "src4",
+   "src14"
+  ],
+  "note": "One NSF SBIR Phase I grant (USD 305,000). USAspending lists no other federal award to its UEI; no EDGAR filer or Form D; no equity reported anywhere."
+ },
+ "funding": [
+  {
+   "kind": "grant",
+   "stage": null,
+   "amount": 305000,
+   "currency": "USD",
+   "date": "2025-04-07",
+   "precision": "day",
+   "investors": [
+    "NSF SBIR Phase I (award 2507903)"
+   ],
+   "sourceIds": [
+    "src1",
+    "src2",
+    "src4"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "id": "t1",
+   "type": "paper",
+   "date": "2018-08-03",
+   "precision": "day",
+   "title": "Ultralow defect density at sub-0.5 nm HfO2/SiGe interfaces via selective oxygen scavenging (Kavrik ... Kummel, ACS Applied Materials and Interfaces)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kavrik+M%5BAuthor%5D",
+   "what": "First of several first-author UCSD papers (2018-2020) on reducing electronic defects at buried gate-oxide interfaces.",
+   "sourceIds": [
+    "src8",
+    "src12"
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "thesis",
+   "date": "2019-03-08",
+   "precision": "day",
+   "title": "Suppression of electronic defects at the oxide-SiGe interface using intuitive and counter-intuitive techniques (UC San Diego dissertation)",
+   "url": "https://escholarship.org/uc/item/7906m091",
+   "what": "Dissertation on controlling trapped charge at buried high-k/SiGe interfaces during atomic layer deposition.",
+   "sourceIds": [
+    "src11"
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "paper",
+   "date": "2022-11-10",
+   "precision": "day",
+   "title": "Emergence of distinct electronic states in epitaxially-fused PbSe quantum dot superlattices (Nature Communications)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36357374/",
+   "what": "First author with LBNL and UCSD affiliations; maps nanoscale band-gap changes with multi-probe scanning tunnelling spectroscopy and electron energy-loss spectroscopy.",
+   "sourceIds": [
+    "src10"
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "paper",
+   "date": "2023-10-12",
+   "precision": "day",
+   "title": "Process integration and future outlook of 2D transistors (Intel Components Research, Nature Communications)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37828036/",
+   "what": "Co-author on Intel's review of 2D-channel transistor integration; places him at Intel Components Research, Hillsboro, OR, in 2023.",
+   "sourceIds": [
+    "src9",
+    "src12"
+   ]
+  },
+  {
+   "id": "t5",
+   "type": "company_web",
+   "date": "2024-05-26",
+   "precision": "day",
+   "title": "qmetlab.com first archived (under-construction page)",
+   "url": "https://web.archive.org/web/20240526204846/https://www.qmetlab.com/",
+   "what": "Domain live two days before the LLC was registered.",
+   "sourceIds": [
+    "src16",
+    "src6"
+   ]
+  },
+  {
+   "id": "t6",
+   "type": "filing",
+   "date": "2024-05-28",
+   "precision": "day",
+   "title": "Quantum Metrology LLC registered in Oregon",
+   "url": "https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.show_detl?p_be_rsn=2495115&p_srce=BR_INQ&p_print=FALSE",
+   "what": "Articles of organization filed; Kavrik is manager and registered agent.",
+   "sourceIds": [
+    "src3"
+   ]
+  },
+  {
+   "id": "t7",
+   "type": "company_web",
+   "date": "2025-03-14",
+   "precision": "day",
+   "title": "qmetlab.com archived as a one-line page ('Welcome to the Quantum Era!')",
+   "url": "https://web.archive.org/web/20250314030752/https://www.qmetlab.com/",
+   "what": "Menu items (company, projects, services, news, careers) with no archived content behind them.",
+   "sourceIds": [
+    "src7",
+    "src6"
+   ]
+  },
+  {
+   "id": "t8",
+   "type": "grant",
+   "date": "2025-04-07",
+   "precision": "day",
+   "title": "NSF SBIR Phase I: Quantum Metrology for Subsurface Defect Detection in Semiconductor Manufacturing (USD 305,000)",
+   "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2507903",
+   "what": "Award to build and test a non-destructive, in-line metrology tool that uses quantum sensing to find hidden defects; start 1 Jun 2025.",
+   "sourceIds": [
+    "src1",
+    "src2"
+   ]
+  },
+  {
+   "id": "t9",
+   "type": "filing",
+   "date": "2026-06-19",
+   "precision": "day",
+   "title": "Amended annual report filed in Oregon; entity active",
+   "url": "https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.show_detl?p_be_rsn=2495115&p_srce=BR_INQ&p_print=FALSE",
+   "what": "Latest state filing; next renewal due May 2027.",
+   "sourceIds": [
+    "src3"
+   ]
+  },
+  {
+   "id": "t10",
+   "type": "grant",
+   "date": "2026-10-23",
+   "precision": "day",
+   "title": "NSF records an amendment to award 2507903 (estimated end 30 Sep 2026)",
+   "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2507903",
+   "what": "No added funds; no Phase II or other award found.",
+   "sourceIds": [
+    "src2",
+    "src4"
+   ]
+  },
+  {
+   "id": "t11",
+   "type": "company_web",
+   "date": "2026-12-24",
+   "precision": "day",
+   "title": "qmetlab.com shows a 'website expired' page",
+   "url": "https://www.qmetlab.com/",
+   "what": "The company has no working website.",
+   "sourceIds": [
+    "src5"
+   ]
+  }
+ ],
+ "discovery": {
+  "source": "NSF award search and SBIR.gov",
+  "query": "3D integration metrology; subsurface defect",
+  "url": "https://www.sbir.gov/awards/215049",
+  "signalType": "grant",
+  "signalDate": "2025-04-07",
+  "precision": "day",
+  "note": "Found in the p2-1 screen of NSF SBIR awards. NSF dates the award 7 Apr 2025 with a 1 Jun 2025 start (the discovery file recorded the start date). Apart from the Oregon registration and a placeholder website, it is the company's only public signal."
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "field": "technology",
+   "statement": "The NSF abstract describes a non-destructive, in-line metrology system that uses quantum sensing to find defects hidden beneath the surface of complex chips. It does not name the sensing physics, the defect types or the target structures, and no other technical description was found.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src1",
+    "src2"
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "entity",
+   "statement": "Quantum Metrology LLC is an active Oregon domestic LLC registered on 28 May 2024, with Kavrik as its only listed manager and its registered agent; it filed amended annual reports in Jul 2025 and Jun 2026.",
+   "status": "verified",
+   "sourceIds": [
+    "src3"
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "funding",
+   "statement": "Its only funding found is the NSF SBIR Phase I (USD 305,000, awarded 7 Apr 2025; NSF shows an estimated end of 30 Sep 2026 after an amendment on 23 Oct 2026, while SBIR.gov still shows 28 Feb 2026). USAspending shows no other federal award to its UEI, SBIR.gov shows no Phase II, and EDGAR has no filer by this name.",
+   "status": "verified",
+   "sourceIds": [
+    "src2",
+    "src1",
+    "src4",
+    "src14",
+    "src15"
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "team",
+   "statement": "Kavrik's UCSD dissertation (2019) and first-author papers address electronic defects at buried oxide/semiconductor interfaces; his 2022 paper (LBNL and UCSD) used scanning tunnelling and electron energy-loss spectroscopy for nanoscale electronic mapping; in 2023 he was at Intel Components Research working on 2D-transistor process integration.",
+   "status": "verified",
+   "sourceIds": [
+    "src11",
+    "src8",
+    "src10",
+    "src9",
+    "src12"
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "web presence",
+   "statement": "The company domain showed an under-construction page in May 2024 and a one-line page in Mar 2025, and by Dec 2026 it shows an expired-website notice. No press, product page, patent, paper or talk by the company was found.",
+   "status": "verified",
+   "sourceIds": [
+    "src5",
+    "src6",
+    "src7",
+    "src16"
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "identity",
+   "statement": "The Nov 2025 Semiecosystem article 'Quantum Metrology Startup Emerges' is about EuQlid (College Park, MD; USD 3M raised, over USD 1.5M early revenue) and does not mention this company, Kavrik, Portland or Oregon; 'quantum metrology' in its headline is a generic phrase.",
+   "status": "verified",
+   "sourceIds": [
+    "src13"
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "market",
+   "statement": "The award abstract argues that smaller, more complex devices hide yield-reducing defects beneath surfaces that current inspection struggles to detect, and projects more than USD 10 million a year in revenue by the third year of production.",
+   "status": "company_reported",
+   "sourceIds": [
+    "src1"
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "activity",
+   "statement": "Our inference: with one manager, one investigator, no hires found, a lapsed website and no Phase II, the company may be a part-time or paused effort; the June 2026 annual report shows it is still legally active.",
+   "status": "inferred",
+   "sourceIds": [
+    "src3",
+    "src5",
+    "src4"
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "team",
+   "statement": "Kavrik is the first-named inventor on an Intel application filed 28 March 2025, ten months after the LLC was formed and ten days before the NSF award date, and co-authored an Intel-led VLSI paper in June 2025. None of his roughly 28 patent filings is assigned to Quantum Metrology or concerns quantum sensing or inspection.",
+   "status": "verified",
+   "sourceIds": [
+    "src17",
+    "src12"
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "activity",
+   "statement": "The NSF Phase I ended (estimated) on 30 September 2026, and the award record has no project outcomes report.",
+   "status": "verified",
+   "sourceIds": [
+    "src18"
+   ]
+  }
+ ],
+ "gate": {
+  "theme": "pass",
+  "geography": "pass",
+  "stage": "pass",
+  "portfolio": "pass",
+  "recency": "pass",
+  "status": "eligible",
+  "reason": "Theme: adjacent (in-line buried-defect detection, method unstated). HQ Portland, OR (Oregon registry, NSF). Grant-only. Registered 28 May 2024; annual report Jun 2026 and NSF amendment Oct 2026. No Primary link; not on the Compute 100. Evidence is thin, so confidence is low."
+ },
+ "assessment": {
+  "ratings": {
+   "thesis": {
+    "rating": 2,
+    "claimIds": [
+     "c1"
+    ],
+    "why": "Plausible match: in-line detection of buried defects is Primary's ask, but the sensing method and target structures are unstated and nothing is shown on 3D stacks."
+   },
+   "moat": {
+    "rating": null,
+    "claimIds": [
+     "c1"
+    ],
+    "why": "Unknown: no source names the sensing method, so there is nothing to judge as asserted, generic or protected."
+   },
+   "founder": {
+    "rating": 2,
+    "claimIds": [
+     "c4",
+     "c2"
+    ],
+    "why": "Relevant work on buried-interface defects, nanoscale electronic characterization and Intel process research; no metrology-tool or company-building record, and he is the only person found."
+   },
+   "commercial": {
+    "rating": null,
+    "claimIds": [],
+    "why": "Unknown: no customer, pilot or partner found; the NSF grant is not commercial validation."
+   },
+   "timing": {
+    "rating": null,
+    "claimIds": [
+     "c7"
+    ],
+    "why": "Unknown: the only argument for the need is the company's own grant abstract, and the target structures are not stated."
+   },
+   "novelty": {
+    "rating": 3,
+    "claimIds": [
+     "c3",
+     "c5",
+     "c6"
+    ],
+    "why": "Early signal from the technical ecosystem: visible only through an NSF award and a state registry; the one press hit on the name is about another company."
+   }
+  },
+  "whyNow": "The NSF Phase I behind its quantum-sensing defect tool reached its estimated end on 30 Sep 2026 (amended 23 Oct 2026), so a first result should exist now, though none is public.",
+  "pitch": "A former Intel Components Research scientist whose doctorate was on buried-interface defects set up an Oregon LLC in 2024 and won a USD 305K NSF grant to build an in-line, quantum-sensing tool for defects hidden beneath chip surfaces. If the method is real and fast, it aims at the gap in finding buried defects.",
+  "countercase": "There may be no company here yet: the founder was still filing inventions for Intel ten days before the NSF award, no method, result, paper, patent or Phase II has appeared since, the award ended in September 2026 without an outcomes report and the website has lapsed. If it does continue, better-funded quantum-sensing entrants such as EuQlid already have customers and early revenue.",
+  "diligenceQuestions": [
+   "What does the tool actually measure (for example NV-diamond magnetometry, quantum-enhanced optical interferometry or another probe), and on which structures: buried interfaces, hybrid-bond voids, TSVs?",
+   "What did the Phase I show on a real wafer or package, at what depth, resolution and speed, and is a Phase II planned?",
+   "Is this a full-time effort with any other staff, and is any of the IP subject to a former employer's claims?"
+  ],
+  "killCriteria": [
+   "The Phase I produced no measurement on semiconductor samples.",
+   "The method cannot reach buried layers at in-line speed.",
+   "No full-time team or follow-on funding by mid-2027."
+  ],
+  "competitors": [
+   "EuQlid (quantum diamond microscopy)",
+   "QuantumDiamonds",
+   "KLA",
+   "Onto Innovation",
+   "Nordson (acoustic)",
+   "Zeiss (X-ray)"
+  ]
+ },
+ "sources": [
+  {
+   "id": "src1",
+   "url": "https://www.sbir.gov/awards/215049",
+   "title": "SBIR Phase I: Quantum Metrology for Subsurface Defect Detection in Semiconductor Manufacturing",
+   "publisher": "SBIR.gov (NSF)",
+   "publishedAt": "2025",
+   "retrievedAt": "2026-12-24",
+   "kind": "government",
+   "independent": true
+  },
+  {
+   "id": "src2",
+   "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2507903",
+   "title": "NSF award 2507903 (recipient Quantum Metrology LLC; amended 2026-10-23)",
+   "publisher": "NSF",
+   "publishedAt": "2025-04-07",
+   "retrievedAt": "2026-12-24",
+   "kind": "government",
+   "independent": true
+  },
+  {
+   "id": "src3",
+   "url": "https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.show_detl?p_be_rsn=2495115&p_srce=BR_INQ&p_print=FALSE",
+   "title": "Quantum Metrology LLC, business entity data (registry no. 2270318-95)",
+   "publisher": "Oregon Secretary of State, Corporation Division",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "registry",
+   "independent": true
+  },
+  {
+   "id": "src4",
+   "url": "https://www.usaspending.gov/keyword_search/H52DB6XE5WE9",
+   "title": "USAspending keyword search for UEI H52DB6XE5WE9 (two transactions, both NSF 2507903)",
+   "publisher": "USAspending.gov",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "government",
+   "independent": true
+  },
+  {
+   "id": "src5",
+   "url": "https://www.qmetlab.com/",
+   "title": "qmetlab.com (Squarespace 'website expired' page)",
+   "publisher": "Quantum Metrology",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "company",
+   "independent": false
+  },
+  {
+   "id": "src6",
+   "url": "https://web.archive.org/cdx/search/cdx?url=qmetlab.com&output=txt&fl=timestamp,original,statuscode,digest,length&limit=50",
+   "title": "Wayback Machine capture index for qmetlab.com (13 captures, 2024-05-26 to 2025-07-13)",
+   "publisher": "Internet Archive",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "other",
+   "independent": true
+  },
+  {
+   "id": "src7",
+   "url": "https://web.archive.org/web/20250314030752/https://www.qmetlab.com/",
+   "title": "qmetlab.com as archived 2025-03-14 ('Welcome to the Quantum Era!')",
+   "publisher": "Internet Archive",
+   "publishedAt": "2025-03-14",
+   "retrievedAt": "2026-12-24",
+   "kind": "other",
+   "independent": true
+  },
+  {
+   "id": "src8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kavrik+M%5BAuthor%5D",
+   "title": "PubMed author search: Kavrik M (6 results, 2018-2023)",
+   "publisher": "PubMed (NLM)",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "academic",
+   "independent": true
+  },
+  {
+   "id": "src9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37828036/",
+   "title": "Process integration and future outlook of 2D transistors (O'Brien ... Kavrik ... Avci; Intel Components Research, Hillsboro)",
+   "publisher": "Nature Communications (via PubMed)",
+   "publishedAt": "2023-10-12",
+   "retrievedAt": "2026-12-24",
+   "kind": "academic",
+   "independent": true
+  },
+  {
+   "id": "src10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36357374/",
+   "title": "Emergence of distinct electronic states in epitaxially-fused PbSe quantum dot superlattices (Kavrik ... Law; LBNL and UCSD)",
+   "publisher": "Nature Communications (via PubMed)",
+   "publishedAt": "2022-11-10",
+   "retrievedAt": "2026-12-24",
+   "kind": "academic",
+   "independent": true
+  },
+  {
+   "id": "src11",
+   "url": "https://escholarship.org/uc/item/7906m091",
+   "title": "Suppression of Electronic Defects at the Oxide-SiGe Interface Using Intuitive and Counter-Intuitive Techniques (Kavrik, Mahmut Sami; UC San Diego dissertation)",
+   "publisher": "eScholarship, University of California",
+   "publishedAt": "2019-03-08",
+   "retrievedAt": "2026-12-24",
+   "kind": "academic",
+   "independent": true
+  },
+  {
+   "id": "src12",
+   "url": "https://www.semanticscholar.org/author/M.-Kavrik/30715839",
+   "title": "M. Kavrik, author page (UCSD gate-oxide papers 2018-2019; Intel 2D-transistor papers 2023-2024)",
+   "publisher": "Semantic Scholar",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "academic",
+   "independent": true
+  },
+  {
+   "id": "src13",
+   "url": "https://marklapedus.substack.com/p/quantum-metrology-startup-emerges",
+   "title": "Quantum Metrology Startup Emerges (about EuQlid)",
+   "publisher": "Semiecosystem (Mark LaPedus)",
+   "publishedAt": "2025-11-07",
+   "retrievedAt": "2026-12-24",
+   "kind": "press",
+   "independent": true
+  },
+  {
+   "id": "src14",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=quantum+metrology&owner=exclude&action=getcompany",
+   "title": "EDGAR company search for \"quantum metrology\" (no matching companies)",
+   "publisher": "SEC EDGAR",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "database",
+   "independent": true
+  },
+  {
+   "id": "src15",
+   "url": "https://www.sbir.gov/awards?keywords=%22Quantum%20Metrology%22",
+   "title": "SBIR.gov award search for \"Quantum Metrology\" (one award to this company, Phase I)",
+   "publisher": "SBIR.gov",
+   "publishedAt": null,
+   "retrievedAt": "2026-12-24",
+   "kind": "database",
+   "independent": true
+  },
+  {
+   "id": "src16",
+   "url": "https://web.archive.org/web/20240526204846/https://www.qmetlab.com/",
+   "title": "qmetlab.com as archived 2024-05-26 (under construction)",
+   "publisher": "Internet Archive",
+   "publishedAt": "2024-05-26",
+   "retrievedAt": "2026-12-24",
+   "kind": "other",
+   "independent": true
+  },
+  {
+   "id": "src17",
+   "retrievedAt": "2026-12-24",
+   "url": "https://patents.google.com/patent/US20260304819A1/en",
+   "title": "US 2026/0304819 A1 (Intel; Kavrik first-named inventor; filed 28 Mar 2025)",
+   "publisher": "Google Patents",
+   "publishedAt": "2026-10-01",
+   "kind": "patent",
+   "independent": true
+  },
+  {
+   "id": "src18",
+   "retrievedAt": "2026-12-24",
+   "url": "https://api.nsf.gov/services/v1/awards/2507903.json",
+   "title": "NSF award 2507903 record (no project outcomes report; estimated end 30 Sep 2026)",
+   "publisher": "National Science Foundation",
+   "publishedAt": null,
+   "kind": "government",
+   "independent": true
+  }
+ ],
+ "confidence": "low",
+ "researchNotes": "Gate settled: the company exists (Oregon LLC since 28 May 2024, active, annual report Jun 2026), is US-based and grant-only. What it senses is still unknown: both the SBIR.gov and NSF abstracts say only 'quantum effects' or 'quantum sensing' for hidden subsurface defects, in line. The Semiecosystem article 'Quantum Metrology Startup Emerges' (7 Nov 2025) is about EuQlid; it does not mention this company, so the two are not conflated. Website: qmetlab.com (the domain of the PI's NSF contact email) was an under-construction page in May 2024 and a one-line shell in Mar 2025; subpages were never archived and the live site now shows a Squarespace 'website expired' notice. EDGAR full-text search returned HTTP 500 for every query (including a control query for a known filer), so only the EDGAR company-name search was used (no match). OpenAlex returned 429 and arXiv has no author match; papers were traced through PubMed, Semantic Scholar and eScholarship. Kavrik appears as an author on Intel 2D-transistor papers through Dec 2024 (IEDM), overlapping the LLC's May 2024 registration; whether he still works at Intel is unknown. NSF lists a separate place of performance in Eugene, OR; no university partner is named. Street addresses in the registry and NSF records were not recorded. No Primary link found; not on the Compute 100 file. No page contained instructions aimed at the researcher. Blind verification (2026-12-24): thesis, founder, commercial and novelty matched. Moat (1) and timing (2) set to null on the verifier's reading, accepted by the coordinator: with no named method there is no assertion to rate, and the timing argument rested only on the company's own abstract. Added the March 2025 Intel filing and the missing NSF outcomes report.",
+ "reviewStatus": "reviewed"
+}

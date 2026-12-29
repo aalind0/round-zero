@@ -1,0 +1,96 @@
+{
+  "id": "archgen-labs",
+  "firm": "true",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: the YC page, launch post and site sell AI physical-design tools for 3D chips (GPU placement, LayerTherm thermal surrogate, the Newton agent), which is tv-3's named mechanisms 'AI tools for chip and 3D-IC design' and 'physics simulation for chip design'. Geography: YC lists San Francisco and the GitHub org says United States; FundedIQ (aggregator) also says San Francisco. Pass on the source rule, with a caveat: until at least August 2026 the founders appear to have been in Bengaluru (Lossfunk event 'Build Semiconductor Chips with AI', Bengaluru, 14 Aug 2026, which says the CEO was previously a Lossfunk resident), and search snippets of Dealroom's Archgen AI page say 'founded 2025, Bangalore' and a $125k seed; Dealroom showed a bot check, so I did not open or rely on it. No US or Indian registry record for the operating entity was found; the only Indian name match, 'Archgen Labs Private Limited' (Delhi, CIN U85300DL2022PTC403642, incorporated Aug 2022), sat behind a bot check on qorpiq and its listed directors (per the search snippet) are not the founders, so it looks like an unrelated name match. Stage: EDGAR full-text Form D search for \"Archgen\" and an EDGAR entity search both returned 0 hits; the only round on record is YC's (FundedIQ: $500k pre-seed, 2 Dec 2026, Y Combinator, which matches YC's standard deal). Not acquired, not public. Portfolio: absent from trueventures.com/companies (All companies view, A to Z) and no page links \"Archgen\" with \"True Ventures\". Recency: first dated company post 17 Dec 2025 (YC says founded 2026); challenge entry verified 16 May 2026; winners announced 5 Aug 2026; YC launch 9 Nov 2026; LayerTherm post 3 Dec 2026."
+  },
+  "newFacts": [
+    {
+      "statement": "Lossfunk's event page for a Bengaluru session on 14 August 2026 names Hariharan Ayappane as co-founder and CEO of Archgen AI, 'previously a Lossfunk resident', working on physical-design workflows and agentic systems; Naveen Venkat is CTO, working on optimisation, AI systems and chip-design tooling. This is the only public statement of either founder's prior affiliation found, and it places the team in Bengaluru three months before the YC launch. The record's founder entries say no page gives prior affiliations.",
+      "url": "https://luma.com/cr3edf37",
+      "publishedAt": "2026-08",
+      "independent": true
+    },
+    {
+      "statement": "The contest offered a $20K Grand Prize for the top-7 proxy entry that beat the SA and RePlAce baselines on real OpenROAD WNS, TNS and Area, and a $20K 'First Place (Proxy)' awarded only if no entry qualified for the Grand Prize. The winners announcement lists Archgen under 'First Place', names no Grand Prize winner and totals about $30K in prizes ($20K + $5K + $4K), so it appears no entry, Archgen's included, beat the baselines on placed-and-routed timing and area. Inferred from the README; the organizers did not publish the Tier-2 numbers.",
+      "url": "https://github.com/partcleda/macro-place-challenge-2026",
+      "publishedAt": "2026-08-05",
+      "independent": true
+    },
+    {
+      "statement": "The founder's launch post on X (quoted by FourWeekMBA) says the team is working with 'some of the largest fabs in the world' toward an April 2027 first tapeout; only the YC page and launch post name GlobalFoundries. Crypto Briefing (9 Nov 2026) repeats GlobalFoundries and April 2027 from company materials and says the company was founded in 2026.",
+      "url": "https://cryptobriefing.com/archgen-ai-agent-fixes-chip-design/",
+      "publishedAt": "2026-11-09",
+      "independent": true
+    },
+    {
+      "statement": "FundedIQ lists one round: a $500k pre-seed on 2 December 2026 with Y Combinator as the only investor, HQ San Francisco. That matches YC's standard deal; the record leaves the amount null.",
+      "url": "https://fundediq.co/archgen-labs-archgenlabs-com-funding/",
+      "publishedAt": "2026-12",
+      "independent": true
+    },
+    {
+      "statement": "The February 2026 founders' post argues that pure RL and analytical placers 'over-optimize for proxy metrics' at the expense of real backend results, three months before the team entered and won a contest ranked on proxy cost.",
+      "url": "https://haran2001.substack.com/p/cognitive-agents-for-the-next-era",
+      "publishedAt": "2026-02-20",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "YC page: Fall 2026, San Francisco, team of 2, founded 2026, GlobalFoundries and 2027 tapeout, HRT rank 1. Company-written text on an investor page; independent:false is right." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Launch post by Naveen Venkat: signed pilots, GlobalFoundries, mid-2027 tapeout, 62 ms vs 314 s. It calls LayerTherm 'physics-informed neural networks', while the December post describes a fine-tuned DPOT-S neural operator; a small inconsistency in the company's own description." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page leads with 'An AI agent for chip physical design, from a single die to a 3D stack'; backed by YC; no address, no GlobalFoundries mention." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 20 Jun 2026; authors the two founders; credits Jishnu Madhav; 0.9507, zero overlaps." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "DPOT-S 30.8M parameters, ~12 h fine-tune on one GPU, T4 timings, 5,000x vs the ~300 s Celsius runtime from the DeepOHeat paper, 143x to 496x (median ~277x) vs FEniCS, RMSE under 0.013 K except BP Quad 0.064 K: all match c3." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 17 Dec 2025; ChipOS spec-to-GDSII vision including lint/CDC agents." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 20 Feb 2026; RL plus LLM agents for physical design." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Winners: Archgen AI first at 0.9507, Carrotato 0.9522, 132 verified eligible submissions, proxy-metric caveat, open-source link." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Commit 'Verify Archgen (1.0948) ... takes #7' on 16 May 2026; winners commit 5 Aug 2026; open-source links 14 Aug 2026." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Org location 'United States of America', one public repo, Apache-2.0, no public members." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Treats speed-up, pilots and GlobalFoundries as company claims; gives April 2027 from the founder's X post, which names only 'some of the largest fabs'. Independent publisher, but it adds no reporting of its own." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Fondo (YC-startup accounting firm) blog by its CEO; a paraphrase of the launch post, independent of the company but not independent reporting." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reran: 0 hits; an EDGAR entity search for 'archgen' also returns nothing." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Archgen absent from the All companies view." },
+    { "sourceId": "src15", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Therm-FM adapts a pretrained PDE foundation model to 3D-IC thermal, tests industrial package benchmarks and releases code: confirmed. 'The same approach' overstates it slightly: Therm-FM adapts per target chip with 10 to 30 samples, while LayerTherm claims a single fine-tune with no per-design training." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Futurum, 28 Oct 2026: 'More than 100 active customer engagements' for Cadence's AI agents." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches YC, the launch post and the home page." },
+    { "claimId": "c2", "status": "verified", "note": "Confirmed on the README and commit history. Add that no Grand Prize appears to have been awarded, so the win is proxy-only (see newFacts)." },
+    { "claimId": "c3", "status": "company_reported", "note": "Every number matches the 3 Dec 2026 post." },
+    { "claimId": "c4", "status": "company_reported", "note": "Correct. The founder's X post says 'some of the largest fabs', not GlobalFoundries by name." },
+    { "claimId": "c5", "status": "verified", "note": "Names, roles, team of two and Jishnu Madhav confirmed. Needs a correction: the Lossfunk event page states the CEO was previously a Lossfunk resident and puts both founders in Bengaluru in August 2026." },
+    { "claimId": "c6", "status": "inferred", "note": "The dated posts support the sequence." },
+    { "claimId": "c7", "status": "verified", "note": "0 Form D hits confirmed. FundedIQ lists YC's $500k (2 Dec 2026); the funding entry could carry it as an aggregator figure." },
+    { "claimId": "c8", "status": "verified", "note": "Confirmed on Futurum." },
+    { "claimId": "c9", "status": "verified", "note": "Confirmed, but 'the same approach' should be 'a similar approach' (Therm-FM adapts per target chip with few samples)." },
+    { "claimId": "c10", "status": "verified", "note": "Confirmed; Crypto Briefing also covered the launch on 9 Nov 2026." },
+    { "claimId": "c11", "status": "verified", "note": "Confirmed." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Direct match to tv-3's 'AI tools for chip and 3D-IC design' and 'physics simulation for chip design'; the only independent result is a 2D proxy-score placement win, so not 4.", "evidence": ["c1", "c2", "c3"] },
+    "moat": { "rating": 2, "why": "A credible approach with early independent evidence (rank 1 of 132 verified entries), but the margin is 0.15%, the code is Apache-2.0 open source, no Grand Prize was won on real PnR, and LayerTherm fine-tunes a public model academics already adapted to 3D-IC heat.", "evidence": ["c2", "c3", "c9", "new:github.com/partcleda/macro-place-challenge-2026"] },
+    "founder": { "rating": 2, "why": "Relevant work verified by a third party (the contest win) and a Lossfunk AI residency, but no sourced physical-design, EDA or tapeout experience for either founder.", "evidence": ["c2", "c5", "new:luma.com/cr3edf37"] },
+    "commercial": { "rating": 1, "why": "Unnamed 'signed pilots' and a GlobalFoundries collaboration that only the company states; the founder's own post says 'largest fabs' without naming one.", "evidence": ["c4", "new:cryptobriefing.com/archgen-ai-agent-fixes-chip-design"] },
+    "timing": { "rating": 2, "why": "3D stacking makes heat a placement constraint (a plausible, emerging need), but the visible catalyst, AI agents in EDA, is being captured by Cadence (100+ engagements) and academic surrogates, so it cuts both ways.", "evidence": ["c8", "c9"] },
+    "novelty": { "rating": 1, "why": "YC Fall 2026 company with a public launch and three write-ups: widely announced.", "evidence": ["c10", "c7"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 1, "blind": 2, "reason": "A verified first place among 132 entries meets 'credible approach with early evidence'; the first profile's reasons (open source, tiny margin, public base model) argue against protection, which is anchor 3, not against 2. One point; the lower stands unless the coordinator accepts the contest as early evidence." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Agree; the Lossfunk residency adds context but no chip-industry experience." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree; YC cap." }
+  ],
+  "countercaseCheck": "Strong, and it can be sharpened. Add three things: (1) the contest's real-PnR tier (OpenROAD WNS, TNS, Area against SA and RePlAce) appears to have produced no Grand Prize winner, so even the one verified result does not show better placed-and-routed chips; (2) the product story moved four times in a year (spec-to-GDSII agents, RL plus agents, macro placement, 3D thermal, back to a PD agent), and the February 2026 post itself warned that proxy optimisation misleads; (3) a two-person team that was in Bengaluru in August 2026 with no public EDA or tapeout background is claiming a 2027 3D tapeout with a foundry that has not confirmed anything.",
+  "verdict": "corrections",
+  "summary": "Gate and all six ratings hold within one point (moat 2 blind vs 1 first), and every source checked says what the record claims. Corrections: the record misses that the CEO was a Lossfunk resident and that the team was in Bengaluru in August 2026 (a 2025 Bangalore listing on Dealroom could not be opened). It also misses that no Grand Prize was awarded on real PnR metrics, and should say Therm-FM's approach is similar rather than the same."
+}

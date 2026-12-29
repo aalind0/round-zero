@@ -1,0 +1,107 @@
+{
+  "id": "vertical-semiconductor",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: vertical GaN FinFET power switches (100, 650 and 1,200 V) for 800 V DC data-center power, a direct hit on the p2-4 mechanism 'GaN, SiC or Ga2O3 devices for data-center power'; it does not address package-level conversion to about 1 V. Geography: Boston/Cambridge, MA (company LOI release datelined Boston; Semiconductor Today and DCD say Cambridge, MA). Stage: one USD 11M seed (2025-10-15, Playground Global lead, JIMCO, milemark capital, Shin-Etsu Chemical). EDGAR full-text search for \"Vertical Semiconductor\" (all forms) returns 23 hits, none filed by or naming the company as issuer (Atomera, Coherent, Freescale, Spectral IP and others using the phrase); EDGAR company search for 'vertical semiconductor' and 'vertical semi' returns no entity, so no Form D at all. No Series A or later round found in press, on the company news page (latest item 2026-12-11) or on Playground's blog. The CHIPS R&D award is a letter of intent signed 2026-10-22, not finalised as of 2026-12-24; if finalised, Commerce takes a minority non-voting equity stake as a condition. That is a government award, not a priced venture round, so the stage gate holds, but the equity condition should be watched. Not acquired, not public. Portfolio: not on primary.vc's infrastructure portfolio page (checked 2026-12-24), not in themes.json exclusions, not in compute100-private.json; no web result links Primary to the company. Recency: founded and incorporated 2024 (MIT delta v 2024; incorporated after the founders graduated in summer 2024); verticalsemi.com first archived 2025-10-15; active in the last 12 months (START.nano cohort April 2026, CHIPS LOI October 2026, founders' article December 2026)."
+  },
+  "newFacts": [
+    {
+      "statement": "A second vertical GaN start-up failed besides NexGen: Odyssey Semiconductor Technologies (Ithaca, NY) sold substantially all its assets to Power Integrations on 2024-07-01 and dissolved. Power Integrations, an incumbent power-IC maker, therefore also holds vertical GaN IP and staff and belongs on the competitor list.",
+      "url": "https://semiconductor-today.com/news_items/2024/aug/odyssey-010824.shtml",
+      "publishedAt": "2024-08-01",
+      "independent": true
+    },
+    {
+      "statement": "As of September 2026 onsemi was 'about a year out' from vertical GaN mass production at its Syracuse fab, which puts it roughly a year ahead of Vertical's own target of qualified products by end-2027.",
+      "url": "https://www.datacenterdynamics.com/en/analysis/can-we-power-it-yes-we-gan/",
+      "publishedAt": "2026-09-24",
+      "independent": true
+    },
+    {
+      "statement": "In the 2019 award-winning EDL letter, Perozek is third author; Yuhao Zhang is first author and the award editorial credits the device to Zhang. The CEO's own account credits Palacios with inventing the FinFET and Perozek with making it manufacturable on 8-inch wafers during his PhD.",
+      "url": "https://www.mtl.mit.edu/sites/default/files/uploads/09147090.pdf",
+      "publishedAt": "2020-07-24",
+      "independent": true
+    },
+    {
+      "statement": "Liao pitched Vertical at MIT delta v Demo Day 2024 and credits delta v for the business case; she has kept the company in the Boston area.",
+      "url": "https://www.cambridgeday.com/2026/04/17/can-cambridge-keep-startups/",
+      "publishedAt": "2026-04-17",
+      "independent": true
+    },
+    {
+      "statement": "The Gen 1 performance figure (50% lower specific on-resistance than current vertical GaN) and the 1 MHz switching figure are targets, not measurements; the CEO says lower-voltage current-density gains are still being demonstrated.",
+      "url": "https://www.powerelectronicsnews.com/power-corner-scaling-vertical-gan-finfets-on-an-engineered-substrate/",
+      "publishedAt": "2026-09-17",
+      "independent": false
+    },
+    {
+      "statement": "No Form D or other EDGAR filing by the company exists; EDGAR company search returns no entity named 'Vertical Semiconductor' or 'Vertical Semi'.",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?company=vertical+semiconductor&type=&dateb=&owner=include&count=40&action=getcompany",
+      "publishedAt": null,
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Company seed release: USD 11M led by Playground, investors as stated, 8-inch CMOS demonstration, prototype sampling by end-2025 and integrated solution in 2026." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 11M seed closed 2025-10-15, led by Playground Global with JIMCO, milemark capital and Shin-Etsu; legal name given as Vertical Semiconductor Inc." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Company LOI release, datelined Boston; 2.5 MW rack with unnamed commercial partners." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "NIST release 2026-10-22: letters of intent, up to USD 73M, minority non-controlling non-voting equity stake as a condition of the awards." },
+    { "sourceId": "src6", "exists": true, "supports": "partly", "independentCorrect": false, "note": "Near-verbatim rewrite of the company release; its headline 'gains $73m' overstates a letter of intent. Useful for the Cambridge HQ line only; treat as company-sourced." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Editor's feature: Liao's background, met founders through an MIT class, incorporated after summer-2024 graduation, six employees, Lincoln Lab 200 mm transfer, start-up efforts on vertical GaN 'have flopped'. Much of it is the CEO's account." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Cambridge HQ, CEO lacks power-electronics background, unnamed commercial foundry partner at early stage, engineered substrate without GaN, onsemi VP's 2026/27 GaN mass-production quote and Nvidia 800 V DC from 2027." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Interview: all testing internal, engineering samples early next year (2027), qualified integrated products by end of next year, unnamed early alpha customers, Gen 1 targets. Marked non-independent, which is right for its content." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founders' own article dated 3 Dec 2026; next milestone is launch from a qualified commercial production facility; no customer named." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Award editorial (via the MTL PDF copy) names the January 2019 letter by Zhang, Sun, Perozek et al. Timeline t3 uses this editorial's URL as the paper URL; the letter itself is DOI 10.1109/LED.2018.2880306." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Thesis Feb 2025, advisor Palacios; finFETs fabricated on 8-inch GaN substrates with a fully CMOS-compatible flow. Abstract gives no device performance numbers on that platform." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Case 17168, Palacios and Sun, 'Exclusively Licensed', licensee not named." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Assignee MIT, ARPA-E grant DE-AR0000452, anticipated expiry 2035-06-26, provisional 2014-06-27." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "START.nano cohort; Liao MBA '24." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "onsemi samples 700 V and 1,200 V vertical GaN to early-access customers; 130+ patents; Syracuse fab. Says nothing about NexGen." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Carries the NexGen part of c11: onsemi bought NexGen's Syracuse fab in 2024 after NexGen stopped operating at end-2023, plus part of its team and IP." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First capture 2025-10-15." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "My unfiltered full-text search over all forms also shows no filing by the company." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Device design confirmed by an independent editor's description (src7), but Gen 1 voltage classes and 200 mm production are the company's plan." },
+    { "claimId": "c2", "status": "verified", "note": "Correct; CTO is third author." },
+    { "claimId": "c3", "status": "verified", "note": "Thesis confirmed; the 2020 DRC and 2024 JVST papers were not reopened (Crossref only)." },
+    { "claimId": "c4", "status": "inferred", "note": "Correctly marked; nothing ties case 17168 to Vertical." },
+    { "claimId": "c5", "status": "verified", "note": "src7 and src8 support it." },
+    { "claimId": "c6", "status": "verified", "note": "" },
+    { "claimId": "c7", "status": "verified", "note": "No finalisation found as of 2026-12-24." },
+    { "claimId": "c8", "status": "company_reported", "note": "Matches the interview wording." },
+    { "claimId": "c9", "status": "verified", "note": "Both dated statements are on the record (src2 Oct 2025; src9 Sep 2026), so the slip itself is documented, not just inferred: prototype sampling end-2025 became engineering samples early 2027, and the integrated solution moved from 2026 to end-2027." },
+    { "claimId": "c10", "status": "company_reported", "note": "" },
+    { "claimId": "c11", "status": "verified", "note": "Verified, but via src18 only; src17 does not mention NexGen." },
+    { "claimId": "c12", "status": "verified", "note": "" },
+    { "claimId": "c13", "status": "verified", "note": "" },
+    { "claimId": "c14", "status": "verified", "note": "Could be upgraded: EDGAR full-text and company search both return nothing for the company." },
+    { "claimId": "c15", "status": "verified", "note": "Incomplete rather than wrong: at least two vertical GaN start-ups failed (NexGen, Odyssey), both absorbed by incumbents." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to a named p2-4 mechanism (GaN devices for 800 V DC data-center power); no device has run in a data-center converter and the line-up stops short of package-level conversion, so not 4.", "evidence": ["c1", "c10", "c7"] },
+    "moat": { "rating": 2, "why": "Credible, differentiated approach with early evidence: peer-reviewed results are on 2019 bulk-GaN devices, the 8-inch engineered-substrate platform has a fabrication demonstration but no published device data, Gen 1 figures are targets, and IP ownership is unconfirmed while onsemi holds 130+ vertical GaN patents. Not yet 'validated capability with plausible protection'.", "evidence": ["c2", "c3", "c4", "c11"] },
+    "founder": { "rating": 3, "why": "CTO did his PhD on exactly this device and its 200 mm transfer; Palacios leads a top GaN group; CEO has energy-infrastructure but no power-semiconductor or shipping experience, so not 4.", "evidence": ["c5", "c2", "c3"] },
+    "commercial": { "rating": 1, "why": "Prototype stage: all testing internal, unnamed alpha customers and foundry partner; the CHIPS LOI is a government award.", "evidence": ["c8", "c7"] },
+    "timing": { "rating": 3, "why": "800 V DC transition from 2027 and an onsemi VP's 2026/27 GaN ramp give a clear catalyst; vertical GaN's adoption path still rests on 2027 qualification and SiC's lead.", "evidence": ["c12", "c7", "c15"] },
+    "novelty": { "rating": 1, "why": "Widely announced (Reuters, SiliconANGLE, DCD, Commerce release).", "evidence": ["c13"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 3, "blind": 2, "reason": "The first rating credits a 'published 8-inch CMOS-compatible process', but the thesis abstract shows fabrication on 8-inch substrates without device results, the award-winning data are on bulk GaN from 2019, Gen 1 performance is a target, and the MIT licence is unconfirmed. Under the reconciliation rule the lower rating should stand unless the licence or engineered-substrate device data are sourced." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Close but not the strongest, and one fact is incomplete: 'the last vertical GaN start-up failed' should be 'two did' (NexGen, whose fab and IP went to onsemi, and Odyssey, whose assets went to Power Integrations), and the pattern is that incumbents with fabs absorb vertical GaN start-ups. Stronger: onsemi is about a year from mass production with 130+ patents and Power Integrations holds Odyssey's IP, while Vertical has no published device data on its own engineered-substrate platform, only internal testing, a documented one-year slip, unconfirmed IP ownership and no package-level product for the stage Primary says it most wants. The 'seed window probably closing' line is speculation and should be dropped or sourced.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: USD 11M seed only, no Form D or Series A, the CHIPS award is still a letter of intent, Boston-area HQ, not Primary's. Ratings agree except moat (3 vs 2 blind), because the engineered-substrate platform has no published device data and the MIT licence is unconfirmed. Fixes: two failed vertical GaN start-ups, not one (add Odyssey and Power Integrations), src6 is a reprint of the company release, t3 links the award editorial rather than the paper, and c9's slip is documented, not inferred."
+}

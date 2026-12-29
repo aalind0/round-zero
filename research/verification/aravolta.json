@@ -1,0 +1,116 @@
+{
+  "id": "aravolta",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: the company's core product is data-centre management software (DCIM, BMS, EPMS, SCADA), but it runs a dedicated lender line (/lenders, first archived 2026-02-17) that reads financed GPU servers out of band over Redfish/IPMI for collateral verification, which is the p2-8 mechanism 'GPU telemetry as underwriting data'; USD.AI's own docs name it as the hardware monitor on every loan. Pass, with the caveat that lending is a side line, not the main business. Geography: US either way, but the HQ city is inconsistent: YC lists Indianapolis, IN; Preqin lists San Francisco, CA (founded 2024); YC job posts are San Francisco or remote (US). Stage: the 2025-12-19 Business Wire release says the company is 'backed by $5.1 million' from Topology, Wischoff, Crucible, Susa, Afore, YC, Pioneer Fund, Banyan and angels; no lead and no round label in the release itself (aggregators call it a seed). Preqin separately records an undisclosed seed from Pioneer Fund in June 2025, so the USD 5.1M is probably cumulative (YC plus pre-seed plus seed) rather than one round. EDGAR full-text search for \"Aravolta\" returns 0 hits and EDGAR company search returns no match. No Series A, acquisition or listing found. Portfolio: not in themes.json's Primary compute list, not in compute100-private.json, not on thecompute100.com/private (text checked 2026-12-24), no web result linking Primary to it. Recency: founded 2024 (YC, Preqin), YC Spring 2025, site first archived 2025-06-07, active in the last 12 months (lender page from Feb 2026, four open YC job posts, USD.AI borrower docs updated about Oct 2026 naming it)."
+  },
+  "newFacts": [
+    {
+      "statement": "USD.AI's August 2025 funding post said its model looked at 'the hardware itself' (specs, warranties, rental history) to issue loans programmatically in under 7 days. Its current underwriting standards instead score the operator, the offtake customer and the contract (Compute IQ), with the monitoring node used only during the term. So Aravolta's one lender customer moved away from hardware-data underwriting toward contract underwriting, which weakens the 'telemetry as underwriting input' path.",
+      "url": "https://usd.ai/blog/usdai-raises-13M-to-scale-ai-infra",
+      "publishedAt": "2025-08-20",
+      "independent": false
+    },
+    {
+      "statement": "The USD.AI underwriting-standards post is dated 15 May 2026 but its English text cites the approved collateral list 'as of October 2026' and Jensen Huang at GTC Berlin in October 2026; its first Wayback capture (2026-10-16) still carried an older title, 'Underwriting and Risk Management'. The current English text therefore dates from after mid-October 2026.",
+      "url": "https://web.archive.org/cdx/search/cdx?url=usd.ai/blog/usdai-underwriting-and-risk-management&limit=5&output=json&fl=timestamp,original,statuscode",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "USD.AI's Chinese version of the same 15 May 2026 article (it says it translates the English original and was revised in October 2026 only for Barkr's warranty terms) describes credit review as asset-based, anchored on the hardware's secondary-market liquidation depth rather than borrower credit, with rates set from offtake quality and LTV. It contains no monitoring node and no Compute IQ. So the May 2026 standards did not, on this evidence, require a monitoring node, and USD.AI's move to contract-based scoring with a required node came after October 2026.",
+      "url": "https://usd.ai/blog/usdai-underwriting-and-risk-management-chn",
+      "publishedAt": "2026-05-15",
+      "independent": false
+    },
+    {
+      "statement": "USD.AI's lending entities sit offshore: its FAQ says the protocol is governed by the CHIP Foundation, a Cayman Islands foundation company and parent of GPU Finance Ltd, with USD.AI Inc. as the technical and operational service provider; Bennett Jones describes the agent and lender on the USD 128.9M facility as wholly owned subsidiaries of 'USD.AI Foundation'.",
+      "url": "https://docs.usd.ai/borrower/faq",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "NVIDIA Fleet Intelligence, the fleet-monitoring service announced in December 2025, was declared generally available on 11 May 2026: an agent-based managed service, customer-installed on the host, streaming GPU telemetry to an NGC portal. NVIDIA does not position it for lenders or collateral, and unlike Aravolta it runs in band on the host rather than reading the BMC out of band.",
+      "url": "https://developer.nvidia.com/blog/introducing-nvidia-fleet-intelligence-for-real-time-gpu-fleet-visibility-and-optimization/",
+      "publishedAt": "2026-05-11",
+      "independent": true
+    },
+    {
+      "statement": "NVIDIA's own wording on the USD 500B platform is that it 'may provide a residual-value support mechanism for up to 25% of an opportunity', assessed project by project and meant to complement independent underwriting; Wing VC reports the six partnerships as MOUs with an option to backstop USD 125B, and that NVIDIA's USD 105B Residual Value Guaranty for SB Energy covers data-centre, power and transmission costs while carving out NVIDIA's own equipment.",
+      "url": "https://blogs.nvidia.com/blog/nvidia-ai-factory-compute/",
+      "publishedAt": "2026-08-11",
+      "independent": true
+    },
+    {
+      "statement": "Preqin lists Aravolta as established 2024 in San Francisco, CA, with an undisclosed June 2025 seed from Pioneer Fund (conflicts with YC's Indianapolis, IN).",
+      "url": "https://www.preqin.com/data/profile/asset/aravolta/754208",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "American Compute sells lenders quarterly desktop marks on GPU collateral (LTV against covenant) from secondary-market transaction data, an adjacent alternative to Aravolta's per-asset depreciation curves.",
+      "url": "https://www.amcompute.com/solutions/collateral-monitoring",
+      "publishedAt": null,
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lender page: BMC reads over Redfish/IPMI, no agents, serials, location (algorithms plus optional GPS), temperature, power, utilization, per-asset depreciation curves, 2 to 4 weeks to bring a deal under monitoring. The related /lenders/gpu-asset-financing page adds an unsupported '40 to 60% lower risk exposure' claim." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD.AI case study with Conor Moore quote; scope is existence, identity, health and availability, not pricing." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "13 case studies; USD.AI is the only finance customer, the rest are DC, colo, telecom and GPU-cloud operators." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Founded 2024, Spring 2025, team 4, Indianapolis IN, four job posts (SF/remote)." },
+    { "sourceId": "src5", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Release says 'backed by $5.1 million' and names investors and customers, but does not call it a seed or a single round and gives no date of close; treat as cumulative backing announced 2025-12-19. No mention of lending, confirmed." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Independent of Aravolta (customer's own docs), though a commercial counterparty. Says monitoring of usage, uptime and physical location for all collateralised GPU assets, standard in onboarding, supports underwriting standards, servicing and enforcement. 'Last updated 2 months ago'." },
+    { "sourceId": "src7", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports Compute IQ's three pillars, the 1.15x quarterly DSCR test and a required monitoring node (not named as Aravolta). But publishedAt 2026-05-15 is the displayed date only: content references October 2026, the 2026-10-16 capture had an older title, and USD.AI's Chinese version of the May article has no monitoring node. 'May 2026 standards require a monitoring node' is not supported." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Author bio (June/Aug 2022 posts) says Georgia Tech IE and analytics, will work for Microsoft as TPM in New Technology Engineering. The bio text is author-supplied, so it is self-reported on a third-party site." },
+    { "sourceId": "src9", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Page did not render beyond 'Loading people...'; could not confirm content. The COO name is confirmed by src5." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dec 2025 announcement said NVIDIA 'is developing' the service; GA followed on 2026-05-11 (new fact)." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "CDX index confirms first aravolta.com capture 2025-06-07 and first /lenders capture 2026-02-17." },
+    { "sourceId": "src12", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Title says USD 13.4M, body says 'a $13 million Series A' led by Framework; names Permian Labs, Inc., a Delaware corporation, as developer. Does not say Permian Labs is now USD.AI Inc." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Supports USD 531M across 20 financings by 3 Nov 2026 (attributed to USD.AI), NexGen USD 106M with Silver Point and Victory Park, GPU Loan Exchange and Duos USD 98M loan sale." },
+    { "sourceId": "src14", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Exists (14 Oct 2026). The GPUs are deployed in British Columbia (USD.AI's first Canadian loan); the borrower is a publicly listed GPU cloud provider with deployments across North and South America and Europe, not necessarily a BC operator. Offtaker is investment grade." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Over USD 20B of GPU-backed facilities; market prices offtaker credit and tenor, not residual value; unrated operators quoted SOFR+800-900." },
+    { "sourceId": "src16", "exists": true, "supports": "partly", "independentCorrect": true, "note": "TechCrunch says NVIDIA 'will cover up to 25% of the difference'. NVIDIA's own blog says it 'may provide' support 'for up to 25% of an opportunity', project by project, and the partnerships are subject to final agreements (Wing: MOUs). 'Agreed to cover up to 25% of collateral value shortfalls' overstates it." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-run: 0 hits; EDGAR company search 'No matching companies'." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Matches src1/src2." },
+    { "claimId": "c2", "status": "verified", "note": "Verified from src6 and the FAQ for the current state. The last sentence ('Its May 2026 standards require a monitoring node at every financed site') should go: the English standards text is post-October 2026, and the Chinese version of the May article has no node requirement. Same fix for t5 (date it after October 2026) and the whyNow." },
+    { "claimId": "c3", "status": "inferred", "note": "Agreed. Own search found no second lender, insurer or servicer; who pays for the node remains unpublished." },
+    { "claimId": "c4", "status": "company_reported", "note": "Partly off: the sources say Permian Labs, Inc. (Delaware) developed the protocol and USD.AI Inc. is the service provider, but none says one became the other; the lending entities are subsidiaries of a Cayman foundation (CHIP / 'USD.AI Foundation'). Series A body text says USD 13M." },
+    { "claimId": "c5", "status": "verified", "note": "Correct the borrower description: GPUs deployed in British Columbia, borrower a listed GPU cloud provider operating across three continents." },
+    { "claimId": "c6", "status": "verified", "note": "Supported by src7; reinforced by the shift from the Aug 2025 hardware-based model." },
+    { "claimId": "c7", "status": "company_reported", "note": "Confirmed on site and release." },
+    { "claimId": "c8", "status": "company_reported", "note": "Content confirmed, but the bio is author-supplied, so it is self-reported rather than independent." },
+    { "claimId": "c9", "status": "company_reported", "note": "Confirmed via src4/src5; src9 did not render." },
+    { "claimId": "c10", "status": "verified", "note": "Should be updated: the service went GA on 2026-05-11 as NVIDIA Fleet Intelligence." },
+    { "claimId": "c11", "status": "verified", "note": "First sentence verified. Second sentence overstates: NVIDIA 'may provide' residual-value support for up to 25% of an opportunity, case by case, under MOUs not yet final; and its largest disclosed guaranty (SB Energy) carves out the chips." },
+    { "claimId": "c12", "status": "inferred", "note": "Agreed; no press found on the lender angle." },
+    { "claimId": "c13", "status": "verified", "note": "Re-run with the same result." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Directly implements the named mechanism (GPU telemetry for lenders) and is live on one lender's whole book, but the data verifies and monitors collateral rather than prices loans, and lending is a side line to its DCIM business.", "evidence": ["c1", "c2", "c6"] },
+    "moat": { "rating": 2, "why": "Out-of-band BMC reading with no host agent and a working lender integration is a credible approach with early evidence; it rests on open protocols, a 'patent-pending' claim with no filing found, and NVIDIA's GA fleet agent and DCIM incumbents cover similar telemetry.", "evidence": ["c1", "c2", "c10"] },
+    "founder": { "rating": 2, "why": "CEO's Microsoft data-centre deployment role is relevant work (self-reported in bio and release); CTO background unverified; no credit, servicing or insurance experience.", "evidence": ["c8", "c9"] },
+    "commercial": { "rating": 3, "why": "Repeat use confirmed by the customer: USD.AI makes the node standard on every loan across roughly 20 financings; plus many named DC customers. Single lender, payer unknown.", "evidence": ["c2", "c3", "c4", "c7"] },
+    "timing": { "rating": 3, "why": "GPU-backed lending to non-investment-grade operators is growing and USD.AI now requires a monitoring node and is building a loan exchange and ABS programme; but the main market still prices contracts, not hardware.", "evidence": ["c2", "c4", "c11"] },
+    "novelty": { "rating": 2, "why": "YC listing, a wire release and aggregators, no tech-press coverage; the lender product appears only on its site and in USD.AI's docs.", "evidence": ["c12"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Same." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Same; add that NVIDIA's agent is now GA (May 2026), which strengthens the copy risk but differs (in-band host agent vs out-of-band BMC)." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Same." },
+    { "dimension": "commercial", "first": 3, "blind": 3, "reason": "Same." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Same; the whyNow's 'May 2026' date should be removed." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Same." }
+  ],
+  "countercaseCheck": "Strong, and can be sharpened with dated evidence: Aravolta's only lender customer already walked away from hardware-based underwriting (Aug 2025 'the hardware itself', May 2026 'asset-based, anchored on secondary-market liquidation depth', then after October 2026 Compute IQ scoring of operator, offtaker and contract), so the trend at its anchor customer runs against telemetry ever pricing loans. Add concentration risk: that customer is an offshore-foundation crypto protocol whose loan book is about USD 531M, so one lender's pull-back or redesign removes the whole lender business line.",
+  "verdict": "corrections",
+  "summary": "Gate passes and all six blind ratings match the first researcher exactly. Corrections: the 'May 2026' dating of USD.AI's monitoring-node standard is wrong (the English text is post-October 2026 and USD.AI's Chinese version of the May article has no node requirement), which changes the whyNow; NVIDIA's residual support is 'may provide, up to 25% of an opportunity' under MOUs, not an agreed 25% shortfall cover; NVIDIA's fleet agent went GA in May 2026; USD 5.1M looks cumulative rather than one seed; HQ is Indianapolis per YC but San Francisco per Preqin."
+}

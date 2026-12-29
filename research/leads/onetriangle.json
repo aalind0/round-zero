@@ -1,0 +1,696 @@
+{
+  "id": "onetriangle",
+  "name": "OneTriangle",
+  "kind": "company",
+  "aliases": [
+    "TrustAI (former name: the site still read TrustAI on 2026-07-13; launched as OneTriangle on 2026-08-20)"
+  ],
+  "website": "https://onetriangle.ai/",
+  "oneLine": "Learns translators that turn a small model's KV cache into a large model's, to cut prefill time and cost.",
+  "hq": {
+    "city": "San Francisco",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src13"
+    ]
+  },
+  "founded": {
+    "date": "2026",
+    "precision": "year",
+    "sourceIds": [
+      "src1"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Hannah Chung",
+      "role": "Co-founder and CEO",
+      "background": "Studied computer science and economics at MIT; previously at Virtu Financial (YC profile). No papers or open-source work found under her name.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "name": "Medha Venkatapathy",
+      "role": "Co-founder and CTO",
+      "background": "MIT physics and EECS; MIT SuperUROP scholar (2025-26) on the Muon optimizer for LLM post-training, supervised by Jacob Andreas; co-author of the company's November 2026 technical note on cache translation.",
+      "sourceIds": [
+        "src12",
+        "src4",
+        "src1"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-6",
+      "fit": "adjacent",
+      "mechanism": "Keep-versus-recompute across models: a small model's KV cache is translated for a larger model instead of re-prefilling, and a translated cache can be serialized and imported by another process.",
+      "rationale": "Makes computed context portable across open-weight models, which touches 'neutral across models', but the product today is a per-request prefill speed-up API, not a storage tier that keeps agent state across sessions or engines."
+    }
+  ],
+  "stage": {
+    "value": "pre-seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src13",
+      "src14"
+    ],
+    "note": "USD 500K pre-seed from Y Combinator per one aggregator (September 2026). No priced round, no other investor and no Form D found."
+  },
+  "funding": [
+    {
+      "kind": "unknown",
+      "stage": "pre-seed",
+      "amount": 500000,
+      "currency": "USD",
+      "date": "2026-09-10",
+      "precision": "day",
+      "investors": [
+        "Y Combinator",
+        "Rock Yard Ventures (per CB Insights)"
+      ],
+      "sourceIds": [
+        "src13",
+        "src24"
+      ],
+      "note": "VCBacked. Consistent with YC's standard deal, which is SAFE-based; the instrument is not confirmed. A Dealroom figure of USD 125K seen in search results was behind a bot check and not used."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "program",
+      "date": "2026",
+      "precision": "year",
+      "title": "Y Combinator Summer 2026 batch",
+      "url": "https://www.ycombinator.com/companies/onetriangle",
+      "what": "Listed in YC S26, team of four, San Francisco, founded 2026.",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "company_web",
+      "date": "2026-07-13",
+      "precision": "day",
+      "title": "Archived TrustAI site: workflow suggestions for AI adoption",
+      "url": "https://web.archive.org/web/20260713031116/https://trytrust.ai/",
+      "what": "The company's earlier product watched how a team's best users work and suggested automations across CRM, email and spreadsheets. No inference or KV-cache content.",
+      "sourceIds": [
+        "src10"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "product",
+      "date": "2026-07-22",
+      "precision": "day",
+      "title": "As TrustAI, launches compliance and governance for AI agents on ERP systems",
+      "url": "https://www.founderland.ai/articles/yc-backed-trustai-launches-ai-agent-governance-platform-for--mrvsmxy7",
+      "what": "Second product in July; still the YC profile on 11 Aug 2026.",
+      "sourceIds": [
+        "src21",
+        "src20"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "company_web",
+      "date": "2026-08-09",
+      "precision": "day",
+      "title": "Research note 001: first KV-cache transfer note (Qwen3 0.6B to 1.7B)",
+      "url": "https://onetriangle.ai/research/kv-cache-transfer-v0",
+      "what": "The earliest dated cache-transfer work.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "company_web",
+      "date": "2026-08-10",
+      "precision": "day",
+      "title": "Research note 002: KV-mapper source-layer sweep (Qwen3 1.7B to 4B)",
+      "url": "https://onetriangle.ai/blog/choosing-kv-mapper-rank",
+      "what": "Earliest dated cache-transfer note: per-head ridge maps from the top-k source layers, swept over ten values of k; the chosen mapper kept 91.2% normalized benchmark quality with 65% next-token agreement.",
+      "sourceIds": [
+        "src5"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "program",
+      "date": "2026-08-20",
+      "precision": "day",
+      "title": "Launch YC: 'The fastest, cheapest inference, powered by KV cache transfer'",
+      "url": "https://www.ycombinator.com/launches/T0B-onetriangle-the-fastest-cheapest-inference-powered-by-kv-cache-transfer",
+      "what": "Claims 20% lower prefill cost and 40% faster time to first token, a lower KL divergence than NVIDIA's KV-transfer paper after two weeks of work, and that the method is being upstreamed into vLLM.",
+      "sourceIds": [
+        "src2"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "company_web",
+      "date": "2026-09-25",
+      "precision": "day",
+      "title": "Research note 015: cross-family cache transfer (TinyLlama to Qwen3-4B)",
+      "url": "https://onetriangle.ai/blog/cross-family-cache-memory",
+      "what": "An 82.6M-parameter translator let Qwen3-4B answer 187 of 192 held-out questions from TinyLlama's cache without seeing the text; a serialized 13.6 MB cache was imported by a separate process. Synthetic records, 92-token prefix.",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "company_web",
+      "date": "2026-09-26",
+      "precision": "day",
+      "title": "YC 'trustai' page redirects to OneTriangle",
+      "url": "https://web.archive.org/cdx/search/cdx?url=ycombinator.com/companies/trustai&fl=timestamp,original,statuscode,digest&collapse=digest",
+      "what": "YC's TrustAI page began redirecting to OneTriangle between 11 Aug and 26 Sep 2026.",
+      "sourceIds": [
+        "src11",
+        "src19"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "company_web",
+      "date": "2026-11-04",
+      "precision": "day",
+      "title": "Technical note: 'How do we transfer context between models?'",
+      "url": "https://onetriangle.ai/blog/cache-transfer",
+      "what": "Method: layer correspondence, RoPE removed and re-applied, ridge initialisation then KL distillation against the target model, rank-16 residuals post-trained per customer; the first token and last k tokens are computed natively by the large model.",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "product",
+      "date": "2026-12-24",
+      "precision": "day",
+      "title": "Prefill SDK 0.1.0 and model-pair catalogue (seen on retrieval; publication date not shown)",
+      "url": "https://onetriangle.ai/prefill-sdk",
+      "what": "A Python client and /v1/prefill HTTP API for mapped prefill plus target decode on two models (Qwen3 8B, Qwen3.8 27B), API access on request; nine model pairs listed, with dedicated-endpoint and on-premises deployment offered.",
+      "sourceIds": [
+        "src7",
+        "src8"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "Y Combinator directory",
+    "query": "kv cache",
+    "url": "https://www.ycombinator.com/companies?query=kv%20cache",
+    "signalType": "program",
+    "signalDate": "2026",
+    "precision": "year",
+    "note": "The only result for 'kv cache' in the YC directory. The earliest dated technical signal is research note 002 (2026-08-10); the company was a workflow-automation startup called TrustAI until about July 2026."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "Prefills on a small model, strips its positional encoding, maps the cache into a larger model's space with learned per-pair translators, and has the large model compute a few boundary tokens natively before decoding.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src4"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "performance",
+      "statement": "Headline numbers vary by page and are all self-measured: 20% lower prefill cost and 40% faster time to first token (launch, Aug 2026), '10x' faster time to first token (YC profile), and a 12.6x peak speed-up at 32K context for Ministral 3B to Mistral Medium 128B (site). No independent benchmark found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src2",
+        "src1",
+        "src3"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "portable state",
+      "statement": "In a September 2026 note, a translated TinyLlama cache let Qwen3-4B answer 187 of 192 held-out questions (native: 192) with causal controls, and a serialized 13.6 MB cache was imported by a separate Qwen-only process. The setting is small: synthetic records and a 92-token prefix.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src6"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "product",
+      "statement": "Offers a hosted Prefill SDK (version 0.1.0) for two target models with API access on request, a playground, and deployments on dedicated endpoints or customer GPUs for nine listed model pairs.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src7",
+        "src8"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "limits",
+      "statement": "The company says exact strings and numbers transfer poorly and are better read by the large model, each model pair needs a trained mapper (tens of minutes to hours on about 100 documents), and the source model should sit on the same or a nearby GPU as the target.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "pivot",
+      "statement": "The company described three products in about five weeks: browser workflow automation as TrustAI (site archived 13 Jul 2026); continuous compliance and governance for AI agents on ERP systems, launched 22 Jul and still the YC profile on 11 Aug; and KV-cache transfer, with its first research note dated 9 Aug and a public launch on 20 Aug. YC's TrustAI URL now redirects to OneTriangle.",
+      "status": "verified",
+      "sourceIds": [
+        "src10",
+        "src21",
+        "src20",
+        "src22",
+        "src19",
+        "src11"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "team",
+      "statement": "The CTO named on YC did ML research at MIT as a 2025-26 SuperUROP scholar (Muon optimizer for LLM post-training, supervised by Jacob Andreas) and co-authored the company's November technical note, but no longer appears on the company's About page, which lists only the CEO; whether she has left is not confirmed.",
+      "status": "verified",
+      "sourceIds": [
+        "src12",
+        "src4",
+        "src23"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "team",
+      "statement": "The company says it is four to five MIT engineers with experience at Google DeepMind, Jane Street, SpaceX and MIT Lincoln Laboratory, including NeurIPS/ICML authors, advised by Robert Shaw (vLLM lead at Red Hat AI). Neither founder has papers on arXiv or Semantic Scholar.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "open source",
+      "statement": "Inferred from searches: the launch says the method is being upstreamed into vLLM, but no vLLM pull request or issue on cross-model cache transfer was found, and the company has no public GitHub repository. YC tags the company 'Open Source', but the SDK is a hosted wheel that needs a company-issued API key.",
+      "status": "inferred",
+      "sourceIds": [
+        "src2",
+        "src17",
+        "src18"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "funding",
+      "statement": "USD 500K pre-seed from Y Combinator dated 2026-09-10 per VCBacked; CB Insights also lists Rock Yard Ventures as an investor. No priced round found, and no Form D in EDGAR full-text search under OneTriangle or TrustAI.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src14",
+        "src24"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "competition",
+      "statement": "The core idea is published by others three times: DroidSpeak (UChicago and Microsoft, first posted November 2024, including authors from the LMCache group behind Tensormesh) reuses KV across same-architecture models; Cache-to-Cache (October 2025) learns a projection that fuses one model's KV cache into another's; and NVIDIA researchers mapped KV caches between models with linear maps (covered August 2026).",
+      "status": "verified",
+      "sourceIds": [
+        "src15",
+        "src16",
+        "src25"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "timing",
+      "statement": "Coverage of NVIDIA's work frames recomputing context on every model handoff as a major cost and latency bottleneck for long-horizon, multi-LLM agent workflows.",
+      "status": "verified",
+      "sourceIds": [
+        "src15"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "exposure",
+      "statement": "Exposure is the YC S26 directory and Demo Day, a Launch YC post, CB Insights and VCBacked profiles and Founderland coverage under the TrustAI name; no mainstream press found.",
+      "status": "verified",
+      "sourceIds": [
+        "src1",
+        "src2",
+        "src13",
+        "src24",
+        "src21"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c2",
+          "c3",
+          "c4"
+        ],
+        "why": "Adjacent: the shipped product is a per-request prefill speed-up; the portable-cache result is a toy demo, not a storage tier for agent state."
+      },
+      "moat": {
+        "rating": 1,
+        "claimIds": [
+          "c1",
+          "c3",
+          "c5",
+          "c11"
+        ],
+        "why": "Generic: the method of translating one model's KV cache into another's is published prior art (DroidSpeak, Cache-to-Cache, NVIDIA), all of OneTriangle's numbers are self-reported, and it has no code, patents or independent benchmark."
+      },
+      "founder": {
+        "rating": 1,
+        "claimIds": [
+          "c7",
+          "c8",
+          "c6"
+        ],
+        "why": "Generic for this problem: about four months of cache-transfer work after two other products, no inference-systems shipping or serving-engine contributions, and the CTO who did the ML research is no longer on the company's site."
+      },
+      "commercial": {
+        "rating": 1,
+        "claimIds": [
+          "c4",
+          "c2"
+        ],
+        "why": "A working hosted SDK and playground; no named customer, pilot or design partner."
+      },
+      "timing": {
+        "rating": 2,
+        "claimIds": [
+          "c12",
+          "c11"
+        ],
+        "why": "Model handoff in multi-model agent workflows is a plausible emerging need, shown by NVIDIA's research; no buyer adoption shown yet."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c13"
+        ],
+        "why": "Widely announced to investors through the YC S26 directory and Demo Day, plus database profiles and Founderland coverage."
+      }
+    },
+    "whyNow": "Since 9 August 2026 the YC S26 team has published about 20 dated research notes on translating KV caches between models, including a cross-family transfer in September, and now offers a hosted prefill SDK.",
+    "pitch": "Four MIT engineers who train small translators that turn a cheap model's KV cache into a large model's, so the large model can answer without re-reading the context. It is the most concrete public work we found on making computed context portable across open-weight models, though the product today is a prefill speed-up API.",
+    "countercase": "The team described three products in about five weeks (workflow automation, then ERP agent compliance, then KV-cache transfer from August), and the CTO who co-wrote the technical work is no longer on its site. The core idea is published three times over (DroidSpeak by the LMCache group, Cache-to-Cache in 2025, NVIDIA in 2026), so it holds neither a long-held thesis nor a defensible technique, and serving stacks can absorb the feature. Today it is a prefill accelerator, not a storage tier for agent state, and every number is self-reported.",
+    "diligenceQuestions": [
+      "On a customer-like agent workload, what quality loss and end-to-end cost saving does a mapped cache show against native prefill with prefix caching, measured by someone other than you?",
+      "Where is the vLLM upstreaming (a PR or RFC), what do the vLLM maintainers think of it, and what stays proprietary once it merges?",
+      "Do you plan to store and serve translated caches across sessions and engines, as a memory tier, or stay a per-request prefill optimization?"
+    ],
+    "killCriteria": [
+      "Quality on real long-context tasks stays well below native prefill even with partial recompute.",
+      "NVIDIA Dynamo or vLLM ships cross-model KV transfer natively.",
+      "No external user or design partner by mid-2027."
+    ],
+    "competitors": [
+      "NVIDIA (cross-model KV transfer research, Dynamo KV manager)",
+      "Tensormesh / LMCache and the DroidSpeak line of work",
+      "Speculative decoding and model cascades in vLLM and SGLang",
+      "Inference clouds (Together, Fireworks, Baseten)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://www.ycombinator.com/companies/onetriangle",
+      "title": "OneTriangle: Prefill optimizations for the fastest inference",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://www.ycombinator.com/launches/T0B-onetriangle-the-fastest-cheapest-inference-powered-by-kv-cache-transfer",
+      "title": "Launch YC: OneTriangle - The fastest, cheapest inference, powered by KV cache transfer",
+      "publisher": "Y Combinator",
+      "publishedAt": "2026-08-20",
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://onetriangle.ai/",
+      "title": "OneTriangle | Inference optimized from KV cache transfer",
+      "publisher": "OneTriangle",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src4",
+      "url": "https://onetriangle.ai/blog/cache-transfer",
+      "title": "How do we transfer context between models?",
+      "publisher": "OneTriangle",
+      "publishedAt": "2026-11-04",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://onetriangle.ai/blog/choosing-kv-mapper-rank",
+      "title": "Research note 002: A ten-point sweep revealed three mapper tradeoffs",
+      "publisher": "OneTriangle",
+      "publishedAt": "2026-08-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src6",
+      "url": "https://onetriangle.ai/blog/cross-family-cache-memory",
+      "title": "Research note 015: Two different model families shared a memory without sharing the prompt",
+      "publisher": "OneTriangle",
+      "publishedAt": "2026-09-25",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://onetriangle.ai/prefill-sdk",
+      "title": "One Triangle Prefill SDK documentation",
+      "publisher": "OneTriangle",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://onetriangle.ai/product",
+      "title": "Product | OneTriangle",
+      "publisher": "OneTriangle",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://onetriangle.ai/vision",
+      "title": "Vision | OneTriangle",
+      "publisher": "OneTriangle",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://web.archive.org/web/20260713031116/https://trytrust.ai/",
+      "title": "TrustAI: your team's best instincts, automated (archived 2026-07-13)",
+      "publisher": "Internet Archive Wayback Machine",
+      "publishedAt": "2026-07-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src11",
+      "url": "https://www.ycombinator.com/companies/trustai",
+      "title": "YC company URL for TrustAI (now opens the OneTriangle profile)",
+      "publisher": "Y Combinator",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "investor",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://superurop.mit.edu/scholars/medha-venkatapathy/",
+      "title": "Medha Venkatapathy: Optimizing the Muon Optimizer (SuperUROP 2025-2026)",
+      "publisher": "MIT SuperUROP",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src13",
+      "url": "https://www.vcbacked.co/company/onetriangle",
+      "title": "OneTriangle Funding & Investors - Pre-Seed - San Francisco",
+      "publisher": "VCBacked",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22OneTriangle%22",
+      "title": "EDGAR full-text search for \"OneTriangle\" (0 results; \"TrustAI\" Form D search also 0)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://venturebeat.com/ai/nvidia-finds-that-simple-linear-math-can-replace-costly-ai-model-handoffs/",
+      "title": "Nvidia finds that simple linear math can replace costly AI model handoffs",
+      "publisher": "VentureBeat",
+      "publishedAt": "2026-08-21",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src16",
+      "url": "https://arxiv.org/abs/2411.02820",
+      "title": "DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving",
+      "publisher": "arXiv (University of Chicago, Microsoft)",
+      "publishedAt": "2024-11-05",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+in%3Atitle+%22cross-model%22",
+      "title": "vLLM pull requests with 'cross-model' in the title (4 results, all unrelated)",
+      "publisher": "GitHub (vllm-project)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://github.com/search?q=onetriangle&type=repositories",
+      "title": "GitHub repository search for 'onetriangle' (no company repositories)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://web.archive.org/cdx/search/cdx?url=ycombinator.com/companies/trustai&fl=timestamp,original,statuscode,digest&collapse=digest",
+      "title": "Wayback capture index for ycombinator.com/companies/trustai",
+      "publisher": "Internet Archive Wayback Machine",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src20",
+      "url": "https://web.archive.org/web/20260811230818/https://www.ycombinator.com/companies/trustai",
+      "title": "TrustAI: Continuous compliance and governance for agents on sensitive systems (YC profile, archived 2026-08-11)",
+      "publisher": "Internet Archive",
+      "publishedAt": "2026-08-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://www.founderland.ai/articles/yc-backed-trustai-launches-ai-agent-governance-platform-for--mrvsmxy7",
+      "title": "YC-backed TrustAI launches AI agent governance platform",
+      "publisher": "Founderland",
+      "publishedAt": "2026-07-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://onetriangle.ai/research/kv-cache-transfer-v0",
+      "title": "Research note 001: KV cache transfer v0",
+      "publisher": "OneTriangle",
+      "publishedAt": "2026-08-09",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src23",
+      "url": "https://onetriangle.ai/about",
+      "title": "About",
+      "publisher": "OneTriangle",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://www.cbinsights.com/company/onetriangle",
+      "title": "OneTriangle company profile",
+      "publisher": "CB Insights",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://arxiv.org/abs/2510.03215",
+      "title": "Cache-to-Cache: direct semantic communication between large language models (C2C)",
+      "publisher": "arXiv",
+      "publishedAt": "2025-10-03",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "The public trail is the company's own: about 20 dated research notes on onetriangle.ai (2026-08-10 to 2026-11-05), the YC profile and launch post, and SDK docs. None of the performance numbers has an outside check, and the headline figures differ across pages (20%/40% at launch, '10x', 12.6x peak). The vLLM upstreaming claim could not be confirmed: searches of vLLM pull requests and issues for cross-model, cache-translation and mapper terms found nothing from the company, and there is no public company GitHub organization. The pivot from TrustAI (workflow automation) is dated from the Wayback copy of trytrust.ai (2026-07-13) and the YC URL redirect (301 from 2026-09-26); Wayback playback of the old YC TrustAI page was offline (503). Funding is from one aggregator (VCBacked, USD 500K pre-seed, 2026-09-10); Dealroom (reportedly USD 125K) was behind a bot check and not used. No Form D under OneTriangle or TrustAI. No papers for either founder on arXiv or Semantic Scholar; the YC claims of NeurIPS/ICML authors and Robert Shaw as adviser are unverified. The technical blog lists a contact email; it was not recorded. | Reconciled 2026-12-24 after blind verification (verdict: corrections). Moat 2 -> 1, founder 2 -> 1 and novelty 2 -> 1 under the reconciliation rule: Cache-to-Cache (Oct 2025) makes the method published prior art; the focused work is about four months after two other products and the CTO is off the About page; and YC S26 plus database and Founderland coverage is wide investor exposure. Corrected the pivot history (ERP agent compliance from 22 Jul to at least 11 Aug, not a switch from workflow software in July), added note 001 (9 Aug), Rock Yard Ventures (CB Insights) and the hosted-wheel distribution. The CEO's X post figure (10.8x at 1M context) was seen only in a search snippet and is not used.",
+  "reviewStatus": "reviewed"
+}

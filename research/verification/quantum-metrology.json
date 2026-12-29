@@ -1,0 +1,92 @@
+{
+  "id": "quantum-metrology",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Entity: the Oregon Secretary of State shows Quantum Metrology LLC, domestic LLC, status ACT (active), registry no. 2270318-95, registered 2024-05-28, next renewal 2027-05-28; Kavrik is the only manager and the registered agent; filings are the articles (2024-05-28), two amendments to the annual report (2025-02-19), and amended annual reports (2025-07-08, 2026-06-19). Geography: principal place of business Portland, OR (registry, NSF, SBIR.gov); NSF place of performance Eugene, OR. Stage: grant-only. NSF 2507903 (SBIR Phase I, USD 305,000, awarded 2025-04-07, start 2025-06-01, estimated end 2026-09-30, latest amendment 2026-10-23, not active) is the only NSF award to the awardee name; SBIR.gov firm page lists 1 employee, one Phase I and no Phase II; USAspending shows two transactions, both on 2507903 (the 2026-10-23 one with no amount). EDGAR full-text search works with '+' encoding and returns 0 Form D hits for \"Quantum Metrology\"; the EDGAR company search has no match. No press about this company. Portfolio: not in themes.json Primary list or compute100-private.json; no Primary link found. Recency: formed 2024; activity in the last 12 months is administrative only (June 2026 annual report, Oct 2026 NSF amendment). The company site now shows a Squarespace 'website expired' notice. Theme: passes as adjacent on the NSF abstract alone (in-line, non-destructive, quantum sensing of hidden subsurface defects); the method and target structures are not stated anywhere public. Eligible, but thin: a single-person LLC whose only public output is a grant abstract."
+  },
+  "newFacts": [
+    {
+      "statement": "Kavrik is the first-named inventor on an Intel Corp application filed 2025-03-28 (US 2026/0304819 A1, strain engineering in 2D-material transistors), and on other Intel filings with 2024-12-26 and 2025-03-24 priority. That is ten months after the LLC was formed and ten days before the NSF award date (2025-04-07). The record says his Intel work runs 'through Dec 2024'. This makes the full-time and IP-ownership diligence question sharper; it does not show he was still at Intel when the award started (2025-06-01).",
+      "url": "https://patents.google.com/patent/US20260304819A1/en",
+      "publishedAt": "2026-10-01",
+      "independent": true
+    },
+    {
+      "statement": "Google Patents lists about 28 filings with Kavrik as inventor: 26 Intel (2D-channel transistors, contacts, gate stacks, backside power gating; priority 2022-2025), one Applied Materials (halide-plasma-resistant coating, 2019 priority) and one TSMC. None is assigned to Quantum Metrology LLC, and none concerns quantum sensing or inspection.",
+      "url": "https://patents.google.com/xhr/query?url=inventor%3DKavrik%26sort%3Dnew%26num%3D30&exp=",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Semantic Scholar lists a June 2025 VLSI Symposium paper (record PMOS WSe2 gate-all-around performance, Intel-led co-author list) with Kavrik as co-author, later than the record's 'through Dec 2024 (IEDM)'. Across 21 papers, none is on quantum sensing, metrology tools or inspection; the 'quantum' work is quantum-dot superlattices (2021-2022).",
+      "url": "https://api.semanticscholar.org/graph/v1/author/30715839/papers?fields=title,year,venue,authors&limit=50",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Europe PMC gives Kavrik's affiliation on the 2023 Nature Communications review as 'Intel Corporation, Components Research, Hillsboro, OR' and, on the 2022 quantum-dot paper, Lawrence Berkeley National Laboratory Materials Sciences Division plus UC San Diego.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Kavrik%20MS%22&resultType=core&format=json&pageSize=40",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The NSF API record has no project outcomes report for 2507903, although the award ended (estimated) on 2026-09-30. Its program field is 'Materials Synthesis & Processing' and the SBIR solicitation is NSF 24-579, topic S (semiconductors).",
+      "url": "https://api.nsf.gov/services/v1/awards/2507903.json",
+      "publishedAt": null,
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "SBIR.gov award page: NSF, USD 305,000, solicitation NSF 24-579, topic S, start 2025-04-07, end 2026-02-28, PI and business contact Kavrik, no research institution. Abstract text is the company's, so c1 and c7 are rightly company_reported." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Same abstract; start 2025-06-01, estimated end 2026-09-30, latest amendment 2026-10-23, place of performance Eugene, OR." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "All registry facts match, including manager, agent and filing history." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Two transactions on 2507903: USD 305,000 on 2025-04-07 and a no-amount modification on 2026-10-23." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Squarespace 'Website Expired' notice (HTTP 404)." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "13 captures, 2024-05-26 to 2025-07-13." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Menu items plus 'Welcome to the Quantum Era!'; /about, /projects, /services and /news were never archived." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "6 results. The page briefly showed a browser check that cleared on its own; I did not interact with it." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Intel Components Research, Hillsboro, OR, confirmed through Europe PMC (nature.com returned 503)." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Abstract matches (multi-probe STS and monochromated EELS); LBNL and UCSD affiliations per Europe PMC." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "UCSD dissertation, 2019, advisor Andrew Kummel; trapped charge at the oxide/SiGe interface during gate-oxide deposition." },
+    { "sourceId": "src12", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Checked the same author id through the Semantic Scholar API: 21 papers, including a 2025 VLSI paper, so 'Intel papers 2023-2024' undercounts." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "About EuQlid only; no mention of this company, Kavrik or Oregon." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No matching companies. EDGAR full-text search with '+' encoding also returns 0 Form D hits." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One award to this company; SBIR.gov firm page (portfolio/2648929) shows 1 employee and no Phase II." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Capture title is 'Coming Soon'." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Confirmed: neither abstract names the physics, defects or structures. The PI's papers and patents do not reveal it either." },
+    { "claimId": "c2", "status": "verified", "note": "Confirmed." },
+    { "claimId": "c3", "status": "verified", "note": "Confirmed. Wording: the 2026-10-23 amendment postdates the 2026-09-30 end, so the phrase 'estimated end of 30 Sep 2026 after an amendment on 23 Oct 2026' implies a causation the records do not show." },
+    { "claimId": "c4", "status": "verified", "note": "Confirmed; extend the Intel period to at least March 2025 (Intel filings) and add the 2025 VLSI paper." },
+    { "claimId": "c5", "status": "verified", "note": "Confirmed; I also found no patent assigned to the LLC." },
+    { "claimId": "c6", "status": "verified", "note": "Confirmed." },
+    { "claimId": "c7", "status": "company_reported", "note": "Confirmed." },
+    { "claimId": "c8", "status": "inferred", "note": "Reasonable, and strengthened by the Intel filings of March 2025: the company may have been a side effort while he was at Intel; whether it is full-time now is unknown." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "The stated aim (in-line, non-destructive detection of hidden subsurface defects) plausibly matches Primary's bottleneck, but it rests on one company-written abstract that names no method and no 3D-stack structure.", "evidence": ["c1"] },
+    "moat": { "rating": null, "why": "Unknown: no named sensing method, no data, no paper and no patent assigned to the company, so there is nothing to call even 'generic'.", "evidence": ["c1", "c5"] },
+    "founder": { "rating": 2, "why": "Relevant work: buried oxide/semiconductor interface defects (UCSD), nanoscale electronic spectroscopy (LBNL) and Intel 2D-transistor process R&D with many Intel filings; no metrology-tool, quantum-sensing or company-building record, and no second person.", "evidence": ["c4", "c2", "https://patents.google.com/patent/US20260304819A1/en"] },
+    "commercial": { "rating": null, "why": "Unknown: no customer, pilot or partner; a grant is not commercial validation.", "evidence": ["c3"] },
+    "timing": { "rating": null, "why": "Unknown for this company: with no stated method or target structure, no catalyst or buyer can be tied to it. The need for buried-defect inspection is real at theme level, but rating that would rate the theme, not the company; the only company-level argument is its own abstract.", "evidence": ["c7"] },
+    "novelty": { "rating": 3, "why": "Early signal from the technical ecosystem: visible only through NSF, SBIR.gov, USAspending and a state registry, with no press or working site. Not 4, because NSF SBIR award lists are a channel many investors scan.", "evidence": ["c3", "c5", "c6"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 2, "blind": 2, "reason": "Same." },
+    { "dimension": "moat", "first": 1, "blind": null, "reason": "The first researcher reads 'quantum sensing' as an assertion that meets anchor 1. I see no named method to be asserted or generic about, so I leave it null. A null also gives the lower low-end score, so it keeps the lead in 'needs more evidence' on the evidence alone. Judgment difference, not a source problem." },
+    { "dimension": "founder", "first": 2, "blind": 2, "reason": "Same rating; the Intel filings of March 2025 add a full-time and IP-ownership question." },
+    { "dimension": "commercial", "first": null, "blind": null, "reason": "Same." },
+    { "dimension": "timing", "first": 2, "blind": null, "reason": "The first rating cites only c7, the company's own abstract. Under the evidence rules that is the company's claim, not independent support for a company-specific need; I would keep it null until the method or target is known." },
+    { "dimension": "novelty", "first": 3, "blind": 3, "reason": "Same." }
+  ],
+  "countercaseCheck": "Strong, but it misses the most specific risk. A stronger version: the founder kept inventing for Intel at least until 28 March 2025, ten days before the NSF award. No method, result, paper, patent or Phase II has appeared since. The award ended in September 2026 with no outcomes report, and the website has lapsed. So this may be a one-person side project whose IP position and continuation are both unknown. Better-funded quantum-sensing inspection entrants (EuQlid, QuantumDiamonds) already exist.",
+  "verdict": "corrections",
+  "summary": "Gate (eligible, low confidence) and the four shared ratings match (thesis 2, founder 2, commercial null, novelty 3). I leave moat and timing null where the first researcher gave 1 and 2: with no stated method or target, neither has company-level evidence. Correction: Kavrik's Intel inventions run to at least 28 Mar 2025 (not Dec 2024), just before the April 2025 award, which sharpens the full-time and IP question. No public source says what the company senses: not the NSF pages, not his 21 papers, not his ~28 patents."
+}

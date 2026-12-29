@@ -1,0 +1,131 @@
+{
+  "id": "lightfinder",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: passes, but adjacent rather than direct. The fit rests on one named p2-1 mechanism (in-tool or in-situ sensing inside process equipment, with optical coherence as the modality). The semiconductor use is pitch language from Lam Capital and the company (May 2026). Both federal awards and every published technical result are about pathology tissue imaging, and nothing ties the product to buried-defect or hybrid-bond void inspection. Geography: the company site gives 1 Broadway, Cambridge MA; The Engine lists Cambridge MA; SAM data (via HigherGov) gives a Delaware corporation with a Lexington MA address. Stage: EDGAR full-text search found no Form D for 'Lightfinder', 'Pathflow' (one unrelated 2018 EP Energy 8-K) or 'Mojahed' (unrelated Arizona real-estate LLCs). The only equity found is a USD 600K SAFE anchored by Lam's USD 250K prize (Activate, Aug 2026); no priced round, acquisition or listing. Activate quotes the CEO: 'we'll be fundraising a much larger round soon', so re-check the stage before publishing. Portfolio: not on primary.vc's portfolio pages (spotlight and specialization views, retrieved 2026-12-24), not in research/origin-stories/compute100-private.json, and no web result links Primary to it. It is a Lam Capital portfolio company, and themes.json already lists it as known to the coordinator. Recency: incorporated 2 May 2023 according to SAM data, with an MIT spinout in Nov 2024 per the CEO. Recent activity: NSF Phase II started Aug 2026 and the CEO spoke at the ficonTEC seminar at ECOC in Sep 2026."
+  },
+  "newFacts": [
+    {
+      "statement": "NSF's own award pages for 2423517 (Phase I) and 2537908 (Phase II) name the recipient as LIGHTFINDER INC. and the sponsored research office and place of performance as PATHFLOW INC. (224 East St, Lexington MA). Both carry UEI L37BXCHXLJZ5 and a PI email at lightfindertech.com. Pathflow Inc. is therefore the same legal entity under an earlier name, not a separate company. sbir.gov still shows only 'Pathflow Inc.'.",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2537908",
+      "publishedAt": "2026-07-24",
+      "independent": true
+    },
+    {
+      "statement": "SAM registration data shown by HigherGov for UEI L37BXCHXLJZ5: legal name LIGHTFINDER INC., a Delaware for-profit corporation; date founded 2 May 2023; first SAM registration 23 Oct 2023; self-certified woman-owned small business; HQ Lexington MA. This, and the Phase I proposal going in under solicitation NSF 23-515, put incorporation in 2023, not 2024.",
+      "url": "https://www.highergov.com/awardee/lightfinder-inc-598182062/",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "GamesBeat (Dean Takahashi, 29 May 2026): the CEO says she spun the company out of MIT in November 2024 after eight years of PhD and postdoc work, that it has three people and has raised just under USD 500K to date, and that chips are one of several markets. The prize is described as a USD 250K 'investment offer'. Lam Capital's Kevin Chen says the platform can analyse sub-surface features non-destructively. The Nov 2024 spinout date reconciles Lam's '18-month-old' description with the May 2023 incorporation.",
+      "url": "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/",
+      "publishedAt": "2026-05-29",
+      "independent": true
+    },
+    {
+      "statement": "The Phase I project outcomes report (submitted by the PI, last modified 28 May 2026) says a packaged prototype spectrometer was benchmarked at about 35% better spectral resolution than leading commercial OCT spectrometers, on a chip smaller than a fingernail. It says the team built the software pipeline from raw chip data to OCT images, and that a Bridgewater State partnership won a NEMC SCALE award for a shared photonic packaging and test facility. Phase I end date was extended to 30 Apr 2026.",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2423517",
+      "publishedAt": "2026-05-28",
+      "independent": false
+    },
+    {
+      "statement": "Columbia's Lightwave Research Laboratory (Bergman group), 11 Apr 2023: Aneek James defended a PhD thesis on ultra-broadband silicon photonic link design and was moving to Draper Laboratory as a Senior Photonics Engineer. That this is the Aneek James whom The Engine lists as a Lightfinder founder is an inference from name and field, not stated by any source.",
+      "url": "https://lightwave.ee.columbia.edu/news/congratulations-dr-aneek-james",
+      "publishedAt": "2023-04-11",
+      "independent": true
+    },
+    {
+      "statement": "The company's About page lists the team as Diana Mojahed (CEO), Brian Mills (Lead Photonic Engineer) and Matthew Baker (Photonic Engineer). Advisors are Prof. Juejun Hu (Founding Scientific Advisor) and Steve Derezinski. Aneek James is not listed, so his current role is unclear.",
+      "url": "https://www.lightfindertech.com/about",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Mojahed is second author, with Juejun Hu as senior author, on 'Integrated photonic spectrometers: a critical review' (Photonics Insights, 2025; Peters, Mojahed, Ma, Pestourie, Gu, Johnson, Hu). This independently corroborates her work in the Hu lab on chip spectrometers.",
+      "url": "https://math.mit.edu/~stevenj/papers/PetersMo25.pdf",
+      "publishedAt": "2025",
+      "independent": true
+    },
+    {
+      "statement": "MIT TLO case 21963 ('A Chip-Scale Optical Coherence Tomography Engine': dFT spectrometer, tunable delay line and optical phased array on one chip; Hu, Rios Ocampo, Kita, Gu) is listed with 'License this technology' and no 'Exclusively Licensed' tag. Case 18021 does carry that tag. On the public listings, the case closest to Lightfinder's OCT-on-chip product does not appear exclusively licensed.",
+      "url": "https://tlo.mit.edu/industry-entrepreneurs/available-technologies/chip-scale-optical-coherence-tomography-engine",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "A company news post dated 14 Apr (2026, inferred from where it sits in the news feed) says the Northeast Microelectronics Coalition (MassTech, Microelectronics Commons hub) gave Lightfinder a USD 200K PROPEL prototyping grant. The About page also cites a Massachusetts Life Sciences Center NextGen award and the MIT $100K Audience Choice Award. These are grants and prizes, recorded separately from equity.",
+      "url": "https://www.lightfindertech.com/post/northeast-microelectronics-coalition-awards-1m-to-eight-startups-through-propel-grant-program",
+      "publishedAt": "2026-04-14",
+      "independent": false
+    },
+    {
+      "statement": "EDGAR full-text search returns no filings for 'Lightfinder'. 'Pathflow' returns only an unrelated 2018 EP Energy 8-K, and 'Mojahed' only unrelated Arizona real-estate Form Ds. No Form D is on file for the SAFE.",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Lightfinder%22",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "Caplight (aggregator) gives founded 2023 and lists a 'USD 600K round led by Lam Capital' dated 24 Aug 2026, which is the publication date of the Activate article. It names The Engine and Activate as accelerator investors and shows total funding of USD 2.15M, which mixes in grants. This is derivative data, not an independent confirmation of the SAFE.",
+      "url": "https://www.caplight.com/company/lightfindertech",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Recent activity: the CEO spoke at ficonTEC's Expert Seminar at ECOC 2026 in Malaga (20-24 Sep 2026) on scaling silicon photonics to volume production.",
+      "url": "https://www.lightfindertech.com/post/lightfinder-attending-ficontec-expert-seminar",
+      "publishedAt": "2026-09-08",
+      "independent": false
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: a spectrometer on a chip, 'coming soon' as a standalone product and as the core of an OCT imaging-on-a-chip system. Markets listed are pathology, telecom and industrial inspection." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The Engine: HQ Cambridge MA; Diana Mojahed and Aneek James under 'Founders & Leadership'; dFT spectrometer architecture. No role is given for James. Caplight lists The Engine as an accelerator investor, so not independent is right." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lam Capital page: event on 21 May 2026, ten finalists, an '18-month-old MIT spinout' with a chip-scale optical depth-sensing instrument for in-tool metrology and closed-loop control. Lam is the investor, so the description is investor-reported. The win itself is independently confirmed by GamesBeat." },
+    { "sourceId": "src4", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Supports c9 (high-aspect-ratio structures and hybrid bonding as drivers, sensing layer for the autonomous fab). For c10 the post says 'VentureBeat', but the coverage is Dean Takahashi's piece on gamesbeat.com. Its link to the Lam Research newsroom returned 403." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "sbir.gov: Phase II, Pathflow Inc., UEI L37BXCHXLJZ5, USD 1,247,250, award start 24 Jul 2026. NSF.gov gives 24 Jul 2026 as the initial amendment date and 1 Aug 2026 as the start date, and names the recipient LIGHTFINDER INC." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "sbir.gov: Phase I, Pathflow Inc., USD 275,000, start 1 Aug 2024, solicitation NSF 23-515. NSF.gov shows the end date extended to 30 Apr 2026 and the recipient as LIGHTFINDER INC." },
+    { "sourceId": "src7", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Activate profile: supports c1 (dFT spectrometer, OCT building block). For c4 it gives a Columbia BME PhD, an MIT DMSE postdoc and the Kavanaugh Fellowship, but does not name Hu's lab or OCT. 'Cohort 2025' (t3) is in src8, not here." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Activate article, 24 Aug 2026: USD 600K SAFE 'anchored by the Lam Capital prize' (so the USD 250K sits inside the 600K, not on top), USD 1.25M Phase II, prototype demos with customers, four markets, and 'fundraising a much larger round soon'. Activate is the fellowship program, so the SAFE is company or program reported, not verified." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Optica ambassador bio (created 8 Jan 2025, updated 7 Aug 2025): Hu-lab postdoc and a Columbia PhD on OCT for diagnostics. It reads as a self-supplied bio, so treat it as company_reported. The Hu-lab link is independently corroborated by the 2025 Photonics Insights review (new fact)." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Case 18021 is tagged 'Exclusively Licensed' with no licensee named (inventors Agarwal, Lin, Kita, Gu, Hu). The related OCT-engine case 21963 is still offered for licence (new fact), which weakens the inference further." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "MIT News, 23 Oct 2018: switch-based on-chip FT spectrometer in Nature Communications, built by an 'industry-standard semiconductor manufacturing service', with OCT named as an application." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "Agree. The company, The Engine and Activate all describe it. The NSF Phase II abstract independently describes the chip-scale OCT platform." },
+    { "claimId": "c2", "status": "verified", "note": "The win, date and ten finalists are independently confirmed by GamesBeat (29 May 2026). The 'optical depth-sensing, metrology inside the tool' description is Lam's (the investor's) wording; no technical source shows a semiconductor measurement." },
+    { "claimId": "c3", "status": "company_reported", "note": "Split claim. The SBIR awards are verified on NSF.gov and sbir.gov. The USD 600K SAFE rests only on the Activate article (program-reported); Caplight mirrors it and there is no Form D. Wording fix: the awards are not just 'under the name Pathflow Inc.'. NSF.gov names LIGHTFINDER INC. as recipient, and Pathflow Inc. is the earlier name of the same entity (same UEI)." },
+    { "claimId": "c4", "status": "verified", "note": "The Hu-lab postdoc is corroborated by co-authorship with Hu on the 2025 Photonics Insights review. The OCT focus of the Columbia PhD rests on a likely self-supplied Optica bio and is consistent with the NSF and Activate accounts." },
+    { "claimId": "c5", "status": "verified", "note": "Agree." },
+    { "claimId": "c6", "status": "inferred", "note": "Agree it is not established. Also, MIT case 21963 (chip-scale OCT engine, the case closest to Lightfinder's product) is publicly listed as still available for licence." },
+    { "claimId": "c7", "status": "company_reported", "note": "Agree. GamesBeat (May 2026) adds that the company had three people and talked of 'validation work' still to do." },
+    { "claimId": "c8", "status": "verified", "note": "Agree. Both NSF awards target pathology; Phase II names industrial inspection and telecom as secondary applications." },
+    { "claimId": "c9", "status": "company_reported", "note": "Agree. Hybrid bonding appears in the company post only as an industry driver; no source ties the product to bonded-interface voids or buried-defect inspection." },
+    { "claimId": "c10", "status": "verified", "note": "Minor fix: the coverage is on gamesbeat.com (Dean Takahashi), not VentureBeat; the company post calls it VentureBeat. The audience claim is supported by Lam's speaker list (Lux, M12, Intel Capital, Samsung Ventures, SK hynix America)." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 2, "why": "Plausible match: in-tool sensing is a named p2-1 mechanism. But the semiconductor use exists only in May 2026 pitch language, the product is a general NIR spectrometer and OCT engine, and all funded technical work targets pathology.", "evidence": ["c2", "c8", "c9", "https://gamesbeat.com/lam-research-awards-250k-investment-for-lightfinders-optical-sensing-tech/"] },
+    "moat": { "rating": 2, "why": "Credible approach with early evidence: Nature Comms lineage, a foundry-made chip, and a PI-reported prototype resolution benchmark. Exclusive IP is not established, and the OCT-engine case is still listed as available.", "evidence": ["c5", "c6", "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2423517", "https://tlo.mit.edu/industry-entrepreneurs/available-technologies/chip-scale-optical-coherence-tomography-engine"] },
+    "founder": { "rating": 3, "why": "Exceptional technical experience in the exact instrument: an OCT PhD, a postdoc in the lab that invented the dFT spectrometer, co-author of the field's 2025 critical review, and PI on both SBIRs. No semiconductor-metrology or shipping record, and the co-founder's current role is unclear.", "evidence": ["c4", "https://math.mit.edu/~stevenj/papers/PetersMo25.pdf", "https://lightwave.ee.columbia.edu/news/congratulations-dr-aneek-james", "https://www.lightfindertech.com/about"] },
+    "commercial": { "rating": 1, "why": "Prototype demos with unnamed customers. The Lam money is an investment and the rest are grants and prizes, none of which count as commercial validation.", "evidence": ["c7", "c3"] },
+    "timing": { "rating": 2, "why": "The need for in-situ process control as stacks densify is real, but for this company it is asserted by the company and its investor. No buyer pain or adoption path specific to its measurement is documented, and its funded roadmap is pathology-first.", "evidence": ["c9", "c2", "c8"] },
+    "novelty": { "rating": 1, "why": "Widely announced. Lam's competition was presented before 300+ attendees including major semiconductor CVCs, it got GamesBeat coverage, and themes.json already lists it as coordinator-known.", "evidence": ["c10", "c2"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 2, "reason": "Within one point. The first rating treats in-tool depth sensing as a strong match. I discount it because the semiconductor application is pitch-only and every technical and funded result is pathology. The record's theme fit 'direct' should read 'adjacent'." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree. I add that MIT's OCT-engine case 21963 is publicly listed as available, so exclusive IP is less likely than c6 implies." },
+    { "dimension": "founder", "first": 2, "blind": 3, "reason": "Within one point. The anchor rewards exceptional relevant technical experience, which she has on this exact instrument. Lack of fab experience keeps it below 4, not at 2. If Aneek James (Columbia silicon-photonics PhD, then Draper) is confirmed active, that adds complementary depth." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 2, "reason": "Within one point. Lam's selection is investor interest, not documented buyer pain for this measurement, and the company's own funded path is pathology-first." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Close, but not the strongest. A stronger version: there is no public evidence of any semiconductor measurement at all. The only technical results (the Phase I benchmark against OCT spectrometers, and Phase II tissue validation at 5 um axial resolution) are pathology work. The semiconductor story first appears in May 2026 pitch language and is split across four markets by a three-to-five-person team on about USD 1.85M. Integrated metrology inside process tools is already sold by Nova, KLA and Onto, so the edge would have to be cost and size per chamber, which is untested. Diligence should ask whether a micron-scale-resolution NIR OCT/spectral engine gives the nanometre-scale film and etch-depth precision that in-tool control needs, and whether NIR can reach bonded interfaces under metal layers. That last point is our inference to test, not a sourced fact.",
+  "verdict": "corrections",
+  "summary": "The gate passes, and every rating is within one point (thesis 3 vs 2, founder 2 vs 3, timing 3 vs 2). The record needs factual fixes: incorporation is May 2023, not 2024 (SAM data; Nov 2024 is the MIT spinout date). Pathflow Inc. is the same entity under its earlier name (NSF.gov lists LIGHTFINDER INC. with the same UEI). The USD 600K SAFE is program-reported, not verified. The coverage was GamesBeat, not VentureBeat. Aneek James is a Columbia silicon-photonics PhD (2023), then at Draper, and is absent from the company team page. The product is general depth and spectral sensing pitched for in-tool process control, not buried-defect inspection, so theme fit should read 'adjacent'."
+}

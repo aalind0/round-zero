@@ -1,0 +1,129 @@
+{
+  "id": "gallox-semiconductors",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: vertical normally-off Ga2O3 diodes and transistors aimed at medium-voltage solid-state transformers for AI data centers (company site), which matches two named p2-4 mechanisms ('GaN, SiC or Ga2O3 devices for data-center power', '800 V DC distribution and solid-state transformers'). It sits at the grid-to-rack stage, not at the package. Geography: Ithaca, NY. Sources: the NSF award record (350 Duffield Hall, Cornell campus, in the Praxis incubator), USAspending (place of performance Ithaca, Tompkins County) and Power Electronics News (2026-11-16, 'based in Ithaca, NY'). Stage: EDGAR full-text search for \"Gallox\" (all forms) returned 0 hits; EDGAR company search returned 'No matching companies'. No priced or equity round turned up in press, the company site or searches. The site's 'Backed by' row is all non-dilutive: Activate, Breakthrough Energy, U.S. Air Force, NSF, New York State Empire State Development and Cornell. Not acquired, not public. Portfolio: Gallox is not in Primary's compute list in themes.json, has no hits in compute100-private.json and no web result links it to Primary. Recency: Cornell (2024-10-23) says the CEO built the technology and startup over the previous 15 months as an Ignite Fellow, so from about July 2023; that is the likely source of '2023' dates. Activate says McCandless, Jena and Xing 'launched' Gallox in 2024. The first public use of the name is the 2024-04-27 pitch. The site is first captured 2024-08-28 (not live) and live from 2024-10-23. CTL lists 'Gallox Semiconductors, Inc.' on 2024-11-25. Incorporation date and state were not found; every reading falls in 2023-2024, so the gate passes either way. Activity in the last 12 months: AFRL purchase order signed 2026-03-11, PCT publication 2026-01-08, NextGO Epi mention 2026-07-14, Power Electronics News interview 2026-11-16, and an open Senior Power Device Engineer role on the site."
+  },
+  "newFacts": [
+    {
+      "statement": "Cornell states that after the Ignite program McCandless, Jena and Xing 'licensed the technology from CTL to found Gallox'. So a Cornell licence exists. Which patents, which fields and whether it is exclusive are not stated. The same story says Gallox is an industry partner in NORDTECH (the DoD-funded microelectronics hub) and a member of the Praxis Center incubator.",
+      "url": "https://news.cornell.edu/stories/2025/06/cornell-emerges-leader-semiconductor-innovation",
+      "publishedAt": "2025-06-09",
+      "independent": false
+    },
+    {
+      "statement": "Cornell's Activate story places the CEO in Activate's Boston hub (Cohort 2025). It gives the programme-level support as a USD 100,000 yearly living stipend plus USD 100,000 for R&D; that is fellowship support, not equity. Its list of applications puts data centers first.",
+      "url": "https://news.cornell.edu/stories/2025/08/cornell-incubator-startups-become-activate-fellows",
+      "publishedAt": "2025-08-19",
+      "independent": false
+    },
+    {
+      "statement": "The company site lists New York State Empire State Development and Cornell among its backers, beside Activate, Breakthrough Energy, the U.S. Air Force and NSF. No amounts are given, and the record's funding list omits both.",
+      "url": "https://www.galloxsemi.com/",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "The AFRL award FA237726PB002 is a purchase order under a total small-business set-aside, with 13 offers received, from office FA2377 AFRL RYKS. Period of performance is 2026-03-13 to 2026-09-13. It was won in competition, but it is still R&D money, not a sale.",
+      "url": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_FA237726PB002_9700_-NONE-_-NONE-/",
+      "publishedAt": "2026-03-11",
+      "independent": true
+    },
+    {
+      "statement": "The NSF STTR Phase I's co-PI is Khurram Afridi of Cornell (power-converter circuits). The award ran 2025-02-01 to 2026-09-30, and the NSF awards API returns no other Gallox award, so there is no Phase II.",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2451404",
+      "publishedAt": "2025-01-21",
+      "independent": true
+    },
+    {
+      "statement": "Wolfspeed announced the first commercially available 10 kV SiC MOSFET (bare die, sampling) on 2026-03-05. It pitches the part for solid-state transformers at the AI data-center grid interface and says it has solved bipolar degradation, so the body diode can be used.",
+      "url": "https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/",
+      "publishedAt": "2026-03-05",
+      "independent": true
+    },
+    {
+      "statement": "Shanghai's Jiachi Power reported what it calls the first ampere-level enhancement-mode vertical Ga2O3 MOSFET: over 1 A on-state current and over 900 V breakdown. That is the company's own claim. Gallox's stated target for 2027 samples is above 2,000 V and 100 A or more, roughly 100 times that current at twice the voltage. Gallox has published no device data of its own.",
+      "url": "https://www.trendforce.com/news/2026/10/27/news-worlds-first-ampere-level-vertical-gallium-oxide-mosfet-developed/",
+      "publishedAt": "2026-10-27",
+      "independent": true
+    },
+    {
+      "statement": "A 2019 review by NRL, the University of Florida and Korea University puts Ga2O3 thermal conductivity at 10-30 W/m-K against about 330 W/m-K for SiC. It calls the lack of p-type doping 'likely a fundamental problem'.",
+      "url": "https://www.semiconductor-today.com/news_items/2019/jan/nrl_170119.shtml",
+      "publishedAt": "2019-01-17",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Site shows 2-20 kV vertical devices, the 4 MW SST example (25% less loss than SiC at 98.5%), the advisors and one open role. It names McCandless as 'Founder and CEO' and lists Jena and Xing as advisors. No sample dates appear on the site." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 305,000, start 2025-02-01, end 2026-09-30, Ithaca. The title itself says 'Power Conversion in Data Centers', which bears on c4." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Purchase order, USD 139,726.05, signed 2026-03-11, AFRL, recipient Gallox Semiconductors Inc. (NY). Small-business set-aside, 13 offers." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'In 2024, McCandless, Jena, and Grace Xing launched Gallox.' Stresses EV charging and grid SSTs and also names data centers. Activate is a funder, so it is a programme page, already marked not independent." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2025-07-07 cohort announcement lists Jon McCandless." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": false, "note": "Supports the Ignite timing (15 months), Jena as co-founder, the BE cohort 4 and the 2024-04-27 pitch. Cornell is the licensor and employs both co-founders: fine for dates and programmes, but not independent proof of company claims." },
+    { "sourceId": "src7", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lab post dated 2024-10-02 announcing the BE Fellowship." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Trade press dated 2025-06-10 names data centres and EV chargers as uses. The text paraphrases Cornell's own story." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Confirms Ithaca, engineering samples in 1H 2027, packaged commercial-fab samples in late 2027, modules in 2028, over 2,000 V and 100 A or more, Cornell nanofab, and NCT shipping 150 mm in March 2026 with volume from 2029. The roadmap is quoted from the CEO, so it is company_reported." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 2024-11-11. Covers poor thermal conductivity, no intrinsic p-type doping, no production yet, 'first U.S.-based startup', and NCT with Mitsubishi on transistors of 3.3 kV or more." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors McCandless, Jena, Huang and Xing; assignee Cornell. Provisional 63/668,060 filed 2024-07-05; '15W/m K' is stated. Status pending; national-phase entry is due about 2027-01-05." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Provisional 62/649,281 filed 2018-03-28, granted 2023-08-01. Inventors Hu, Nomoto, Xing, Jena and Li; the CEO is not an inventor." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Paper of 2018-04-25 in IEEE EDL, lead author Zongyang Hu. McCandless is not named." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "McCandless is 9th of 15 authors. The device is lateral, normally-off and breaks down above 600 V." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists the 2022 Phys Rev Applied and 2023 APL Materials MBE papers. It also returns a 2025 silicon MEMS resonator paper under the same name, possibly a different person; ignore it." },
+    { "sourceId": "src16", "exists": null, "supports": "partly", "independentCorrect": true, "note": "Not reopened: the Wayback Machine was 'Temporarily Offline' (503). The CDX index (src17) shows a 200 capture on 2024-11-05, and the 2024-10-23 capture shows Ga2O3 performance claims." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First capture 2024-08-28 (301/404/401); first 200 on 2024-10-23. It dates the website, not the company's founding, so it is weak support for the founded year." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Re-run without the form filter: 0 hits for \"Gallox\" across all forms." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2025-10-15; Gallox is named under 'Energy-Efficient Compute' with SEMRON, Neuralwatt and Palanquin Power." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 2026-07-14. NextGO Epi lists 'Gallox Semiconductor' among more than 20 collaborations. The release comes from NextGO's investor and describes a supplier relationship." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "'Gallox Semiconductors, Inc.', dated 2024-11-25. Gives no licence terms. Cornell is the licensor (see the src6 note)." },
+    { "sourceId": "src22", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The Arkansas project uses '10kV SiC MOSFET modules' for a single-stage 6 kV to 800 Vdc DCX. The Vertiv project is an MV SST (34.5 kV AC to 1500 V DC), but the excerpt does not say it uses SiC. None of the 24 projects is Ga2O3." },
+    { "sourceId": "src23", "exists": true, "supports": "yes", "independentCorrect": true, "note": "13.8 kV AC to 800 VDC 'using industrial-grade rectifiers', from 2027. NVIDIA also says it is still studying transformer-based against SST approaches, so SST adoption itself is not settled." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "2025-06-11. Lists space, aviation and EV charging as uses and quotes McCandless as 'CEO and co-founder'. Paraphrases Cornell's story." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "2-20 kV appears only on the site. The trade-press target is 'over 2,000 V' and 100 A or more; no device at any rating has been published." },
+    { "claimId": "c2", "status": "company_reported", "note": "Confirmed on the site and in src9." },
+    { "claimId": "c3", "status": "company_reported", "note": "Confirmed word for word against src9." },
+    { "claimId": "c4", "status": "contradicted", "note": "Each listed fact is accurate, but the conclusion that data centers became the lead market only recently (in 2026, per the theme rationale and thesis reason) is not. The NSF STTR of January 2025 is titled 'High-Efficiency Power Conversion in Data Centers'. Compound Semiconductor (June 2025) names data centres first, and Cornell's August 2025 story lists data centers first. Data centers have been the first-named market since at least January 2025." },
+    { "claimId": "c5", "status": "verified", "note": "Patent and 2018 paper confirmed. The provisional date of 2018-03-28 is correct." },
+    { "claimId": "c6", "status": "verified", "note": "Confirmed. Cornell owns it. The PCT national-phase deadline is about 2027-01-05, an early diligence item." },
+    { "claimId": "c7", "status": "verified", "note": "Can be upgraded from inferred: Cornell Chronicle (2025-06-09) says the founders 'licensed the technology from CTL to found Gallox'. Patents, fields and exclusivity remain unknown, and the source is the licensor." },
+    { "claimId": "c8", "status": "verified", "note": "Confirmed. The CEO's AFRL device credit is a co-authorship (9th of 15). His Cornell first-author work is MBE growth (for example JJAP 2023, arXiv 2301.13053), not device fabrication. The site's claim that he 'led development of a process later transferred to a commercial fab' is unverified." },
+    { "claimId": "c9", "status": "company_reported", "note": "Confirmed on the site." },
+    { "claimId": "c10", "status": "verified", "note": "Confirmed. Add that the AFRL award is a competed purchase order (13 offers, small-business set-aside)." },
+    { "claimId": "c11", "status": "verified", "note": "Confirmed through src6, src5, the Cornell 2025-08-19 story, src8 and src19." },
+    { "claimId": "c12", "status": "verified", "note": "Re-run on 2026-12-24 for all forms: 0 hits. EDGAR company search also finds no match." },
+    { "claimId": "c13", "status": "inferred", "note": "Agree. No customer, pilot or LOI appears in any source opened." },
+    { "claimId": "c14", "status": "verified", "note": "Confirmed in src20 and src9." },
+    { "claimId": "c15", "status": "verified", "note": "Confirmed in src10 and src11, and independently in the 2019 review (newFacts)." },
+    { "claimId": "c16", "status": "verified", "note": "NCT's March 2026 shipments and 2029 volume plan are in src9. NCT with Mitsubishi at 3.3 kV or more is in src10. Flosfia's p-type normally-off MOSFET is in src9 (and in R&D per src10)." },
+    { "claimId": "c17", "status": "verified", "note": "Holds for the Arkansas 10 kV SiC DCX. src22 does not state Vertiv's device technology. Stronger support: Wolfspeed's 10 kV SiC MOSFET has been commercially sampling since 2026-03-05 for data-center SSTs." },
+    { "claimId": "c18", "status": "verified", "note": "Confirmed. The same blog says NVIDIA is still studying transformer-based against SST approaches and uses industrial-grade rectifiers, so the SST path is not yet chosen." },
+    { "claimId": "c19", "status": "verified", "note": "Confirmed. Coverage is all trade press and programme pages; there is no mainstream press." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Ga2O3 devices for MV SSTs feeding 800 V DC match two named mechanisms, but no Gallox device has been shown in a data-center converter, so not 4; it is grid-to-rack, not the package-level conversion the theme most wants.", "evidence": ["c2", "c18", "src2 title (data centers, Jan 2025)"] },
+    "moat": { "rating": 2, "why": "Cornell now confirms a licence of the Jena-Xing technology, and Cornell holds the vertical-FET patent and the thermal PCT. But exclusivity and scope are unknown and Gallox has published no device results, so this is a credible approach with early evidence, not a validated capability.", "evidence": ["c5", "c6", "c7", "Cornell Chronicle 2025-06-09"] },
+    "founder": { "rating": 3, "why": "About a decade of Ga2O3 work (AFRL device co-author in 2016, Cornell PhD on Ga2O3 MBE) with the field's leading faculty as co-founders, now advisors. No shipping experience on the team itself; that sits with advisors.", "evidence": ["c8", "c9", "src14", "src15"] },
+    "commercial": { "rating": 1, "why": "Pre-sample, with no customer, pilot or LOI. A competed AFRL R&D purchase order and a supplier's collaborator listing show early interest, not commercial validation.", "evidence": ["c3", "c10", "c13", "c14"] },
+    "timing": { "rating": 2, "why": "800 VDC from 2027 is a real catalyst, but NVIDIA is still weighing SSTs against conventional transformers, 10 kV SiC is already sampling for the same SST stage, and Ga2O3 volume wafers are planned for 2029. So for Ga2O3 this is a plausible emerging need, not a clear buyer-pain catalyst.", "evidence": ["c18", "c16", "c17", "Wolfspeed 2026-03-05"] },
+    "novelty": { "rating": 1, "why": "Widely announced: BE Fellows, Activate, the Hello Tomorrow win, Cleantech Group's 50 to Watch, and features in Compound Semiconductor, Semiconductor Today, Power Electronics News and Semiecosystem.", "evidence": ["c11", "c19"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree. The first reason's 'data centers only recently became the lead market' should read 'since January 2025' (see c4)." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree. The licence is now stated by Cornell, but its scope and exclusivity are still unknown, so it stays at 2." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree. Calling the AFRL work 'hands-on' rests on a 9th-of-15 co-authorship; the PhD was growth, not devices." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree. A further reason: NVIDIA itself has not chosen SSTs over transformers." },
+    { "dimension": "novelty", "first": 1, "blind": 1, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Good, but not the strongest. Stronger: the incumbent is already where Gallox wants to be. Wolfspeed's 10 kV SiC MOSFET has been commercially sampling since March 2026, marketed for AI data-center SSTs, with body-diode use qualified. DOE-funded single-stage 6 kV-to-800 Vdc designs use it. Meanwhile the best reported enhancement-mode vertical Ga2O3 MOSFET is about 1 A at about 900 V (Jiachi, October 2026, company claim). Gallox's 1H 2027 sample target of 100 A or more above 2 kV, made in a university cleanroom with no published device data, is a roughly 100-fold jump in current. Without p-type doping it also has no avalanche-rugged junction or body diode. And its 'air cooling in place of liquid' pitch runs against Ga2O3's 10-30 W/m-K thermal conductivity. Even the market step is unsettled: NVIDIA is still weighing SSTs against conventional transformers with rectifiers.",
+  "verdict": "corrections",
+  "summary": "The gate and all six ratings match the first researcher exactly, and every source checked exists and supports its claim; src22 only partly, and src16 could not be reopened with the Wayback Machine offline. Corrections: data centers have been the lead market since at least the January 2025 NSF STTR (titled for data centers), not 'only in 2026' (c4, theme rationale, thesis reason). Cornell's June 2025 story confirms a CTL licence, so c7 moves from inferred to verified, with exclusivity still unknown. The funding list should add New York State ESD and Cornell as unquantified backers and note that the AFRL award is a competed purchase order. The countercase should lead with Wolfspeed's sampling 10 kV SiC MOSFET and the roughly 100-fold current gap between the state of the art in vertical Ga2O3 MOSFETs and Gallox's 2027 target."
+}

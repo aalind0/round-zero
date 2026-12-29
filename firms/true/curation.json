@@ -1,0 +1,103 @@
+{
+ "_about": "Coordinator choices for True: which leads show, findings per theme, check size and round-fit bands.",
+ "phase": "final",
+ "snapshot": "2026-12-28",
+ "ready": [
+  "gallox-semiconductors",
+  "hexaspec",
+  "palanquin-power",
+  "novolinc",
+  "vertical-semiconductor",
+  "zentra-power-systems",
+  "openrelay",
+  "tensormesh",
+  "onetriangle",
+  "velum-labs",
+  "infinity-inc",
+  "kernelize",
+  "deepsim",
+  "neurometric",
+  "not-diamond",
+  "diamond-quanta",
+  "renesin",
+  "archgen-labs",
+  "gensee"
+ ],
+ "themes": {},
+ "excludedAfterProfile": {},
+ "raising": {
+  "gallox-semiconductors": {
+   "label": "Raising now",
+   "note": "Confirmed by the founder on 28 Dec 2026."
+  }
+ },
+ "checkSize": {
+  "text": "True leads pre-seed and seed rounds, usually as the first institutional investor (True Ventures, About page). Round fit here uses a USD 1–5M first check as the working range.",
+  "url": "https://www.trueventures.com/about",
+  "rule": "True can lead: under USD 5M of equity disclosed. Seed closed: USD 5–15M disclosed, so True could only join an extension. Past seed: USD 15M or more. Grants are not counted.",
+  "range": "USD 1–5M first check",
+  "bands": [
+   {
+    "below": 5000000,
+    "key": "open",
+    "note": "{total} disclosed so far, small enough for a {range}."
+   },
+   {
+    "below": 15000000,
+    "key": "closed",
+    "label": "Seed closed",
+    "note": "{total} disclosed, so the first check has been written; True could only join an extension."
+   },
+   {
+    "below": null,
+    "key": "past",
+    "label": "Past seed",
+    "note": "{total} disclosed, so the next round is likely a Series A, past where True writes its first check."
+   }
+  ]
+ },
+ "fundMath": null,
+ "betsReady": [],
+ "build": {
+  "about": "Lab teams True could back before they form a company, found by the same screen as the companies.",
+  "opportunities": [
+   {
+    "themeId": "tv-3",
+    "team": "UW SyFI Lab (Systems for Future Intelligence)",
+    "gap": "Checking correctness across chips is still almost all academic, and kernel startups keep turning into inference providers.",
+    "why": "AI-generated kernels that run across NVIDIA, AMD and AWS Trainium, plus diagnosis of silent numerical errors in LLM inference; picked in October 2026 for an NSF efficiency program.",
+    "watch": "A neutral layer only works if it stays neutral to every chip vendor."
+   },
+   {
+    "themeId": "tv-1",
+    "team": "University of Arkansas SiC DCX group (Yue Zhao)",
+    "gap": "The step down from medium voltage to the 800 V DC racks data centers are moving to.",
+    "why": "A single-stage, all-SiC converter from 6 kV straight to 800 V DC, sized for a rack; a PowerAmerica award on 7 December 2026.",
+    "watch": "Grant-stage research; no company or licensing step found yet."
+   },
+   {
+    "themeId": "tv-1",
+    "team": "Berkeley power electronics group (Pilawa-Podgurski)",
+    "gap": "Power conversion at the package is mostly spoken for by startups past seed or outside the US.",
+    "why": "A 48 V to about 1 V regulator under the chip, with a UC patent application and a 2025 commercialization award.",
+    "watch": "Later-stage startups and incumbents already sell package-level power."
+   },
+   {
+    "themeId": "tv-1",
+    "team": "Purdue University: Tiwei Wei lab, with Justin Weibel (Cooling Technologies Research Center)",
+    "gap": "No US seed-stage company is putting cooling channels into the die, lid or interposer; that work sits with TSMC, Microsoft with Corintis, HP and labs.",
+    "why": "Patent filings from 2024 to 2026 on two-phase jet and manifold coolers read like a product roadmap, backed by an ARPA-E COOLERCHIPS award.",
+    "watch": "No company or commercialization step found yet.",
+    "label": "Tiwei Wei lab, Purdue (with Justin Weibel, Cooling Technologies Research Center)"
+   },
+   {
+    "themeId": "tv-2",
+    "team": "kvcached (UC Berkeley Sky Computing Lab)",
+    "gap": "Sending each step to a different model only pays if several models can share the same GPUs cheaply.",
+    "why": "An open-source daemon that lets several LLMs share GPU memory on demand; it works with vLLM and SGLang.",
+    "watch": "Open source only; no company or commercialization step found."
+   }
+  ],
+  "openGaps": []
+ }
+}

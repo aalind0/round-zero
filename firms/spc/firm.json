@@ -1,0 +1,28 @@
+{
+  "project": {
+    "name": "Round Zero",
+    "tagline": "Frontier-compute builders SPC should know",
+    "port": 8131
+  },
+  "firm": {
+    "name": "South Park Commons",
+    "short": "SPC",
+    "possessive": "SPC's",
+    "website": "https://www.southparkcommons.com"
+  },
+  "call": {
+    "short": "frontier compute",
+    "noun": "SPC's Fund IV thesis",
+    "eyebrow": "Frontier compute",
+    "link": "Fund IV thesis"
+  },
+  "leadLabel": "SPC can back",
+  "portfolioList": null,
+  "author": {
+    "name": "Aalind Singh",
+    "linkedin": "https://www.linkedin.com/in/aalindsingh",
+    "credential": "Wharton MBA '27",
+    "mx": "1RWZu4mblBXdu42b0JXYodHQk5WasFWY"
+  },
+  "leadVerb": "back"
+}

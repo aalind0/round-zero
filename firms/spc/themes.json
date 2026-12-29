@@ -1,0 +1,147 @@
+{
+  "fund": "South Park Commons",
+  "thesis": {
+    "title": "Announcing SPC's $575M Fund IV",
+    "authors": [
+      "Aditya Agarwal"
+    ],
+    "published": "2026-08-05",
+    "url": "https://www.southparkcommons.com/news/announcing-spc-575m-fund-iv/",
+    "retrievedAt": "2026-12-28",
+    "also": [
+      {
+        "title": "Requests for Curiosity, Summer 2026",
+        "url": "https://blog.southparkcommons.com/p/requests-for-curiosity-summer-2026",
+        "published": "2026-06-17"
+      },
+      {
+        "title": "SPC Founder Fellowship Fall 2026",
+        "url": "https://www.southparkcommons.com/news/f26-founder-fellowship",
+        "published": "2026-07-08"
+      }
+    ],
+    "note": "SPC's Fund IV post names 'the chips, instruments, and tools that help science itself move faster' among what it backs, from before a company exists (-1 to 0). Its Requests for Curiosity ask what AI's demand for energy needs built and how enterprises will run fleets of models. We group the screen into four areas of frontier compute: chips, photonics, quantum and novel algorithms. The grouping and summaries are ours. This screen reuses a December 2026 screen of compute startups and research teams."
+  },
+  "policy": {
+    "region": "US",
+    "geography": "US headquarters",
+    "stage": "research teams with no company yet, grant-only, pre-seed or small seed",
+    "recency": "active in the last 12 months",
+    "gateLine": "US, a team or a company before a large seed, active in the last 12 months",
+    "searchLine": "NSF I-Corps, SBIR and STTR awards, Activate, The Engine and university programs"
+  },
+  "exclusions": {
+    "spcPortfolio": {
+      "retrievedAt": "2026-12-28",
+      "sources": [
+        "https://www.southparkcommons.com/news/f26-founder-fellowship"
+      ],
+      "note": "SPC does not publish a full portfolio; leads are checked by searching each name with \"South Park Commons\"."
+    }
+  },
+  "themes": [
+    {
+      "id": "sp-1",
+      "label": "Chips",
+      "short": "Chips",
+      "summary": "New devices and circuits: power and memory chips, new semiconductor materials, and the tools that design them.",
+      "wants": "builders of new chips and devices",
+      "mechanisms": [
+        "power and memory devices",
+        "new semiconductor materials",
+        "chip design tools"
+      ],
+      "vocabulary": [
+        "GaN",
+        "gallium oxide",
+        "diamond semiconductor",
+        "EDA"
+      ],
+      "sources": [
+        "NSF SBIR/STTR",
+        "I-Corps",
+        "Activate"
+      ],
+      "incumbents": [],
+      "negative": [],
+      "knownContext": []
+    },
+    {
+      "id": "sp-2",
+      "label": "Photonics",
+      "short": "Photonics",
+      "summary": "Light on chips: lasers, modulators, sensors and optical memory built in semiconductor processes.",
+      "wants": "builders who put light on chips",
+      "mechanisms": [
+        "chip-scale lasers",
+        "electro-optic materials",
+        "integrated optical sensing",
+        "optical data storage"
+      ],
+      "vocabulary": [
+        "silicon photonics",
+        "PCSEL",
+        "barium titanate",
+        "Ti:sapphire"
+      ],
+      "sources": [
+        "NSF SBIR/STTR",
+        "The Engine",
+        "Activate"
+      ],
+      "incumbents": [],
+      "negative": [],
+      "knownContext": []
+    },
+    {
+      "id": "sp-3",
+      "label": "Quantum",
+      "short": "Quantum",
+      "summary": "Quantum hardware and quantum sensing, including the parts quantum systems are built from.",
+      "wants": "builders of quantum hardware and sensors",
+      "mechanisms": [
+        "quantum sensing",
+        "lasers and photonics for quantum systems",
+        "superconducting and optoelectronic computing"
+      ],
+      "vocabulary": [
+        "NV center",
+        "quantum sensing",
+        "superconducting"
+      ],
+      "sources": [
+        "NSF",
+        "DOE"
+      ],
+      "incumbents": [],
+      "negative": [],
+      "knownContext": []
+    },
+    {
+      "id": "sp-4",
+      "label": "Novel algorithms",
+      "short": "Algorithms",
+      "summary": "New ways to run AI efficiently: kernels, compilers, memory reuse and correctness across chips.",
+      "wants": "builders of new algorithms for running AI",
+      "mechanisms": [
+        "cross-hardware kernels and compilers",
+        "KV-cache and memory reuse",
+        "numerical correctness across chips"
+      ],
+      "vocabulary": [
+        "megakernel",
+        "KV cache",
+        "kernel generation"
+      ],
+      "sources": [
+        "arXiv",
+        "NSF TIP",
+        "GitHub"
+      ],
+      "incumbents": [],
+      "negative": [],
+      "knownContext": []
+    }
+  ],
+  "supplemental": []
+}

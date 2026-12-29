@@ -1,0 +1,1076 @@
+{
+  "id": "tensormesh",
+  "name": "Tensormesh",
+  "kind": "company",
+  "aliases": [
+    "Tensormesh, Inc.",
+    "TensorMesh (2025 site spelling)"
+  ],
+  "website": "https://tensormesh.ai/",
+  "oneLine": "Commercial company behind LMCache, an open-source layer that stores, moves and reuses LLM KV cache across GPU, CPU and storage tiers.",
+  "hq": {
+    "city": "Foster City",
+    "region": "CA",
+    "country": "US",
+    "sourceIds": [
+      "src1",
+      "src23"
+    ]
+  },
+  "founded": {
+    "date": "2025",
+    "precision": "year",
+    "sourceIds": [
+      "src8",
+      "src27"
+    ]
+  },
+  "founders": [
+    {
+      "name": "Junchen Jiang",
+      "role": "CEO, co-founder",
+      "background": "Associate Professor of Computer Science at the University of Chicago (assistant professor when CacheBlend won the EuroSys 2025 best paper) and lead of the UChicago LMCache lab; PhD in computer science, Carnegie Mellon (2017). Earlier industry work on data-driven video-quality systems with Conviva, and advisor to Conviva from 2022 to 2024. The company still lists his faculty post, so how his time is split is not public.",
+      "sourceIds": [
+        "src23",
+        "src22",
+        "src20",
+        "src21"
+      ]
+    },
+    {
+      "name": "Yihua Cheng",
+      "role": "CTO, co-founder",
+      "background": "PhD in computer science, University of Chicago; created LMCache and the vLLM Production Stack; co-author of CacheGen, CacheBlend and the LMCache paper; three years as a research engineer at Conviva.",
+      "sourceIds": [
+        "src23",
+        "src3",
+        "src19",
+        "src21"
+      ]
+    },
+    {
+      "name": "Kuntai Du",
+      "role": "Chief Scientist, co-founder",
+      "background": "PhD in computer science, University of Chicago (2025); vLLM core contributor (performance benchmarking infrastructure); co-author of CacheGen, CacheBlend and the LMCache paper; named by Google Cloud as a Tensormesh collaborator on its GKE tiered-cache work.",
+      "sourceIds": [
+        "src23",
+        "src19",
+        "src20",
+        "src24"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "themeId": "p2-6",
+      "fit": "direct",
+      "mechanism": "KV-cache offload and tiering (GPU, CPU, CXL, NVMe, object storage), sharing across requests and servers, and load-versus-recompute decisions, built to sit outside any one serving engine.",
+      "rationale": "LMCache plugs into vLLM, SGLang and NVIDIA Dynamo rather than owning an engine, and the company now pitches it as a separate storage tier for KV cache, including a persistent shared tier for coding-agent swarms. The agent-state use is shown only in company benchmarks, and the cap table is GPU makers and a GPU cloud, which tests the neutrality Primary asks for."
+    },
+    {
+      "themeId": "p2-5",
+      "fit": "adjacent",
+      "mechanism": "Prefill-decode disaggregation (moving KV cache between engines) and a hosted, OpenAI-compatible inference service that prices cached input tokens at zero.",
+      "rationale": "The hosted Tensormesh Inference service and PD disaggregation put it in the serving layer too, which is part of the neutrality worry under p2-6."
+    }
+  ],
+  "stage": {
+    "value": "seed",
+    "asOf": "2026-12-24",
+    "sourceIds": [
+      "src3",
+      "src6",
+      "src4",
+      "src1"
+    ],
+    "note": "A USD 4.5M seed led by Laude Ventures (Oct 2025) and a USD 20M seed extension (May 2026, no lead named), plus about USD 4M more that the company has not itemized, for USD 28.5M in total. No priced Series A announced; whether the extension was priced is not public. A seed above USD 20M passes the gate but caps novelty at 1."
+  },
+  "funding": [
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 4500000,
+      "currency": "USD",
+      "date": "2025-10-23",
+      "precision": "day",
+      "investors": [
+        "Laude Ventures (lead)",
+        "Michael Franklin (angel)"
+      ],
+      "sourceIds": [
+        "src3",
+        "src2"
+      ]
+    },
+    {
+      "kind": "equity",
+      "stage": "seed",
+      "amount": 20000000,
+      "currency": "USD",
+      "date": "2026-05-27",
+      "precision": "day",
+      "investors": [
+        "AMD Ventures",
+        "CoreWeave",
+        "NVentures (NVIDIA)",
+        "Valley Capital Partners (partner joined the board)",
+        "Laude Ventures"
+      ],
+      "note": "Reported as an extension of the seed round; no lead named; price and terms not public.",
+      "sourceIds": [
+        "src6",
+        "src5",
+        "src4",
+        "src7"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "t1",
+      "type": "paper",
+      "date": "2023-10-11",
+      "precision": "day",
+      "title": "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving (arXiv; SIGCOMM 2024)",
+      "url": "https://arxiv.org/abs/2310.07240",
+      "what": "Jiang's UChicago group encodes KV cache into a compact bitstream so it can be stored and fetched over the network instead of recomputed. Cheng and Du are co-authors.",
+      "sourceIds": [
+        "src20"
+      ]
+    },
+    {
+      "id": "t2",
+      "type": "paper",
+      "date": "2024-05-26",
+      "precision": "day",
+      "title": "CacheBlend: Fast LLM Serving for RAG with Cached Knowledge Fusion (arXiv; EuroSys 2025 best paper)",
+      "url": "https://arxiv.org/abs/2405.16444",
+      "what": "Reuses cached KV for text that is not at the start of the prompt by recomputing a small share of tokens; the basis of the company's non-prefix caching feature.",
+      "sourceIds": [
+        "src21",
+        "src22"
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "open_source",
+      "date": "2024-05-28",
+      "precision": "day",
+      "title": "LMCache repository created on GitHub (Apache-2.0)",
+      "url": "https://github.com/LMCache/LMCache",
+      "what": "Start of the open-source KV-cache layer the company commercialises; by 2026-12-24 it had about 12.7k stars and 492 contributors.",
+      "sourceIds": [
+        "src18",
+        "src17"
+      ]
+    },
+    {
+      "id": "t4",
+      "type": "press",
+      "date": "2025-05-22",
+      "precision": "day",
+      "title": "UChicago CS: CacheBlend wins the ACM EuroSys 2025 best paper",
+      "url": "https://cs.uchicago.edu/news/cacheblend-university-of-chicagos-game-changer-in-ai-speed-and-precision",
+      "what": "The university credits Jiang's LMCache lab and says LMCache began in the lab and became a community project.",
+      "sourceIds": [
+        "src22"
+      ]
+    },
+    {
+      "id": "t5",
+      "type": "company_web",
+      "date": "2025-09-13",
+      "precision": "day",
+      "title": "First archived content of tensormesh.ai",
+      "url": "https://web.archive.org/web/20250913211503/https://tensormesh.ai/",
+      "what": "The site pitched customised enterprise LLM serving ('10x faster LLM serving'), not yet a KV-cache data layer. The domain was first captured in March 2025, behind a 403.",
+      "sourceIds": [
+        "src27"
+      ]
+    },
+    {
+      "id": "t6",
+      "type": "paper",
+      "date": "2025-10-08",
+      "precision": "day",
+      "title": "LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference (arXiv)",
+      "url": "https://arxiv.org/abs/2510.09665",
+      "what": "Describes the layer's engine connectors, data movement and control API (pin, lookup, move, compress); authors list Tensormesh Inc. and the University of Chicago.",
+      "sourceIds": [
+        "src19"
+      ]
+    },
+    {
+      "id": "t7",
+      "type": "press",
+      "date": "2025-10-23",
+      "precision": "day",
+      "title": "Out of stealth with a USD 4.5M seed led by Laude Ventures",
+      "url": "https://techcrunch.com/2025/10/23/tensormesh-raises-4-5m-to-squeeze-more-inference-out-of-ai-server-loads/",
+      "what": "TechCrunch reports the seed and the plan to sell a commercial version of LMCache; the company names Ion Stoica as an advisor.",
+      "sourceIds": [
+        "src3",
+        "src2"
+      ]
+    },
+    {
+      "id": "t8",
+      "type": "customer",
+      "date": "2025-10-29",
+      "precision": "day",
+      "title": "Cohere benchmarks LMCache with CoreWeave object storage for remote KV caching",
+      "url": "https://blog.lmcache.ai/en/2025/10/29/breaking-the-memory-barrier-how-lmcache-and-coreweave-power-efficient-llm-inference-for-cohere/",
+      "what": "Joint post by Cohere, CoreWeave and Tensormesh engineers on storing KV cache outside GPU and CPU memory for RAG on Cohere's North platform. A benchmark, not a disclosed contract.",
+      "sourceIds": [
+        "src25"
+      ]
+    },
+    {
+      "id": "t9",
+      "type": "open_source",
+      "date": "2025-10-30",
+      "precision": "day",
+      "title": "LMCache becomes a PyTorch Ecosystem project",
+      "url": "https://pytorch.org/blog/lmcache-joins-pytorch-ecosystem/",
+      "what": "Ecosystem projects stay independently governed; the post was written by a Tensormesh executive.",
+      "sourceIds": [
+        "src26"
+      ]
+    },
+    {
+      "id": "t10",
+      "type": "press",
+      "date": "2025-11-07",
+      "precision": "day",
+      "title": "Google Cloud evaluates tiered KV cache with LMCache on GKE",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/boosting-llm-performance-with-tiered-kv-cache-on-google-kubernetes-engine",
+      "what": "Google engineers, working with Tensormesh staff, show CPU RAM and local SSD tiers cutting time to first token by up to 79% on long shared prompts once the cache outgrows HBM.",
+      "sourceIds": [
+        "src24"
+      ]
+    },
+    {
+      "id": "t11",
+      "type": "filing",
+      "date": "2026-03-24",
+      "precision": "day",
+      "title": "Form D: BCF-Tensormesh LLC, an investor SPV (Chicago)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123758/000212375826000001/xslFormDX01/primary_doc.xml",
+      "what": "A venture fund vehicle sold USD 1.5M to six investors from 2026-02-24, presumably to buy Tensormesh shares. No Form D by the company itself was found.",
+      "sourceIds": [
+        "src14",
+        "src13"
+      ]
+    },
+    {
+      "id": "t12",
+      "type": "press",
+      "date": "2026-05-27",
+      "precision": "day",
+      "title": "USD 20M seed extension from AMD Ventures, CoreWeave, NVentures, Valley Capital Partners and Laude; Tensormesh Inference GA",
+      "url": "https://siliconangle.com/2026/05/27/tensormesh-taps-nvidia-amd-coreweave-funding-fix-llm-memory-problems/",
+      "what": "Total raised reaches USD 24.5M; the money is for product and hardware-level integrations with AMD, NVIDIA and CoreWeave. A hosted inference service launches alongside.",
+      "sourceIds": [
+        "src5",
+        "src6",
+        "src4"
+      ]
+    },
+    {
+      "id": "t13",
+      "type": "press",
+      "date": "2026-07-23",
+      "precision": "day",
+      "title": "Collaboration with AMD on virtual GPU memory (MI355)",
+      "url": "https://tensormesh.ai/newsroom/fewer-gpus-more-models/",
+      "what": "LMCache paired with AMD Live Context Virtualization to serve more models on fewer GPUs; the company says it builds on AMD's strategic investment.",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "t14",
+      "type": "product",
+      "date": "2026-10-14",
+      "precision": "day",
+      "title": "Tensormesh Platform launches (self-managed KV-cache management on Kubernetes)",
+      "url": "https://tensormesh.ai/newsroom/tensormesh-platform-launch-llm-inference-kv-cache/",
+      "what": "Adds security, multi-tenancy, policy and observability over LMCache; quotes from Nebius (benchmarks) and SUSE; total funding stated as USD 28.5M.",
+      "sourceIds": [
+        "src9"
+      ]
+    },
+    {
+      "id": "t15",
+      "type": "product",
+      "date": "2026-11-23",
+      "precision": "day",
+      "title": "Benchmark with Momento: a shared Valkey tier as persistent context memory for coding-agent swarms",
+      "url": "https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/",
+      "what": "Keeps about 825 GB of agent KV state across idle gaps and worker moves; reports 85% lower median time to first token than prefix caching.",
+      "sourceIds": [
+        "src30"
+      ]
+    },
+    {
+      "id": "t16",
+      "type": "press",
+      "date": "2026-12-10",
+      "precision": "day",
+      "title": "Platform v1.1 and a Samsung Catalyst Fund investment announced, then the release withdrawn",
+      "url": "https://www.01net.it/tensormesh-expands-its-platform-with-enhanced-kv-cache-features-integrations-with-red-hat-openshift-suse-rancher-prime-and-datadog/",
+      "what": "The release added CXL and block-storage tiers, Red Hat OpenShift and SUSE certification and a Datadog integration, and named Samsung's fund as a new investor. Business Wire later carried a notice that it was issued in error, with no replacement.",
+      "sourceIds": [
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "id": "t17",
+      "type": "company_web",
+      "date": "2026-12-16",
+      "precision": "day",
+      "title": "CacheBlend white paper on agentic workloads",
+      "url": "https://tensormesh.ai/blog/cacheblend-measured-how-much-non-prefix-caching-speeds-up-agentic-workloads/",
+      "what": "Six open models and ten datasets: up to 3.65x faster first token than prefix caching at 98% of full-recompute accuracy, on agent compaction, sub-agents, reasoning stripping and agentic search.",
+      "sourceIds": [
+        "src28"
+      ]
+    },
+    {
+      "id": "t18",
+      "type": "company_web",
+      "date": "2026-12-22",
+      "precision": "day",
+      "title": "'Why KV Cache Needs Its Own Storage Tier'",
+      "url": "https://tensormesh.ai/blog/kv-cache-storage-tier/",
+      "what": "Lays out an L0 GPU / L1 fast memory (DRAM, GDS, RDMA, CXL) / L2 durable storage design and pitches storage vendors on letting Tensormesh handle layout, write policy and load-versus-recompute.",
+      "sourceIds": [
+        "src29"
+      ]
+    }
+  ],
+  "discovery": {
+    "source": "WebSearch",
+    "query": "KV cache startup seed round 2026",
+    "url": "https://blog.lmcache.ai/en/2026/06/02/a-new-chapter-for-lmcache-and-the-kv-cache-community/",
+    "signalType": "open-source + press",
+    "signalDate": "2025-10-23",
+    "precision": "day",
+    "note": "Surfaced by the p2-6 discovery pass from a news search and confirmed through NVIDIA Dynamo's KV-cache integrations page and vLLM's connector directory. The technical trail starts two years before the company: CacheGen (Oct 2023), CacheBlend (May 2024) and the LMCache repository (May 2024)."
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "field": "technology",
+      "statement": "LMCache is an Apache-2.0 KV-cache layer that moves KV cache out of GPU memory into CPU memory, local storage and remote stores, and shares it across queries and engines (vLLM and SGLang), including prefill-decode transfer between engines.",
+      "status": "verified",
+      "sourceIds": [
+        "src16",
+        "src17",
+        "src19"
+      ]
+    },
+    {
+      "id": "c2",
+      "field": "adoption",
+      "statement": "On 2026-12-24 the LMCache repository had about 12.7k stars, 2.3k forks, 492 contributors and 275 releases, with commits that day; it was created on 2024-05-28. These are adoption signals, not revenue.",
+      "status": "verified",
+      "sourceIds": [
+        "src17",
+        "src18"
+      ]
+    },
+    {
+      "id": "c3",
+      "field": "adoption",
+      "statement": "vLLM's main repository ships LMCache connectors (lmcache_connector and lmcache_mp_connector) among its KV-transfer connectors.",
+      "status": "verified",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "c4",
+      "field": "adoption and competition",
+      "statement": "NVIDIA's Dynamo docs list LMCache as a documented KV-cache provider next to FlexKV, Mooncake and NVIDIA's own KV Cache Runner, which Dynamo marks as recommended and whose blocks the router can see; Dynamo removed its KV block manager in v1.8 and names engine-native offload, LMCache or FlexKV as replacements. NVIDIA invests through NVentures, so this is investor-published. Dynamo v1.8's own overview page goes further: it tells users to migrate to engine-native offload or the KV Cache Runner, and its router drops events from LMCache's shared or remote pools, so NVIDIA's docs favor NVIDIA's component for the shared tier.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src15",
+        "src34"
+      ]
+    },
+    {
+      "id": "c5",
+      "field": "validation",
+      "statement": "Google Cloud engineers tested LMCache tiers on GKE (8x H100, Llama-3.3-70B): with caches larger than HBM and 50k to 100k-token shared prompts, adding CPU RAM and local SSD cut mean time to first token by 68 to 79% and raised input throughput by 179 to 264%; with caches that fit in HBM, extra tiers gave no gain.",
+      "status": "verified",
+      "sourceIds": [
+        "src24"
+      ]
+    },
+    {
+      "id": "c6",
+      "field": "commercial",
+      "statement": "Named external work: a Cohere benchmark of remote KV caching on CoreWeave object storage (co-authored, on the LMCache blog), Nebius praising P2P transfer and resiliency benchmarks, SUSE and Red Hat certifications, and a joint benchmark with Momento. No named paying customer, contract or revenue figure was found.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src25",
+        "src9",
+        "src10",
+        "src30"
+      ]
+    },
+    {
+      "id": "c7",
+      "field": "commercial",
+      "statement": "Red Hat's Ecosystem Catalog lists a generally available Tensormesh Platform operator bundle (v1.1) that manages LMCache engines and CacheBlend for vLLM and requires a Tensormesh Platform subscription, so a paid product exists.",
+      "status": "verified",
+      "sourceIds": [
+        "src31"
+      ]
+    },
+    {
+      "id": "c8",
+      "field": "product",
+      "statement": "Tensormesh sells a hosted, OpenAI-compatible inference service (GA May 2026) that bills cached input tokens at zero, with reserved deployments for enterprises, and says it worked with enterprise customers to harden it; customers are not named.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src4",
+        "src5"
+      ]
+    },
+    {
+      "id": "c9",
+      "field": "funding",
+      "statement": "Came out of stealth on 2025-10-23 with a USD 4.5M seed led by Laude Ventures, with angel money from Michael Franklin.",
+      "status": "verified",
+      "sourceIds": [
+        "src3"
+      ]
+    },
+    {
+      "id": "c10",
+      "field": "funding",
+      "statement": "Raised USD 20M on 2026-05-27 from AMD Ventures, CoreWeave, NVentures, Valley Capital Partners and Laude Ventures, reported as an extension of the seed round, bringing the total to USD 24.5M; no lead was named, and a Valley Capital Partners partner sits on the board.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src6",
+        "src7",
+        "src4"
+      ]
+    },
+    {
+      "id": "c11",
+      "field": "funding",
+      "statement": "The company states USD 28.5M raised (newsroom: as of Sept 2026). A 10 Dec 2026 release named Samsung Catalyst Fund as a new investor (amount not given), but Business Wire then carried a notice that the release was issued in error, and the SDxCentral and Dealroom stories on it now return 404. The USD 4M gap is not itemized anywhere, but the 14 Oct 2026 platform release already gave USD 28.5M, so it predates the withdrawn Samsung release.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src1",
+        "src9",
+        "src10",
+        "src11"
+      ]
+    },
+    {
+      "id": "c12",
+      "field": "filings",
+      "statement": "EDGAR full-text search for 'Tensormesh' returns one Form D: BCF-Tensormesh LLC, a Delaware venture fund vehicle based in Chicago, filed 2026-03-24, USD 1.5M sold to six investors from 2026-02-24. No Form D by Tensormesh, Inc. was found.",
+      "status": "verified",
+      "sourceIds": [
+        "src13",
+        "src14"
+      ]
+    },
+    {
+      "id": "c13",
+      "field": "neutrality",
+      "statement": "The strategic money is from two GPU makers (NVIDIA through NVentures, AMD Ventures) and a GPU cloud (CoreWeave), and the stated use of the USD 20M includes hardware-level integrations with AMD, NVIDIA and CoreWeave.",
+      "status": "verified",
+      "sourceIds": [
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "id": "c14",
+      "field": "neutrality",
+      "statement": "In July 2026 Tensormesh announced a collaboration built on AMD's Live Context Virtualization and MI355 GPUs, which the CEO described as building on AMD's strategic investment.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src12"
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "positioning",
+      "statement": "The company pitches the KV cache as an independent layer managed apart from inference engines, storage devices, accelerators and orchestrators, and says Tensormesh Platform works with any LLM, orchestrator and storage vendor. LMCache is a PyTorch Ecosystem project, which stays independently governed.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src8",
+        "src9",
+        "src26"
+      ]
+    },
+    {
+      "id": "c16",
+      "field": "agent fit",
+      "statement": "Company benchmarks target agent workloads: non-prefix reuse on agent compaction, sub-agents, reasoning stripping and agentic search (up to 3.65x faster first token at 98% of full-recompute accuracy), and a shared Valkey tier that keeps coding-agent swarms' KV state across idle gaps and worker moves (about 825 GB for 300 agents).",
+      "status": "company_reported",
+      "sourceIds": [
+        "src28",
+        "src30",
+        "src29"
+      ]
+    },
+    {
+      "id": "c17",
+      "field": "agent fit",
+      "statement": "Our reading: the independent and co-authored evidence covers shared-prompt and RAG reuse within and across requests (Google's GKE tests, Cohere's benchmark). Nothing outside the company shows KV state kept for agents across sessions or days in production, so the agent-memory fit rests on company benchmarks.",
+      "status": "inferred",
+      "sourceIds": [
+        "src24",
+        "src25",
+        "src3"
+      ]
+    },
+    {
+      "id": "c18",
+      "field": "technology origin",
+      "statement": "The core techniques come from Jiang's UChicago group: CacheGen (arXiv Oct 2023, SIGCOMM 2024) and CacheBlend (arXiv May 2024, EuroSys 2025 best paper), with Cheng and Du as co-authors.",
+      "status": "verified",
+      "sourceIds": [
+        "src20",
+        "src21",
+        "src22"
+      ]
+    },
+    {
+      "id": "c19",
+      "field": "team",
+      "statement": "Jiang is a UChicago computer science professor who leads the LMCache lab; TechCrunch says Cheng launched and maintains LMCache; Google Cloud names Du, Cheng and Jiayi Yao as Tensormesh collaborators; the LMCache paper lists its authors at Tensormesh Inc.",
+      "status": "verified",
+      "sourceIds": [
+        "src22",
+        "src3",
+        "src24",
+        "src19"
+      ]
+    },
+    {
+      "id": "c20",
+      "field": "team",
+      "statement": "The company adds former Red Hat leaders on the commercial side: a VP of Engineering who led Red Hat's field CTO organization, a chief product officer who built Red Hat's OpenStack telco business, and a go-to-market head who led sales at four acquired infrastructure startups. The CEO is still listed as an associate professor.",
+      "status": "company_reported",
+      "sourceIds": [
+        "src23"
+      ]
+    },
+    {
+      "id": "c21",
+      "field": "IP",
+      "statement": "Google Patents shows no patents or applications assigned to Tensormesh and none on KV caching assigned to the University of Chicago; the one founder patent found (US12401706B2, UChicago, Jiang and Cheng) covers loss-resilient video streaming. The core library is Apache-2.0.",
+      "status": "verified",
+      "sourceIds": [
+        "src32",
+        "src17"
+      ]
+    },
+    {
+      "id": "c22",
+      "field": "competition",
+      "statement": "vLLM also ships its own CPU offloading connectors and third-party KV tiers from Mooncake, NIXL, Tencent's FlexKV and AMD (MoRIIO/UMBP), so LMCache is one of several options inside the engine.",
+      "status": "verified",
+      "sourceIds": [
+        "src16"
+      ]
+    },
+    {
+      "id": "c23",
+      "field": "pivot",
+      "statement": "In September 2025 the company site pitched customised enterprise LLM serving; by 2026 it sells both a self-managed KV-cache platform and a hosted inference service, which competes with inference clouds.",
+      "status": "verified",
+      "sourceIds": [
+        "src27",
+        "src5"
+      ]
+    },
+    {
+      "id": "c24",
+      "field": "exposure",
+      "statement": "Both rounds were covered by TechCrunch, SiliconANGLE and many trade outlets, and the equity raised is above USD 20M.",
+      "status": "verified",
+      "sourceIds": [
+        "src3",
+        "src5",
+        "src6"
+      ]
+    },
+    {
+      "id": "c25",
+      "field": "timing",
+      "statement": "Our reading: the KV cache is becoming a separate tier. vLLM hosts many third-party KV connectors, Google's tests show the gain grows with context length, and an independent Microsoft Research study of Copilot traces shows agent sessions losing much of their KV cache across turns. NVIDIA's Dynamo removed its own block manager in v1.8 but steers users to engine-native offload or its own KV Cache Runner, not to pluggable third-party tiers.",
+      "status": "inferred",
+      "sourceIds": [
+        "src15",
+        "src16",
+        "src24",
+        "src33",
+        "src34"
+      ]
+    },
+    {
+      "id": "c26",
+      "field": "timing",
+      "statement": "Microsoft Research's study of June 2026 GitHub Copilot production traces (761M LLM calls) found KV cache hit rates of about 90% within a turn falling to about 55% across turns, with the cache largely lost after model switches or context compaction. Independent evidence of the agent-state bottleneck; not evidence that Tensormesh solves it.",
+      "status": "verified",
+      "sourceIds": [
+        "src33"
+      ]
+    }
+  ],
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "reason": ""
+  },
+  "assessment": {
+    "ratings": {
+      "thesis": {
+        "rating": 3,
+        "claimIds": [
+          "c1",
+          "c3",
+          "c4",
+          "c15",
+          "c16",
+          "c17"
+        ],
+        "why": "Strong match to offload, tiering, cross-server sharing and load-versus-recompute; not 4 because agent state across sessions is shown only in company benchmarks and the strategic cap table tests the neutrality Primary asks for."
+      },
+      "moat": {
+        "rating": 2,
+        "claimIds": [
+          "c2",
+          "c4",
+          "c18",
+          "c21",
+          "c22"
+        ],
+        "why": "Credible, widely adopted approach from award-winning research, but the core is Apache-2.0, no patents were found, and both vLLM and NVIDIA ship their own KV tiers; protection rests on maintainer position and know-how."
+      },
+      "founder": {
+        "rating": 3,
+        "claimIds": [
+          "c18",
+          "c19",
+          "c20"
+        ],
+        "why": "The founders wrote the field's key papers and shipped its main open-source layer; not 4 because the CEO still holds a faculty post and the commercial leaders' records are company-reported."
+      },
+      "commercial": {
+        "rating": 2,
+        "claimIds": [
+          "c5",
+          "c6",
+          "c7",
+          "c8"
+        ],
+        "why": "Independent evaluation by Google Cloud and named benchmarks with Cohere and Nebius, and a paid product listed by Red Hat; no named paying customer or revenue."
+      },
+      "timing": {
+        "rating": 4,
+        "claimIds": [
+          "c25",
+          "c26",
+          "c5"
+        ],
+        "why": "Independent evidence of an urgent bottleneck (Microsoft Research's Copilot traces show agent sessions losing much of their KV cache between turns) and an adoption path through vLLM's open connector directory and Red Hat's catalog."
+      },
+      "novelty": {
+        "rating": 1,
+        "claimIds": [
+          "c24",
+          "c10",
+          "c11"
+        ],
+        "why": "Widely announced, and a seed above USD 20M caps novelty at 1 under the protocol."
+      }
+    },
+    "whyNow": "Its paid platform went generally available in Red Hat's catalog in late 2026, and a July 2026 Microsoft Research study of GitHub Copilot traffic found agent sessions losing much of their cached state between turns, the problem LMCache's shared tier is built for.",
+    "pitch": "Tensormesh is the UChicago team behind LMCache, the most widely used open-source KV-cache layer, which plugs into vLLM, SGLang and NVIDIA Dynamo and moves, shares and reuses model state across GPU, CPU, CXL and storage tiers. It is the closest US company to an engine-neutral memory tier for agents, but with USD 24.5M of announced, mostly strategic seed money (the company reports USD 28.5M in total) the questions are price and neutrality, not discovery.",
+    "countercase": "A shared agent-state tier only pays off if the router sends each request to where the state lives, and in Dynamo, the stack of its most important investor, the router sees NVIDIA's own KV Cache Runner but ignores LMCache's shared tier, while vLLM ships native offload. If the engines absorb tiering, Tensormesh is left selling management features on top of a free Apache-licensed library, at a valuation already set by strategic money.",
+    "diligenceQuestions": [
+      "Was the USD 20M extension priced and at what valuation, do NVIDIA, AMD, CoreWeave or Samsung hold board seats, rights of first refusal or exclusivity, and why was the 10 Dec 2026 Samsung release withdrawn?",
+      "Who pays today: how much revenue comes from Platform subscriptions versus the hosted inference service, and have Cohere, Nebius or any neocloud moved from benchmark to contract?",
+      "Which customers keep KV state for agents across sessions or days, at what hit rates and storage sizes, and what happens to your position when Dynamo's KV Cache Runner or vLLM's native offload becomes the default?"
+    ],
+    "killCriteria": [
+      "A strategic investor holds exclusivity, a right of first refusal or control rights that would keep the layer from being neutral across accelerators and clouds.",
+      "No paying Platform customer outside the investors' own ecosystems.",
+      "The seed extension was priced at a valuation that leaves little room for the next round.",
+      "The engines' own tiers (Dynamo KV Cache Runner, vLLM offload, SGLang HiCache) displace LMCache as the default connector."
+    ],
+    "competitors": [
+      "NVIDIA Dynamo KV Cache Runner (KVCR)",
+      "vLLM native CPU offloading",
+      "SGLang HiCache with Mooncake",
+      "Tencent FlexKV",
+      "WEKA Augmented Memory Grid",
+      "VAST Data",
+      "MinIO MemKV",
+      "Lightbits Inferra",
+      "Inferact and RadixArk (engine companies)"
+    ]
+  },
+  "sources": [
+    {
+      "id": "src1",
+      "url": "https://tensormesh.ai/newsroom/",
+      "title": "Newsroom: Tensormesh in the news (company facts: HQ Foster City, USD 28.5M, Sept 2026)",
+      "publisher": "Tensormesh",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src2",
+      "url": "https://tensormesh.ai/newsroom/emerges-from-stealth/",
+      "title": "Tensormesh Emerges From Stealth to Slash AI Inference Costs and Latency by up to 10x",
+      "publisher": "Tensormesh",
+      "publishedAt": "2025-10-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src3",
+      "url": "https://techcrunch.com/2025/10/23/tensormesh-raises-4-5m-to-squeeze-more-inference-out-of-ai-server-loads/",
+      "title": "Tensormesh raises $4.5M to squeeze more inference out of AI server loads",
+      "publisher": "TechCrunch",
+      "publishedAt": "2025-10-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src4",
+      "url": "https://tensormesh.ai/newsroom/tensormesh-raises-20m/",
+      "title": "Tensormesh Raises $20M from Investors Including AMD Ventures, CoreWeave, NVentures, Launches Tensormesh Inference",
+      "publisher": "Tensormesh",
+      "publishedAt": "2026-05-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src5",
+      "url": "https://siliconangle.com/2026/05/27/tensormesh-taps-nvidia-amd-coreweave-funding-fix-llm-memory-problems/",
+      "title": "Tensormesh taps Nvidia, AMD and CoreWeave for funding to fix AI model memory problems",
+      "publisher": "SiliconANGLE",
+      "publishedAt": "2026-05-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": true
+    },
+    {
+      "id": "src6",
+      "url": "https://www.citybiz.co/article/851686/tensormesh-raises-20m-to-commercialize-kv-caching-infrastructure-for-enterprise-ai-inference/",
+      "title": "Tensormesh Raises $20M to Commercialize KV Caching Infrastructure for Enterprise AI Inference",
+      "publisher": "citybiz",
+      "publishedAt": "2026-05-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "press",
+      "independent": false
+    },
+    {
+      "id": "src7",
+      "url": "https://www.thesaasnews.com/news/tensormesh-raises-20m-seed-extension/",
+      "title": "Tensormesh Raises $20M Seed Extension",
+      "publisher": "The SaaS News",
+      "publishedAt": "2026-05-27",
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": false
+    },
+    {
+      "id": "src8",
+      "url": "https://blog.lmcache.ai/en/2026/06/02/a-new-chapter-for-lmcache-and-the-kv-cache-community/",
+      "title": "A New Chapter for LMCache and the KV Cache Community (by Junchen Jiang)",
+      "publisher": "LMCache Blog",
+      "publishedAt": "2026-06-02",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src9",
+      "url": "https://tensormesh.ai/newsroom/tensormesh-platform-launch-llm-inference-kv-cache/",
+      "title": "Tensormesh Launches Tensormesh Platform to Cut LLM Inference Costs by Reusing KV Cache at Enterprise Scale",
+      "publisher": "Tensormesh",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src10",
+      "url": "https://www.01net.it/tensormesh-expands-its-platform-with-enhanced-kv-cache-features-integrations-with-red-hat-openshift-suse-rancher-prime-and-datadog/",
+      "title": "Tensormesh Expands its Platform with Enhanced KV Cache Features, Integrations with Red Hat OpenShift, SUSE Rancher Prime, and Datadog (Business Wire release, later withdrawn)",
+      "publisher": "Business Wire via 01net",
+      "publishedAt": "2026-12-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src11",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-10-tensormesh-expands-its-platform-with-enhanced-kv-cache-features-integrations-with-red-hat-openshift-suse-rancher-prime-and-datadog",
+      "title": "KILL notice: Tensormesh requests that its 10 Dec 2026 release be killed as issued in error",
+      "publisher": "Business Wire via FinancialContent",
+      "publishedAt": "2026-12-10",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src12",
+      "url": "https://tensormesh.ai/newsroom/fewer-gpus-more-models/",
+      "title": "Tensormesh and AMD Collaborate to Empower Fewer GPUs to Serve More Models",
+      "publisher": "Tensormesh",
+      "publishedAt": "2026-07-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src13",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Tensormesh%22",
+      "title": "EDGAR full-text search: \"Tensormesh\" (one hit, Form D, BCF-Tensormesh LLC)",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "government",
+      "independent": true
+    },
+    {
+      "id": "src14",
+      "url": "https://www.sec.gov/Archives/edgar/data/2123758/000212375826000001/xslFormDX01/primary_doc.xml",
+      "title": "Form D: BCF-Tensormesh LLC",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "publishedAt": "2026-03-24",
+      "retrievedAt": "2026-12-24",
+      "kind": "registry",
+      "independent": true
+    },
+    {
+      "id": "src15",
+      "url": "https://docs.nvidia.com/dynamo/kv-offload/integrations.md",
+      "title": "NVIDIA Dynamo docs: KV Cache Integrations (v1.8.0)",
+      "publisher": "NVIDIA",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src16",
+      "url": "https://github.com/vllm-project/vllm/tree/main/vllm/distributed/kv_transfer/kv_connector/v1",
+      "title": "vLLM KV connector directory (v1)",
+      "publisher": "vLLM project (GitHub)",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src17",
+      "url": "https://github.com/LMCache/LMCache",
+      "title": "LMCache repository",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src18",
+      "url": "https://api.github.com/repos/LMCache/LMCache",
+      "title": "LMCache repository metadata (created 2024-05-28)",
+      "publisher": "GitHub",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "database",
+      "independent": true
+    },
+    {
+      "id": "src19",
+      "url": "https://arxiv.org/abs/2510.09665",
+      "title": "LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference",
+      "publisher": "arXiv",
+      "publishedAt": "2025-10-08",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": false
+    },
+    {
+      "id": "src20",
+      "url": "https://arxiv.org/abs/2310.07240",
+      "title": "CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving (SIGCOMM'24)",
+      "publisher": "arXiv",
+      "publishedAt": "2023-10-11",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src21",
+      "url": "https://arxiv.org/abs/2405.16444",
+      "title": "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion",
+      "publisher": "arXiv",
+      "publishedAt": "2024-05-26",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src22",
+      "url": "https://cs.uchicago.edu/news/cacheblend-university-of-chicagos-game-changer-in-ai-speed-and-precision",
+      "title": "UChicago Students Received ACM EuroSys Best Paper for CacheBlend",
+      "publisher": "University of Chicago, Department of Computer Science",
+      "publishedAt": "2025-05-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "university",
+      "independent": true
+    },
+    {
+      "id": "src23",
+      "url": "https://tensormesh.ai/about/",
+      "title": "About Tensormesh: the team behind LMCache",
+      "publisher": "Tensormesh",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src24",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/boosting-llm-performance-with-tiered-kv-cache-on-google-kubernetes-engine",
+      "title": "Boosting LLM Performance with Tiered KV Cache on Google Kubernetes Engine",
+      "publisher": "Google Cloud Blog",
+      "publishedAt": "2025-11-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src25",
+      "url": "https://blog.lmcache.ai/en/2025/10/29/breaking-the-memory-barrier-how-lmcache-and-coreweave-power-efficient-llm-inference-for-cohere/",
+      "title": "Breaking the Memory Barrier: How LMCache and CoreWeave Power Efficient LLM Inference for Cohere",
+      "publisher": "LMCache Blog (Cohere, CoreWeave and Tensormesh authors)",
+      "publishedAt": "2025-10-29",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src26",
+      "url": "https://pytorch.org/blog/lmcache-joins-pytorch-ecosystem/",
+      "title": "LMCache Joins the PyTorch Ecosystem (by Nick Barcet, LMCache)",
+      "publisher": "PyTorch Foundation blog",
+      "publishedAt": "2025-10-30",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": false
+    },
+    {
+      "id": "src27",
+      "url": "https://web.archive.org/web/20250913211503/https://tensormesh.ai/",
+      "title": "tensormesh.ai, Wayback Machine capture of 2025-09-13 (first capture 2025-03-16, HTTP 403)",
+      "publisher": "Internet Archive",
+      "publishedAt": "2025-09-13",
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src28",
+      "url": "https://tensormesh.ai/blog/cacheblend-measured-how-much-non-prefix-caching-speeds-up-agentic-workloads/",
+      "title": "CacheBlend, measured: how much non-prefix caching speeds up agentic workloads",
+      "publisher": "Tensormesh",
+      "publishedAt": "2026-12-16",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src29",
+      "url": "https://tensormesh.ai/blog/kv-cache-storage-tier/",
+      "title": "Why KV Cache Needs Its Own Storage Tier",
+      "publisher": "Tensormesh",
+      "publishedAt": "2026-12-22",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src30",
+      "url": "https://tensormesh.ai/blog/cacheblend-valkey-agent-swarms/",
+      "title": "Tensormesh Platform + Valkey: Faster, cheaper inference for agent swarms (Momento with Tensormesh)",
+      "publisher": "Tensormesh",
+      "publishedAt": "2026-11-23",
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    },
+    {
+      "id": "src31",
+      "url": "https://catalog.redhat.com/en/software/containers/tensormesh/tensormesh-platform-bundle/6ae0fe9d32bc90e6b50d4bab",
+      "title": "tensormesh-platform operator bundle, Red Hat Ecosystem Catalog",
+      "publisher": "Red Hat",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "other",
+      "independent": true
+    },
+    {
+      "id": "src32",
+      "url": "https://patents.google.com/?assignee=Tensormesh",
+      "title": "Google Patents searches: assignee Tensormesh (no results); inventor Junchen Jiang and Yihua Cheng since 2022 (US12401706B2 only); KV cache with assignee University of Chicago (no results)",
+      "publisher": "Google Patents",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "patent",
+      "independent": true
+    },
+    {
+      "id": "src33",
+      "url": "https://www.microsoft.com/en-us/research/publication/agentic-coding-in-the-wild-characterizing-github-copilot-at-production-scale/",
+      "title": "Agentic coding in the wild: characterizing GitHub Copilot at production scale",
+      "publisher": "Microsoft Research",
+      "publishedAt": "2026-07",
+      "retrievedAt": "2026-12-24",
+      "kind": "academic",
+      "independent": true
+    },
+    {
+      "id": "src34",
+      "url": "https://docs.nvidia.com/dynamo/latest/kv-offload.md",
+      "title": "Dynamo KV cache management overview (v1.8)",
+      "publisher": "NVIDIA",
+      "publishedAt": null,
+      "retrievedAt": "2026-12-24",
+      "kind": "company",
+      "independent": false
+    }
+  ],
+  "confidence": "medium",
+  "researchNotes": "Gate on stage: two announced equity rounds, USD 4.5M seed led by Laude (2025-10-23) and USD 20M described as a seed extension with no lead (2026-05-27); total stated as USD 24.5M in May and USD 28.5M from Sept 2026. The USD 4M difference is not itemized; Samsung Catalyst Fund was named only in a 10 Dec 2026 Business Wire release that Business Wire then marked as killed ('issued in error', no replacement), and the SDxCentral and Dealroom stories on it now 404 and are not in the Wayback Machine. The company's own newsroom does not list that release. One aggregator (wisevoter) says USD 20M came from Samsung; that conflicts with every other source and was not used. Whether the extension was priced is unknown; Axios Pro's piece is paywalled and HPCwire's copy of the release sits behind a bot check. EDGAR shows no Form D by Tensormesh, Inc.; the only hit is BCF-Tensormesh LLC, an investor SPV (USD 1.5M, first sale 2026-02-24). Incorporation state not confirmed: OpenCorporates and California bizfile were behind bot checks. HQ is Foster City per the company; press releases are datelined San Francisco. Founded 2025 per the June 2026 LMCache post ('founded a year ago'); the domain was first archived in March 2025. Founder bios beyond paper authorship and the UChicago news item are company-reported; whether the CEO is on leave from UChicago is not public. Patent searches found nothing on KV caching, but applications filed after mid-2025 would not yet be published. NVIDIA (Dynamo docs), AMD and CoreWeave are investors, so their statements were treated as investor-reported. Primary check: no link found ('\"Tensormesh\" \"Primary Venture Partners\"' search; not in themes.json exclusions or the Compute 100 list). Reconciled 2026-12-24 with the blind verification (verdict: corrections). Applied: c25 and whyNow no longer say Dynamo moved to pluggable providers (v1.8 steers to engine-native offload or NVIDIA's KV Cache Runner, and its router ignores LMCache's shared tier); whyNow no longer rests on the withdrawn 10 Dec release; src6 and src7 marked not independent (release rewrites); the USD 4M gap predates the Samsung release. Rating differences (all within one point): timing raised to 4 on the independent Microsoft Research study, which meets the anchor; thesis kept at 3 (blind 4) because agent state across sessions is still shown only in company benchmarks; founder kept at 3 (blind 4) because the commercial leaders' records are company-reported.",
+  "reviewStatus": "reviewed"
+}

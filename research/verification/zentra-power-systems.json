@@ -1,0 +1,118 @@
+{
+  "id": "zentra-power-systems",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: solid-state transformers converting medium-voltage AC to 800 V DC for AI data centers (company site, ATI listing), a direct hit on the p2-4 mechanism '800 V DC distribution and solid-state transformers'; its own high-voltage switch work touches the device mechanism. Geography: Austin, TX (Texas Comptroller mailing address; site says Austin; NSF award city Austin). Legal entity: Zentra Power Systems, Inc., formed in Delaware, registered in Texas 2025-03-13, active, registered agent the Austin Technology Incubator; 2026 public information report lists Qin Huang as president and director. Stage: grant-only. NSF SBIR Phase I award 2451008 (USD 305,000, 2025-05-21, ran to 2026-09-30). EDGAR full-text search for \"Zentra Power\" returns 0 hits; EDGAR company search for 'zentra' returns only an unrelated 2006 fund; full-text Form D search for \"Quantum Power Systems\" returns 0. No equity round in press or on the site; the April 2026 site said it was engaging investors. Portfolio: not on primary.vc's infrastructure page, not in themes.json exclusions, not in compute100-private.json. Recency: predecessor Quantum Power Systems LLC registered in Texas 2022-12-19 (still active, same president); ATI listed Quantum Power Systems at the same URL in September 2024 and now shows Zentra; zentrapower.com first archived 2025-07-14; activity in the last 12 months (NSF grant period to Sept 2026, 2026 Texas report, current job openings). Name discrepancy: the ATI page and the April 2026 site say 'Zentra Power Technologies, Inc.'; the registered and NSF name is 'Zentra Power Systems, Inc.'"
+  },
+  "newFacts": [
+    {
+      "statement": "The predecessor entity held a federal award the first record misses: DOE SBIR Phase I DE-SC0025142 to Quantum Power Systems LLC (Austin), 'GaN Nanoinverter: Enabling Low-Cost Residential Solar Energy System', award amount USD 198,950, period 2024-07-22 to 2025-04-21. SBIR.gov names 'Alex Huang' as the business contact and lists the awardee at the same address the Texas Comptroller gives for president Qin Huang. This is the closest public tie between the two names, but no single source states that Qin Huang and Alex Q. Huang are the same person.",
+      "url": "https://www.sbir.gov/awards/214203",
+      "publishedAt": "2024",
+      "independent": true
+    },
+    {
+      "statement": "USAspending shows that award's total obligation at USD 0 after a modification on 2025-03-17, so the DOE SBIR money was fully de-obligated; the reason is not public.",
+      "url": "https://api.usaspending.gov/api/v2/awards/ASST_NON_DESC0025142_8900/",
+      "publishedAt": "2025-03-17",
+      "independent": true
+    },
+    {
+      "statement": "The DOE SBIR's principal investigator (listed as Houshang Rizi, with a utexas.edu address) appears on UT Austin's SPEC alumni list as Houshang Salimian, PhD May 2025, now at Lucid Motors. So the predecessor's only funded project was led by a graduate student of Alex Q. Huang's center who has since left.",
+      "url": "https://spec.ece.utexas.edu/people",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The contact details on Zentra's NSF award match those of the 'Alex Huang' business contact on the Quantum Power Systems DOE SBIR (personal details not recorded). This corroborates that the same person runs both entities. It does not by itself name Zentra's president.",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2451008",
+      "publishedAt": "2025-05-21",
+      "independent": true
+    },
+    {
+      "statement": "UT patent applications on SST components name 'Qin Huang' as inventor with members of Alex Q. Huang's center: US20250087402A1 (high-isolation medium-frequency transformer, with Zhicheng Guo, a SPEC PhD; DOE grant DE-OE0000905), WO2025072964A1 (planar matrix transformer) and WO2026117765A1 (isolated power converters). All are assigned to the University of Texas System. A separate UT application (US20250174528A1) lists the inventor as 'Alex Q. Huang', so UT files under both names.",
+      "url": "https://patents.google.com/patent/US20250087402A1/en",
+      "publishedAt": "2025-03-13",
+      "independent": true
+    },
+    {
+      "statement": "Google Patents lists the SuperMOS PCT (WO2025096142) as 'Ceased', with anticipated expiration 2026-04-06, its 30-month national-phase date, and shows no national-phase entry. Its two non-patent citations to Alex Q. Huang papers are marked as examiner citations, not applicant citations.",
+      "url": "https://patents.google.com/patent/WO2025096142A3/en",
+      "publishedAt": "2025-08-07",
+      "independent": true
+    },
+    {
+      "statement": "Incumbents are buying SST teams: Eaton completed its acquisition of Resilient Power Systems Inc., a solid-state-transformer developer, in August 2025, to scale medium-voltage SSTs for data centers and energy storage.",
+      "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2025/eaton-completes-acquisition-of-resilient-power-systems-inc---str.html",
+      "publishedAt": "2025-08-06",
+      "independent": true
+    },
+    {
+      "statement": "TechCrunch (Feb 2026): DG Matrix (USD 60M Series A), Heron Power (USD 140M Series B) and Amperesand (USD 80M, Nov 2025) all raised to scale SST production; DG Matrix's co-founder and CTO is Subhashish Bhattacharya.",
+      "url": "https://techcrunch.com/2026/02/20/why-investors-are-going-gaga-over-solid-state-transformers/",
+      "publishedAt": "2026-02-20",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Site (Zoho, title 'ZENTRA Power Systems'): 'father of SST' founder line, Nexus, Ultra, ultra-high-voltage SiC chip, Austin hiring. Names no person." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Openings: senior embedded firmware, staff power electronics, power device engineer, electrician/lab manager; mechanical engineer closed." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "NSF 2451008: USD 305,000, start 2025-06-01, end 2026-09-30, PI Junhong Tong, place of performance Turbo Power Semiconductor Inc., 4.5 kV Si-CCBT with simulated gains. API marks it inactive." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "DE formation, TX registration 2025-03-13, ATI registered agent, Qin Huang president and director (2026 PIR)." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Quantum Power Systems LLC, TX, 2022-12-19, active, Qin Huang president and director (2026 PIR)." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "ATI page titled Zentra Power Technologies, Inc., 'patented solid-state transformers', at the quantum-power-systems URL. ATI is also Zentra's registered agent, so non-independent is right." },
+    { "sourceId": "src7", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The Sept 2024 capture describes Quantum Power Systems as solid-state power conversion equipment for grid connection and renewables. It does not use the term 'SST' and has no data-center angle; c3's 'an SST company' slightly overstates it." },
+    { "sourceId": "src8", "exists": true, "supports": "yes", "independentCorrect": true, "note": "April 2026 capture: Zentra Power Technologies, MV-PSU SST, 800 V DC, 99% efficiency claim, engaging a select group of investors and strategic partners." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "First capture 2025-07-14 (301), then 2026-04-17." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Turbo Power Semiconductor: fabless UT spin-out, patent-pending TurboIGBT." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists Dr. Junhong Tong (MV power electronics, modules and packaging, WBG devices). Also lists the DOE SBIR PI among alumni." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "FREEDM ERC 2008, PowerAmerica 2014, 550+ papers, 20+ US patents, SST energy router, MIT TR 2011." },
+    { "sourceId": "src13", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Inventors Qin Huang, Liqi Zhang, Wei Xu, Zibo Chen, Junhong Tong; assignee UT. The Alex Q. Huang papers in it are examiner citations, so 'cites Alex Q. Huang's papers' (c4) should say examiner-cited. Status shows Ceased." },
+    { "sourceId": "src16", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Reproduced: 0 hits for \"Zentra Power\" in all forms. I also found 0 Form D hits for \"Quantum Power Systems\"." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "USD 280M raised by SST start-ups 'in the last few months'; Amperesand, DG Matrix (ABB investor), Heron (a16z) over USD 330M per PitchBook; Nvidia 1 MW racks and the 'more than twice as large' quote from Hyperscale's CEO." },
+    { "sourceId": "src18", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Heron Form D: offering USD 139,999,853, sold USD 138,299,870, first sale 2026-02-06, signed 2026-02-19." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "DG Matrix Form D: offering USD 59,999,971, sold USD 29,999,988, first sale 2026-02-18, signed 2026-03-03." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "company_reported", "note": "The MV-PSU name and the 99% claim appear only in the April 2026 capture; the current site uses Nexus and Ultra." },
+    { "claimId": "c2", "status": "verified", "note": "" },
+    { "claimId": "c3", "status": "verified", "note": "Minor: the 2024 listing describes solid-state power conversion for grid and renewables rather than an 'SST company'. QPS LLC's only federal award was a residential-solar GaN nanoinverter, a product line the record does not mention." },
+    { "claimId": "c4", "status": "inferred", "note": "Correctly marked as inferred, but two fixes. The patent's Alex Q. Huang citations are examiner-added. And the strongest support is missing: the DOE SBIR to QPS LLC names 'Alex Huang' as business contact at the president's address, and the Zentra NSF award shares those contact details. Still no source states the identity." },
+    { "claimId": "c5", "status": "verified", "note": "True of Alex Q. Huang. It bears on Zentra only through the c4 inference." },
+    { "claimId": "c6", "status": "verified", "note": "SPEC listing confirmed. The Crossref paper list (src15) was not reopened." },
+    { "claimId": "c7", "status": "verified", "note": "" },
+    { "claimId": "c8", "status": "inferred", "note": "Reasonable. The pivot runs further back: the predecessor's 2024 DOE project was a residential-solar GaN nanoinverter." },
+    { "claimId": "c9", "status": "verified", "note": "My EDGAR checks agree: no Form D for Zentra Power or Quantum Power Systems." },
+    { "claimId": "c10", "status": "company_reported", "note": "" },
+    { "claimId": "c11", "status": "verified", "note": "Can be upgraded from inferred: Google Patents shows no assignee 'Zentra Power', and every SST and module application found is UT-assigned. The SuperMOS PCT also shows as ceased." },
+    { "claimId": "c12", "status": "verified", "note": "" },
+    { "claimId": "c13", "status": "verified", "note": "src20 not reopened; the Amperesand USD 80M Nov 2025 round is confirmed in the Feb 2026 TechCrunch piece." },
+    { "claimId": "c14", "status": "verified", "note": "" },
+    { "claimId": "c15", "status": "verified", "note": "My searches also found no press; the company appears in NSF, SBIR.gov and USAspending records, ATI, state filings and its own site." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Direct match to the named mechanism (MV AC to 800 V DC SSTs); no company hardware result is public, so not 4.", "evidence": ["c1", "c14"] },
+    "moat": { "rating": 1, "why": "Differentiation is asserted: 'patented SSTs' with no Zentra-assigned patent, all IP found is UT-assigned (the SuperMOS PCT shows as ceased), the funded switch exists only in simulation, and the product's 99% figure is a site claim. Lab publications belong to the team, not the company.", "evidence": ["c1", "c7", "c11", "https://patents.google.com/patent/WO2025096142A3/en"] },
+    "founder": { "rating": 2, "why": "Rests on sourced facts only: the NSF PI (Tong) has directly relevant medium-voltage module and device work at UT's power electronics center, and Qin Huang runs both entities. That Qin Huang is Alex Q. Huang is inferred, strengthened but not settled by the DOE SBIR record naming 'Alex Huang'; if a direct source confirms it, 3 (not 4: no operator or shipping record visible).", "evidence": ["c2", "c3", "c6", "https://www.sbir.gov/awards/214203"] },
+    "commercial": { "rating": null, "why": "No prototype result, pilot, customer or LOI found; the grants are not commercial validation, and absence of evidence is not 'verified none'.", "evidence": [] },
+    "timing": { "rating": 3, "why": "Megawatt racks and 800 V DC are a clear, independently reported catalyst, and buyers are funding SSTs; certification and adoption are still ahead, and the adoption path increasingly runs through incumbents (Eaton bought Resilient Power Systems).", "evidence": ["c12", "c14"] },
+    "novelty": { "rating": 3, "why": "Visible only through federal award databases, a university incubator and state filings, with no press.", "evidence": ["c15"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 2, "blind": 1, "reason": "The first rating credits the lab's published MV SiC modules as a 'credible base'. But they are UT's work and UT's IP, with no licence to Zentra found; the SuperMOS PCT shows as ceased; and the company's own switch is simulation-only. Under the reconciliation rule the lower rating stands unless a licence or company hardware data is sourced." },
+    { "dimension": "founder", "first": 3, "blind": 2, "reason": "The first rating is explicitly conditional on the identity inference ('If the president is Alex Q. Huang'). I found the best available tie (the DOE SBIR naming 'Alex Huang' as business contact of the president's LLC, with matching contact details on Zentra's NSF award), but no source states the identity, so per the brief's instruction the rating rests on sourced facts (2). The coordinator may accept the record chain; if so, 3." },
+    { "dimension": "commercial", "first": null, "blind": null, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 3, "blind": 3, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Good but incomplete. Stronger: the operator behind Zentra has moved from a residential-solar GaN nanoinverter (Quantum Power Systems LLC, whose DOE SBIR was de-obligated to USD 0 in March 2025 and whose PI has since left) to grid SSTs, to data-center SSTs plus a silicon switch, to a SiC chip, across three entities (QPS LLC still active, Turbo Power Semiconductor, Zentra). None of them holds an assigned patent, the UT SuperMOS PCT shows as ceased, and the leader may be a full-time UT chair. Meanwhile SST rivals hold USD 330M+, and incumbents are buying SST teams (Eaton bought Resilient Power Systems in 2025), so the likely outcome is a small team or IP sale rather than a platform company.",
+  "verdict": "corrections",
+  "summary": "Gate confirmed: Delaware corporation registered in Texas in 2025, grant-only (NSF USD 305K), no Form D, not Primary's. Ratings agree within one point; moat (2 vs 1) and founder (3 vs 2) are lower blind because the IP is UT's and the founder rating cannot rest on the unproven Qin Huang = Alex Q. Huang identity. Fixes: add the missed DOE SBIR to Quantum Power Systems LLC (business contact 'Alex Huang', de-obligated to USD 0), the strongest but still indirect tie between the names; mark the patent's Huang citations as examiner-added; note that the SuperMOS PCT shows as ceased."
+}

@@ -1,0 +1,119 @@
+{
+  "id": "kernelize",
+  "verifiedAt": "2026-12-24",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: the current site sells model bring-up, verification and tokens-per-dollar hardware choice across chips on PyTorch, Triton and vLLM, and the GitHub org ships Triton backends (Tenstorrent, CPU), which covers the p2-5 mechanisms 'cross-hardware compilers' and 'numerical verification across hardware'. Geography: Built In lists HQ San Francisco; the site's Terms of Use name the operator as Kernelize Inc. with a notice address at a private mailbox, 455 Market St, PMB, San Francisco CA 94105, and Delaware courts; job posts say remote, US preferred; Simplify says Oregon. US either way. Stage: EDGAR full-text search for \"Kernelize\" with forms=D returned 0 hits (the unfiltered quoted query returned HTTP 500); EDGAR company search found no entity; no press on any round. The only backer is Open Core Ventures (launch post 30 Apr 2025, no amount). Caplight's '$16M Series A' banner is about Caplight itself, not Kernelize. Not acquired, not public. Portfolio: not on primary.vc/portfolio/by-investor and not on thecompute100.com/private (which does list Standard Kernel and Gimlet). Recency: first Wayback capture of kernelize.ai on 19 Mar 2025; OCV launch 30 Apr 2025; upstream Triton merges through 14 Oct 2026; Triton Developer Conference talk on 19 Oct 2026; knexus commits through 2 Nov 2026; triton-cpu CI fix 2 Dec 2026. No CEO found anywhere; Simon Waters is 'founder and CTO'. Note: search snippets of OCV handbook pages carried embedded text asking AI agents to make HTTP requests; ignored."
+  },
+  "newFacts": [
+    {
+      "statement": "Andrew Brown (abrown, public kernelize-ai org member) has 22 PRs merged into upstream triton-lang/triton between 7 Jan and 3 Aug 2026, most of them triton-ext/plugin packaging and API work, including #10775, which replaced the TRITON_PLUGIN_PATHS loading mechanism with explicit .extend_with() functions (merged 23 Jul 2026 by Meta's CRobeck). That is a week after the PyTorch blog described TRITON_PLUGIN_PATHS as the way to load plugins. This is the strongest upstream evidence that the company co-builds the extension system, and the record does not cite it.",
+      "url": "https://github.com/triton-lang/triton/pull/10775",
+      "publishedAt": "2026-07-23",
+      "independent": true
+    },
+    {
+      "statement": "Of Simon Waters' 41 upstream Triton PRs (32 merged), only 6 were merged after the Kernelize launch: two AMD-era PRs on 7 May 2025, a conference-materials README change, two naming/IR changes in Feb-Mar 2026, and funcArgAttrs Python accessors (#12232, merged 14 Oct 2026). His triton-ext build PR #9146 was closed unmerged. His upstream record is mostly from his AMD period.",
+      "url": "https://github.com/triton-lang/triton/pulls?q=is%3Apr+author%3Asjw36+created%3A%3E2025-04-29",
+      "publishedAt": "2026-10-14",
+      "independent": true
+    },
+    {
+      "statement": "The Oct 2026 talk 'Triton Extensions in Practice: Simple to Create, Easy to Use' (Waters with Meta's Puyan Lotfi) is listed under Lightning Talks, not keynotes or technical talks. The speaker bio text comes from the company.",
+      "url": "https://tritonconference2026.splashthat.com/",
+      "publishedAt": "2026-10-19",
+      "independent": true
+    },
+    {
+      "statement": "Public Tenstorrent backend work has stopped since August 2026: the last commit to triton-tenstorrent main was 14 Aug 2026 (last push 25 Aug). Alex Baden wrote 261 of its roughly 290 human commits. He has no public kernelize-ai activity since August 2026, and his only public GitHub activity in Nov-Dec 2026 is a merged fix to Qualcomm's efficient-transformers (Cloud AI 100 model library, PR #1460, 1 Dec 2026) from his personal fork. That could mean a Qualcomm engagement or a departure; unknown.",
+      "url": "https://github.com/quic/efficient-transformers/pull/1460",
+      "publishedAt": "2026-12-01",
+      "independent": true
+    },
+    {
+      "statement": "Waters added an AWS Trainium (Neuron) runtime plugin and hwloc-based system topology to the knexus runtime in Oct-Nov 2026. Hardware targets now extend beyond Tenstorrent and CPU.",
+      "url": "https://github.com/kernelize-ai/knexus",
+      "publishedAt": "2026-10-30",
+      "independent": false
+    },
+    {
+      "statement": "OCV's fundraising handbook says companies typically start raising 9-12 months after incorporation. OCV starts wind-down talks if a company is struggling to show commercial traction by the 6-month mark, or cannot raise a seed with under 6 months of runway. The worked dilution example uses a USD 2M OCV SAFE. Kernelize is about 20 months past launch with no announced seed and no named customer.",
+      "url": "https://handbook.opencoreventures.com/startup-manual/fundraising/fundraising-process",
+      "publishedAt": null,
+      "independent": false
+    },
+    {
+      "statement": "Other Triton work at the same conference overlaps Kernelize's pitch: BAAI's FlagGems operator library with cross-accelerator plugins, and Marvell's KV-cache signal/wait built on the Triton Plugin Extensions system. Meta's KernelEvolve paper (arXiv 2512.23236) describes in-house agentic kernel coding for heterogeneous accelerators.",
+      "url": "https://tritonconference2026.splashthat.com/",
+      "publishedAt": "2026-10-19",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Home page: 'Run any model on any chip', Tenstorrent under 'Partnership & trusted by'; copyright 2025." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Products page shows Meta and OpenAI logos captioned 'Triton compiler collaboration' and Tenstorrent captioned 'Open kernel platform support'; Navigator and Charter described." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Page dated APR 30, 2025 (search snippets say May 1). No amount. Waters is 'Founder and CTO'; no CEO named." },
+    { "sourceId": "src4", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Confirms SAFE as initial funding, a USD 2M SAFE in the worked example, and wind-down triggers (no traction by 6 months; unable to raise with runway under 6 months). The 'recruits a CEO once a company has momentum' part of c9 is not on this page; OCV's CEO-later model appears on other handbook pages and on /companies ('Founding CEOs' roles)." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Lists 'PROJECT: TRITON' and recruiting for founding CEOs across OCV companies." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "4 total employees, founded 2025, HQ San Francisco. Also says 'Employees work from physical offices', which conflicts with the remote job posts." },
+    { "sourceId": "src9", "exists": true, "supports": "yes", "independentCorrect": true, "note": "API: created 2025-07-25, pushed 2026-12-20, 10 stars. Since Sep 2026 the main branch shows only bot hash bumps and one CI repair (2 Dec 2026)." },
+    { "sourceId": "src10", "exists": true, "supports": "yes", "independentCorrect": true, "note": "API: created 2025-09-16, pushed 2026-08-25, 14 stars; contributors alexbaden 261, sjw36 22, abrown 5." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Tenstorrent lists it as 'community' and 'featured', by kernelize-ai; works on Wormhole and Blackhole. A directory listing, not a partnership announcement." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "8 merged PRs by alexbaden since April 2025; #7659 merged 2025-07-29 and #9736 merged 2026-03-20 confirmed. The two June 2025 merges may predate his Kernelize work; affiliation is inferred from commits only." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "41 PRs, earliest 2024-05-07, 32 merged. Only 6 merged after the launch (see newFacts)." },
+    { "sourceId": "src15", "exists": true, "supports": "yes", "independentCorrect": true, "note": "#4148 merged 2024-07-29." },
+    { "sourceId": "src17", "exists": true, "supports": "yes", "independentCorrect": true, "note": "plotfi 50, abrown 49, github-actions[bot] 37, CRobeck 15, sjw36 12. sjw36 is fifth only if the bot is counted (fourth among humans)." },
+    { "sourceId": "src18", "exists": true, "supports": "partly", "independentCorrect": true, "note": "Talk and bio confirmed, conference 19 Oct 2026 in San Jose. But t11's 'on the main stage' is wrong: it is listed as a Lightning Talk. The bio wording is company-supplied." },
+    { "sourceId": "src19", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Authors are Corbin Robeck, Puyan Lotfi, Ian Barber, Shane Nay, Alexey Loginov, Oleksandr Stashuk and Wenyuan Chi; Kernelize is not named. 'What's Next' lists out-of-tree backends for Intel, CPU and other targets." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "API: 222 stars, pushed 2026-12-21." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated Jan 30, 2026." },
+    { "sourceId": "src22", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Inventors are Shiv Prakash, David Gaines Burnette and Simon Waters (three inventors, not two as t1 says). Filed by Mentor Graphics 2001-04-20, provisional priority 2000-12-21, granted 2003-08-26. The page shows 'Simon Waters', not 'Simon Joshua Waters'." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Quoted query without a form filter returned HTTP 500; with forms=D it returned 0 hits." },
+    { "sourceId": "src25", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No matching companies." },
+    { "sourceId": "src26", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Calendar shows 25 captures from 19 Mar 2025 to 20 Jul 2026, consistent with the 2025 founding." },
+    { "sourceId": "src27", "exists": true, "supports": "yes", "independentCorrect": true, "note": "The people page shows only Andrew Brown (abrown) as a public member." },
+    { "sourceId": "src28", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Navigator public view shows '0 models'." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "verified", "note": "Repo dates, stars and push dates match the API. Add that Tenstorrent backend work stopped after August 2026." },
+    { "claimId": "c2", "status": "verified", "note": "Correct as far as it goes. It omits Andrew Brown's 22 merged upstream PRs (Jan-Aug 2026), which are the main upstream evidence. Baden's Kernelize affiliation is inferred." },
+    { "claimId": "c3", "status": "verified", "note": "Contributor counts match. Waters is 5th counting the bot, 4th among humans." },
+    { "claimId": "c4", "status": "verified", "note": "Talk confirmed. It was a lightning talk; fix t11's 'main stage'. The bio is self-description." },
+    { "claimId": "c5", "status": "verified", "note": "" },
+    { "claimId": "c6", "status": "company_reported", "note": "Correct status. No Tenstorrent or OpenAI announcement found. A Meta link exists through the talk, triton-ext and Meta reviewers merging Brown's PRs. The Tenstorrent repo has had no new work since August 2026." },
+    { "claimId": "c7", "status": "verified", "note": "41 PRs counts opened PRs (32 merged), mostly from the AMD period. The AMD-lead role itself rests on OCV's statement." },
+    { "claimId": "c8", "status": "verified", "note": "Minor: US6611952B1 lists three inventors and the name form 'Simon Waters'." },
+    { "claimId": "c9", "status": "company_reported", "note": "SAFE and wind-down triggers confirmed on src4. The CEO-recruit timing is not on src4 or src5; cite the handbook's founder/CEO-search pages instead. Add the 9-12 month fundraising window and the 6-month traction trigger." },
+    { "claimId": "c10", "status": "company_reported", "note": "Confirmed. Built In's 'physical offices' conflicts with the remote postings. The legal entity Kernelize Inc. and the SF PMB address come from the Terms of Use." },
+    { "claimId": "c11", "status": "company_reported", "note": "Confirmed, including 0 models in the public Navigator view." },
+    { "claimId": "c12", "status": "inferred", "note": "Reasonable. The current job posts still describe the chip-vendor framing, so the shift may not be complete." },
+    { "claimId": "c13", "status": "verified", "note": "" },
+    { "claimId": "c14", "status": "verified", "note": "" },
+    { "claimId": "c15", "status": "inferred", "note": "Agree. The Qualcomm efficient-transformers PR by Baden is not evidence of a customer, but it is worth asking about." },
+    { "claimId": "c16", "status": "inferred", "note": "Agree that there is no press. But per the record's own discovery field, the radar found the company through its investor's public launch post, not the technical trail." }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to the named mechanisms (cross-hardware compiler backends, verification, hardware choice). Evidence that it works stops at tutorial kernels (vector add, matmul) on Tenstorrent; Navigator shows 0 models.", "evidence": ["c1", "c5", "c11"] },
+    "moat": { "rating": 2, "why": "Credible approach with early evidence: upstream-merged extension-mechanism work (Brown #10775) and a working Tenstorrent plugin. All code is open and permissively licensed; upstream, NVIDIA, FlagGems and Meta's KernelEvolve overlap it.", "evidence": ["c2", "c3", "c13", "https://github.com/triton-lang/triton/pull/10775"] },
+    "founder": { "rating": 3, "why": "Exceptional relevant technical record (AMD-period Triton backend work, Mentor synthesis patents). Not 4: no commercial lead or CEO, and the key backend engineer's public Kernelize activity ends in August 2026.", "evidence": ["c7", "c8", "c10"] },
+    "commercial": { "rating": 1, "why": "Prototype plus credible early interest (Tenstorrent directory listing). No pilot, contract or customer, and the product view lists no models.", "evidence": ["c5", "c6", "c11", "c15"] },
+    "timing": { "rating": 3, "why": "Dated catalyst: Triton 3.7 plugin system (Jul 2026), plus vendors (NVIDIA, AMD, Marvell) adopting Triton as the common layer. Buyer pain for a third-party backend shop is not independently evidenced.", "evidence": ["c13", "c14"] },
+    "novelty": { "rating": 2, "why": "Publicly launched by a known VC 20 months ago, listed on job and data aggregators, and found by the radar through that launch post. Little press, but not an early ecosystem-only signal.", "evidence": ["c16", "src3", "src6"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 2, "blind": 2, "reason": "Agree. Brown's merged extension-mechanism PRs strengthen the evidence but do not add protection." },
+    { "dimension": "founder", "first": 3, "blind": 3, "reason": "Agree. The record's 'strong upstream engineer' should name Brown's upstream record as well as Baden's, and note Baden's apparent drop-off." },
+    { "dimension": "commercial", "first": 1, "blind": 1, "reason": "Agree." },
+    { "dimension": "timing", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "novelty", "first": 3, "blind": 2, "reason": "The record's own discovery provenance is the OCV launch post found by WebSearch, and the company is on several aggregators. That fits 'specialised publication only' better than 'early signal from the technical ecosystem'. Within one point." }
+  ],
+  "countercaseCheck": "Close to the strongest, but it can be sharper with dated evidence. By OCV's own handbook (raise at 9-12 months; wind-down talks if no traction by month 6, or no seed with under 6 months of runway), Kernelize is about 20 months in with no announced seed, no CEO and no customer. Its flagship vendor backend (triton-tenstorrent) has had no public commits since August 2026. The engineer who wrote about 90% of that backend shows no public Kernelize activity since then; his latest public work is on Qualcomm's model library. The upstream extension work that gives it standing is merged into Triton for free and is now led in triton-ext by Meta.",
+  "verdict": "corrections",
+  "summary": "Gate and all six ratings agree within one point (novelty 3 vs 2), and every key source exists and supports its claim. Corrections: credit Andrew Brown's 22 merged upstream PRs, including #10775 replacing TRITON_PLUGIN_PATHS with .extend_with() (merged 23 Jul 2026), as the main evidence of co-building the extension system; fix t11 (lightning talk, not main stage) and the c9 sourcing. The countercase should add that Tenstorrent backend work has stopped since August 2026 and that OCV's own fundraising and wind-down timelines have passed."
+}

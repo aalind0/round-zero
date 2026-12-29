@@ -1,0 +1,100 @@
+{
+  "id": "epitactic",
+  "firm": "spc",
+  "verifiedAt": "2026-12-28",
+  "gate": {
+    "theme": "pass",
+    "geography": "pass",
+    "stage": "pass",
+    "portfolio": "pass",
+    "recency": "pass",
+    "status": "eligible",
+    "notes": "Re-gated before opening the record. Theme: direct to sp-2 (electro-optic materials; SPC's vocabulary names barium titanate): Activate and the company site describe a thin-film BaTiO3 materials platform for telecom/datacom, photonic computing and quantum computing; adjacent to sp-1 as a new semiconductor-fab material. Geography: Massachusetts registry lists Epitactic Inc., a Delaware corporation organized 5 Aug 2025, registered in MA 14 Aug 2025, principal office CIC Cambridge, 1 Broadway; Activate lists the founder in its Boston community (Cohort 2025). Stage: EDGAR company search 'epitactic' returns no matching companies and full-text search for \"Epitactic\" returns 0 hits, so no Form D; no NSF award (NSF API, 0), no SBIR/STTR (SBIR.gov, 0), no USAspending recipient (autocomplete, 0); no press about any round. Only funding found is the Activate fellowship (zero equity per Activate's FAQ). Not acquired or listed. Portfolio: \"Epitactic\" \"South Park Commons\" search finds nothing; SPC's F26 Founder Fellowship page does not mention Epitactic or Larissa Little. Recency: incorporated Aug 2025; Activate Cohort 2025 (7 Jul 2025); the founder discloses a current Epitactic role in arXiv preprints of 21 Jan 2026 and 21 Dec 2026."
+  },
+  "newFacts": [
+    {
+      "statement": "The January 2026 transfer preprint (arXiv 2601.14551) was published in Physical Review Materials 10(9) on 22 Sep 2026 (DOI 10.1103/vsr2-wd6w), same 12 authors with Little second; a related CLEO 2026 paper (DOI 10.1364/cleo_si.2026.sw2e.1) also lists her second. The record treats the work only as a preprint.",
+      "url": "https://doi.org/10.1103/vsr2-wd6w",
+      "publishedAt": "2026-09-22",
+      "independent": true
+    },
+    {
+      "statement": "Author contributions in the transfer paper: hybrid-MBE film synthesis was performed by Zulu with assistance from Brooks, Little, Fazlioglu-Yalcin and Mundy; Mundy, Barton and Lončar conceived and guided the study. The process Epitactic would scale was led by others in the Mundy lab; Little's lead-author work is her thesis and a 2025 first-author PRB on superconducting cuprates.",
+      "url": "https://arxiv.org/html/2601.14551v1",
+      "publishedAt": "2026-01-21",
+      "independent": true
+    },
+    {
+      "statement": "OpenAlex lists ten works for Larissa B. Little: lead-author only on the 2024 thesis, a 2025 Physical Review B on Ca-doped YBCO and a 2020 APS abstract; on the BaTiO3 work she is second author (Adv. Optical Materials 2025, published online 24 Jun 2025 per Crossref; Phys. Rev. Materials 2026; CLEO 2026) or sixth of 21 (Dec 2026 preprint). Mundy is last author on all BaTiO3 papers.",
+      "url": "https://api.openalex.org/works?filter=author.id:A5032825140",
+      "publishedAt": null,
+      "independent": true
+    },
+    {
+      "statement": "The Dec 2026 preprint calls its results, 'to our knowledge, the first characterization' of passive and EO performance of integrated devices in hMBE-grown BaTiO3-on-insulator; it was funded by the NSF CQN ERC and DARPA HARQ (award HR0011-26-9-E120) to Harvard.",
+      "url": "https://arxiv.org/html/2612.35976v1",
+      "publishedAt": "2026-12-21",
+      "independent": true
+    },
+    {
+      "statement": "Veeco/imec's 300 mm BaTiO3-on-silicon platform is offered with both solid and hybrid MBE, the same growth family as the Mundy lab's hMBE, so the technique Epitactic would rely on is available as commercial tooling.",
+      "url": "https://www.imec-int.com/en/press/veeco-and-imec-develop-300mm-compatible-process-enable-integration-barium-titanate-silicon",
+      "publishedAt": "2026-01-27",
+      "independent": true
+    }
+  ],
+  "sourceChecks": [
+    { "sourceId": "src1", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Materials-supply pitch, thin-film BaTiO3, telecom/datacom first; 'cofounded'; Olin and Formlabs background." },
+    { "sourceId": "src2", "exists": true, "supports": "yes", "independentCorrect": true, "note": "One-page site: 'Dr. Larissa Little, founder'; 'Professor Julia Mundy, scientific advisor'; no product or address." },
+    { "sourceId": "src3", "exists": true, "supports": "yes", "independentCorrect": true, "note": "ID 001907957; DE organized 08-05-2025; MA registered 08-14-2025; CIC Cambridge; Little sole officer and director." },
+    { "sourceId": "src4", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Full-text search without a form filter also returns 0." },
+    { "sourceId": "src5", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No matching companies." },
+    { "sourceId": "src6", "exists": true, "supports": "yes", "independentCorrect": true, "note": "totalCount 0." },
+    { "sourceId": "src11", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Competing-interests line and author contributions confirmed; no electro-optic measurement. Now also published in Phys. Rev. Materials." },
+    { "sourceId": "src12", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Qi 1.31 million, <0.35 dB/cm, 1.44 V-cm, r_eff 132 pm/V, etched devices typically 90-200 pm/V, strip-loaded up to 950 pm/V, NSF and DARPA funding, competing-interests line all confirmed." },
+    { "sourceId": "src13", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Dated 7 Jul 2025; Little/Epitactic listed under Activate Boston." },
+    { "sourceId": "src14", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Full-time requirement for all fellows; USD 100,000 research funding per company; no equity taken." },
+    { "sourceId": "src16", "exists": true, "supports": "partly", "independentCorrect": true, "note": "The Google Patents results page did not render for me (blank results, query endpoint refused), so the zero-result finding could not be re-confirmed; nothing contradicting it was found in web searches for Little, Mundy, Harvard and Epitactic patents." },
+    { "sourceId": "src20", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Beta 200 mm BaTiO3 wafer for evaluation, co-packaged optics for AI data centers. A reprinted company release, independent of Epitactic." },
+    { "sourceId": "src21", "exists": true, "supports": "yes", "independentCorrect": true, "note": "Market USD 2.9B (2024) to 13.1B (2030); solid and hybrid MBE offered. Did not confirm the 'first cluster delivered' detail." },
+    { "sourceId": "src24", "exists": true, "supports": "yes", "independentCorrect": true, "note": "No mention of Epitactic or Little." }
+  ],
+  "claimChecks": [
+    { "claimId": "c1", "status": "verified", "note": "" },
+    { "claimId": "c2", "status": "company_reported", "note": "" },
+    { "claimId": "c3", "status": "company_reported", "note": "No AI named; 'photonic computing' and data-center energy are." },
+    { "claimId": "c4", "status": "verified", "note": "Adv. Optical Materials online date is 24 Jun 2025 (Crossref); the record's 1 Aug 2025 is the issue date." },
+    { "claimId": "c5", "status": "company_reported", "note": "" },
+    { "claimId": "c6", "status": "verified", "note": "Site and registry both show a single founder; no hires found." },
+    { "claimId": "c7", "status": "inferred", "note": "Activate's FAQ supports the full-time requirement; her Dec 2026 preprint still lists her under Harvard affiliations." },
+    { "claimId": "c8", "status": "verified", "note": "Now also peer-reviewed (Phys. Rev. Materials, Sep 2026)." },
+    { "claimId": "c9", "status": "verified", "note": "" },
+    { "claimId": "c10", "status": "verified", "note": "" },
+    { "claimId": "c11", "status": "inferred", "note": "No patent or Harvard licence found in my searches either; Google Patents could not be re-run." },
+    { "claimId": "c12", "status": "verified", "note": "" },
+    { "claimId": "c13", "status": "verified", "note": "Also no SBIR.gov award and no USAspending recipient match." },
+    { "claimId": "c14", "status": "inferred", "note": "Nothing shipped or sampled found anywhere." },
+    { "claimId": "c15", "status": "verified", "note": "Semiconductor Today item confirmed; SBIR Phase II detail not rechecked." },
+    { "claimId": "c18", "status": "verified", "note": "" },
+    { "claimId": "c20", "status": "inferred", "note": "" }
+  ],
+  "blindRatings": {
+    "thesis": { "rating": 3, "why": "Strong match to sp-2's electro-optic materials (barium titanate is in SPC's vocabulary); the evidence it works is Harvard lab devices, not anything from Epitactic, so not 4.", "evidence": ["c2", "c3", "c9"] },
+    "moat": { "rating": 1, "why": "No patent, no Harvard licence, no company lab found; the growth and transfer methods are openly published and were led by others in the Mundy lab; Veeco sells hybrid-MBE BaTiO3 tooling and La Luce already samples 200 mm wafers. What differentiation exists belongs to the lab.", "evidence": ["c8", "c11", "c16", "transfer-paper author contributions"] },
+    "founder": { "rating": 2, "why": "Relevant work: a PhD that includes MBE BaTiO3 stoichiometry and several years as an industry materials scientist; but a solo founder, not lead on the hMBE growth/transfer process or the device work, with no wafer-production or sales record.", "evidence": ["c4", "c5", "c6", "OpenAlex author record"] },
+    "commercial": { "rating": 0, "why": "After registry, SEC, NSF, SBIR, USAspending, site, Activate and paper checks: no product, sample, customer, pilot, LOI or hire; nothing shipped or sampled. Borderline with 1 only if Harvard's lab devices are counted as a prototype.", "evidence": ["c14", "c13"] },
+    "timing": { "rating": 2, "why": "Real datacom and co-packaged-optics need for better modulator materials, but the catalyst favours rivals already sampling wafers or selling the tool, so it cuts both ways (capped at 2).", "evidence": ["c18", "c15", "c16", "c17"] },
+    "novelty": { "rating": 2, "why": "No press; visible only through Activate's cohort listing, a state filing and competing-interest lines in papers.", "evidence": ["c19", "c12"] }
+  },
+  "comparison": [
+    { "dimension": "thesis", "first": 3, "blind": 3, "reason": "Agree." },
+    { "dimension": "moat", "first": 2, "blind": 1, "reason": "First profile credits the lab's early evidence as the company's approach; I weight that it is Harvard's, openly published, led by others, and available on Veeco's hybrid-MBE tool. One point; the lower stands unless an Epitactic licence or filing turns up." },
+    { "dimension": "founder", "first": 3, "blind": 2, "reason": "Same facts; I read her BaTiO3 record (second or middle author, process conceived by others) as 'relevant work' rather than 'exceptional'. One point." },
+    { "dimension": "commercial", "first": 1, "blind": 0, "reason": "First counts academic devices as a prototype; I treat the exhaustive empty search as verified none for the company. One point." },
+    { "dimension": "timing", "first": 2, "blind": 2, "reason": "Agree." },
+    { "dimension": "novelty", "first": 2, "blind": 2, "reason": "Agree." }
+  ],
+  "countercaseCheck": "Strong and accurate. One addition makes it stronger: the know-how Epitactic would sell is not demonstrably the founder's or the company's. The hMBE growth and transfer were run by a lab colleague and conceived by Mundy, Barton and Lončar, Mundy sits on Epitactic's site as advisor, and no Harvard licence, sponsored-research agreement or company growth tool is public. A one-person company with no owned process therefore faces wafer suppliers and an off-the-shelf hybrid-MBE tool.",
+  "verdict": "confirmed",
+  "summary": "Gate confirmed: a Delaware corporation registered in Cambridge, MA in Aug 2025, no Form D or federal award, Activate only (zero equity), no SPC link. No patent, Harvard licence, sample or shipment found. Every rating is within one point; mine are lower on moat (1 vs 2), founder (2 vs 3) and commercial (0 vs 1), mainly because the author-contribution statements show the hMBE growth and transfer were led by others in the Mundy lab. The record missed one update: the January 2026 transfer paper is now published in Physical Review Materials (Sep 2026)."
+}

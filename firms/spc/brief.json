@@ -1,0 +1,769 @@
+{
+  "snapshot": "2026-12-28",
+  "title": "Three teams SPC can back now.",
+  "author": {
+    "name": "Aalind Singh",
+    "linkedin": "https://www.linkedin.com/in/aalindsingh"
+  },
+  "picks": [
+    {
+      "id": "brightlight-photonics",
+      "tag": "The photonics bet",
+      "website": "https://www.brightlightphotonics.com/",
+      "headline": "Titanium:sapphire lasers on a chip, made at wafer scale.",
+      "why": {
+        "text": "First evaluation units were due to quantum partners by the end of 2026, after a $250K follow-on from Luminate NY on 30 September. No priced round has been found.",
+        "src": [
+          "src10",
+          "src13",
+          "src6"
+        ]
+      },
+      "stage": "preseed",
+      "raisedShort": "$350K pre-seed",
+      "raised": {
+        "text": "$350K from its accelerator: a $100K note, then a $250K follow-on from Luminate NY. It also has $1.33M of NASA and NSF awards. No Form D found.",
+        "src": [
+          "src12",
+          "src13",
+          "src14",
+          "src5",
+          "src3",
+          "src4",
+          "src6"
+        ]
+      },
+      "edge": {
+        "text": "The CEO co-led the 2024 Nature paper that put a Ti:sapphire laser on a chip, and Stanford has licensed the technology to the company.",
+        "src": [
+          "src16",
+          "src15",
+          "src32"
+        ]
+      },
+      "goRight": {
+        "text": "Wafer-scale chips match the 2024 lab chips on power, noise and tuning, and a quantum developer moves from an evaluation unit to an order.",
+        "src": [
+          "src3",
+          "src10"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2019-07",
+          "lane": "ip",
+          "text": "Stanford files its first chip-integrated Ti:sapphire laser patent",
+          "src": [
+            "src18",
+            "src17"
+          ]
+        },
+        {
+          "date": "2024-04",
+          "lane": "ip",
+          "text": "Stanford files on wafer-scale thin-film Ti:sapphire",
+          "src": [
+            "src19"
+          ]
+        },
+        {
+          "date": "2024-06",
+          "lane": "research",
+          "text": "Nature paper: Ti:sapphire lasers and amplifiers on a chip, CEO co-first author",
+          "src": [
+            "src16",
+            "src15"
+          ]
+        },
+        {
+          "date": "2024-08",
+          "lane": "money",
+          "text": "NASA SBIR Phase I",
+          "src": [
+            "src5"
+          ]
+        },
+        {
+          "date": "2024",
+          "lane": "ip",
+          "text": "Stanford licenses the technology to Brightlight",
+          "src": [
+            "src32"
+          ]
+        },
+        {
+          "date": "2024-12",
+          "lane": "money",
+          "text": "NSF STTR: wafer-scale, foundry-ready lasers",
+          "src": [
+            "src3"
+          ]
+        },
+        {
+          "date": "2025-07",
+          "lane": "traction",
+          "text": "CEO joins Activate’s 2025 fellowship cohort",
+          "src": [
+            "src9"
+          ]
+        },
+        {
+          "date": "2025-08",
+          "lane": "money",
+          "text": "NASA SBIR Phase II, $900K, to August 2027",
+          "src": [
+            "src4"
+          ]
+        },
+        {
+          "date": "2026-03",
+          "lane": "traction",
+          "text": "Picked for Luminate NY, 10 of 138 applicants",
+          "src": [
+            "src12"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "lane": "traction",
+          "text": "CEO speaks at Optica’s startup program",
+          "src": [
+            "src22"
+          ]
+        },
+        {
+          "date": "2026-08",
+          "lane": "traction",
+          "text": "Hiring a senior photonics engineer in Cambridge",
+          "src": [
+            "src24",
+            "src25"
+          ]
+        },
+        {
+          "date": "2026-09",
+          "lane": "money",
+          "text": "Luminate NY $250K follow-on investment",
+          "src": [
+            "src13"
+          ]
+        }
+      ],
+      "next": {
+        "date": "2026-12",
+        "lane": "traction",
+        "text": "Evaluation units to early quantum partners, due by end of 2026, not yet reported",
+        "src": [
+          "src10"
+        ]
+      },
+      "how": {
+        "title": "From pump light to tunable laser light on one chip",
+        "steps": [
+          {
+            "label": "Pump",
+            "text": "Pump light drives a titanium-doped sapphire film patterned into waveguides and rings.",
+            "src": [
+              "src16",
+              "src1"
+            ]
+          },
+          {
+            "label": "The chip",
+            "text": "Ti:sapphire on insulator, made with a wafer-scale, CMOS-compatible process (company description).",
+            "src": [
+              "src1",
+              "src19"
+            ]
+          },
+          {
+            "label": "The output",
+            "text": "Tunable across 700 to 1,000 nm, the band used by atom-based quantum systems, two-photon imaging and atomic clocks.",
+            "src": [
+              "src16",
+              "src1",
+              "src3"
+            ]
+          }
+        ],
+        "note": {
+          "text": "The published chips were cut from polished bulk crystal. No measured results from the wafer-scale process are public yet.",
+          "src": [
+            "src16",
+            "src3"
+          ]
+        }
+      },
+      "team": {
+        "count": "1",
+        "countText": "verifiably full-time founder · hiring a senior photonics engineer",
+        "countSrc": [
+          "src33",
+          "src24"
+        ],
+        "people": [
+          {
+            "name": "Josh Yang",
+            "role": "CEO and co-founder",
+            "core": true,
+            "text": "Stanford EE PhD (2024) in Jelena Vučković’s lab, where he co-led the chip-scale Ti:sapphire work; principal investigator on the NSF award.",
+            "src": [
+              "src15",
+              "src8",
+              "src3"
+            ]
+          },
+          {
+            "name": "Daniil Lukin",
+            "role": "Co-founder",
+            "core": false,
+            "text": "Co-first author of the Nature paper and an inventor on all three Stanford filings; now a Harvard postdoctoral fellow.",
+            "src": [
+              "src16",
+              "src19",
+              "src33"
+            ]
+          },
+          {
+            "name": "Alex Place",
+            "role": "Listed among founders",
+            "core": false,
+            "text": "Business contact on the 2024 NASA award; no other role documented.",
+            "src": [
+              "src2",
+              "src34"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Harvard nanophotonics researchers and laser maker Vescent work on the NASA Phase II project (company abstract).",
+          "src": [
+            "src35"
+          ]
+        },
+        "strength": {
+          "text": "The CEO co-led the lab result, with Stanford's license behind the company."
+        },
+        "gap": {
+          "text": "One verifiably full-time founder, time split with a Rochester commitment tied to the Luminate money, and better-funded rivals already selling quantum lasers.",
+          "src": [
+            "src33",
+            "src13",
+            "src26",
+            "src27"
+          ]
+        }
+      },
+      "hook": "First units going to quantum partners; no priced round",
+      "foundVia": {
+        "text": "an NSF STTR award",
+        "short": "NSF STTR award",
+        "date": "2024-12",
+        "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2432932"
+      },
+      "onePager": {
+        "against": "Its 2024 lab chips were cut from bulk crystal, not the wafer-scale process it sells, and Monarch Quantum ($55M raised, over $60M in reported contracts) wants the same quantum-laser slot.",
+        "bull": "The CEO co-led the 2024 Nature paper that put a Ti:sapphire laser on a chip, and Stanford licensed it. First markets: quantum and optical-clock makers."
+      },
+      "against": {
+        "text": "Its 2024 lab chips were cut from polished bulk crystal, not the wafer-scale process it now sells. Better-funded rivals want the same quantum-laser slot: Monarch Quantum raised $55M and reports over $60M in contracts, and Beacon Photonics announced a $20M seed on 8 December 2026 ($22.4M in its SEC filing).",
+        "src": [
+          "src16",
+          "src26",
+          "src27"
+        ]
+      },
+      "raisedNote": "Luminate NY, note + follow-on"
+    },
+    {
+      "id": "gallox-semiconductors",
+      "tag": "The power-chip bet",
+      "headline": "Gallium-oxide power chips for the converters that feed AI racks 800 V DC.",
+      "why": {
+        "text": "Its first priced round comes before its first test chips. Engineering samples are planned for the first half of 2027, the year NVIDIA's 800 V DC data-center power design is due.",
+        "src": [
+          "src9",
+          "src23"
+        ]
+      },
+      "stage": "grants",
+      "raisedShort": "$445K in grants",
+      "raised": {
+        "text": "$445K in grants. No investors yet: federal R&D awards from NSF and the US Air Force.",
+        "src": [
+          "src2",
+          "src3",
+          "src18"
+        ]
+      },
+      "edge": {
+        "text": "Cornell technology from the Jena-Xing lab, licensed to the founders (terms not public); the CEO is a co-inventor on its heat-removal patent filing.",
+        "src": [
+          "src25",
+          "src11",
+          "src12"
+        ]
+      },
+      "goRight": {
+        "text": "Packaged chips that beat today's 10 kV silicon-carbide switches in a transformer test circuit.",
+        "src": [
+          "src27",
+          "src28"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2016",
+          "lane": "research",
+          "text": "CEO co-authors the Air Force Research Lab's normally-off Ga2O3 transistor paper",
+          "src": [
+            "src14"
+          ]
+        },
+        {
+          "date": "2018-06",
+          "lane": "research",
+          "text": "Cornell's Jena-Xing lab reports vertical normally-off Ga2O3 transistors",
+          "src": [
+            "src13"
+          ]
+        },
+        {
+          "date": "2023-08",
+          "lane": "ip",
+          "text": "Cornell's US patent on vertical Ga2O3 power transistors granted",
+          "src": [
+            "src12"
+          ]
+        },
+        {
+          "date": "2024-10",
+          "lane": "money",
+          "text": "Breakthrough Energy Fellowship",
+          "src": [
+            "src6"
+          ]
+        },
+        {
+          "date": "2024-11",
+          "lane": "ip",
+          "text": "Cornell lists Gallox as a startup licensing its technology",
+          "src": [
+            "src21"
+          ]
+        },
+        {
+          "date": "2025-01",
+          "lane": "money",
+          "text": "NSF STTR: Ga2O3 power conversion for data centers",
+          "src": [
+            "src2"
+          ]
+        },
+        {
+          "date": "2025-06",
+          "lane": "traction",
+          "text": "Wins Hello Tomorrow's Advanced Computing and Electronics track",
+          "src": [
+            "src24"
+          ]
+        },
+        {
+          "date": "2025-07",
+          "lane": "traction",
+          "text": "Joins Activate's 2025 fellowship cohort",
+          "src": [
+            "src5"
+          ]
+        },
+        {
+          "date": "2025-10",
+          "lane": "traction",
+          "text": "Named to Cleantech Group's 50 to Watch",
+          "src": [
+            "src19"
+          ]
+        },
+        {
+          "date": "2026-01",
+          "lane": "ip",
+          "text": "Cornell filing on Ga2O3 heat removal, CEO a co-inventor",
+          "src": [
+            "src11"
+          ]
+        },
+        {
+          "date": "2026-03",
+          "lane": "money",
+          "text": "Air Force Research Lab contract, won against 13 offers",
+          "src": [
+            "src3"
+          ]
+        },
+        {
+          "date": "2026-07",
+          "lane": "traction",
+          "text": "Berlin wafer maker NextGO Epi names Gallox a collaborator",
+          "src": [
+            "src20"
+          ]
+        },
+        {
+          "date": "2026-11",
+          "lane": "traction",
+          "text": "Sets its roadmap: engineering samples in the first half of 2027",
+          "src": [
+            "src9"
+          ]
+        }
+      ],
+      "next": {
+        "date": "2027-04",
+        "lane": "traction",
+        "text": "Engineering samples, first half of 2027 (planned)",
+        "src": [
+          "src9"
+        ]
+      },
+      "how": {
+        "title": "Where the chip sits in the AI power chain",
+        "steps": [
+          {
+            "label": "Grid feed",
+            "text": "Power reaches an AI data center as 13.8 kV AC.",
+            "src": [
+              "src23"
+            ]
+          },
+          {
+            "label": "Solid-state transformer",
+            "text": "Converts it straight to 800 V DC. Gallox's gallium-oxide switches go here, rated in kilovolts.",
+            "src": [
+              "src23",
+              "src1"
+            ]
+          },
+          {
+            "label": "GPU racks",
+            "text": "NVIDIA's 800 V DC design feeds the racks from 2027.",
+            "src": [
+              "src23"
+            ]
+          }
+        ],
+        "note": {
+          "text": "The claim: 25% less loss than silicon carbide, the switch used today, at 98.5% efficiency in a 4 MW transformer (company figure).",
+          "src": [
+            "src1",
+            "src9"
+          ]
+        }
+      },
+      "team": {
+        "count": "1",
+        "countText": "full-time founder · hiring a senior power-device engineer (company site)",
+        "countSrc": [
+          "src1"
+        ],
+        "people": [
+          {
+            "name": "Jon McCandless",
+            "role": "Founder and CEO",
+            "core": true,
+            "text": "Researcher at the Air Force Research Laboratory and co-author of its 2016 gallium-oxide transistor paper, then a Cornell PhD growing the material.",
+            "src": [
+              "src14",
+              "src6"
+            ]
+          },
+          {
+            "name": "Debdeep Jena",
+            "role": "Co-founder, now advisor",
+            "core": false,
+            "text": "Cornell professor; co-inventor on Cornell's vertical gallium-oxide transistor patent.",
+            "src": [
+              "src12",
+              "src6"
+            ]
+          },
+          {
+            "name": "Huili Grace Xing",
+            "role": "Co-founder, now advisor",
+            "core": false,
+            "text": "Cornell professor and co-inventor; the lab reported vertical transistors above 1 kV in 2018.",
+            "src": [
+              "src12",
+              "src13"
+            ]
+          }
+        ],
+        "bench": {
+          "text": "Advisors who have shipped power chips: Navitas co-founder Nick Fichtenbaum and AgileSwitch co-founder Rob Weber (company site).",
+          "src": [
+            "src1"
+          ]
+        },
+        "strength": {
+          "text": "Hands-on in both the device and the material, with the field's leading lab behind the company."
+        },
+        "gap": {
+          "text": "One person carries device work, the fab, fundraising and customers, and the shipping experience sits with advisors, not staff. The seed has to buy a senior device lead.",
+          "src": [
+            "src1"
+          ]
+        }
+      },
+      "hook": "First test chips due in 2027, the year NVIDIA's 800 V DC power design arrives",
+      "foundVia": {
+        "text": "an NSF STTR award",
+        "date": "2025-01",
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451404"
+      },
+      "onePager": {
+        "against": "Wolfspeed's 10 kV silicon-carbide switch is already sampling for the same job; the best gallium-oxide transistor reported carries about 1 A, against Gallox's 100 A target; NVIDIA hasn't committed to solid-state transformers.",
+        "why": "Test chips due in 2027, the year NVIDIA's 800 V DC design arrives",
+        "bull": "The first US startup dedicated to gallium-oxide power chips, on Cornell technology licensed from the field's leading lab, aimed at the megawatt transformers 800 V DC racks need.",
+        "raisedNote": "No investors yet · NSF and US Air Force awards"
+      },
+      "against": {
+        "text": "A rival material, silicon carbide, is already there: Wolfspeed's 10 kV switch has been sampling since March 2026 for the same data-center transformers. The best vertical gallium-oxide transistor reported so far carries about 1 A at 900 V; Gallox targets 100 A above 2,000 V in 2027, about 100 times the current at more than twice the voltage, and has published no device data yet. NVIDIA is also still weighing solid-state transformers, the stage Gallox targets, against conventional ones.",
+        "src": [
+          "src27",
+          "src28",
+          "src9",
+          "src23"
+        ]
+      },
+      "raisedNote": "No investors yet"
+    },
+    {
+      "id": "archgen-labs",
+      "tag": "The design-tools bet",
+      "website": "https://archgenlabs.com/",
+      "headline": "AI placement and heat models for stacked 3D chips.",
+      "why": {
+        "text": "It launched from YC on 9 November and published its 3D-chip thermal model on 3 December. The only money on record is a $500K pre-seed.",
+        "src": [
+          "src2",
+          "src5",
+          "src19"
+        ]
+      },
+      "stage": "preseed",
+      "raisedShort": "$500K pre-seed",
+      "raised": {
+        "text": "$500K pre-seed. Y Combinator is the only investor on record (December 2026, per an aggregator). No Form D found.",
+        "src": [
+          "src19",
+          "src13"
+        ]
+      },
+      "edge": {
+        "text": "Ranked first of 132 verified entries in the 2026 Partcl and Hudson River Trading macro-placement challenge, scored on proxy cost.",
+        "src": [
+          "src8",
+          "src9"
+        ]
+      },
+      "goRight": {
+        "text": "A named chip team pays for a pilot, and the foundry confirms the 3D tapeout the company says is planned for 2027.",
+        "src": [
+          "src2",
+          "src11"
+        ]
+      },
+      "trajectory": [
+        {
+          "date": "2025-12",
+          "lane": "research",
+          "text": "First post on AI agents for chip design",
+          "src": [
+            "src6"
+          ]
+        },
+        {
+          "date": "2026-02",
+          "lane": "research",
+          "text": "Founders argue proxy-optimized placement misses real chip results",
+          "src": [
+            "src7"
+          ]
+        },
+        {
+          "date": "2026-05",
+          "lane": "traction",
+          "text": "First challenge entry verified, in 7th place",
+          "src": [
+            "src9"
+          ]
+        },
+        {
+          "date": "2026-06",
+          "lane": "research",
+          "text": "Publishes how its placer reached first",
+          "src": [
+            "src4"
+          ]
+        },
+        {
+          "date": "2026-08",
+          "lane": "traction",
+          "text": "Named first of 132 in the Partcl/HRT macro-placement challenge",
+          "src": [
+            "src8",
+            "src9"
+          ]
+        },
+        {
+          "date": "2026-11",
+          "lane": "traction",
+          "text": "YC Fall 2026 launch: placement and thermal tools for stacked chips",
+          "src": [
+            "src2"
+          ]
+        },
+        {
+          "date": "2026-11",
+          "lane": "traction",
+          "text": "Covered by FourWeekMBA, Crypto Briefing and Fondo in launch week",
+          "src": [
+            "src11",
+            "src18",
+            "src12"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "money",
+          "text": "$500K pre-seed recorded, Y Combinator",
+          "src": [
+            "src19"
+          ]
+        },
+        {
+          "date": "2026-12",
+          "lane": "research",
+          "text": "Publishes LayerTherm, its 3D-chip thermal model, with benchmarks",
+          "src": [
+            "src5"
+          ]
+        }
+      ],
+      "next": {
+        "date": "2027-04",
+        "lane": "traction",
+        "text": "First 3D tapeout, April to mid-2027 (company claim)",
+        "src": [
+          "src2",
+          "src11"
+        ]
+      },
+      "how": {
+        "title": "Three steps of a 3D chip layout",
+        "steps": [
+          {
+            "label": "Place",
+            "text": "A GPU-accelerated engine places the large blocks across the stacked dies.",
+            "src": [
+              "src1",
+              "src3"
+            ]
+          },
+          {
+            "label": "Predict heat",
+            "text": "LayerTherm turns the power map into a temperature map in about 0.07 seconds on one GPU.",
+            "src": [
+              "src5"
+            ]
+          },
+          {
+            "label": "Fix",
+            "text": "An agent, Newton, works through timing, congestion and design-rule failures inside the team’s existing EDA flow.",
+            "src": [
+              "src1",
+              "src3"
+            ]
+          }
+        ],
+        "note": {
+          "text": "The 5,000x speed claim is against a runtime published in 2023. Against a standard simulator on the same machine, the company’s own figure is about 280x.",
+          "src": [
+            "src5"
+          ]
+        }
+      },
+      "team": {
+        "count": "2",
+        "countText": "co-founders · YC lists a team of two",
+        "countSrc": [
+          "src1"
+        ],
+        "people": [
+          {
+            "name": "Hariharan Ayappane",
+            "role": "Co-founder and CEO",
+            "core": true,
+            "text": "Co-wrote the winning placement entry and the company’s posts on agents for chip design; previously a Lossfunk resident.",
+            "src": [
+              "src4",
+              "src7",
+              "src17"
+            ]
+          },
+          {
+            "name": "Naveen Venkat",
+            "role": "Co-founder and CTO",
+            "core": true,
+            "text": "Co-wrote the winning entry; works on optimization and chip-design tooling.",
+            "src": [
+              "src4",
+              "src17"
+            ]
+          }
+        ],
+        "strength": {
+          "text": "Fast: from a first post to a first-place contest result and a published thermal model inside a year."
+        },
+        "gap": {
+          "text": "No public EDA or tapeout background, the product focus moved four times in a year, and no third party has confirmed a pilot or the foundry work.",
+          "src": [
+            "src6",
+            "src7",
+            "src2",
+            "src11"
+          ]
+        }
+      },
+      "hook": "Out of YC in November; 3D-chip thermal model out 3 Dec",
+      "foundVia": {
+        "text": "the YC company directory",
+        "date": "2026",
+        "url": "https://www.ycombinator.com/companies/archgen-labs"
+      },
+      "onePager": {
+        "against": "The one verified result is thin, a contest win on a proxy score by under 0.2%, and Cadence already reports over 100 customer engagements for its own AI design agents.",
+        "gap": "No public EDA or tapeout background, and the product focus moved four times in a year.",
+        "bull": "Ranked first of 132 verified entries in a 2026 chip-placement challenge (proxy score) and shipped a sub-second thermal model for stacked chips, all within a year."
+      },
+      "against": {
+        "text": "The one verified result is thin: a contest win on a proxy score by under 0.2%, with code the contest made open source. Cadence already reports over 100 customer engagements for its own AI design agents.",
+        "src": [
+          "src8",
+          "src9",
+          "src16"
+        ]
+      },
+      "raisedNote": "Y Combinator, Fall 2026"
+    }
+  ],
+  "next": [
+    {
+      "id": "kernelize",
+      "text": "Open-source Triton backends that bring new chips up to speed; San Francisco."
+    },
+    {
+      "id": "lightfinder",
+      "text": "A spectrometer and OCT imager on a silicon photonics chip; MIT spinout, Lam Capital prize."
+    }
+  ]
+}
