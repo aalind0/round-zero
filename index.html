@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Round Zero · Founders before the round</title>
+<meta name="description" content="Deep-tech, compute and AI-infrastructure founders and lab teams, tracked through the grants, patents, papers and filings that surface before a first priced round. Independent research by Aalind Singh, every claim sourced.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Founders before the round · Round Zero">
+<meta property="og:description" content="Deep-tech, compute and AI-infrastructure founders and lab teams, tracked through the grants, patents, papers and filings that surface before a first priced round. Independent research by Aalind Singh, every claim sourced.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090a'/%3E%3Cg transform='translate(16 16) scale(.78) translate(-17.2 -16.6)'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Crect width='32' height='27'/%3E%3C/clipPath%3E%3C/defs%3E%3Cg clip-path='url(%23c)' fill='none' stroke='%23f2f2ed' stroke-width='3.6'%3E%3Cpath d='M6.6 30V6.4h6.2a5 5 0 0 1 0 10H6.6'/%3E%3Cpath d='M12.2 16.4l6.4 11.6'/%3E%3C/g%3E%3Cellipse cx='25.4' cy='23.6' rx='3.1' ry='4.1' fill='none' stroke='%23d4e35b' stroke-width='2.5'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #08090a; --card: #111214; --ink: #f2f2ed; --ink-2: #b4b5ae; --ink-3: #8a8b84; --rule: #25262b;
+    --lime: #d4e35b;
+    --display: "DIN Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+    --sans: "Avenir Next", -apple-system, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); font-feature-settings: "tnum" 1; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--lime); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+  .disp { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .01em; line-height: .9; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
+  .brand { text-decoration: none; display: flex; align-items: center; gap: 8px; font: 700 19px/1 var(--sans); letter-spacing: -.035em; white-space: nowrap; color: var(--ink); }
+  .brand i { font-style: normal; font-weight: 500; color: #8a8b84; }
+  .glyph { width: 25px; height: 25px; margin: -2px 0 0 -2px; flex: none; }
+  .glyph .ring { stroke-opacity: .55; }
+  .glyph .sweep { transform-origin: 11px 11px; animation: sweep 6s linear infinite; }
+  @keyframes sweep { to { transform: rotate(360deg); } }
+  .me { font-size: 14px; color: var(--ink-2); text-decoration: none; border: 1px solid var(--rule); border-radius: 999px; padding: 7px 14px; white-space: nowrap; transition: border-color .2s, color .2s, background .2s; }
+  .me:hover { color: var(--ink); border-color: var(--lime); background: rgba(212,227,91,.08); }
+  .me b { color: var(--ink); font-weight: 600; }
+
+
+  .hero { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 56px; align-items: start; padding: 36px 0 64px; }
+  h1 { font-size: clamp(54px, 7.4vw, 96px); margin: 0 0 22px; text-wrap: balance; }
+  h1 span { color: var(--lime); white-space: nowrap; }
+  .dek { font-size: 20px; line-height: 1.45; margin: 0 0 16px; max-width: 600px; }
+  .dek em { font-style: normal; color: var(--lime); }
+  .byline { font-size: 15px; color: var(--ink-2); margin: 0 0 30px; }
+  .byline a { color: var(--ink); font-weight: 600; }
+  .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 0; }
+  .num { border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; background: var(--card); color: var(--ink-2); font-size: 14px; line-height: 1.35; }
+  .num b { display: block; font: 700 38px/1 var(--display); color: var(--ink); margin-bottom: 6px; }
+  .acts { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin: -8px 0 6px; }
+  .acts .lk { color: var(--ink-2); font-size: 14px; text-decoration: none; }
+  .acts .lk:hover { color: var(--lime); }
+  .nums .num { position: relative; }
+  .plus { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-3); }
+  .scope { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); margin: 26px 0 10px; }
+
+  /* the example profile: real data from one record, generated at build time */
+  .ex { background: #f7f7f2; color: #101112; border-radius: 18px; padding: 22px 24px 20px; box-shadow: 0 30px 80px rgba(0,0,0,.45); --ink-2: #45464a; --ink-3: #66676b; --rule: #dadad3; --olive: #566500; }
+  .ex a { text-decoration-color: #b9bab2; }
+  .ex a:hover { text-decoration-color: var(--olive); }
+  .ex-top { display: flex; justify-content: space-between; align-items: center; gap: 6px 10px; margin-bottom: 14px; flex-wrap: wrap; }
+  .ex-lbl { white-space: nowrap; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; }
+  .ex-ok { font-size: 12px; font-weight: 600; color: var(--olive); background: rgba(86,101,0,.09); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+  .ex-co { display: flex; gap: 12px; align-items: center; margin-bottom: 8px; }
+  .ex-co img { width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--rule); background: #fff; object-fit: cover; flex: none; }
+  .ex-co h3, .ex-co h2 { margin: 0; font: 700 26px/1 var(--display); text-transform: uppercase; letter-spacing: .01em; }
+  .ex-co small { display: block; color: var(--ink-3); font-size: 13px; margin-top: 3px; }
+  .ex-one { font-size: 14px; color: var(--ink-2); margin: 0 0 12px; }
+  .ex-row { border-top: 1px solid var(--rule); padding: 11px 0; font-size: 14px; }
+  .ex-row:last-child { padding-bottom: 0; }
+  .ex-row h4, .ex-row h3 { margin: 0 0 6px; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; }
+  .rts { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 22px; }
+  .rt { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13.5px; }
+  .dots { display: inline-flex; gap: 3px; flex: none; }
+  .dots i { width: 9px; height: 9px; border-radius: 50%; background: transparent; box-shadow: inset 0 0 0 1.5px #8d8e88; }
+  .dots i.f { background: #101112; box-shadow: none; }
+  .rt.note { color: var(--ink-3); font-size: 13px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .chips span { font-size: 12px; border: 1px solid var(--rule); border-radius: 999px; padding: 2px 9px; background: #fff; color: var(--ink-2); }
+  .ex-cr { color: var(--ink-3); font-size: 13px; margin: 7px 0 0; }
+  .ex-ag { margin: 0; }
+  .ex-rz { margin: 0 0 10px; font-size: 13px; color: var(--ink-2); }
+  .ex-rz span { display: inline-block; margin-right: 8px; font: 700 10.5px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px 3px; border-radius: 999px; background: #d4e35b; color: #0b0c07; vertical-align: 1px; }
+  .ex-ag b { color: #8a4b00; }
+
+  .paper { color-scheme: light; --ink: #101112; --ink-2: #45464a; --ink-3: #66676b; --rule: #dadad3; --lime: #566500; background: #f4f4ef; color: var(--ink); padding: 60px 0 64px; }
+  h2 { font-size: 40px; margin: 0 0 22px; }
+  .sghead { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 28px; flex-wrap: wrap; margin-bottom: 18px; }
+  .sghead h2 { margin: 0; }
+  .sghead p { margin: 0; color: var(--ink-2); font-size: 15px; max-width: 560px; }
+  .feed { list-style: none; margin: 0; padding: 0; background: #fff; border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; }
+  .sg { display: grid; grid-template-columns: 62px minmax(0, 210px) 112px minmax(0, 1fr); gap: 16px; align-items: center; padding: 13px 20px; border-bottom: 1px solid #ebebe5; }
+  .sg:last-child { border-bottom: 0; }
+  .sg time { font-size: 13px; color: var(--ink-3); font-weight: 600; white-space: nowrap; }
+  .sg .co { display: flex; align-items: center; gap: 9px; min-width: 0; font-size: 14px; }
+  .sg .co b { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lg { flex: none; width: 24px; height: 24px; border-radius: 6px; border: 1px solid var(--rule); background: #fff; display: grid; place-items: center; overflow: hidden; }
+  .lg img { width: 100%; height: 100%; object-fit: cover; }
+  .lg.pad img { width: 78%; height: 78%; object-fit: contain; }
+  .lg.wide { width: 44px; }
+  .lg.wide img { width: 88%; height: 70%; object-fit: contain; }
+  .lg.ini { font: 700 10px/1 var(--sans); color: var(--ink-2); background: #eeefe8; }
+  .sty { justify-self: start; font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); white-space: nowrap; }
+  .sty.money { color: #566500; border-color: rgba(86,101,0,.3); background: rgba(86,101,0,.08); }
+  .sty.tech { color: #3346b8; border-color: rgba(51,70,184,.25); background: rgba(51,70,184,.07); }
+  .sg .tx { min-width: 0; font-size: 14px; }
+  .sg .tx a { color: var(--ink); text-decoration: none; }
+  .sg .tx a:hover { text-decoration: underline; text-decoration-color: #566500; }
+  .sg .tx .ar { color: var(--ink-3); font-size: 12px; }
+  .feednote { margin: 10px 2px 0; font-size: 13px; color: var(--ink-3); }
+  h2.how { margin-top: 56px; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; counter-reset: s; margin: 0; padding: 0; list-style: none; }
+  .steps li { background: #fff; border: 1px solid var(--rule); border-radius: 14px; padding: 18px; counter-increment: s; }
+  .steps li::before { content: counter(s, decimal-leading-zero); display: block; font: 700 26px/1 var(--display); color: var(--lime); margin-bottom: 10px; }
+  .steps b { display: block; margin-bottom: 4px; font-size: 16px; }
+  .steps p { margin: 0; color: var(--ink-2); font-size: 14px; }
+  .cta { margin: 36px 0 0; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; background: #101112; color: #f2f2ed; border-radius: 16px; padding: 20px 24px; }
+  .cta p { margin: 0; font-size: 15px; color: #b4b5ae; }
+  .cta p b { display: block; font: 700 26px/1.05 var(--display); text-transform: uppercase; letter-spacing: .01em; color: #f2f2ed; margin-bottom: 4px; }
+  .hr { display: flex; align-items: center; gap: 16px; }
+  .top .back { display: none; font-size: 14px; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  .top .back.on { display: inline; }
+  .top .back:hover { color: var(--lime); }
+  .cta .back { display: none; color: #b4b5ae; font-size: 14px; margin-bottom: 10px; }
+  .cta .back.on { display: block; }
+  .btn { display: inline-block; background: #d4e35b; color: #101112; font-weight: 700; text-decoration: none; border-radius: 999px; padding: 11px 20px; white-space: nowrap; transition: transform .15s, box-shadow .2s; }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 0 0 4px rgba(212,227,91,.25); }
+  footer { padding: 30px 0 44px; color: var(--ink-2); font-size: 13px; }
+  footer p { margin: 0 0 6px; }
+  footer a { color: var(--ink); }
+
+  @media (max-width: 980px) {
+    .hero { grid-template-columns: 1fr; gap: 36px; }
+    .ex { max-width: 560px; }
+  }
+  @media (max-width: 760px) {
+    .wrap { padding: 0 18px; }
+    .top { padding: 16px 0; }
+    .me { padding: 6px 12px; font-size: 13px; }
+    .hero { padding: 18px 0 48px; }
+    h1 { font-size: 50px; margin-bottom: 16px; }
+    .dek { font-size: 17px; }
+    .byline { margin-bottom: 20px; font-size: 14px; }
+    .nums { gap: 14px; }
+    .acts { gap: 14px; margin-top: -4px; }
+    .num { padding: 10px 10px; font-size: 12.5px; }
+    .num b { font-size: 30px; }
+    .ex { padding: 18px 16px 16px; }
+    .rts { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; gap: 8px; }
+    .sghead p { font-size: 14px; }
+    .sg { grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 10px; padding: 12px 14px; }
+    .sg .tx { grid-column: 1 / -1; }
+    h2.how { margin-top: 44px; }
+    .steps li { padding: 14px 16px; display: grid; grid-template-columns: 34px 1fr; column-gap: 8px; }
+    .steps li::before { font-size: 22px; margin: 0; grid-row: span 2; }
+    .cta { padding: 18px; }
+    .cta .btn { width: 100%; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) { .glyph .sweep { animation: none; } }
+  @media (max-width: 560px) { a.brand, .hr a { min-height: 44px; display: inline-flex; align-items: center; } }
+  /* one header on every page: 60px, 1160px container, the same Contact pill */
+  .wrap { max-width: 1160px; }
+  .top { padding: 0; min-height: 60px; }
+  .me { height: 36px; padding: 0 16px; font-size: 14px; font-weight: 600; color: #f2f2ed; border: 1px solid rgba(255, 255, 255, .24); background: transparent; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px; box-shadow: none; transform: none; }
+  .me:hover { border-color: var(--lime-fill, #d4e35b); background: rgba(212, 227, 91, .08); color: #f2f2ed; }
+  @media (max-width: 640px) { .wrap { padding: 0 18px; } .top { min-height: 56px; } .me { height: 44px; padding: 0 14px; font-size: 13.5px; } }
+  .sg .tx small { display: block; margin-top: 2px; font-size: 12.5px; line-height: 1.35; color: var(--ink-3); }
+  .sg .tx a:hover small { text-decoration: none; }
+  .priv { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .priv a { color: var(--ink); text-underline-offset: 3px; }
+  .priv a:hover { color: var(--lime); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Round Zero home">
+      <svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><defs><clipPath id="rzc"><rect width="32" height="27"/></clipPath></defs><g clip-path="url(#rzc)" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="miter"><path d="M6.6 30V6.4h6.2a5 5 0 0 1 0 10H6.6"/><path d="M12.2 16.4l6.4 11.6"/></g><ellipse cx="25.4" cy="23.6" rx="3.1" ry="4.1" fill="none" stroke="var(--brand-lime, #d4e35b)" stroke-width="2.5"/></svg>
+      <span>round <i>zero</i></span>
+    </a>
+    <span class="hr"><a class="back" data-back href="#">← Back</a><a class="me" href="#" data-mail="top">Contact</a></span>
+  </header>
+</div>
+<main id="main">
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <h1 class="disp">Founders before <span>the round.</span></h1>
+      <p class="dek">I track deep-tech, compute and AI-infrastructure founders and lab teams through the <em>grants, patents, papers and filings</em> that surface before a first priced round. Investors get the full profiles.</p>
+      <p class="byline"><a href="https://www.linkedin.com/in/aalindsingh" target="_blank" rel="noopener" aria-label="Aalind Singh on LinkedIn">Aalind Singh</a> · Wharton MBA '27 · independent, not affiliated with any venture firm</p>
+      <p class="acts"><a class="btn" href="#" data-mail="hero">Get in touch</a><a class="lk" href="#signals">See the latest signals ↓</a></p>
+      <p class="scope">The watchlist · as of Dec 2026</p>
+      <div class="nums">
+        <div class="num"><b>267</b>candidates screened</div>
+        <div class="num"><b>41</b>companies profiled, every claim sourced</div>
+        <div class="num"><b>18</b>lab teams tracked</div>
+      </div>
+      <p class="priv"><a href="#" data-mail="profile">Ask for a full profile →</a></p>
+    </div>
+    <aside class="ex" aria-label="Example profile">
+      <div class="ex-top"><span class="ex-lbl">Example profile</span><span class="ex-ok" title="A second AI pass re-scored every rating without seeing the first scores.">✓ Ratings re-scored blind by a separate AI pass</span></div>
+      <div class="ex-co"><img src="logos/gallox-semiconductors.png" alt=""><div><h2>Gallox Semiconductors</h2><small>Ithaca, NY · founded 2024</small></div></div>
+      <p class="ex-one">Gallium-oxide power chips for the converters that feed AI racks 800 V DC.</p>
+      <div class="ex-row"><h3>Found via</h3><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451404" target="_blank" rel="noopener">an NSF STTR award</a>, Jan 2025</div>
+      <div class="ex-row"><h3>Ratings, out of 4</h3><div class="rts"><div class="rt"><span>Technical moat</span><span class="dots" role="img" aria-label="2 of 4"><i class="f"></i><i class="f"></i><i class=""></i><i class=""></i></span></div><div class="rt"><span>Founder fit</span><span class="dots" role="img" aria-label="3 of 4"><i class="f"></i><i class="f"></i><i class="f"></i><i class=""></i></span></div><div class="rt"><span>Commercial proof</span><span class="dots" role="img" aria-label="1 of 4"><i class="f"></i><i class=""></i><i class=""></i><i class=""></i></span></div><div class="rt"><span>Timing</span><span class="dots" role="img" aria-label="2 of 4"><i class="f"></i><i class="f"></i><i class=""></i><i class=""></i></span></div><div class="rt"><span>Under the radar</span><span class="dots" role="img" aria-label="1 of 4"><i class="f"></i><i class=""></i><i class=""></i><i class=""></i></span></div></div><p class="ex-cr">More filled dots is better. Early companies usually score low on commercial proof; that is why they are worth finding early. A low "under the radar" mark means investors can already find it. A sixth rating, thesis fit, is scored for each investor I share it with.</p></div>
+      <div class="ex-row"><h3>Evidence</h3>29 sources, 22 of them not from the company itself<p class="ex-cr">Including NSF · USAspending · USPTO patent · WIPO patent · AIP paper · Cornell Chronicle</p><p class="ex-cr">They back 20 claims; the 5 that are the company's own figures are marked.</p></div>
+      <div class="ex-row"><h3>The case</h3><p class="ex-ag">Engineering samples are planned for the first half of 2027, the year NVIDIA's 800 V DC data-center power design is due.</p></div>
+      <div class="ex-row"><h3>The case against</h3><p class="ex-ag against">A rival material, silicon carbide, is already there: Wolfspeed's 10 kV switch has been sampling since March 2026 for the same data-center transformers.</p></div>
+    </aside>
+  </section>
+</div>
+<section class="paper">
+  <div class="wrap">
+    <div class="sghead" id="signals">
+      <h2 class="disp">Latest signals</h2>
+      <p>22 dated events in the 30 days to 28 Dec 2026, across 13 companies. Here are the six most recent, one per company.</p>
+    </div>
+    <ol class="feed">
+        <li class="sg"><time datetime="2026-12-22">22 Dec</time><span class="co"><span class="lg pad"><img src="logos/infinity-inc.png" alt=""></span><b>Infinity</b></span><span class="sty ">Product</span><span class="tx"><a href="https://infinity.inc/research/universal-compiler" target="_blank" rel="noopener"><span class="pl">Launched a compiler that runs AI models on 10 kinds of chip (company&nbsp;figures)&nbsp;<span class="ar">↗</span></span><small>Launches Ignition compiler across 10 chips, 1,100+ model-chip deployments (company figures)</small></a></span></li>
+        <li class="sg"><time datetime="2026-12-21">21 Dec</time><span class="co"><span class="lg pad"><img src="logos/epitactic.png" alt=""></span><b>Epitactic</b></span><span class="sty tech">Paper</span><span class="tx"><a href="https://arxiv.org/abs/2612.35976" target="_blank" rel="noopener"><span class="pl">Published a paper on growing a fast light-switching material directly on&nbsp;chips&nbsp;<span class="ar">↗</span></span><small>Monolithic Photonic Integration of BaTiO3-on-Insulator by Hybrid Molecular-Beam Epitaxy</small></a></span></li>
+        <li class="sg"><time datetime="2026-12-21">21 Dec</time><span class="co"><span class="lg bleed"><img src="logos/openrelay.png" alt=""></span><b>OpenRelay</b></span><span class="sty ">Product</span><span class="tx"><a href="https://openrelay.inc/blog/duru-in-production" target="_blank" rel="noopener"><span class="pl">Its scheduling software is now in production with University of Illinois&nbsp;researchers&nbsp;<span class="ar">↗</span></span><small>Duru scheduler in production with UIUC researchers</small></a></span></li>
+        <li class="sg"><time datetime="2026-12-17">17 Dec</time><span class="co"><span class="lg pad"><img src="logos/diamond-quanta.png" alt=""></span><b>Diamond Quanta</b></span><span class="sty ">Press</span><span class="tx"><a href="https://investor.wedbush.com/wedbush/article/bizwire-2026-12-17-diamond-quanta-to-showcase-adamantine-thermal-diamond-glass-interposers-at-ces-2027" target="_blank" rel="noopener"><span class="pl">Will show a diamond-glass layer that pulls heat out of chips at CES&nbsp;2027&nbsp;<span class="ar">↗</span></span><small>To show an Adamantine Thermal diamond-glass interposer at CES 2027 (6–9 January)</small></a></span></li>
+        <li class="sg"><time datetime="2026-12-16">16 Dec</time><span class="co"><span class="lg pad"><img src="logos/great-sky.png" alt=""></span><b>Great Sky</b></span><span class="sty ">Press</span><span class="tx"><a href="https://seeqc.com/resources/seeqc-announces-commercial-foundry-agreement-with-great-sky-to-rapidly-prototype-next-generation-superconducting-ai-chips" target="_blank" rel="noopener"><span class="pl">Signed with chipmaker SEEQC to prototype its superconducting AI&nbsp;chips&nbsp;<span class="ar">↗</span></span><small>SEEQC commercial foundry services agreement</small></a></span></li>
+        <li class="sg"><time datetime="2026-12-15">15 Dec</time><span class="co"><span class="lg bleed"><img src="logos/beacon-photonics.png" alt=""></span><b>Beacon Photonics</b></span><span class="sty money">Filing</span><span class="tx"><a href="https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX01/primary_doc.xml" target="_blank" rel="noopener"><span class="pl">Raised $22.4M from 15 investors (SEC&nbsp;filing)&nbsp;<span class="ar">↗</span></span><small>Form D filed: $22,368,565 sold to 15 investors</small></a></span></li>
+    </ol>
+    <p class="feednote">Last checked 28 Dec 2026. Shown here: papers, patents, grants, filings, launches, customers and press, each linked to its source, sometimes the company's own announcement. Routine product updates, website checks and job posts stay off this list.</p>
+
+    <h2 class="disp how">How it works</h2>
+    <ol class="steps">
+      <li><b>Screen early signals</b><p>Grants, patents, papers, filings, startup programs and code, filtered for stage and geography.</p></li>
+      <li><b>Profile and check</b><p>Six criteria per company, from founders to timing, then every rating re-scored blind by a separate AI pass that never saw the first scores.</p></li>
+      <li><b>Keep the trail</b><p>Every dated event, from a first paper to the latest filing, kept with its source.</p></li>
+      <li><b>Fit to a firm</b><p>For a few firms, I cut the same list to their published thesis and check size, and pick three to look at first.</p></li>
+    </ol>
+    <div class="cta">
+      <p><a class="back" data-back href="#">← Back to your brief</a><b>Questions on a company, or want the next ones?</b><span>Happy to talk any of them through.</span></p>
+      <a class="btn" href="#" data-mail="ask">Get in touch</a>
+    </div>
+  </div>
+</section>
+</main>
+<div class="wrap">
+  <footer>
+    <p>Researched and built by <a href="https://www.linkedin.com/in/aalindsingh" target="_blank" rel="noopener" aria-label="Aalind Singh on LinkedIn">Aalind Singh</a> from public sources only, nothing paywalled.</p>
+    <p>Rankings show which companies to look at first, not investment advice. Logos are the companies' own icons, used only to identify them.</p>
+  </footer>
+</div>
+<script>
+  // email: the address is stored encoded and put together only when the page runs; each click is counted (no personal data)
+  const MAIL = (mx, subject) => mx ? `mailto:${atob(mx.split('').reverse().join(''))}?subject=${encodeURIComponent(subject)}` : '#';
+  document.addEventListener('click', (e) => { const a = e.target.closest('a[data-mail]'); if (a && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: `email-click/${location.pathname.replace(/^\/|\/$/g, '') || 'home'}/${a.dataset.mail}`, title: 'Email click', event: true }); });
+  const MX = '1RWZu4mblBXdu42b0JXYodHQk5WasFWY';
+  document.querySelectorAll('a[data-mail]').forEach((a) => { a.href = MAIL(MX, 'Round Zero'); });
+</script>
+<script>
+  // a way back for someone who came from a brief or a radar on this site
+  try {
+    const r = document.referrer && new URL(document.referrer);
+    if (r && r.origin === location.origin && r.pathname !== location.pathname) {
+      const brief = /\/brief\/?$/.test(r.pathname), t = brief ? '← Back to your brief' : '← Back to the radar';
+      document.querySelectorAll('[data-back]').forEach((b) => { b.href = r.href; b.textContent = b.closest('.top') ? '← Back' : t; b.classList.add('on'); });
+      const q = document.querySelector('.cta p b'), sub = document.querySelector('.cta p span');
+      if (q && sub) { q.textContent = brief ? 'Questions on your three picks?' : 'Questions on a company?'; sub.textContent = 'Happy to talk any of them through, or send the next ones as they surface.'; }
+    }
+  } catch (e) {}
+</script>
+<script data-goatcounter="https://lavlanche.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
