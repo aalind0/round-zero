@@ -320,7 +320,7 @@ if (briefRaw) {
   }).filter(Boolean);
   for (const n of briefRaw.next || []) if (!leads.some((l) => l.id === n.id)) problems.push(`next: ${n.id} not on the radar`);
   if (problems.length) { console.error(`brief.json:\n  ${problems.join('\n  ')}`); process.exit(1); }
-  brief = { snapshot: briefRaw.snapshot, title: briefRaw.title, author: briefRaw.author || null, newsletterCheck: briefRaw.newsletterCheck, dekNote: briefRaw.dekNote || null, market: briefRaw.market || null, picks, next: briefRaw.next || [] };
+  brief = { snapshot: briefRaw.snapshot, title: briefRaw.title, author: briefRaw.author || null, newsletterCheck: briefRaw.newsletterCheck, dekNote: briefRaw.dekNote || null, market: briefRaw.market || null, picks, next: briefRaw.next || [], nextExclude: briefRaw.nextExclude || [] };
 }
 
 const out = {

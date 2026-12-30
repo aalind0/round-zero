@@ -648,6 +648,11 @@
           ${[['Small model', 'low effort'], ['Mid model', 'medium'], ['Large model', 'high effort']].map(([a, b], i) => `<rect x="${10 + i * 103}" y="236" width="94" height="50" rx="8" fill="var(--d-box)" stroke="var(--d-line)"/><text x="${57 + i * 103}" y="257" text-anchor="middle" font-size="13" font-weight="600" fill="var(--d-ink)" font-family="var(--sans)">${a}</text><text x="${57 + i * 103}" y="274" text-anchor="middle" font-size="11.5" fill="var(--d-ink2)" font-family="var(--sans)">${b}</text>`).join('')}
         </svg></div>`;
     },
+    novolinc: () => `<div class="chain">
+        <div class="node"><span class="nb">1</span><b>AI chip</b><small>Hot, warped die</small></div><i class="wire"></i>
+        <div class="node hot"><span class="nb">2</span><b>MaxLINC</b><small>Metal-filled copper-nanowire layer</small></div><i class="wire"></i>
+        <div class="node"><span class="nb">3</span><b>Cold plate</b><small>Liquid cooling</small></div>
+      </div>`,
     'vertical-semiconductor': () => `<div class="chain">
         <div class="node"><b>13.8 kV</b><small>Grid feed</small></div><i class="wire"></i>
         <div class="node hot"><span class="nb">1</span><b>1,200 V</b><small>Solid-state transformer and 800 V front end · Vertical's parts</small></div><i class="wire"></i>
@@ -968,7 +973,7 @@
   // next on the list + the ask
   const lowScore = (l) => { let tot = 0, lo = 0; for (const d of DIMS) { const w = Math.max(0, Wt[d] || 0); tot += w; const v = l.ratings && l.ratings[d] ? l.ratings[d].rating : null; if (v != null) lo += (w * v) / 4; } return tot ? Math.round((100 * lo) / tot) : 0; };
   const pickIds = new Set(B.picks.map((p) => p.id)), nText = Object.fromEntries((B.next || []).map((n) => [n.id, n.text]));
-  const nextUp = callCos.filter((l) => isRanked(l) && l.roundFit && l.roundFit.key === 'open' && !pickIds.has(l.id)).sort((a, b) => lowScore(b) - lowScore(a) || a.id.localeCompare(b.id)).slice(0, 3);
+  const nextUp = callCos.filter((l) => isRanked(l) && l.roundFit && l.roundFit.key === 'open' && !pickIds.has(l.id) && !(B.nextExclude || []).includes(l.id)).sort((a, b) => lowScore(b) - lowScore(a) || a.id.localeCompare(b.id)).slice(0, 3);
   const nx = nextUp.map((l) => `<li><a href="../#lead=${esc(l.id)}">${logoTile(l, 28, '../')}<b>${esc(l.name)}</b><span>${esc(nText[l.id] || l.oneLine)}</span></a></li>`).join('');
   $('next').innerHTML = nx ? `<p class="lbl">Next on the list</p><ul>${nx}</ul><a class="more" href="${RADAR}">${RADAR.endsWith('fit=all') ? `The full radar: all ${rankedN} ranked companies →` : `The full radar: all ${canLead} companies ${esc(leadPhrase.replace(/ now$/, ''))} →`}</a>` : '';
   $('cta').innerHTML = `<div><h2 class="disp">Want more like these?</h2></div>

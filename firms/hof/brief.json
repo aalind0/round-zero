@@ -500,256 +500,227 @@
    "raisedNote": "Playground Global (lead), JIMCO, Shin-Etsu, milemark"
   },
   {
-   "id": "not-diamond",
-   "tag": "The closest fit",
-   "website": "https://www.notdiamond.ai/",
-   "headline": "A router that picks the model and the effort for every turn of a coding agent.",
+   "id": "novolinc",
+   "tag": "Closest to market",
+   "website": "https://novolinc.com/",
+   "headline": "A copper-nanowire layer that moves heat from AI chips into liquid cooling.",
    "why": {
-    "text": "Agent tokens are now the main AI cost, and teams send routine steps to the smallest model that can do them. Not Diamond launched a per-turn router for coding agents in August and published savings data from production on 21 December, with only $2.3M of disclosed funding.",
+    "text": "MaxLINC went out for customer qualification in September from a new plant near Pittsburgh, and a 400 W/cm² demo on a CoolIT cold plate followed in October, as AI racks move to liquid cooling.",
     "src": [
-     "src27",
-     "src8",
-     "src10",
-     "src2"
+     "src14",
+     "src15",
+     "src6"
     ]
    },
-   "stage": "preseed",
-   "raisedShort": "$2.3M+ raised",
+   "stage": "seed",
+   "raisedShort": "$10.2M seed",
    "raised": {
-    "text": "$2.3M disclosed. A pre-seed led by Defy in 2024, plus an undisclosed May 2025 round with IBM Ventures, SAP.iO and others. Its size, lead and instrument are not public, so confirm on a first call that the seed is still open.",
+    "text": "$10.2M seed co-led by Fathom Fund and TDK Ventures (December 2025, SEC Form D), after an undisclosed seed led by M Ventures.",
     "src": [
-     "src2",
-     "src29",
-     "src11"
+     "src1",
+     "src4",
+     "src5"
     ]
    },
    "edge": {
-    "text": "Three years of shipped routers: a free Hugging Face router in 2023, a routing API, an open-source router (RoRF) and, since August, a per-turn router for coding agents.",
+    "text": "Carnegie Mellon nanowire thermal-interface work since 2018 by co-founder Sheng Shen, published in Nature Communications in 2025, with roll-to-roll prototypes 2 m long.",
     "src": [
-     "src6",
-     "src2",
-     "src23",
-     "src8"
+     "src13",
+     "src9",
+     "src21"
     ]
    },
    "goRight": {
-    "text": "Paying customers who measure the savings on their own traffic, now that OpenRouter has built its own router.",
+    "text": "A customer's own test on an AI package beats the metal materials already used under the lid.",
     "src": [
-     "src30",
-     "src15",
-     "src10"
+     "src24",
+     "src19"
     ]
    },
    "trajectory": [
     {
-     "date": "2023-12",
-     "lane": "traction",
-     "text": "Releases a free router on Hugging Face",
-     "src": [
-      "src6"
-     ]
-    },
-    {
-     "date": "2024-07",
-     "lane": "money",
-     "text": "$2.3M pre-seed led by Defy",
-     "src": [
-      "src2"
-     ]
-    },
-    {
-     "date": "2024-09",
-     "lane": "research",
-     "text": "Open-sources RoRF, a random-forest router",
-     "src": [
-      "src23"
-     ]
-    },
-    {
-     "date": "2024-12",
-     "lane": "traction",
-     "text": "Routing listed on AWS Marketplace",
-     "src": [
-      "src5"
-     ]
-    },
-    {
-     "date": "2025-01",
-     "lane": "traction",
-     "text": "OpenRouter tests its Auto Router on Not Diamond's model",
-     "src": [
-      "src15"
-     ]
-    },
-    {
-     "date": "2025-05",
-     "lane": "traction",
-     "text": "SAP builds its prompt optimizer with Not Diamond",
+     "date": "2018-06",
+     "lane": "ip",
+     "text": "First CMU nanowire thermal-interface patent filed, Shen as inventor",
      "src": [
       "src13"
      ]
     },
     {
-     "date": "2025-05",
-     "lane": "money",
-     "text": "New round with IBM Ventures and SAP.iO, amount undisclosed",
-     "src": [
-      "src29",
-      "src11"
-     ]
-    },
-    {
-     "date": "2025-10",
-     "lane": "traction",
-     "text": "Rootly publishes SRE benchmark gains from its prompt adaptation",
-     "src": [
-      "src14"
-     ]
-    },
-    {
-     "date": "2026-08",
-     "lane": "traction",
-     "text": "Launches Not Diamond Code for coding agents",
-     "src": [
-      "src8"
-     ]
-    },
-    {
-     "date": "2026-09",
+     "date": "2023-02",
      "lane": "research",
-     "text": "Publishes an interactive benchmark method for routers",
+     "text": "Copper-nanowire film cuts thermal resistance over 90% versus pastes (ACS Nano)",
+     "src": [
+      "src16"
+     ]
+    },
+    {
+     "date": "2025-01",
+     "lane": "research",
+     "text": "Nature Communications paper on the metal-filled composite",
      "src": [
       "src9"
      ]
     },
     {
-     "date": "2026-12",
-     "lane": "traction",
-     "text": "Publishes savings data from production deployments",
+     "date": "2025-01",
+     "lane": "money",
+     "text": "Seed led by M Ventures, with Foothill and TDK",
      "src": [
-      "src10"
+      "src5"
+     ]
+    },
+    {
+     "date": "2025-12",
+     "lane": "money",
+     "text": "$10.2M seed co-led by Fathom Fund and TDK Ventures",
+     "src": [
+      "src4",
+      "src1"
+     ]
+    },
+    {
+     "date": "2026-09",
+     "lane": "traction",
+     "text": "MaxLINC launched; samples out for customer qualification",
+     "src": [
+      "src14"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "lane": "traction",
+     "text": "400 W/cm² demo on a CoolIT cold plate (company-run)",
+     "src": [
+      "src15"
      ]
     }
    ],
    "how": {
-    "title": "What happens on each turn of a coding session",
+    "title": "Where MaxLINC sits between the chip and the coolant",
     "steps": [
      {
-      "label": "Each turn",
-      "text": "Before every turn, it reads the session state and how hard the next step is.",
+      "label": "Hot, warped chip",
+      "text": "AI chips pass 100 W/cm² and bend as they heat, which pastes handle poorly (company and investor view).",
       "src": [
-       "src8"
+       "src4",
+       "src6"
       ]
      },
      {
-      "label": "The pick",
-      "text": "It predicts the reward and the cost, and sends the turn to the model and reasoning effort worth paying for.",
+      "label": "MaxLINC layer",
+      "text": "A copper-nanowire scaffold filled with metal: below 1 mm²·K/W in the founders' peer-reviewed tests, against 3 to 6 for common pastes.",
       "src": [
-       "src8",
-       "src9"
+       "src9",
+       "src22"
       ]
      },
      {
-      "label": "The claim to test",
-      "text": "Scores near the most expensive Claude setting at 39% lower cost on a standard coding benchmark (Poly-SWE-bench Verified), switching Claude Code between Haiku, Sonnet and Opus (company test).",
+      "label": "Cold plate",
+      "text": "In a company demo on a CoolIT cold plate: 400 W/cm² and 3,300 W, with the chip below 90 °C.",
       "src": [
-       "src8"
+       "src15"
       ]
      }
     ],
     "note": {
-     "text": "In its own organization, 5% of agent sessions made up 96% of metered spend (company figure).",
+     "text": "The claim to test: 1 mm²·K/W is the floor of the founders' own test rig, measured on a 65 W desktop CPU. No third-party result on an AI-class package yet.",
      "src": [
-      "src10"
+      "src22"
      ]
     }
    },
    "team": {
     "count": "3",
-    "countText": "co-founders, all still listed on the About page",
+    "countText": "co-founders, plus a COO who joined in June 2025",
     "countSrc": [
-     "src31"
+     "src1",
+     "src8",
+     "src23"
     ],
     "people": [
      {
-      "name": "Tomás Hernando Kofman",
+      "name": "Ning Li",
       "role": "Co-founder and CEO",
       "core": true,
-      "text": "Started it after hitting the model-choice problem while building a no-code AI product.",
+      "text": "Nearly two decades of research, product development and commercialization at Seagate, according to investor TDK Ventures.",
       "src": [
-       "src2"
+       "src6",
+       "src1"
       ]
      },
      {
-      "name": "Tze-Yang Tung",
+      "name": "Sheng Shen",
       "role": "Co-founder and CTO",
       "core": true,
-      "text": "Imperial College PhD on deep learning for communication between ML systems; Nokia Bell Labs before this.",
+      "text": "Carnegie Mellon mechanical engineering professor; inventor on the nanowire thermal-interface patents since 2018 and senior author of the 2025 paper.",
       "src": [
-       "src24"
+       "src13",
+       "src9",
+       "src8"
       ]
      },
      {
-      "name": "Jeffrey Akiki",
-      "role": "Co-founder and COO",
-      "core": true,
-      "text": "Named a co-founder and machine-learning colleague at launch; COO per the company's About page.",
+      "name": "Rui Cheng",
+      "role": "Co-founder",
+      "core": false,
+      "text": "Shen's former postdoc and lead author of the 2025 paper; his current role is not stated.",
       "src": [
-       "src2",
-       "src31"
+       "src9",
+       "src8"
       ]
      }
     ],
     "bench": {
-     "text": "Angels include Jeff Dean, Ion Stoica, Julien Chaumond and Jeff Weiner.",
+     "text": "TDK and Hitachi, both large electronics groups, are investors, and Carnegie Mellon invested in the 2025 round.",
      "src": [
-      "src2",
-      "src3"
+      "src4"
      ]
     },
     "strength": {
-     "text": "Three years of shipping routers, from before routing was a category."
+     "text": "The inventors of the material, with a decade of published thermal-interface work."
     },
     "gap": {
-     "text": "Its biggest distribution partner, OpenRouter, built its own router in August, and no paying customer is confirmed outside its investors. The seed has to buy proof on customers' own traffic.",
+     "text": "No customer is named yet, so the commercial side is unproven.",
      "src": [
-      "src30",
-      "src13"
+      "src4",
+      "src14"
      ]
     }
    },
-   "hook": "Cuts coding-agent model spend; production savings data out 21 Dec",
+   "hook": "Samples in customer qualification; 400 W/cm² demo in October",
    "foundVia": {
-    "text": "its launch post",
-    "date": "2024-07",
-    "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
-    "short": "Launch post"
+    "text": "Technical.ly's report of its Form D",
+    "short": "Seed report",
+    "date": "2026-01",
+    "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/"
    },
-   "raisedNote": "2024 pre-seed + May 2025 round, size undisclosed",
    "onePager": {
-    "against": "OpenRouter, which tested Not Diamond's routing from January 2025, moved all Auto Router users to its own router on 10 August 2026, and SAP, its only named enterprise relationship, is also an investor.",
-    "bull": "Three years of shipped routers, before routing was a category. SAP built its prompt adaptation into its AI hub, and it now routes every turn of a coding agent.",
-    "raisedNote": "Defy (lead), IBM Ventures, SAP.iO; angels incl. Jeff Dean"
+    "against": "Metal thermal materials from Indium and others already compete under the lid, and the best number is a floor from the founders' own rig on a 65 W CPU.",
+    "bull": "Carnegie Mellon's metal-filled copper-nanowire layer: below 1 mm²·K/W against 3 to 6 for pastes, and already in customer qualification."
    },
    "against": {
-    "text": "Its best-placed user moved on: OpenRouter, which began testing Not Diamond's routing in its Auto Router in January 2025, put all Auto Router users on a router of its own on 10 August 2026. SAP, its only named enterprise relationship, is also an investor.",
+    "text": "Its edge is measured against pastes and pads, but under the lid it competes with metal materials (Indium's solder and liquid-metal products) that already claim the lowest resistance. The only peer-reviewed number is a floor from the founders' own rig on a 65 W desktop CPU, the core patents belong to Carnegie Mellon with no public licence, and no customer is named.",
     "src": [
-     "src15",
-     "src30",
-     "src13"
+     "src24",
+     "src19",
+     "src22",
+     "src11",
+     "src4"
     ]
    },
-   "roundCheck": "round status"
+   "raisedNote": "Fathom Fund, TDK (co-leads), Foothill, M Ventures, Hitachi"
   }
  ],
  "next": [
   {
    "id": "infinity-inc",
    "text": "An AI agent that writes a compiler for each new chip and ports open models to it; $15M seed, launched across 10 chips in December (company figure)."
-  },
-  {
-   "id": "novolinc",
-   "text": "A copper-nanowire thermal interface material for AI chips, spun out of Carnegie Mellon; $10.2M seed co-led by Fathom Fund and TDK Ventures."
   }
+ ],
+ "nextExclude": [
+  "systalyze",
+  "tensormesh",
+  "great-sky"
  ]
 }
