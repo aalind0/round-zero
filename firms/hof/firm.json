@@ -1,0 +1,27 @@
+{
+ "project": {
+  "name": "Round Zero",
+  "tagline": "Companies on AI's physical bottleneck that HOF could lead",
+  "port": 8131
+ },
+ "firm": {
+  "name": "HOF Capital",
+  "short": "HOF",
+  "possessive": "HOF's",
+  "website": "https://hofcapital.com"
+ },
+ "call": {
+  "short": "thesis",
+  "noun": "HOF's thesis areas",
+  "eyebrow": "HOF's thesis",
+  "link": "thesis"
+ },
+ "leadLabel": "HOF can lead",
+ "portfolioList": null,
+ "author": {
+  "name": "Aalind Singh",
+  "linkedin": "https://www.linkedin.com/in/aalindsingh",
+  "credential": "Wharton MBA '27",
+  "mx": "1RWZu4mblBXdu42b0JXYodHQk5WasFWY"
+ }
+}

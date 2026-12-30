@@ -94,6 +94,7 @@ const FIRM_TERMS = {
   true: [/True Ventures/i, /trueventures/i],
   triatomic: [/Triatomic/i],
   spc: [/South Park Commons/i, /southparkcommons/i, /\bSPC\b/],
+  hof: [/HOF Capital/i, /hofcapital/i, /\bHOF\b/],
 };
 function otherFirms(firm) {
   const res = Object.entries(FIRM_TERMS).filter(([k]) => k !== firm).flatMap(([, v]) => v);

@@ -1,0 +1,64 @@
+{
+ "_about": "Coordinator choices for HOF. Thesis rating rule for HOF: 3 when a company directly matches an input or area HOF's thesis or RadixArk post names; 2 when it is adjacent; 4 only with third-party-confirmed paid production use. Companies that overlap a HOF portfolio company stay listed and ranked, with the overlap stated in the gate note; they are not brief picks.",
+ "phase": "final",
+ "snapshot": "2026-12-29",
+ "ready": [
+  "gallox-semiconductors",
+  "vertical-semiconductor",
+  "zentra-power-systems",
+  "palanquin-power",
+  "great-sky",
+  "infinity-inc",
+  "kernelize",
+  "archgen-labs",
+  "deepsim",
+  "nagare-labs",
+  "tensormesh",
+  "hexaspec",
+  "beacon-photonics",
+  "epitactic",
+  "topolight",
+  "brightlight-photonics",
+  "novolinc",
+  "kara-labs",
+  "discovered-materials",
+  "diamond-quanta",
+  "renesin",
+  "systalyze",
+  "not-diamond",
+  "neurometric",
+  "openrelay",
+  "onetriangle",
+  "velum-labs",
+  "gensee"
+ ],
+ "themes": {},
+ "excludedAfterProfile": {},
+ "raising": {
+  "gallox-semiconductors": {
+   "label": "Raising now",
+   "note": "Confirmed by the founder on 28 Dec 2026."
+  }
+ },
+ "checkSize": {
+  "text": "HOF publishes no check range. In 2025 its early-stage team led Parable's USD 16.5M seed and Cassidy's USD 10M Series A, co-led GenLogs' USD 14.6M Series A, and joined larger rounds such as RadixArk's USD 100M seed (2026).",
+  "url": "https://www.builtinnyc.com/articles/cassidy-raises-10m-series-a-20250909",
+  "rule": "HOF can lead: under USD 30M of equity disclosed, so the next round is a seed or Series A of the size HOF's early-stage team leads or co-leads. Past early stage: USD 30M or more. Grants are not counted.",
+  "range": "seed or Series A lead",
+  "bands": [
+   {
+    "below": 30000000,
+    "key": "open",
+    "note": "{total} disclosed so far, so the next round is a seed or Series A that HOF's early-stage team could lead."
+   },
+   {
+    "below": null,
+    "key": "past",
+    "label": "Past early stage",
+    "note": "{total} disclosed, past the seed and Series A rounds HOF's early-stage team leads."
+   }
+  ]
+ },
+ "fundMath": null,
+ "betsReady": []
+}

@@ -1,0 +1,666 @@
+{
+ "gallox-semiconductors": {
+  "themes": [
+   {
+    "themeId": "hf-1",
+    "fit": "direct",
+    "mechanism": "Ga2O3 power devices for data-center power, aimed at the medium-voltage solid-state transformers that feed 800 V DC distribution."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29). HOF backs power generation (Valar Atomics, Commonwealth Fusion Systems); Gallox works on converting power for AI racks."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c4",
+    "c18"
+   ],
+   "why": "Direct match to energy and grid infrastructure, which HOF's thesis names first: power devices for the converters that feed AI racks. Not 4: no device is in a converter yet."
+  }
+ },
+ "vertical-semiconductor": {
+  "themes": [
+   {
+    "themeId": "hf-1",
+    "fit": "direct",
+    "mechanism": "GaN devices for data-center power: 1,200 V switches for medium-voltage-to-800 V DC conversion and 100 V switches for the low side of 800 V-to-rack and board conversion."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c10",
+    "c7"
+   ],
+   "why": "Direct match to energy and grid infrastructure: power transistors for AI-rack converters. Not 4: no device has shipped into a data-center converter."
+  }
+ },
+ "zentra-power-systems": {
+  "themes": [
+   {
+    "themeId": "hf-1",
+    "fit": "direct",
+    "mechanism": "800 V DC distribution and solid-state transformers: medium-voltage AC straight to 800 V DC, the grid-to-rack stage."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c14"
+   ],
+   "why": "Direct match to energy and grid infrastructure: solid-state transformers from grid voltage to 800 V DC. Not 4: no product in use."
+  }
+ },
+ "palanquin-power": {
+  "themes": [
+   {
+    "themeId": "hf-5",
+    "fit": "direct",
+    "mechanism": "Rack-stage conversion from a 400/800 V DC bus (or three-phase AC through a PFC front end) to the roughly 50 V server input, using differential power processing."
+   },
+   {
+    "themeId": "hf-1",
+    "fit": "adjacent",
+    "mechanism": "Rack-stage conversion from a 400/800 V DC bus (or three-phase AC through a PFC front end) to the roughly 50 V server input, using differential power processing."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c3",
+    "c15",
+    "c16"
+   ],
+   "why": "Direct match to specialized data-center design: rack power shelves. Not 4: no product in use."
+  }
+ },
+ "great-sky": {
+  "themes": [
+   {
+    "themeId": "hf-2",
+    "fit": "direct",
+    "mechanism": "Alternative computing: superconducting, optical and neuromorphic hardware with a step-function efficiency claim."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29). Overlaps with Extropic, in HOF's portfolio: both build new physics-based computing hardware for AI."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c4",
+    "c6"
+   ],
+   "why": "Direct match to next-generation chip architectures; HOF's thesis names neuromorphic computing. Not 4: lab-scale chips only."
+  }
+ },
+ "infinity-inc": {
+  "themes": [
+   {
+    "themeId": "hf-2",
+    "fit": "direct",
+    "mechanism": "Cross-hardware compiler from model to any accelerator, with AI-generated kernels and numerical verification on each chip."
+   },
+   {
+    "themeId": "hf-7",
+    "fit": "adjacent",
+    "mechanism": "Cross-hardware compiler from model to any accelerator, with AI-generated kernels and numerical verification on each chip."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29). Partial overlap with RadixArk, in HOF's portfolio: both promise new models on new chips without an in-house optimization team; Infinity sells to the chip makers."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Direct match to next-generation chip architectures: software that lets new chips run today's models. Not 4: only one chip maker has confirmed results."
+  }
+ },
+ "kernelize": {
+  "themes": [
+   {
+    "themeId": "hf-2",
+    "fit": "direct",
+    "mechanism": "Cross-hardware compiler backends (Triton plugins for Tenstorrent and CPU) plus agent-run bring-up, verification and hardware recommendation."
+   },
+   {
+    "themeId": "hf-7",
+    "fit": "adjacent",
+    "mechanism": "Cross-hardware compiler backends (Triton plugins for Tenstorrent and CPU) plus agent-run bring-up, verification and hardware recommendation."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c11"
+   ],
+   "why": "Direct match to next-generation chip architectures: compiler backends that bring new chips up to speed. Not 4: no confirmed paying user."
+  }
+ },
+ "archgen-labs": {
+  "themes": [
+   {
+    "themeId": "hf-2",
+    "fit": "direct",
+    "mechanism": "AI tools for chip and 3D-IC design: placement, fast thermal prediction and an agent that closes timing, congestion and DRC across stacked dies."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Direct match to the AI chip design HOF's thesis names. Not 4: no customer yet."
+  }
+ },
+ "deepsim": {
+  "themes": [
+   {
+    "themeId": "hf-2",
+    "fit": "adjacent",
+    "mechanism": "Thermal design and simulation software; Primary says thermal design tools beyond Ansys also fit."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c7"
+   ],
+   "why": "Adjacent to next-generation chip architectures: a thermal simulator used in chip design, not a chip or a design tool that places circuits."
+  }
+ },
+ "nagare-labs": {
+  "themes": [
+   {
+    "themeId": "hf-3",
+    "fit": "direct",
+    "mechanism": "New memory devices: a two-transistor oxide-semiconductor gain cell stacked monolithically over logic as a dense on-die tier between SRAM and HBM."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c13"
+   ],
+   "why": "Direct match to high-bandwidth memory: a new memory tier stacked on AI chips. Not 4: lab prototypes only."
+  }
+ },
+ "tensormesh": {
+  "themes": [
+   {
+    "themeId": "hf-3",
+    "fit": "direct",
+    "mechanism": "KV-cache offload and tiering (GPU, CPU, CXL, NVMe, object storage), sharing across requests and servers, and load-versus-recompute decisions, built to sit outside any one serving engine."
+   },
+   {
+    "themeId": "hf-7",
+    "fit": "direct",
+    "mechanism": "KV-cache offload and tiering (GPU, CPU, CXL, NVMe, object storage), sharing across requests and servers, and load-versus-recompute decisions, built to sit outside any one serving engine."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29). Works alongside RadixArk, in HOF's portfolio: LMCache plugs into SGLang, RadixArk's open-source engine, as well as vLLM and NVIDIA Dynamo."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c3",
+    "c4",
+    "c15",
+    "c16",
+    "c17"
+   ],
+   "why": "Direct match to high-bandwidth memory and the layer between GPUs and applications: it stretches scarce GPU memory with CPU and SSD tiers. Not 4: paid platform use is not yet confirmed at scale."
+  }
+ },
+ "hexaspec": {
+  "themes": [
+   {
+    "themeId": "hf-6",
+    "fit": "direct",
+    "mechanism": "Packaging dielectrics and thermal materials: thermally conductive, electrically insulating epoxy molding compounds with low CTE."
+   },
+   {
+    "themeId": "hf-3",
+    "fit": "adjacent",
+    "mechanism": "Packaging dielectrics and thermal materials: thermally conductive, electrically insulating epoxy molding compounds with low CTE."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c12"
+   ],
+   "why": "Direct match to novel materials: heat-carrying nanosheet fillers for chip packages, including stacked memory. Not 4: no product in use."
+  }
+ },
+ "beacon-photonics": {
+  "themes": [
+   {
+    "themeId": "hf-4",
+    "fit": "adjacent",
+    "mechanism": "Light sources for AI optical interconnect: multi-wavelength laser arrays and low-noise amplifiers for co-packaged optics. No named mechanism (compilers and inference infrastructure, power and cooling, alternative architectures) covers lasers."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c2",
+    "c3",
+    "c14",
+    "c15"
+   ],
+   "why": "Adjacent to optical networking: chip-scale lasers and amplifiers whose near-term work is quantum, sensing and defense, and whose C/L-band gain does not match the O-band AI links use."
+  }
+ },
+ "epitactic": {
+  "themes": [
+   {
+    "themeId": "hf-4",
+    "fit": "direct",
+    "mechanism": "Electro-optic materials: thin-film barium titanate (BaTiO3) on silicon for low-voltage, high-speed modulators."
+   },
+   {
+    "themeId": "hf-6",
+    "fit": "adjacent",
+    "mechanism": "Electro-optic materials: thin-film barium titanate (BaTiO3) on silicon for low-voltage, high-speed modulators."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c3",
+    "c9"
+   ],
+   "why": "Direct match to optical networking: an electro-optic material for silicon photonics modulators. Not 4: no product yet."
+  }
+ },
+ "topolight": {
+  "themes": [
+   {
+    "themeId": "hf-4",
+    "fit": "adjacent",
+    "mechanism": "Chip-scale lasers: photonic-crystal surface-emitting lasers (PCSELs) with a uniform-field cavity, pumped by a VCSEL array."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c4"
+   ],
+   "why": "Adjacent to optical networking: high-power lasers aimed first at sensing."
+  }
+ },
+ "brightlight-photonics": {
+  "themes": [
+   {
+    "themeId": "hf-4",
+    "fit": "adjacent",
+    "mechanism": "Chip-scale lasers: Ti:sapphire lasers and amplifiers patterned into thin-film doped sapphire in a CMOS-compatible, wafer-scale process."
+   },
+   {
+    "themeId": "hf-2",
+    "fit": "adjacent",
+    "mechanism": "Chip-scale lasers: Ti:sapphire lasers and amplifiers patterned into thin-film doped sapphire in a CMOS-compatible, wafer-scale process."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c4",
+    "c11"
+   ],
+   "why": "Adjacent to optical networking and to quantum computing, which HOF's thesis names: chip-scale lasers sold first to quantum and optical-clock makers."
+  }
+ },
+ "novolinc": {
+  "themes": [
+   {
+    "themeId": "hf-5",
+    "fit": "direct",
+    "mechanism": "Thermal interface materials: a reworkable copper-nanowire scaffold infused with a thermal-bridge liquid, made roll-to-roll."
+   },
+   {
+    "themeId": "hf-6",
+    "fit": "adjacent",
+    "mechanism": "Thermal interface materials: a reworkable copper-nanowire scaffold infused with a thermal-bridge liquid, made roll-to-roll."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c9"
+   ],
+   "why": "Direct match to specialized data-center design: a thermal interface material for AI chips. Not 4: early sales only."
+  }
+ },
+ "kara-labs": {
+  "themes": [
+   {
+    "themeId": "hf-5",
+    "fit": "direct",
+    "mechanism": "Thermal materials for chips: CVD diamond heat spreaders, diamond-metal composites and bondable diamond plates placed next to the die, with diamond wafers as a possible engineered substrate."
+   },
+   {
+    "themeId": "hf-6",
+    "fit": "adjacent",
+    "mechanism": "Thermal materials for chips: CVD diamond heat spreaders, diamond-metal composites and bondable diamond plates placed next to the die, with diamond wafers as a possible engineered substrate."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c13"
+   ],
+   "why": "Direct match to specialized data-center design: diamond heat spreaders for AI chips. Not 4: buyers not named."
+  }
+ },
+ "discovered-materials": {
+  "themes": [
+   {
+    "themeId": "hf-6",
+    "fit": "direct",
+    "mechanism": "AI-driven materials discovery aimed at thermal and dielectric materials for chips: thermal interface materials and thermally conductive back-end dielectrics for 3D-stacked chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Direct match to novel materials and to the AI-run materials discovery HOF's thesis describes. Not 4: no licensed material yet."
+  }
+ },
+ "diamond-quanta": {
+  "themes": [
+   {
+    "themeId": "hf-6",
+    "fit": "adjacent",
+    "mechanism": "Diamond heat-spreading layers, thermal interface layers and diamond-coated glass interposers for AI chip packages."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Adjacent to novel materials for AI: its first market is display coatings; heat spreading for chips comes second."
+  }
+ },
+ "renesin": {
+  "themes": [
+   {
+    "themeId": "hf-6",
+    "fit": "direct",
+    "mechanism": "Low-loss, heat-stable dielectric resins for the boards and package substrates around AI chips (the materials between chip and system)."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c10"
+   ],
+   "why": "Direct match to novel materials: low-loss resins for AI circuit boards. Not 4: no product in use."
+  }
+ },
+ "systalyze": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "direct",
+    "mechanism": "Inference infrastructure: a performance layer that composes kernels, quantization, speculative decoding, batching and parallelism per model, GPU and live traffic."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29). Overlaps with RadixArk, in HOF's portfolio: Systalyze names SGLang, RadixArk's engine, among its competitors."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Direct match to the layer between GPUs and applications: serving tuned per model, GPU and traffic. Not 4: production results are the company's own."
+  }
+ },
+ "not-diamond": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "direct",
+    "mechanism": "Per-step model routing against an accuracy bar: picks the model and reasoning effort for each turn of an agent session, accounting for cost, quality and the warm KV cache."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c6"
+   ],
+   "why": "Direct match to the layer between GPUs and applications, and to the AI agents HOF's thesis puts first: it picks the model and effort for each agent step. Not 4: the per-step router's results are the company's own."
+  }
+ },
+ "neurometric": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "direct",
+    "mechanism": "Per-task model routing against a customer-set quality floor and latency cap, backed by published cost-versus-quality benchmarks per task."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c3",
+    "c4"
+   ],
+   "why": "Direct match to the layer between GPUs and applications: routes each task to the cheapest model that clears a quality bar. Not 4: no confirmed paying user."
+  }
+ },
+ "openrelay": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "adjacent",
+    "mechanism": "Routing requests to the cheapest hardware that meets a latency target, plus prefill/decode disaggregation and agent-aware scheduling, inside its own network."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29). Overlaps with Crusoe and GMI Cloud, in HOF's portfolio: all sell GPU capacity."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "why": "Adjacent to the layer between GPUs and applications: a distributed GPU cloud with an inference API, closer to GPU supply than to software."
+  }
+ },
+ "onetriangle": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "adjacent",
+    "mechanism": "Keep-versus-recompute across models: a small model's KV cache is translated for a larger model instead of re-prefilling, and a translated cache can be serialized and imported by another process."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "why": "Adjacent to the layer between GPUs and applications: a research method for cache translation, not yet a product."
+  }
+ },
+ "velum-labs": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "adjacent",
+    "mechanism": "KV-cache sharing and reuse: cache transferred to a different model (portable KV cache) and cached prompt, tool and document blocks reused in any order (composable KV cache)."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c4"
+   ],
+   "why": "Adjacent to the layer between GPUs and applications: an early inference control plane with no shipped KV-cache feature."
+  }
+ },
+ "gensee": {
+  "themes": [
+   {
+    "themeId": "hf-7",
+    "fit": "adjacent",
+    "mechanism": "Security for AI agents: runtime policy, monitoring, blocking and investigation of agent actions on devices, apps and cloud workspaces."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in HOF's portfolio (hofcapital.com/portfolio, checked 2026-12-29)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c8"
+   ],
+   "why": "Adjacent to the AI agents HOF's thesis puts first: runtime security for agents rather than an agent or the inference layer."
+  }
+ }
+}

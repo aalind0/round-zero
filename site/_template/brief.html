@@ -288,6 +288,43 @@
   .logo .ini { font: 700 calc(var(--s) * .42)/1 var(--display); color: #45464a; letter-spacing: .03em; padding-top: .1em; }
 
   /* next on the list + the ask */
+  /* one market to watch (only when brief.json has a market block) */
+  .market { margin: 84px 0 0; padding-top: 56px; border-top: 1px solid var(--rule); scroll-margin-top: 72px; }
+  .market h2 { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.02; margin: 6px 0 12px; }
+  .market .mthesis { font-size: 18px; line-height: 1.5; color: var(--ink-2); max-width: 780px; margin: 0 0 26px; }
+  .market .mthesis b { color: var(--ink); font-weight: 600; }
+  .mstack { background: var(--card); border: 1px solid var(--rule); border-radius: 16px; box-shadow: 0 1px 2px rgba(16, 17, 18, .04); overflow: hidden; }
+  .mhead { display: grid; grid-template-columns: 230px 1fr 210px; gap: 18px; padding: 12px 20px; border-bottom: 1px solid var(--rule); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; }
+  .mrow { display: grid; grid-template-columns: 230px 1fr 210px; gap: 18px; align-items: center; padding: 16px 20px; border-top: 1px solid var(--rule-2); }
+  .mrow:first-of-type { border-top: 0; }
+  .mrow .ln b { display: block; font-size: 15px; color: var(--ink); font-weight: 650; }
+  .mrow .ln span { display: block; font-size: 13px; line-height: 1.4; color: var(--ink-3); margin-top: 2px; }
+  .mcos { display: flex; flex-wrap: wrap; gap: 6px; }
+  .mcos .co { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: var(--card-2); border: 1px solid var(--rule); color: var(--ink-3); white-space: nowrap; text-decoration: none; }
+  .mcos .co b { color: var(--ink); font-weight: 600; }
+  .mcos a.co:hover { border-color: var(--ink-3); }
+  .mbar { display: grid; grid-template-columns: 1fr 92px; gap: 10px; align-items: center; }
+  .mbar i { display: block; height: 10px; border-radius: 0 4px 4px 0; background: var(--ink-3); opacity: .55; min-width: 3px; }
+  .mbar em { font-style: normal; font-size: 14px; font-weight: 650; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+  .mbar em small { display: block; font-size: 11px; font-weight: 500; color: var(--ink-3); }
+  .mbar .track { background: var(--rule-2); border-radius: 0 4px 4px 0; }
+  .mrow.open { background: var(--lime-soft); box-shadow: inset 3px 0 0 var(--lime); }
+  .mrow.open .ln b { color: var(--lime); }
+  .mrow.open .mbar i { background: var(--lime); opacity: 1; }
+  .mrow .tag { display: inline-block; margin-top: 6px; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; color: var(--lime); }
+  .mnote { font-size: 12.5px; color: var(--ink-3); margin: 10px 2px 0; }
+  .mgrid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; margin-top: 22px; }
+  .mgrid .card { padding: 18px 20px; }
+  .mnow ol { list-style: none; padding: 0; margin: 8px 0 0; }
+  .mnow li { display: grid; grid-template-columns: 78px 1fr; gap: 12px; padding: 9px 0; border-top: 1px solid var(--rule-2); font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
+  .mnow li:first-child { border-top: 0; }
+  .mnow li time { font-size: 12px; font-weight: 700; color: var(--ink-3); padding-top: 2px; font-variant-numeric: tabular-nums; }
+  .mrisk p:not(.lbl) { font-size: 14.5px; line-height: 1.5; color: var(--ink-2); margin: 8px 0 0; }
+  @media (max-width: 760px) {
+    .mhead { display: none; }
+    .mrow { grid-template-columns: 1fr; gap: 10px; padding: 16px; }
+    .mgrid { grid-template-columns: 1fr; }
+  }
   .next { margin: 84px 0 0; padding-top: 28px; border-top: 1px solid var(--rule); scroll-margin-top: 72px; }
   .next ul { list-style: none; padding: 0; margin: 6px 0 0; }
   .next li a { display: grid; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--rule-2); text-decoration: none; font-size: 15px; color: var(--ink-2); }
@@ -444,6 +481,7 @@
 
 <div class="paper"><div class="wrap">
   <div id="picks" tabindex="-1"></div>
+  <section class="market" id="market" hidden></section>
   <section class="next" id="next"></section>
   <div class="cta" id="cta"></div>
 </div></div>
@@ -525,7 +563,7 @@
   const rankedLead = callCos.filter(isRanked).filter((x) => x.roundFit && x.roundFit.key === 'open').sort((a, b) => { const x = scoreOf(a.ratings), y = scoreOf(b.ratings); return y.low - x.low || y.coverage - x.coverage || a.id.localeCompare(b.id); });
   const isTop = B.picks.every((p) => rankedLead.slice(0, B.picks.length).some((x) => x.id === p.id));
   const shape = isTop ? `The radar's top ${WORDS[B.picks.length] || B.picks.length} by score, each a different kind of bet` : `${cap0(WORDS[B.picks.length] || String(B.picks.length))} different bets, not a top ${WORDS[B.picks.length] || B.picks.length}`;
-  $('dek').innerHTML = `A sourcing engine I built screens papers, patents, federal grants, startup programs and company sites against ${covered}. ${shape}: ${VERB === 'lead' ? `${allOpen ? 'each is' : 'each looks'} early enough for ${esc(FIRM.short)} to lead its next round` : `each is a team ${esc(FIRM.short)} could ${esc(VERB)} now`}.`;
+  $('dek').innerHTML = `A sourcing engine I built screens papers, patents, federal grants, startup programs and company sites against ${covered}. ${shape}: ${VERB === 'lead' ? `${allOpen ? 'each is' : 'each looks'} early enough for ${esc(FIRM.short)} to lead its next round` : `each is a team ${esc(FIRM.short)} could ${esc(VERB)} now`}.${B.dekNote ? ` ${esc(B.dekNote)}` : ''}`;
   // email: the address is stored encoded and put together only when the page runs; each click is counted (no personal data)
   const MAIL = (mx, subject) => mx ? `mailto:${atob(mx.split('').reverse().join(''))}?subject=${encodeURIComponent(subject)}` : '#';
   document.addEventListener('click', (e) => { const d = e.target.closest('a[data-dl]'); if (d && window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: `pdf-download/${location.pathname.replace(/^\/|\/$/g, '') || 'home'}/${d.dataset.dl}`, title: 'One-pager download', event: true }); });
@@ -902,6 +940,31 @@
     </section>`;
   }).join('');
 
+  // one market to watch: where the money in a layer went, and which layer is still open
+  if (B.market && B.market.layers && B.market.layers.length) {
+    const M = B.market, mx = Math.max(...M.layers.map((x) => x.raisedUsd || 0)) || 1;
+    const usd = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(1).replace(/\.0$/, '')}B` : v >= 1e6 ? `$${Math.round(v / 1e6)}M` : v > 0 ? `$${Math.round(v / 1e3)}K` : '$0';
+    const co = (c) => { const inner = `<b>${esc(c.name)}</b>${c.note ? ` ${esc(c.note)}` : ''}`; return c.url ? `<a class="co" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(host(c.url))}">${inner}</a>` : `<span class="co">${inner}</span>`; };
+    const rows = M.layers.map((x) => `<div class="mrow${x.open ? ' open' : ''}">
+        <div class="ln"><b>${esc(x.name)}</b><span>${esc(x.role)}</span>${x.open ? `<span class="tag">${esc(x.tag || 'The open slot')}</span>` : ''}</div>
+        <div class="mcos">${(x.cos || []).map(co).join('')}</div>
+        <div class="mbar"><span class="track"><i style="width:${Math.max(2, Math.round(100 * (x.raisedUsd || 0) / mx))}%"></i></span><em>${esc(x.raisedLabel || usd(x.raisedUsd || 0))}${x.raisedSub ? `<small>${esc(x.raisedSub)}</small>` : ''}</em></div>
+      </div>`).join('');
+    const mEl = $('market');
+    mEl.hidden = false;
+    mEl.innerHTML = `<p class="lbl">${esc(M.label || 'One market to watch')}</p>
+      <h2 class="disp">${esc(M.title)}</h2>
+      <p class="mthesis">${M.thesisHtml || esc(M.thesis || '')}${cite(M.thesisSrc || [])}</p>
+      <div class="mstack" role="table" aria-label="${esc(M.title)}: venture money by layer">
+        <div class="mhead" role="row"><span>Layer</span><span>Companies</span><span>${esc(M.moneyHead || 'Disclosed equity raised')}</span></div>
+        ${rows}
+      </div>
+      ${M.note ? `<p class="mnote">${esc(M.note)}</p>` : ''}
+      <div class="mgrid">
+        <div class="card mnow"><p class="lbl">${esc(M.nowLabel || 'Why the next 12 months')}</p><ol>${(M.whyNow || []).map((w) => `<li><time>${esc(w.date)}</time><span>${esc(w.text)}${cite(w.links || [])}</span></li>`).join('')}</ol></div>
+        <div class="card mrisk"><p class="lbl">What would make this wrong</p>${(M.risks || []).map((r) => `<p>${esc(r.text)}${cite(r.links || [])}</p>`).join('')}</div>
+      </div>`;
+  }
   // next on the list + the ask
   const lowScore = (l) => { let tot = 0, lo = 0; for (const d of DIMS) { const w = Math.max(0, Wt[d] || 0); tot += w; const v = l.ratings && l.ratings[d] ? l.ratings[d].rating : null; if (v != null) lo += (w * v) / 4; } return tot ? Math.round((100 * lo) / tot) : 0; };
   const pickIds = new Set(B.picks.map((p) => p.id)), nText = Object.fromEntries((B.next || []).map((n) => [n.id, n.text]));

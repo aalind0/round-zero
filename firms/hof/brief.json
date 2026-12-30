@@ -1,0 +1,770 @@
+{
+ "snapshot": "2026-12-29",
+ "title": "Three companies HOF can lead now.",
+ "author": {
+  "name": "Aalind Singh",
+  "linkedin": "https://www.linkedin.com/in/aalindsingh"
+ },
+ "dekNote": "Systalyze and Great Sky score higher on the radar but are not picked: they overlap with RadixArk and Extropic, already in HOF's portfolio.",
+ "picks": [
+  {
+   "id": "tensormesh",
+   "tag": "The standard in the making",
+   "website": "https://tensormesh.ai/",
+   "headline": "A storage tier for what LLMs have already read, so no GPU reads it twice.",
+   "why": {
+    "text": "Its paid platform went generally available on Red Hat's catalog in late 2026, and a Microsoft Research study of GitHub Copilot traffic found agent sessions losing much of their cached state between turns.",
+    "src": [
+     "src31",
+     "src33"
+    ]
+   },
+   "stage": "seed",
+   "raisedShort": "$24.5M seed",
+   "raised": {
+    "text": "$4.5M seed led by Laude Ventures (2025), then a $20M extension from AMD Ventures, CoreWeave and NVIDIA's NVentures (May 2026).",
+    "src": [
+     "src3",
+     "src5",
+     "src6"
+    ]
+   },
+   "edge": {
+    "text": "The authors of CacheGen and CacheBlend (EuroSys 2025 best paper) run the most used open KV-cache layer: about 12.7k GitHub stars, connectors inside vLLM, and support for SGLang, the engine HOF's RadixArk is built on.",
+    "src": [
+     "src21",
+     "src22",
+     "src17",
+     "src16",
+     "src19"
+    ]
+   },
+   "goRight": {
+    "text": "Paying platform customers, and inference routers that send each request to where the cache already lives.",
+    "src": [
+     "src31",
+     "src15"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2023-10",
+     "lane": "research",
+     "text": "CacheGen paper: compressing and streaming KV cache",
+     "src": [
+      "src20"
+     ]
+    },
+    {
+     "date": "2024-05",
+     "lane": "research",
+     "text": "CacheBlend paper; LMCache repository opens",
+     "src": [
+      "src21",
+      "src18"
+     ]
+    },
+    {
+     "date": "2025-05",
+     "lane": "research",
+     "text": "CacheBlend wins the EuroSys 2025 best paper",
+     "src": [
+      "src22"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "money",
+     "text": "Out of stealth with a $4.5M seed led by Laude Ventures",
+     "src": [
+      "src3"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "traction",
+     "text": "LMCache joins the PyTorch Ecosystem",
+     "src": [
+      "src26"
+     ]
+    },
+    {
+     "date": "2025-11",
+     "lane": "traction",
+     "text": "Google Cloud tests tiered KV cache with LMCache on GKE",
+     "src": [
+      "src24"
+     ]
+    },
+    {
+     "date": "2026-05",
+     "lane": "money",
+     "text": "$20M from AMD Ventures, CoreWeave and NVentures",
+     "src": [
+      "src5",
+      "src6"
+     ]
+    },
+    {
+     "date": "2026-07",
+     "lane": "traction",
+     "text": "Collaboration with AMD on MI355 GPU memory",
+     "src": [
+      "src12"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "lane": "traction",
+     "text": "Launches the Tensormesh Platform",
+     "src": [
+      "src9"
+     ]
+    },
+    {
+     "date": "2026-11",
+     "lane": "traction",
+     "text": "Shared cache tier for coding-agent swarms, with Momento",
+     "src": [
+      "src30"
+     ]
+    },
+    {
+     "date": "2026-12",
+     "lane": "research",
+     "text": "Publishes CacheBlend results on agent workloads",
+     "src": [
+      "src28"
+     ]
+    }
+   ],
+   "how": {
+    "title": "Where the cache goes when the GPU runs out of memory",
+    "steps": [
+     {
+      "label": "The cache",
+      "text": "Every prompt a model reads leaves a KV cache in GPU memory. LMCache moves it out to CPU memory, local disks and remote storage.",
+      "src": [
+       "src17",
+       "src19"
+      ]
+     },
+     {
+      "label": "Reuse",
+      "text": "Later requests and other engines pick it up instead of recomputing it; vLLM ships LMCache connectors.",
+      "src": [
+       "src16",
+       "src19"
+      ]
+     },
+     {
+      "label": "The evidence",
+      "text": "Google Cloud's tests: with caches larger than GPU memory and long shared prompts, adding CPU and SSD tiers cut time to first token by 68 to 79%.",
+      "src": [
+       "src24"
+      ]
+     }
+    ],
+    "note": {
+     "text": "With caches that fit in GPU memory, the extra tiers gave no gain in the same tests.",
+     "src": [
+      "src24"
+     ]
+    }
+   },
+   "team": {
+    "count": "3",
+    "countText": "co-founders, plus commercial leaders from Red Hat (company site)",
+    "countSrc": [
+     "src23"
+    ],
+    "people": [
+     {
+      "name": "Junchen Jiang",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "University of Chicago computer science professor who leads the LMCache lab.",
+      "src": [
+       "src22",
+       "src23"
+      ]
+     },
+     {
+      "name": "Yihua Cheng",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "Created LMCache and the vLLM Production Stack; UChicago PhD.",
+      "src": [
+       "src3",
+       "src19"
+      ]
+     },
+     {
+      "name": "Kuntai Du",
+      "role": "Co-founder and chief scientist",
+      "core": true,
+      "text": "vLLM core contributor; co-author of CacheGen and CacheBlend.",
+      "src": [
+       "src23",
+       "src20"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Former Red Hat leaders run engineering and product (company site).",
+     "src": [
+      "src23"
+     ]
+    },
+    "strength": {
+     "text": "The people who wrote the techniques also run the open-source project everyone builds on."
+    },
+    "gap": {
+     "text": "The CEO is still a professor, and the paid platform only launched in October. Series A money has to turn open-source reach into paying platform customers.",
+     "src": [
+      "src22",
+      "src31"
+     ]
+    }
+   },
+   "hook": "Generally available on Red Hat's catalog; NVIDIA and AMD invested",
+   "foundVia": {
+    "text": "its seed announcement",
+    "short": "Seed announcement",
+    "date": "2025-10",
+    "url": "https://techcrunch.com/2025/10/23/tensormesh-raises-4-5m-to-squeeze-more-inference-out-of-ai-server-loads/"
+   },
+   "onePager": {
+    "against": "NVIDIA's Dynamo recommends NVIDIA's own KV Cache Runner over LMCache, and vLLM already ships its own offload, so LMCache is one option among many.",
+    "bull": "Its team runs LMCache, the most used open KV-cache layer (about 12.7k GitHub stars, built into vLLM): the closest US company to an engine-neutral memory tier for agents."
+   },
+   "against": {
+    "text": "NVIDIA's Dynamo, the stack of its most important investor, marks NVIDIA's own KV Cache Runner as recommended over LMCache. vLLM already ships its own offload and several rival cache tiers, so LMCache is one option among many.",
+    "src": [
+     "src15",
+     "src34",
+     "src16"
+    ]
+   },
+   "raisedNote": "Laude Ventures (lead), then AMD Ventures, CoreWeave, NVentures"
+  },
+  {
+   "id": "gallox-semiconductors",
+   "tag": "The big swing",
+   "headline": "Gallium-oxide power chips for the converters that feed AI racks 800 V DC.",
+   "why": {
+    "text": "Its first priced round comes before its first test chips. Engineering samples are planned for the first half of 2027, the year NVIDIA's 800 V DC data-center power design is due.",
+    "src": [
+     "src9",
+     "src23"
+    ]
+   },
+   "stage": "grants",
+   "raisedShort": "$445K in grants",
+   "raised": {
+    "text": "$445K in grants. No investors yet: federal R&D awards from NSF and the US Air Force.",
+    "src": [
+     "src2",
+     "src3",
+     "src18"
+    ]
+   },
+   "edge": {
+    "text": "Cornell technology from the Jena-Xing lab, licensed to the founders (terms not public); the CEO is a co-inventor on its heat-removal patent filing.",
+    "src": [
+     "src25",
+     "src11",
+     "src12"
+    ]
+   },
+   "goRight": {
+    "text": "Packaged chips that beat today's 10 kV silicon-carbide switches in a transformer test circuit.",
+    "src": [
+     "src27",
+     "src28"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2016",
+     "lane": "research",
+     "text": "CEO co-authors the Air Force Research Lab's normally-off Ga2O3 transistor paper",
+     "src": [
+      "src14"
+     ]
+    },
+    {
+     "date": "2018-06",
+     "lane": "research",
+     "text": "Cornell's Jena-Xing lab reports vertical normally-off Ga2O3 transistors",
+     "src": [
+      "src13"
+     ]
+    },
+    {
+     "date": "2023-08",
+     "lane": "ip",
+     "text": "Cornell's US patent on vertical Ga2O3 power transistors granted",
+     "src": [
+      "src12"
+     ]
+    },
+    {
+     "date": "2024-10",
+     "lane": "money",
+     "text": "Breakthrough Energy Fellowship",
+     "src": [
+      "src6"
+     ]
+    },
+    {
+     "date": "2024-11",
+     "lane": "ip",
+     "text": "Cornell lists Gallox as a startup licensing its technology",
+     "src": [
+      "src21"
+     ]
+    },
+    {
+     "date": "2025-01",
+     "lane": "money",
+     "text": "NSF STTR: Ga2O3 power conversion for data centers",
+     "src": [
+      "src2"
+     ]
+    },
+    {
+     "date": "2025-06",
+     "lane": "traction",
+     "text": "Wins Hello Tomorrow's Advanced Computing and Electronics track",
+     "src": [
+      "src24"
+     ]
+    },
+    {
+     "date": "2025-07",
+     "lane": "traction",
+     "text": "Joins Activate's 2025 fellowship cohort",
+     "src": [
+      "src5"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "traction",
+     "text": "Named to Cleantech Group's 50 to Watch",
+     "src": [
+      "src19"
+     ]
+    },
+    {
+     "date": "2026-01",
+     "lane": "ip",
+     "text": "Cornell filing on Ga2O3 heat removal, CEO a co-inventor",
+     "src": [
+      "src11"
+     ]
+    },
+    {
+     "date": "2026-03",
+     "lane": "money",
+     "text": "Air Force Research Lab contract, won against 13 offers",
+     "src": [
+      "src3"
+     ]
+    },
+    {
+     "date": "2026-07",
+     "lane": "traction",
+     "text": "Berlin wafer maker NextGO Epi names Gallox a collaborator",
+     "src": [
+      "src20"
+     ]
+    },
+    {
+     "date": "2026-11",
+     "lane": "traction",
+     "text": "Sets its roadmap: engineering samples in the first half of 2027",
+     "src": [
+      "src9"
+     ]
+    }
+   ],
+   "next": {
+    "date": "2027-04",
+    "lane": "traction",
+    "text": "Engineering samples, first half of 2027 (planned)",
+    "src": [
+     "src9"
+    ]
+   },
+   "comparables": [
+    "k3",
+    "k2",
+    "k1"
+   ],
+   "how": {
+    "title": "Where the chip sits in the AI power chain",
+    "steps": [
+     {
+      "label": "Grid feed",
+      "text": "Power reaches an AI data center as 13.8 kV AC.",
+      "src": [
+       "src23"
+      ]
+     },
+     {
+      "label": "Solid-state transformer",
+      "text": "Converts it straight to 800 V DC. Gallox's gallium-oxide switches go here, rated in kilovolts.",
+      "src": [
+       "src23",
+       "src1"
+      ]
+     },
+     {
+      "label": "GPU racks",
+      "text": "NVIDIA's 800 V DC design feeds the racks from 2027.",
+      "src": [
+       "src23"
+      ]
+     }
+    ],
+    "note": {
+     "text": "The claim: 25% less loss than silicon carbide, the switch used today, at 98.5% efficiency in a 4 MW transformer (company figure).",
+     "src": [
+      "src1",
+      "src9"
+     ]
+    }
+   },
+   "team": {
+    "count": "1",
+    "countText": "full-time founder · hiring a senior power-device engineer (company site)",
+    "countSrc": [
+     "src1"
+    ],
+    "people": [
+     {
+      "name": "Jon McCandless",
+      "role": "Founder and CEO",
+      "core": true,
+      "text": "Researcher at the Air Force Research Laboratory and co-author of its 2016 gallium-oxide transistor paper, then a Cornell PhD growing the material.",
+      "src": [
+       "src14",
+       "src6"
+      ]
+     },
+     {
+      "name": "Debdeep Jena",
+      "role": "Co-founder, now advisor",
+      "core": false,
+      "text": "Cornell professor; co-inventor on Cornell's vertical gallium-oxide transistor patent.",
+      "src": [
+       "src12",
+       "src6"
+      ]
+     },
+     {
+      "name": "Huili Grace Xing",
+      "role": "Co-founder, now advisor",
+      "core": false,
+      "text": "Cornell professor and co-inventor; the lab reported vertical transistors above 1 kV in 2018.",
+      "src": [
+       "src12",
+       "src13"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Advisors who have shipped power chips: Navitas co-founder Nick Fichtenbaum and AgileSwitch co-founder Rob Weber (company site).",
+     "src": [
+      "src1"
+     ]
+    },
+    "strength": {
+     "text": "Hands-on in both the device and the material, with the field's leading lab behind the company."
+    },
+    "gap": {
+     "text": "One person carries device work, the fab, fundraising and customers, and the shipping experience sits with advisors, not staff. The seed has to buy a senior device lead.",
+     "src": [
+      "src1"
+     ]
+    }
+   },
+   "hook": "First test chips due in 2027, the year NVIDIA's 800 V DC power design arrives",
+   "foundVia": {
+    "text": "an NSF STTR award",
+    "date": "2025-01",
+    "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2451404"
+   },
+   "raisedNote": "No investors yet",
+   "onePager": {
+    "against": "Wolfspeed's 10 kV silicon-carbide switch is already sampling for the same job; the best gallium-oxide transistor reported carries about 1 A, against Gallox's 100 A target; NVIDIA hasn't committed to solid-state transformers.",
+    "why": "Test chips due in 2027, the year NVIDIA's 800 V DC design arrives",
+    "bull": "The first US startup dedicated to gallium-oxide power chips, on Cornell technology licensed from the field's leading lab, aimed at the megawatt transformers 800 V DC racks need.",
+    "raisedNote": "No investors yet · NSF and US Air Force awards"
+   },
+   "against": {
+    "text": "A rival material, silicon carbide, is already there: Wolfspeed's 10 kV switch has been sampling since March 2026 for the same data-center transformers. The best vertical gallium-oxide transistor reported so far carries about 1 A at 900 V; Gallox targets 100 A above 2,000 V in 2027, about 100 times the current at more than twice the voltage, and has published no device data yet. NVIDIA is also still weighing solid-state transformers, the stage Gallox targets, against conventional ones.",
+    "src": [
+     "src27",
+     "src28",
+     "src9",
+     "src23"
+    ]
+   }
+  },
+  {
+   "id": "not-diamond",
+   "tag": "The closest fit",
+   "website": "https://www.notdiamond.ai/",
+   "headline": "A router that picks the model and the effort for every turn of a coding agent.",
+   "why": {
+    "text": "Agent tokens are now the main AI cost, and teams send routine steps to the smallest model that can do them. Not Diamond launched a per-turn router for coding agents in August and published savings data from production on 21 December, with only $2.3M of disclosed funding.",
+    "src": [
+     "src27",
+     "src8",
+     "src10",
+     "src2"
+    ]
+   },
+   "stage": "preseed",
+   "raisedShort": "$2.3M+ raised",
+   "raised": {
+    "text": "$2.3M disclosed. A pre-seed led by Defy in 2024, plus an undisclosed May 2025 round with IBM Ventures, SAP.iO and others. Its size, lead and instrument are not public, so confirm on a first call that the seed is still open.",
+    "src": [
+     "src2",
+     "src29",
+     "src11"
+    ]
+   },
+   "edge": {
+    "text": "Three years of shipped routers: a free Hugging Face router in 2023, a routing API, an open-source router (RoRF) and, since August, a per-turn router for coding agents.",
+    "src": [
+     "src6",
+     "src2",
+     "src23",
+     "src8"
+    ]
+   },
+   "goRight": {
+    "text": "Paying customers who measure the savings on their own traffic, now that OpenRouter has built its own router.",
+    "src": [
+     "src30",
+     "src15",
+     "src10"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2023-12",
+     "lane": "traction",
+     "text": "Releases a free router on Hugging Face",
+     "src": [
+      "src6"
+     ]
+    },
+    {
+     "date": "2024-07",
+     "lane": "money",
+     "text": "$2.3M pre-seed led by Defy",
+     "src": [
+      "src2"
+     ]
+    },
+    {
+     "date": "2024-09",
+     "lane": "research",
+     "text": "Open-sources RoRF, a random-forest router",
+     "src": [
+      "src23"
+     ]
+    },
+    {
+     "date": "2024-12",
+     "lane": "traction",
+     "text": "Routing listed on AWS Marketplace",
+     "src": [
+      "src5"
+     ]
+    },
+    {
+     "date": "2025-01",
+     "lane": "traction",
+     "text": "OpenRouter tests its Auto Router on Not Diamond's model",
+     "src": [
+      "src15"
+     ]
+    },
+    {
+     "date": "2025-05",
+     "lane": "traction",
+     "text": "SAP builds its prompt optimizer with Not Diamond",
+     "src": [
+      "src13"
+     ]
+    },
+    {
+     "date": "2025-05",
+     "lane": "money",
+     "text": "New round with IBM Ventures and SAP.iO, amount undisclosed",
+     "src": [
+      "src29",
+      "src11"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "traction",
+     "text": "Rootly publishes SRE benchmark gains from its prompt adaptation",
+     "src": [
+      "src14"
+     ]
+    },
+    {
+     "date": "2026-08",
+     "lane": "traction",
+     "text": "Launches Not Diamond Code for coding agents",
+     "src": [
+      "src8"
+     ]
+    },
+    {
+     "date": "2026-09",
+     "lane": "research",
+     "text": "Publishes an interactive benchmark method for routers",
+     "src": [
+      "src9"
+     ]
+    },
+    {
+     "date": "2026-12",
+     "lane": "traction",
+     "text": "Publishes savings data from production deployments",
+     "src": [
+      "src10"
+     ]
+    }
+   ],
+   "how": {
+    "title": "What happens on each turn of a coding session",
+    "steps": [
+     {
+      "label": "Each turn",
+      "text": "Before every turn, it reads the session state and how hard the next step is.",
+      "src": [
+       "src8"
+      ]
+     },
+     {
+      "label": "The pick",
+      "text": "It predicts the reward and the cost, and sends the turn to the model and reasoning effort worth paying for.",
+      "src": [
+       "src8",
+       "src9"
+      ]
+     },
+     {
+      "label": "The claim to test",
+      "text": "Scores near the most expensive Claude setting at 39% lower cost on a standard coding benchmark (Poly-SWE-bench Verified), switching Claude Code between Haiku, Sonnet and Opus (company test).",
+      "src": [
+       "src8"
+      ]
+     }
+    ],
+    "note": {
+     "text": "In its own organization, 5% of agent sessions made up 96% of metered spend (company figure).",
+     "src": [
+      "src10"
+     ]
+    }
+   },
+   "team": {
+    "count": "3",
+    "countText": "co-founders, all still listed on the About page",
+    "countSrc": [
+     "src31"
+    ],
+    "people": [
+     {
+      "name": "Tomás Hernando Kofman",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "Started it after hitting the model-choice problem while building a no-code AI product.",
+      "src": [
+       "src2"
+      ]
+     },
+     {
+      "name": "Tze-Yang Tung",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "Imperial College PhD on deep learning for communication between ML systems; Nokia Bell Labs before this.",
+      "src": [
+       "src24"
+      ]
+     },
+     {
+      "name": "Jeffrey Akiki",
+      "role": "Co-founder and COO",
+      "core": true,
+      "text": "Named a co-founder and machine-learning colleague at launch; COO per the company's About page.",
+      "src": [
+       "src2",
+       "src31"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Angels include Jeff Dean, Ion Stoica, Julien Chaumond and Jeff Weiner.",
+     "src": [
+      "src2",
+      "src3"
+     ]
+    },
+    "strength": {
+     "text": "Three years of shipping routers, from before routing was a category."
+    },
+    "gap": {
+     "text": "Its biggest distribution partner, OpenRouter, built its own router in August, and no paying customer is confirmed outside its investors. The seed has to buy proof on customers' own traffic.",
+     "src": [
+      "src30",
+      "src13"
+     ]
+    }
+   },
+   "hook": "Cuts coding-agent model spend; production savings data out 21 Dec",
+   "foundVia": {
+    "text": "its launch post",
+    "date": "2024-07",
+    "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+    "short": "Launch post"
+   },
+   "raisedNote": "2024 pre-seed + May 2025 round, size undisclosed",
+   "onePager": {
+    "against": "OpenRouter, which tested Not Diamond's routing from January 2025, moved all Auto Router users to its own router on 10 August 2026, and SAP, its only named enterprise relationship, is also an investor.",
+    "bull": "Three years of shipped routers, before routing was a category. SAP built its prompt adaptation into its AI hub, and it now routes every turn of a coding agent.",
+    "raisedNote": "Defy (lead), IBM Ventures, SAP.iO; angels incl. Jeff Dean"
+   },
+   "against": {
+    "text": "Its best-placed user moved on: OpenRouter, which began testing Not Diamond's routing in its Auto Router in January 2025, put all Auto Router users on a router of its own on 10 August 2026. SAP, its only named enterprise relationship, is also an investor.",
+    "src": [
+     "src15",
+     "src30",
+     "src13"
+    ]
+   },
+   "roundCheck": "round status"
+  }
+ ],
+ "next": [
+  {
+   "id": "infinity-inc",
+   "text": "An AI agent that writes a compiler for each new chip and ports open models to it; $15M seed, launched across 10 chips in December (company figure)."
+  },
+  {
+   "id": "vertical-semiconductor",
+   "text": "Vertical GaN power transistors on 200 mm substrates in silicon foundries; $11M seed led by Playground Global."
+  }
+ ]
+}

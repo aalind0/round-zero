@@ -1,0 +1,46 @@
+{
+ "_about": "Which candidates from the shared compute screen count as screened for each HOF theme. Rules run in order; first match wins. Candidates that match no rule (metrology, archive media, compute finance) were not counted for HOF.",
+ "from": "research/screen/compute-2026-12",
+ "rules": [
+  {
+   "theme": "hf-4",
+   "match": "photon|optical|\\blaser|waveguide|modulator|co-packaged"
+  },
+  {
+   "theme": "hf-3",
+   "match": "\\bmemory\\b|DRAM|SRAM|\\bHBM\\b|KV[- ]cache"
+  },
+  {
+   "theme": "hf-2",
+   "from": [
+    "p2-5"
+   ],
+   "match": "compil|kernel|\\bRTL\\b|\\bEDA\\b|chip design|design automation|neuromorph|accelerator|ASIC"
+  },
+  {
+   "theme": "hf-7",
+   "from": [
+    "p2-5",
+    "p2-6"
+   ]
+  },
+  {
+   "theme": "hf-1",
+   "from": [
+    "p2-4"
+   ]
+  },
+  {
+   "theme": "hf-5",
+   "from": [
+    "p2-3"
+   ]
+  },
+  {
+   "theme": "hf-6",
+   "from": [
+    "p2-2"
+   ]
+  }
+ ]
+}

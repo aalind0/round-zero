@@ -1,0 +1,390 @@
+{
+ "fund": "HOF Capital",
+ "thesis": {
+  "title": "Acceleration of Abundance",
+  "authors": [
+   "HOF Capital"
+  ],
+  "published": null,
+  "url": "https://hofcapital.com/thesis/",
+  "retrievedAt": "2026-12-29",
+  "also": [
+   {
+    "title": "Why We Invested in RadixArk",
+    "url": "https://hofcapital.substack.com/p/why-we-invested-in-radixark",
+    "published": "2026-05-05"
+   }
+  ],
+  "note": "Theme summaries are our paraphrases of HOF's thesis essay and its May 2026 post on RadixArk. This screen reuses a December 2026 screen of compute startups, so it covers the physical inputs the thesis names and the software layer between GPUs and applications.",
+  "notCovered": "AI agent apps, AI drug discovery, robots, longevity and space"
+ },
+ "policy": {
+  "region": "US",
+  "geography": "US headquarters",
+  "stage": "pre-seed to Series A; not acquired or public",
+  "recency": "founded or first visible as a company in 2022 or later",
+  "gateLine": "US, pre-seed to Series A, active in the last 12 months",
+  "searchLine": "SBIR and NSF awards, accelerator batches, Form D filings and round announcements"
+ },
+ "exclusions": {
+  "hofPortfolio": {
+   "retrievedAt": "2026-12-29",
+   "sources": [
+    "https://hofcapital.com/portfolio/"
+   ],
+   "companies": [
+    "Allara Health",
+    "American Terawatt",
+    "Anthropic",
+    "Basic Capital",
+    "BillionToOne",
+    "Blank Street",
+    "Bugatti",
+    "Capable",
+    "Cassidy",
+    "Cervo",
+    "Chainalysis",
+    "Chaos",
+    "Codesphere",
+    "Cognition",
+    "Colossal",
+    "Commonwealth Fusion Systems",
+    "Conception",
+    "Conversion",
+    "Coretsu",
+    "Crusoe",
+    "dmodel",
+    "Epic Games",
+    "Extropic",
+    "Fal",
+    "Figure",
+    "Flapping Airplanes",
+    "Flutterwave",
+    "Generalist",
+    "GenLogs",
+    "GMI Cloud",
+    "Habi",
+    "HitPay",
+    "Insitro",
+    "Intellect",
+    "Intology",
+    "Invisible",
+    "Jota",
+    "Klarna",
+    "Kraken",
+    "Mantra Health",
+    "MaverickX",
+    "Momos",
+    "MyOme",
+    "Neuralink",
+    "New Theory",
+    "OpenAI",
+    "Panthalassa",
+    "Parable",
+    "Postera",
+    "Preventive",
+    "RadixArk",
+    "Reframe",
+    "Republic",
+    "Rimac",
+    "Satomic",
+    "Science",
+    "Scopely",
+    "Seso",
+    "Silares",
+    "SoFi",
+    "SonicJobs",
+    "SpaceX",
+    "Starship",
+    "Tabby",
+    "Team Liquid",
+    "Teiko.bio",
+    "Textla",
+    "TextQL",
+    "Tixr",
+    "Trace Finance",
+    "UiPath",
+    "Valar Atomics",
+    "Varda Space",
+    "Warp",
+    "Wonderly",
+    "Writesonic",
+    "xAI",
+    "Zeropath",
+    "ZibraLabs"
+   ]
+  }
+ },
+ "themes": [
+  {
+   "id": "hf-1",
+   "label": "Energy and grid infrastructure for AI",
+   "short": "Energy & grid",
+   "summary": "HOF's thesis puts energy first among the physical inputs AI is short of. The screen covers getting power from the grid to the chip: power devices, solid-state transformers and 800 V DC distribution. It does not cover power generation.",
+   "wants": "power delivered to AI hardware with less waste",
+   "mechanisms": [
+    "wide-bandgap power devices (gallium oxide, GaN, SiC)",
+    "solid-state transformers and 800 V DC distribution",
+    "rack power conversion"
+   ],
+   "vocabulary": [
+    "800 V DC",
+    "solid-state transformer",
+    "gallium oxide",
+    "vertical GaN"
+   ],
+   "sources": [
+    "NSF SBIR/STTR",
+    "DOE programs",
+    "Form D"
+   ],
+   "incumbents": [
+    "Infineon",
+    "Wolfspeed",
+    "Navitas",
+    "Vertiv"
+   ],
+   "negative": [
+    "power generation (fission, fusion, geothermal)"
+   ],
+   "knownContext": [
+    "HOF already backs power generation: Valar Atomics and Commonwealth Fusion Systems."
+   ],
+   "askQuote": {
+    "who": "The thesis",
+    "verb": "lists",
+    "quote": "energy generation and grid infrastructure",
+    "src": "Acceleration of Abundance",
+    "url": "https://hofcapital.com/thesis/"
+   }
+  },
+  {
+   "id": "hf-2",
+   "label": "Next-generation chip architectures",
+   "short": "Next-gen chips",
+   "summary": "New chip architectures and computing substrates, including the neuromorphic kind HOF's thesis names, plus AI that designs chips and the compilers that let new chips run today's models.",
+   "wants": "new chips, and the tools that make them usable",
+   "mechanisms": [
+    "new computing substrates (neuromorphic, superconducting)",
+    "AI-driven chip design and simulation",
+    "compilers and kernels that bring new chips up to speed"
+   ],
+   "vocabulary": [
+    "neuromorphic",
+    "3D-IC",
+    "compiler",
+    "kernel"
+   ],
+   "sources": [
+    "papers",
+    "YC batches",
+    "round announcements"
+   ],
+   "incumbents": [
+    "NVIDIA",
+    "Synopsys",
+    "Cadence"
+   ],
+   "negative": [],
+   "knownContext": [
+    "HOF already backs Extropic (physics-based computing)."
+   ],
+   "askQuote": {
+    "who": "The thesis",
+    "verb": "lists",
+    "quote": "next-generation semiconductor architectures",
+    "src": "Acceleration of Abundance",
+    "url": "https://hofcapital.com/thesis/"
+   }
+  },
+  {
+   "id": "hf-3",
+   "label": "High-bandwidth memory and the memory wall",
+   "short": "Memory",
+   "summary": "Models are short of fast memory next to the chip. The screen covers new memory devices and the tiers that stretch scarce HBM by moving model state into CPU memory and storage.",
+   "wants": "more fast memory per chip",
+   "mechanisms": [
+    "new memory devices stacked on or beside logic",
+    "KV-cache tiers that offload GPU memory",
+    "heat and packaging limits in stacked memory"
+   ],
+   "vocabulary": [
+    "HBM",
+    "memory wall",
+    "KV cache",
+    "gain cell"
+   ],
+   "sources": [
+    "papers",
+    "round announcements"
+   ],
+   "incumbents": [
+    "SK hynix",
+    "Samsung",
+    "Micron"
+   ],
+   "negative": [],
+   "knownContext": [],
+   "askQuote": {
+    "who": "The thesis",
+    "verb": "lists",
+    "quote": "high-bandwidth memory",
+    "src": "Acceleration of Abundance",
+    "url": "https://hofcapital.com/thesis/"
+   }
+  },
+  {
+   "id": "hf-4",
+   "label": "Optical networking",
+   "short": "Optical",
+   "summary": "Light sources, modulators and materials for the optical links between AI chips and racks.",
+   "wants": "faster, cheaper optical links for AI clusters",
+   "mechanisms": [
+    "chip-scale lasers and amplifiers",
+    "electro-optic modulator materials",
+    "silicon photonics components"
+   ],
+   "vocabulary": [
+    "co-packaged optics",
+    "silicon photonics",
+    "modulator"
+   ],
+   "sources": [
+    "papers",
+    "NSF SBIR/STTR",
+    "DoD contracts"
+   ],
+   "incumbents": [
+    "Broadcom",
+    "Coherent",
+    "Lumentum"
+   ],
+   "negative": [],
+   "knownContext": [],
+   "askQuote": {
+    "who": "The thesis",
+    "verb": "lists",
+    "quote": "optical networking",
+    "src": "Acceleration of Abundance",
+    "url": "https://hofcapital.com/thesis/"
+   }
+  },
+  {
+   "id": "hf-5",
+   "label": "Specialized data-center design",
+   "short": "Data centers",
+   "summary": "Hardware inside the AI data center: chip and package cooling, heat spreaders and rack power.",
+   "wants": "data centers that run hotter, denser AI hardware",
+   "mechanisms": [
+    "thermal interface materials and heat spreaders",
+    "chip and package cooling",
+    "rack power shelves"
+   ],
+   "vocabulary": [
+    "thermal interface material",
+    "diamond heat spreader",
+    "power shelf"
+   ],
+   "sources": [
+    "NSF SBIR/STTR",
+    "Activate",
+    "Form D"
+   ],
+   "incumbents": [
+    "Vertiv",
+    "Henkel",
+    "Delta"
+   ],
+   "negative": [
+    "data-center real estate and builders"
+   ],
+   "knownContext": [
+    "HOF already backs Crusoe and GMI Cloud (AI data centers and GPU clouds)."
+   ],
+   "askQuote": {
+    "who": "The thesis",
+    "verb": "lists",
+    "quote": "specialized data center design",
+    "src": "Acceleration of Abundance",
+    "url": "https://hofcapital.com/thesis/"
+   }
+  },
+  {
+   "id": "hf-6",
+   "label": "Novel materials",
+   "short": "Materials",
+   "summary": "New materials for chips and data centers, and the AI-driven materials discovery HOF's thesis expects to find them faster.",
+   "wants": "materials discovered and made faster",
+   "mechanisms": [
+    "AI-driven materials discovery",
+    "thermal and dielectric materials for chips",
+    "engineered diamond and nanosheet fillers"
+   ],
+   "vocabulary": [
+    "materials discovery",
+    "boron nitride",
+    "CVD diamond"
+   ],
+   "sources": [
+    "papers",
+    "Activate",
+    "Form D"
+   ],
+   "incumbents": [
+    "3M",
+    "Henkel",
+    "Ajinomoto"
+   ],
+   "negative": [],
+   "knownContext": [],
+   "askQuote": {
+    "who": "The thesis",
+    "verb": "lists",
+    "quote": "novel materials",
+    "src": "Acceleration of Abundance",
+    "url": "https://hofcapital.com/thesis/"
+   }
+  },
+  {
+   "id": "hf-7",
+   "label": "The layer between GPUs and applications",
+   "short": "Inference layer",
+   "summary": "The software that runs, routes and caches models in production. HOF's post on RadixArk calls it one of the most consequential categories of this generation.",
+   "wants": "software that lets teams run their own AI cheaply",
+   "mechanisms": [
+    "model routing per request or agent step",
+    "KV-cache reuse across requests and engines",
+    "serving optimization per model and GPU"
+   ],
+   "vocabulary": [
+    "inference",
+    "model router",
+    "KV cache"
+   ],
+   "sources": [
+    "round announcements",
+    "GitHub",
+    "Form D"
+   ],
+   "incumbents": [
+    "NVIDIA (Dynamo)",
+    "vLLM",
+    "OpenRouter"
+   ],
+   "negative": [
+    "GPU resellers"
+   ],
+   "knownContext": [
+    "HOF already backs RadixArk (SGLang) and Fal."
+   ],
+   "askQuote": {
+    "who": "HOF",
+    "verb": "singles out",
+    "quote": "the layer between GPUs and end-user applications",
+    "src": "Why We Invested in RadixArk",
+    "url": "https://hofcapital.substack.com/p/why-we-invested-in-radixark"
+   }
+  }
+ ],
+ "supplemental": []
+}
