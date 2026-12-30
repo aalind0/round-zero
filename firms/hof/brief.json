@@ -722,5 +722,219 @@
   "systalyze",
   "tensormesh",
   "great-sky"
- ]
+ ],
+ "market": {
+  "label": "The market behind these picks",
+  "title": "The power stack for AI racks",
+  "thesisHtml": "AI racks are heading to a megawatt, and NVIDIA's 800 V DC design arrives in 2027, converting power once at the edge of the data center. Venture money has gone to transformer builders on today's chips, and separately to the next chips. <b>No venture-backed company yet owns both the next-generation chip and the converter built around it.</b>",
+  "thesisSrc": [
+   {
+    "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/",
+    "title": "NVIDIA: 800 VDC architecture for AI factories"
+   }
+  ],
+  "moneyHead": "Venture money raised",
+  "layers": [
+   {
+    "name": "Power systems",
+    "role": "Incumbents in transformers, switchgear and rack power",
+    "cos": [
+     {
+      "name": "Eaton",
+      "note": "SiC transformer",
+      "url": "https://www.semiconductor-today.com/news_items/2026/sep/infineon-290926.shtml"
+     },
+     {
+      "name": "Schneider Electric",
+      "note": "",
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/"
+     },
+     {
+      "name": "Vertiv",
+      "note": "",
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/"
+     }
+    ],
+    "raisedUsd": null,
+    "raisedLabel": "Public",
+    "raisedSub": "NVIDIA partners"
+   },
+   {
+    "name": "Solid-state transformers",
+    "role": "Startups building the converter on today's wide-bandgap chips",
+    "cos": [
+     {
+      "name": "Heron Power",
+      "note": "$183M",
+      "url": "https://www.datacenterdynamics.com/en/news/heron-power-raises-140m-in-series-b-funding-to-support-build-out-of-40gw-us-manufacturing-facility/"
+     },
+     {
+      "name": "DG Matrix",
+      "note": "$100M+",
+      "url": "https://www.datacenterdynamics.com/en/news/dg-matrix-raises-60m-to-scale-solid-state-transformer-for-data-center-market/"
+     },
+     {
+      "name": "Amperesand",
+      "note": "$80M",
+      "url": "https://technode.global/2025/11/20/singapores-amperesand-raises-80m-series-a-funding-co-led-by-walden-catalyst-ventures-and-temasek/"
+     }
+    ],
+    "raisedUsd": 363000000,
+    "raisedLabel": "$363M+",
+    "raisedSub": "three startups"
+   },
+   {
+    "name": "Next chip + converter, one company",
+    "role": "Owns the next-generation chip and the transformer built around it",
+    "open": true,
+    "tag": "The open slot",
+    "cos": [
+     {
+      "name": "Zentra Power Systems",
+      "note": "grants only, own silicon switch",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2451008"
+     }
+    ],
+    "raisedUsd": 0,
+    "raisedLabel": "$0",
+    "raisedSub": "no venture money"
+   },
+   {
+    "name": "Next-generation power chips",
+    "role": "Startups on vertical GaN and gallium oxide, selling parts",
+    "cos": [
+     {
+      "name": "Vertical Semiconductor",
+      "note": "$11M",
+      "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+     },
+     {
+      "name": "Gallox",
+      "note": "grants only",
+      "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2451404"
+     }
+    ],
+    "raisedUsd": 11000000,
+    "raisedLabel": "$11M",
+    "raisedSub": "plus grants"
+   },
+   {
+    "name": "Power-chip makers",
+    "role": "Incumbents selling silicon-carbide and GaN parts, not systems",
+    "cos": [
+     {
+      "name": "Wolfspeed",
+      "note": "10 kV SiC sampling",
+      "url": "https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/"
+     },
+     {
+      "name": "Infineon",
+      "note": "",
+      "url": "https://www.infineon.com/press-release/2026/infgip202603-075"
+     },
+     {
+      "name": "Navitas",
+      "note": "",
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/"
+     },
+     {
+      "name": "onsemi",
+      "note": "",
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/"
+     }
+    ],
+    "raisedUsd": null,
+    "raisedLabel": "Public"
+   }
+  ],
+  "note": "Venture money is disclosed equity from each company's announcements; DG Matrix says only \"more than $100M\". NovoLINC, the third pick, works on the same bottleneck from the heat side.",
+  "whyNow": [
+   {
+    "date": "May 2025",
+    "text": "NVIDIA sets 800 V DC for megawatt racks from 2027 and says it is studying solid-state transformers.",
+    "links": [
+     {
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/",
+      "title": "NVIDIA: 800 VDC architecture for AI factories"
+     }
+    ]
+   },
+   {
+    "date": "Feb 2026",
+    "text": "Heron Power ($140M) and DG Matrix ($60M) raise to build solid-state transformers.",
+    "links": [
+     {
+      "url": "https://www.datacenterdynamics.com/en/news/heron-power-raises-140m-in-series-b-funding-to-support-build-out-of-40gw-us-manufacturing-facility/",
+      "title": "DCD: Heron Power raises $140M Series B (19 Feb 2026)"
+     },
+     {
+      "url": "https://www.datacenterdynamics.com/en/news/dg-matrix-raises-60m-to-scale-solid-state-transformer-for-data-center-market/",
+      "title": "DCD: DG Matrix raises $60M (19 Feb 2026)"
+     }
+    ]
+   },
+   {
+    "date": "Sep 2026",
+    "text": "Eaton picks Infineon's silicon carbide for its own solid-state transformer.",
+    "links": [
+     {
+      "url": "https://www.semiconductor-today.com/news_items/2026/sep/infineon-290926.shtml",
+      "title": "Semiconductor Today: Eaton to use Infineon SiC in its solid-state transformer (29 Sep 2026)"
+     }
+    ]
+   },
+   {
+    "date": "Oct 2026",
+    "text": "Commerce signs a letter of intent for up to $73M of CHIPS funding with Vertical Semiconductor.",
+    "links": [
+     {
+      "url": "https://www.nist.gov/news-events/news/2026/10/department-commerce-announces-letters-intent-4-companies-389-million-rd",
+      "title": "Commerce: CHIPS R&D letters of intent (22 Oct 2026)"
+     }
+    ]
+   },
+   {
+    "date": "Dec 2026",
+    "text": "Gallox, on gallium oxide, is raising its first round (confirmed by the founder).",
+    "links": []
+   }
+  ],
+  "risks": [
+   {
+    "text": "Silicon carbide may be good enough: Wolfspeed's 10 kV switch has sampled since March 2026, and Eaton builds its transformer on silicon carbide.",
+    "links": [
+     {
+      "url": "https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/",
+      "title": "Wolfspeed: 10,000 V silicon carbide MOSFET (5 Mar 2026)"
+     },
+     {
+      "url": "https://www.semiconductor-today.com/news_items/2026/sep/infineon-290926.shtml",
+      "title": "Semiconductor Today: Eaton to use Infineon SiC in its solid-state transformer (29 Sep 2026)"
+     }
+    ]
+   },
+   {
+    "text": "NVIDIA has not committed to solid-state transformers; it is still weighing them against conventional transformers.",
+    "links": [
+     {
+      "url": "https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/",
+      "title": "NVIDIA: 800 VDC architecture for AI factories"
+     }
+    ]
+   },
+   {
+    "text": "Incumbents with fabs have bought vertical-GaN startups before: NexGen's fab went to onsemi, Odyssey's assets to Power Integrations.",
+    "links": [
+     {
+      "url": "https://compoundsemiconductor.net/article/122797/The_vertical_GaN_transistor_Time_for_take-off",
+      "title": "Compound Semiconductor: vertical GaN, time for take-off"
+     },
+     {
+      "url": "https://semiconductor-today.com/news_items/2024/aug/odyssey-010824.shtml",
+      "title": "Semiconductor Today: Odyssey sells its assets to Power Integrations"
+     }
+    ]
+   }
+  ]
+ }
 }

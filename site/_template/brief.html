@@ -289,7 +289,7 @@
 
   /* next on the list + the ask */
   /* one market to watch (only when brief.json has a market block) */
-  .market { margin: 84px 0 0; padding-top: 56px; border-top: 1px solid var(--rule); scroll-margin-top: 72px; }
+  .market { margin: 0 0 72px; padding: 56px 0 64px; border-bottom: 1px solid var(--rule); scroll-margin-top: 72px; }
   .market h2 { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.02; margin: 6px 0 12px; }
   .market .mthesis { font-size: 18px; line-height: 1.5; color: var(--ink-2); max-width: 780px; margin: 0 0 26px; }
   .market .mthesis b { color: var(--ink); font-weight: 600; }
@@ -480,8 +480,8 @@
 </div>
 
 <div class="paper"><div class="wrap">
-  <div id="picks" tabindex="-1"></div>
   <section class="market" id="market" hidden></section>
+  <div id="picks" tabindex="-1"></div>
   <section class="next" id="next"></section>
   <div class="cta" id="cta"></div>
 </div></div>
@@ -947,13 +947,14 @@
 
   // one market to watch: where the money in a layer went, and which layer is still open
   if (B.market && B.market.layers && B.market.layers.length) {
+    cn = 0;
     const M = B.market, mx = Math.max(...M.layers.map((x) => x.raisedUsd || 0)) || 1;
     const usd = (v) => v >= 1e9 ? `$${(v / 1e9).toFixed(1).replace(/\.0$/, '')}B` : v >= 1e6 ? `$${Math.round(v / 1e6)}M` : v > 0 ? `$${Math.round(v / 1e3)}K` : '$0';
     const co = (c) => { const inner = `<b>${esc(c.name)}</b>${c.note ? ` ${esc(c.note)}` : ''}`; return c.url ? `<a class="co" href="${esc(c.url)}" target="_blank" rel="noopener" title="${esc(host(c.url))}">${inner}</a>` : `<span class="co">${inner}</span>`; };
     const rows = M.layers.map((x) => `<div class="mrow${x.open ? ' open' : ''}">
         <div class="ln"><b>${esc(x.name)}</b><span>${esc(x.role)}</span>${x.open ? `<span class="tag">${esc(x.tag || 'The open slot')}</span>` : ''}</div>
         <div class="mcos">${(x.cos || []).map(co).join('')}</div>
-        <div class="mbar"><span class="track"><i style="width:${Math.max(2, Math.round(100 * (x.raisedUsd || 0) / mx))}%"></i></span><em>${esc(x.raisedLabel || usd(x.raisedUsd || 0))}${x.raisedSub ? `<small>${esc(x.raisedSub)}</small>` : ''}</em></div>
+        <div class="mbar">${x.raisedUsd == null ? '<span></span>' : `<span class="track"><i style="width:${Math.max(2, Math.round(100 * (x.raisedUsd || 0) / mx))}%"></i></span>`}<em>${esc(x.raisedLabel || usd(x.raisedUsd || 0))}${x.raisedSub ? `<small>${esc(x.raisedSub)}</small>` : ''}</em></div>
       </div>`).join('');
     const mEl = $('market');
     mEl.hidden = false;
