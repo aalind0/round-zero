@@ -1,0 +1,42 @@
+{
+ "_about": "Which candidates from the shared compute screen count as screened for each Samsung Next Frontier theme. Rules run in order; first match wins. Metrology, inference and cache software, archive storage and compute finance are not counted for Samsung Next.",
+ "from": "research/screen/compute-2026-12",
+ "rules": [
+  {
+   "theme": "sn-3",
+   "from": [
+    "p2-2",
+    "p2-5"
+   ],
+   "match": "photon|optical|\\blaser|waveguide|modulator|co-packaged"
+  },
+  {
+   "theme": "sn-3",
+   "from": [
+    "p2-5",
+    "p2-6"
+   ],
+   "match": "neuromorph|superconduct|accelerator|ASIC|\\bDRAM\\b|SRAM|\\bHBM\\b|Z2RAM|compil|kernel|\\bRTL\\b|\\bEDA\\b|chip design"
+  },
+  {
+   "theme": "sn-3",
+   "from": [
+    "p2-3"
+   ],
+   "match": "\\b3D IC|chip design|EDA|simulat"
+  },
+  {
+   "theme": "sn-5",
+   "from": [
+    "p2-4"
+   ]
+  },
+  {
+   "theme": "sn-4",
+   "from": [
+    "p2-2",
+    "p2-3"
+   ]
+  }
+ ]
+}

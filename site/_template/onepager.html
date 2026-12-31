@@ -54,7 +54,7 @@
 
   /* the comparison: one column per company, rows aligned across columns */
   .grid { display: grid; grid-template-columns: .8in repeat(var(--n), minmax(0, 1fr)); border-top: 1px solid var(--rule); }
-  .col { display: grid; grid-row: 1 / span 10; grid-template-rows: subgrid; border-left: 1px solid var(--rule-2); }
+  .col { display: grid; grid-row: 1 / span var(--rows, 10); grid-template-rows: subgrid; border-left: 1px solid var(--rule-2); }
   .col.labels { border-left: 0; }
   .cell { padding: 7px 10px 7px; border-bottom: 1px solid var(--rule-2); font-size: 10.5px; line-height: 1.38; min-width: 0; }
   .labels .cell { padding-left: 0; font-size: 8.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3); line-height: 1.3; padding-top: 8.5px; }
@@ -222,7 +222,9 @@
   $('print').onclick = () => window.print();
   if (D.onePagerPdf) { const d = $('dl'); d.hidden = false; d.href = D.onePagerPdf.file; d.setAttribute('download', D.onePagerPdf.name); d.dataset.dl = 'top'; }
 
-  const ROWS = ['Company', 'What it does', 'The edge', 'Raised so far', 'Why now', 'Team', 'Must go right', 'Case against', 'Next proof', 'Rank · found via'];
+  const ANGLE = B.angleLabel && B.picks.some((p) => p.onePager && p.onePager.angle) ? B.angleLabel : null;
+  const ROWS = ['Company', 'What it does', 'The edge', 'Raised so far', 'Why now', ...(ANGLE ? [ANGLE] : []), 'Team', 'Must go right', 'Case against', ...(ANGLE ? [] : ['Next proof']), 'Rank · found via'];
+  document.documentElement.style.setProperty('--rows', ROWS.length);
   const cell = (k, cls, html) => `<div class="cell ${cls}"><span class="lb">${esc(k)}</span>${html}</div>`;
   const col = ({ p, l }) => {
     const t = theme(l), sc = scoreOf(l.ratings);
@@ -234,10 +236,11 @@
       ${cell('The edge', 'bull', esc((p.onePager && p.onePager.bull) || (p.edge && p.edge.text)))}
       ${cell('Raised so far', 'money', `<b>${esc(p.raisedShort || '')}</b><small>${esc((p.onePager && p.onePager.raisedNote) || p.raisedNote || '')}</small>`)}
       ${cell('Why now', 'why', esc((p.onePager && p.onePager.why) || p.hook || firstS(p.why && p.why.text)))}
+      ${ANGLE ? cell(ANGLE, 'why', esc((p.onePager && p.onePager.angle) || '')) : ''}
       ${cell('Team', 'team', `<p class="ppl">${core.map((x) => `${esc(x.name)} <span style="font-weight:500;color:var(--ink-3)">(${esc(role(x.role))})</span>`).join(', ')}</p>${p.team.strength ? `<p class="st">${esc(p.team.strength.text)}</p>` : ''}${p.team.gap ? `<p class="gap"><b>Gap:</b> ${esc((p.onePager && p.onePager.gap) || firstS(p.team.gap.text))}</p>` : ''}`)}
       ${cell('Must go right', 'risk', esc(p.goRight && p.goRight.text))}
       ${cell('Case against', 'against', esc((p.onePager && p.onePager.against) || firstS(l.countercase)))}
-      ${cell('Next proof', 'nx', p.next ? esc(cap(p.next.text.replace(/^Next proof point: /, ''))) : 'None dated yet')}
+      ${ANGLE ? '' : cell('Next proof', 'nx', p.next ? esc(cap(p.next.text.replace(/^Next proof point: /, ''))) : 'None dated yet')}
       ${cell('Rank · found via', 'sc', `${!isRanked(l) ? 'Not ranked yet' : leadRank(l) && allInLead ? `<b>#${leadRank(l)}</b>of ${leadSet.length} ${esc(F.leadLabel || `${FIRM.short} can ${VERB}`)}` : `<b>#${rankOf(l)}</b>of ${ranked.length} ranked`}<span class="fv">Found via ${p.foundVia ? `${p.foundVia.url ? `<a href="${esc(p.foundVia.url)}">${esc(p.foundVia.text || p.foundVia.short)}</a>` : esc(p.foundVia.text || p.foundVia.short)}${p.foundVia.date ? `, ${esc(fmtDate(p.foundVia.date))}` : ''}` : esc(l.discovery && l.discovery.source)}</span>`)}
     </div>`;
   };

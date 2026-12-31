@@ -1,0 +1,28 @@
+{
+ "project": {
+  "name": "Round Zero",
+  "tagline": "Frontier-tech companies Samsung Next could back",
+  "port": 8131
+ },
+ "firm": {
+  "name": "Samsung Next",
+  "short": "Samsung Next",
+  "possessive": "Samsung Next's",
+  "website": "https://www.samsungnext.com"
+ },
+ "call": {
+  "short": "Frontier focus",
+  "noun": "Samsung Next's Frontier areas",
+  "eyebrow": "Samsung Next's Frontier focus",
+  "link": "focus areas"
+ },
+ "leadLabel": "Samsung Next can join",
+ "leadVerb": "join",
+ "portfolioList": null,
+ "author": {
+  "name": "Aalind Singh",
+  "linkedin": "https://www.linkedin.com/in/aalindsingh",
+  "credential": "Wharton MBA '27",
+  "mx": "1RWZu4mblBXdu42b0JXYodHQk5WasFWY"
+ }
+}

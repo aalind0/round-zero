@@ -1,0 +1,303 @@
+{
+ "fund": "Samsung Next",
+ "thesis": {
+  "title": "Where deep tech meets Samsung's ecosystem",
+  "authors": [
+   "Samsung Next"
+  ],
+  "published": null,
+  "url": "https://www.samsungnext.com/",
+  "retrievedAt": "2026-12-30",
+  "also": [
+   {
+    "title": "Why we invested in Base Power",
+    "url": "https://www.samsungnext.com/blog-posts/why-we-invested-in-base-power",
+    "published": "2025-10"
+   }
+  ],
+  "note": "Theme summaries are our paraphrases of the Frontier focus area on Samsung Next's site and its Frontier posts. This radar reuses a December 2026 screen of compute startups, so it covers the three areas the site names under Frontier: novel compute, advanced materials and energy systems.",
+  "notCovered": "AI models and agents, robotics, health tech, stablecoins and blockchain, and media platforms"
+ },
+ "policy": {
+  "region": "US",
+  "geography": "US headquarters",
+  "stage": "pre-seed to Series B; not acquired or public",
+  "recency": "founded or first visible as a company in 2022 or later",
+  "gateLine": "US, pre-seed to Series B, active in the last 12 months",
+  "searchLine": "SBIR and NSF awards, accelerator batches, papers, Form D filings and round announcements"
+ },
+ "exclusions": {
+  "samsungNextPortfolio": {
+   "retrievedAt": "2026-12-30",
+   "sources": [
+    "https://www.samsungnext.com/portfolio"
+   ],
+   "note": "AI, robotics, frontier and infrastructure names from the 352 listed; the full list is on the page.",
+   "companies": [
+    "Perplexity AI",
+    "Liquid AI",
+    "AMI Labs",
+    "Prism ML",
+    "Apptronik",
+    "1X Technologies",
+    "Field AI",
+    "Eka Robotics",
+    "Vsim Technology",
+    "XDOF AI",
+    "Black Forest Labs",
+    "Twelve Labs",
+    "Doctronic.ai",
+    "EnGramme (Memorious AI / Memory Machines)",
+    "Graphon",
+    "Archetype AI",
+    "Yutori",
+    "Unconventional AI",
+    "Rhoda AI",
+    "Walden Robotics",
+    "Watney Robotics",
+    "Intuition Robotics",
+    "General Intuition",
+    "CAST.AI",
+    "Reality Defender",
+    "Quantum Machines",
+    "Classiq Technologies",
+    "Dynamo AI",
+    "AIDIN Robotics",
+    "Sahara AI",
+    "Please Platform (MultiOn AI)",
+    "Inworld (IN.WORLD)",
+    "Draw Things",
+    "SqueezeBits",
+    "AI21 Labs",
+    "Figure",
+    "Opus Pro",
+    "Afference",
+    "Trace Machina (NativeLink)",
+    "Synthefy",
+    "Artificial Agency",
+    "Simular AI",
+    "Lumen",
+    "H Company",
+    "Argmax",
+    "Higgsfield AI",
+    "Arcee AI",
+    "Ceramic AI",
+    "DeepInfra",
+    "Tacit AI (Reflex Tech)",
+    "Harmonic AI",
+    "Pokee AI",
+    "Parasail",
+    "Simple AI",
+    "Config Intelligence",
+    "FortyFive Labs",
+    "Memories AI (OpenInterx)",
+    "Edgescale AI",
+    "Hubble Network",
+    "Cellular Intelligence (Somite)",
+    "Intology.ai",
+    "Mirai",
+    "Fluid Reality",
+    "Kumo",
+    "Periodic Labs",
+    "Circuit & Chisel (Novellum.ai)",
+    "Rain",
+    "DYNA Robotics",
+    "Narada",
+    "Base Power Company",
+    "THEKER Robotics",
+    "CloudChef",
+    "Patronus AI",
+    "Gray Swan",
+    "Stellon Labs",
+    "Odyssey",
+    "The Bot Company",
+    "G5 Labs",
+    "Learning Machine Co.",
+    "Wabi",
+    "AgentOS",
+    "Xlue",
+    "Sedona",
+    "MagicX",
+    "Eden Robotics",
+    "Arrcus",
+    "ISEE",
+    "Nexar",
+    "ZEDEDA",
+    "Expanso (Bacalhau)",
+    "Hyperbolic",
+    "Supermodel (Irreverent Labs)",
+    "Unify AI",
+    "Bria",
+    "Coframe",
+    "BetterBrain",
+    "Lasso Security",
+    "Protopia AI",
+    "Hegel AI",
+    "Cambioml",
+    "Foundation EGI",
+    "Activeloop",
+    "Nectry",
+    "Envive AI",
+    "0G (Zero Gravity Labs)",
+    "Xpander",
+    "Vectara",
+    "Superlinked",
+    "Standard Bots",
+    "Normal Computing",
+    "Crowdbotics",
+    "Unsloth AI",
+    "Ventus AI",
+    "Superb AI",
+    "Fiddler Labs",
+    "Music AI",
+    "AMMO AI",
+    "Pamir AI",
+    "Alice (ActiveFence)",
+    "Bondu (Magical Toys)",
+    "Diffractive Labs",
+    "Bear",
+    "Xona Space Systems",
+    "Constellation Space",
+    "Dimension Labs",
+    "Integral Robotics",
+    "Stability AI",
+    "Grab Labs",
+    "Lila Sciences",
+    "Vizo Labs",
+    "Blackbox AI",
+    "Docugami",
+    "Kite AI",
+    "Moonmath AI (Ingonyama)",
+    "Raven IO",
+    "Shabodi",
+    "ZaiNar",
+    "Aliro Technologies"
+   ]
+  }
+ },
+ "themes": [
+  {
+   "id": "sn-3",
+   "label": "Novel compute",
+   "short": "Novel compute",
+   "summary": "Samsung Next's Frontier area names novel compute. The screen covers new kinds of AI chips, memory and optical links: neuromorphic and superconducting chips, memory stacked on accelerators, and chip-scale lasers and photonic materials.",
+   "wants": "compute that is faster or cheaper per watt than today's GPUs",
+   "mechanisms": [
+    "neuromorphic and analog AI chips",
+    "memory built on top of accelerators",
+    "silicon photonics lasers and modulators"
+   ],
+   "vocabulary": [
+    "neuromorphic",
+    "in-memory compute",
+    "silicon photonics",
+    "3D memory"
+   ],
+   "sources": [
+    "NSF SBIR/STTR",
+    "DOE and NIST programs",
+    "Form D"
+   ],
+   "incumbents": [
+    "NVIDIA",
+    "Intel",
+    "Broadcom"
+   ],
+   "negative": [
+    "quantum computing hardware"
+   ],
+   "knownContext": [
+    "Samsung Next already backs Unconventional AI and Normal Computing."
+   ],
+   "askQuote": {
+    "who": "Samsung Next's site",
+    "verb": "names",
+    "quote": "Novel compute, advanced materials, energy systems",
+    "src": "Focus areas",
+    "url": "https://www.samsungnext.com/"
+   }
+  },
+  {
+   "id": "sn-4",
+   "label": "Advanced materials for chips and devices",
+   "short": "Materials",
+   "summary": "Samsung Next's Frontier area names advanced materials. The screen covers materials that chip packages and devices need: thermal interface and filler materials, diamond films, low-loss substrates, and new cooling for hot chips.",
+   "wants": "materials that keep denser chips and thinner devices cool and reliable",
+   "mechanisms": [
+    "thermal interface and filler materials",
+    "diamond films and heat spreaders",
+    "low-loss resins and substrates",
+    "chip-level cooling"
+   ],
+   "vocabulary": [
+    "thermal interface material",
+    "CVD diamond",
+    "boron nitride",
+    "advanced packaging"
+   ],
+   "sources": [
+    "NSF SBIR/STTR",
+    "CHIPS programs",
+    "Form D"
+   ],
+   "incumbents": [
+    "Henkel",
+    "Dow",
+    "Shin-Etsu"
+   ],
+   "negative": [
+    "commodity cooling hardware"
+   ],
+   "knownContext": [],
+   "askQuote": {
+    "who": "Samsung Next's site",
+    "verb": "names",
+    "quote": "Novel compute, advanced materials, energy systems",
+    "src": "Focus areas",
+    "url": "https://www.samsungnext.com/"
+   }
+  },
+  {
+   "id": "sn-5",
+   "label": "Energy systems for AI",
+   "short": "Energy",
+   "summary": "Samsung Next's Frontier area names energy systems. The screen covers getting power from the grid to AI chips: next-generation power devices, solid-state transformers and rack power conversion. It does not cover power generation.",
+   "wants": "power delivered to AI hardware with less waste",
+   "mechanisms": [
+    "wide-bandgap power devices (gallium oxide, GaN)",
+    "solid-state transformers and 800 V DC",
+    "rack power conversion"
+   ],
+   "vocabulary": [
+    "800 V DC",
+    "solid-state transformer",
+    "gallium oxide",
+    "vertical GaN"
+   ],
+   "sources": [
+    "NSF SBIR/STTR",
+    "DOE programs",
+    "Form D"
+   ],
+   "incumbents": [
+    "Infineon",
+    "Wolfspeed",
+    "Vertiv"
+   ],
+   "negative": [
+    "power generation"
+   ],
+   "knownContext": [
+    "Samsung Next already backs Base Power."
+   ],
+   "askQuote": {
+    "who": "Samsung Next's site",
+    "verb": "names",
+    "quote": "Novel compute, advanced materials, energy systems",
+    "src": "Focus areas",
+    "url": "https://www.samsungnext.com/"
+   }
+  }
+ ],
+ "supplemental": []
+}

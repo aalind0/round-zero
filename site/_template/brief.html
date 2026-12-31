@@ -648,6 +648,11 @@
           ${[['Small model', 'low effort'], ['Mid model', 'medium'], ['Large model', 'high effort']].map(([a, b], i) => `<rect x="${10 + i * 103}" y="236" width="94" height="50" rx="8" fill="var(--d-box)" stroke="var(--d-line)"/><text x="${57 + i * 103}" y="257" text-anchor="middle" font-size="13" font-weight="600" fill="var(--d-ink)" font-family="var(--sans)">${a}</text><text x="${57 + i * 103}" y="274" text-anchor="middle" font-size="11.5" fill="var(--d-ink2)" font-family="var(--sans)">${b}</text>`).join('')}
         </svg></div>`;
     },
+    'nagare-labs': () => `<div class="chain">
+        <div class="node"><span class="nb">1</span><b>AI chip</b><small>Logic, built as today</small></div><i class="wire"></i>
+        <div class="node hot"><span class="nb">2</span><b>Z2RAM layers</b><small>Oxide gain cells deposited on top · six layers in Gen 1 (target)</small></div><i class="wire"></i>
+        <div class="node"><span class="nb">3</span><b>HBM</b><small>Off-chip memory today, limited by yield and heat</small></div>
+      </div>`,
     novolinc: () => `<div class="chain">
         <div class="node"><span class="nb">1</span><b>AI chip</b><small>Hot, warped die</small></div><i class="wire"></i>
         <div class="node hot"><span class="nb">2</span><b>MaxLINC</b><small>Metal-filled copper-nanowire layer</small></div><i class="wire"></i>
@@ -931,6 +936,7 @@
         ${rest ? `<div class="dx"><p><b class="dxl">Funding</b>${esc(rest)}${cite(p.raised.links)}</p></div>` : ''}
       </div>
       ${p.why ? `<p class="now"><b>Why now</b>${esc(p.why.text)}${cite(p.why.links)}</p>` : ''}
+      ${p.angle ? `<p class="now angle"><b>${esc(B.angleLabel || 'Where it fits')}</b>${esc(p.angle.text)}${cite(p.angle.links)}</p>` : ''}
       ${p.how && DIAG[p.id] ? `<details class="mfold" open><summary>How it works<small>${esc(p.how.title)}</small></summary>${howBlock(p)}</details>` : ''}
       <div class="two">
         <details class="mfold" open><summary>Team<small>${esc(p.team ? `${p.team.count} ${p.team.countText}` : '')}</small></summary>${teamBlock(p)}</details>

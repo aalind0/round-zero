@@ -1,0 +1,679 @@
+{
+ "snapshot": "2026-12-30",
+ "title": "Three frontier companies Samsung Next can join now.",
+ "author": {
+  "name": "Aalind Singh",
+  "linkedin": "https://www.linkedin.com/in/aalindsingh"
+ },
+ "angleLabel": "Where Samsung comes in",
+ "dekNote": "Samsung Next joins rounds rather than leading them, so all three already have a lead investor. Each sits where Samsung's own chip business is moving: memory, power chips and heat.",
+ "next": [],
+ "nextExclude": [],
+ "picks": [
+  {
+   "id": "nagare-labs",
+   "tag": "The memory bet",
+   "website": "https://www.nagarelabs.ai",
+   "headline": "Fast memory deposited in layers on top of AI chips, from two leading device researchers.",
+   "why": {
+    "text": "It came out of stealth on 26 October with a $5M seed led by Playground Global, and both the lead investor and the CEO say much larger rounds are needed to sign a fab partner and move onto 300 mm wafers.",
+    "src": [
+     "src2",
+     "src3",
+     "src4"
+    ]
+   },
+   "angle": {
+    "text": "Both founders are inventors on memory patent applications assigned to Samsung Electronics. Nagare's next step is a fab partner for 300 mm wafers, and memory is where Samsung is reportedly putting its resources.",
+    "src": [
+     "src13",
+     "src3"
+    ],
+    "extra": [
+     {
+      "title": "Samsung may halt its plan to enter the GaN and SiC chip business (SamMobile, citing ZDNet Korea)",
+      "url": "https://www.sammobile.com/news/samsung-halt-plan-enter-gan-sic-chip-business/",
+      "publisher": "SamMobile",
+      "date": "2026-12-07"
+     }
+    ]
+   },
+   "stage": "seed",
+   "raisedShort": "$5M seed",
+   "raisedNote": "Playground Global (lead); Pat Gelsinger on the board",
+   "raised": {
+    "text": "$5M seed led by Playground Global, announced 26 October 2026; no Form D found.",
+    "src": [
+     "src2",
+     "src11"
+    ]
+   },
+   "edge": {
+    "text": "Z2RAM, a capacitor-less two-transistor cell in oxide semiconductors that can be stacked over the chip, from the team behind the first oxide 2T0C memory cells.",
+    "src": [
+     "src1",
+     "src3",
+     "src6"
+    ]
+   },
+   "goRight": {
+    "text": "Measured data from a fab partner's 300 mm wafers, holding bits above the roughly 95 °C that memory stacked on logic must survive.",
+    "src": [
+     "src3",
+     "src5"
+    ]
+   },
+   "against": {
+    "text": "The CEO has an announced Duke chair from July 2027 and no founder is stated to be full-time. Every headline number is a simulated target: the published cells stop at 85 °C, and Nagare declined to share measured figures.",
+    "src": [
+     "src15",
+     "src5",
+     "src3"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2020-12",
+     "lane": "research",
+     "text": "First oxide-semiconductor 2T0C gain cell from Datta's team",
+     "src": [
+      "src6"
+     ]
+    },
+    {
+     "date": "2026-04",
+     "lane": "research",
+     "text": "CEO wins the IEEE Andrew S. Grove Award",
+     "src": [
+      "src8"
+     ]
+    },
+    {
+     "date": "2026-09",
+     "lane": "traction",
+     "text": "One of ten ventures at Georgia Tech's Silicon Valley RoadShow",
+     "src": [
+      "src9"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "lane": "money",
+     "text": "$5M seed led by Playground Global; Gelsinger joins the board",
+     "src": [
+      "src2",
+      "src4"
+     ]
+    },
+    {
+     "date": "2026-11",
+     "lane": "research",
+     "text": "Gen 1 target published: six layers, 185 Mb/mm²",
+     "src": [
+      "src3"
+     ]
+    }
+   ],
+   "how": {
+    "title": "Where Z2RAM sits",
+    "steps": [
+     {
+      "label": "AI chip",
+      "text": "The accelerator underneath is built as today.",
+      "src": [
+       "src1"
+      ]
+     },
+     {
+      "label": "Z2RAM layers",
+      "text": "Six layers in Gen 1, at about 5x the density of SRAM (target).",
+      "src": [
+       "src3"
+      ]
+     },
+     {
+      "label": "HBM",
+      "text": "Today's off-chip memory, limited by yield and heat.",
+      "src": [
+       "src5"
+      ]
+     }
+    ],
+    "note": {
+     "text": "The claim to test: near-SRAM speed at several times SRAM's density. Every figure so far comes from layout simulation.",
+     "src": [
+      "src3",
+      "src5"
+     ]
+    }
+   },
+   "team": {
+    "count": "2",
+    "countText": "co-founders, both Georgia Tech professors",
+    "countSrc": [
+     "src2",
+     "src10"
+    ],
+    "people": [
+     {
+      "name": "Suman Datta",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "Eight years in Intel's advanced transistor group on high-k/metal gate and FinFET transistors; 2026 IEEE Andrew S. Grove Award.",
+      "src": [
+       "src15",
+       "src8"
+      ]
+     },
+     {
+      "name": "Shimeng Yu",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "Created NeuroSim, the open-source simulator for emerging memories; co-author of the gain-cell papers behind Z2RAM.",
+      "src": [
+       "src7",
+       "src2"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Pat Gelsinger is on the board; advisors include a former head of Intel Foundry R&D and a former TSMC vice president.",
+     "src": [
+      "src1",
+      "src5"
+     ]
+    },
+    "strength": {
+     "text": "Two of the field's best-known memory and transistor researchers, with the published cells behind the product."
+    },
+    "gap": {
+     "text": "No founder is stated to be full-time, and the CEO is due to move to Duke in July 2027, pending trustee approval.",
+     "src": [
+      "src15",
+      "src10"
+     ]
+    }
+   },
+   "hook": "Seed in October; needs a fab partner and larger rounds",
+   "foundVia": {
+    "text": "its stealth-exit announcement",
+    "short": "Launch release",
+    "date": "2026-10",
+    "url": "https://www.morningstar.com/news/business-wire/20261026158062/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck"
+   },
+   "onePager": {
+    "against": "The CEO moves to a Duke chair in July 2027, no founder is stated full-time, and every figure is simulated; published cells stop at 85 °C.",
+    "bull": "A stackable oxide memory cell from the Intel FinFET veteran and the NeuroSim creator: near-SRAM speed at several times SRAM density, if it holds at heat.",
+    "angle": "Both founders invent on Samsung-assigned memory patents; it needs a fab partner for 300 mm wafers."
+   }
+  },
+  {
+   "id": "vertical-semiconductor",
+   "tag": "The power bet",
+   "website": "https://www.verticalsemi.com/",
+   "headline": "Vertical gallium-nitride power transistors for 800 V DC AI racks.",
+   "why": {
+    "text": "Commerce signed a letter of intent for up to $73M of CHIPS R&D funding on 22 October, and engineering samples are targeted for early 2027, as racks move to 800 V DC.",
+    "src": [
+     "src5",
+     "src9",
+     "src8"
+    ]
+   },
+   "stage": "seed",
+   "raisedShort": "$11M seed",
+   "raised": {
+    "text": "$11M seed led by Playground Global (2025), plus a CHIPS letter of intent for up to $73M that is not yet final.",
+    "src": [
+     "src3",
+     "src5"
+    ]
+   },
+   "edge": {
+    "text": "A decade of MIT vertical-GaN FinFET work, moved by the CTO onto a 200 mm line, under an MIT patent its licensing office lists as exclusively licensed.",
+    "src": [
+     "src12",
+     "src13",
+     "src14"
+    ]
+   },
+   "goRight": {
+    "text": "Published device data from its own 200 mm platform at an outside foundry, before onsemi ramps.",
+    "src": [
+     "src9",
+     "src17"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2014-06",
+     "lane": "ip",
+     "text": "MIT patent family on vertical nitride transistors filed",
+     "src": [
+      "src15"
+     ]
+    },
+    {
+     "date": "2019-01",
+     "lane": "research",
+     "text": "1.2 kV vertical GaN FinFETs from the Palacios group, CTO a co-author",
+     "src": [
+      "src11",
+      "src12"
+     ]
+    },
+    {
+     "date": "2020-06",
+     "lane": "research",
+     "text": "First vertical GaN FinFETs on an engineered substrate",
+     "src": [
+      "src12"
+     ]
+    },
+    {
+     "date": "2025-02",
+     "lane": "research",
+     "text": "CTO's MIT thesis on scalable vertical GaN",
+     "src": [
+      "src13"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "money",
+     "text": "$11M seed led by Playground Global",
+     "src": [
+      "src3",
+      "src2"
+     ]
+    },
+    {
+     "date": "2026-04",
+     "lane": "traction",
+     "text": "Joins MIT.nano's START.nano program",
+     "src": [
+      "src16"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "lane": "money",
+     "text": "CHIPS letter of intent for up to $73M",
+     "src": [
+      "src5",
+      "src4"
+     ]
+    },
+    {
+     "date": "2026-12",
+     "lane": "research",
+     "text": "Founders publish their case for vertical GaN in megawatt racks",
+     "src": [
+      "src10"
+     ]
+    }
+   ],
+   "next": {
+    "date": "2027-03",
+    "lane": "traction",
+    "text": "Engineering samples, early 2027 (planned)",
+    "src": [
+     "src9"
+    ]
+   },
+   "how": {
+    "title": "Where its chips sit in the 800 V rack",
+    "steps": [
+     {
+      "label": "1,200 V parts",
+      "text": "For solid-state transformers and 800 V front ends (company plan).",
+      "src": [
+       "src9",
+       "src10"
+      ]
+     },
+     {
+      "label": "800 V DC racks",
+      "text": "Data centers are moving to 800 V DC for megawatt racks, NVIDIA from 2027.",
+      "src": [
+       "src8"
+      ]
+     },
+     {
+      "label": "100 V parts",
+      "text": "For the low side of the 800-to-1 step down to the GPU (company plan).",
+      "src": [
+       "src9",
+       "src10"
+      ]
+     }
+    ],
+    "note": {
+     "text": "The claim to test: normally-off vertical GaN FinFETs on 200 mm engineered substrates in a CMOS-compatible flow. Its Gen 1 figures are targets; all testing so far is internal.",
+     "src": [
+      "src2",
+      "src9"
+     ]
+    }
+   },
+   "team": {
+    "count": "2",
+    "countText": "operating founders, with the device inventor as co-founder and advisor",
+    "countSrc": [
+     "src7"
+    ],
+    "people": [
+     {
+      "name": "Cynthia Liao",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "About ten years in energy infrastructure and energy policy; MIT Sloan Fellows MBA.",
+      "src": [
+       "src7",
+       "src8"
+      ]
+     },
+     {
+      "name": "Joshua Perozek",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "MIT PhD on scalable vertical GaN devices; moved the process to MIT Lincoln Laboratory's 200 mm line.",
+      "src": [
+       "src13",
+       "src7"
+      ]
+     },
+     {
+      "name": "Tomás Palacios",
+      "role": "Co-founder and advisor",
+      "core": false,
+      "text": "MIT professor whose group developed the vertical GaN FinFET; inventor on the licensed patent.",
+      "src": [
+       "src7",
+       "src15"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Shin-Etsu Chemical, which makes the substrates, is an investor.",
+     "src": [
+      "src3"
+     ]
+    },
+    "strength": {
+     "text": "The inventor's lab behind it, and a CTO who built the 200 mm process himself."
+    },
+    "gap": {
+     "text": "No published device data from its own platform yet, and the schedule has slipped about a year on its own dated statements.",
+     "src": [
+      "src9",
+      "src2"
+     ]
+    }
+   },
+   "hook": "Up to $73M CHIPS letter; samples targeted for early 2027",
+   "foundVia": {
+    "text": "its seed announcement",
+    "short": "Seed announcement",
+    "date": "2025-10",
+    "url": "https://siliconangle.com/2025/10/15/mit-spinoff-vertical-semiconductor-gets-11m-build-power-efficient-ai-chips/"
+   },
+   "onePager": {
+    "against": "Incumbents with fabs have absorbed vertical-GaN startups (NexGen's fab to onsemi, Odyssey to Power Integrations), and Vertical has no device data on its own substrate yet.",
+    "bull": "MIT's award-winning vertical GaN FinFET, moved onto 200 mm substrates in silicon foundries. If it yields: GaN's switching speed at silicon carbide's voltages, without a bulk-GaN fab.",
+    "angle": "Samsung is reportedly winding down its own GaN and SiC power chips (Dec 2026); Vertical makes GaN in outside foundries."
+   },
+   "against": {
+    "text": "Incumbents with fabs have absorbed vertical GaN startups before: NexGen's fab went to onsemi and Odyssey's assets to Power Integrations. Vertical has published no device data on its own substrate platform, and its schedule has slipped about a year.",
+    "src": [
+     "src7",
+     "src23",
+     "src9",
+     "src2"
+    ]
+   },
+   "raisedNote": "Playground Global (lead), JIMCO, Shin-Etsu, milemark",
+   "angle": {
+    "text": "Samsung is reportedly winding down its own GaN and silicon carbide power-chip plans after its silicon carbide samples failed verification (ZDNet Korea, December 2026). Vertical makes GaN in other companies' silicon foundries, and Shin-Etsu, which makes its substrates, is already an investor.",
+    "src": [
+     "src3"
+    ],
+    "extra": [
+     {
+      "title": "Samsung may halt its plan to enter the GaN and SiC chip business (SamMobile, citing ZDNet Korea)",
+      "url": "https://www.sammobile.com/news/samsung-halt-plan-enter-gan-sic-chip-business/",
+      "publisher": "SamMobile",
+      "date": "2026-12-07"
+     }
+    ]
+   }
+  },
+  {
+   "id": "novolinc",
+   "tag": "Closest to market",
+   "website": "https://novolinc.com/",
+   "headline": "A copper-nanowire layer that moves heat from AI chips into liquid cooling.",
+   "why": {
+    "text": "MaxLINC went out for customer qualification in September from a new plant near Pittsburgh, and a 400 W/cm² demo on a CoolIT cold plate followed in October, as AI racks move to liquid cooling.",
+    "src": [
+     "src14",
+     "src15",
+     "src6"
+    ]
+   },
+   "stage": "seed",
+   "raisedShort": "$10.2M seed",
+   "raised": {
+    "text": "$10.2M seed co-led by Fathom Fund and TDK Ventures (December 2025, SEC Form D), after an undisclosed seed led by M Ventures.",
+    "src": [
+     "src1",
+     "src4",
+     "src5"
+    ]
+   },
+   "edge": {
+    "text": "Carnegie Mellon nanowire thermal-interface work since 2018 by co-founder Sheng Shen, published in Nature Communications in 2025, with roll-to-roll prototypes 2 m long.",
+    "src": [
+     "src13",
+     "src9",
+     "src21"
+    ]
+   },
+   "goRight": {
+    "text": "A customer's own test on an AI package beats the metal materials already used under the lid.",
+    "src": [
+     "src24",
+     "src19"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2018-06",
+     "lane": "ip",
+     "text": "First CMU nanowire thermal-interface patent filed, Shen as inventor",
+     "src": [
+      "src13"
+     ]
+    },
+    {
+     "date": "2023-02",
+     "lane": "research",
+     "text": "Copper-nanowire film cuts thermal resistance over 90% versus pastes (ACS Nano)",
+     "src": [
+      "src16"
+     ]
+    },
+    {
+     "date": "2025-01",
+     "lane": "research",
+     "text": "Nature Communications paper on the metal-filled composite",
+     "src": [
+      "src9"
+     ]
+    },
+    {
+     "date": "2025-01",
+     "lane": "money",
+     "text": "Seed led by M Ventures, with Foothill and TDK",
+     "src": [
+      "src5"
+     ]
+    },
+    {
+     "date": "2025-12",
+     "lane": "money",
+     "text": "$10.2M seed co-led by Fathom Fund and TDK Ventures",
+     "src": [
+      "src4",
+      "src1"
+     ]
+    },
+    {
+     "date": "2026-09",
+     "lane": "traction",
+     "text": "MaxLINC launched; samples out for customer qualification",
+     "src": [
+      "src14"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "lane": "traction",
+     "text": "400 W/cm² demo on a CoolIT cold plate (company-run)",
+     "src": [
+      "src15"
+     ]
+    }
+   ],
+   "how": {
+    "title": "Where MaxLINC sits between the chip and the coolant",
+    "steps": [
+     {
+      "label": "Hot, warped chip",
+      "text": "AI chips pass 100 W/cm² and bend as they heat, which pastes handle poorly (company and investor view).",
+      "src": [
+       "src4",
+       "src6"
+      ]
+     },
+     {
+      "label": "MaxLINC layer",
+      "text": "A copper-nanowire scaffold filled with metal: below 1 mm²·K/W in the founders' peer-reviewed tests, against 3 to 6 for common pastes.",
+      "src": [
+       "src9",
+       "src22"
+      ]
+     },
+     {
+      "label": "Cold plate",
+      "text": "In a company demo on a CoolIT cold plate: 400 W/cm² and 3,300 W, with the chip below 90 °C.",
+      "src": [
+       "src15"
+      ]
+     }
+    ],
+    "note": {
+     "text": "The claim to test: 1 mm²·K/W is the floor of the founders' own test rig, measured on a 65 W desktop CPU. No third-party result on an AI-class package yet.",
+     "src": [
+      "src22"
+     ]
+    }
+   },
+   "team": {
+    "count": "3",
+    "countText": "co-founders, plus a COO who joined in June 2025",
+    "countSrc": [
+     "src1",
+     "src8",
+     "src23"
+    ],
+    "people": [
+     {
+      "name": "Ning Li",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "Nearly two decades of research, product development and commercialization at Seagate, according to investor TDK Ventures.",
+      "src": [
+       "src6",
+       "src1"
+      ]
+     },
+     {
+      "name": "Sheng Shen",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "Carnegie Mellon mechanical engineering professor; inventor on the nanowire thermal-interface patents since 2018 and senior author of the 2025 paper.",
+      "src": [
+       "src13",
+       "src9",
+       "src8"
+      ]
+     },
+     {
+      "name": "Rui Cheng",
+      "role": "Co-founder",
+      "core": false,
+      "text": "Shen's former postdoc and lead author of the 2025 paper; his current role is not stated.",
+      "src": [
+       "src9",
+       "src8"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "TDK and Hitachi, both large electronics groups, are investors, and Carnegie Mellon invested in the 2025 round.",
+     "src": [
+      "src4"
+     ]
+    },
+    "strength": {
+     "text": "The inventors of the material, with a decade of published thermal-interface work."
+    },
+    "gap": {
+     "text": "No customer is named yet, so the commercial side is unproven.",
+     "src": [
+      "src4",
+      "src14"
+     ]
+    }
+   },
+   "hook": "Samples in customer qualification; 400 W/cm² demo in October",
+   "foundVia": {
+    "text": "Technical.ly's report of its Form D",
+    "short": "Seed report",
+    "date": "2026-01",
+    "url": "https://technical.ly/entrepreneurship/novolinc-raise-data-center-cooling/"
+   },
+   "onePager": {
+    "against": "Metal thermal materials from Indium and others already compete under the lid, and the best number is a floor from the founders' own rig on a 65 W CPU.",
+    "bull": "Carnegie Mellon's metal-filled copper-nanowire layer: below 1 mm²·K/W against 3 to 6 for pastes, and already in customer qualification.",
+    "angle": "Heat caps Samsung's stacked zHBM at about four layers; TDK and Hitachi are already investors."
+   },
+   "against": {
+    "text": "Its edge is measured against pastes and pads, but under the lid it competes with metal materials (Indium's solder and liquid-metal products) that already claim the lowest resistance. The only peer-reviewed number is a floor from the founders' own rig on a 65 W desktop CPU, the core patents belong to Carnegie Mellon with no public licence, and no customer is named.",
+    "src": [
+     "src24",
+     "src19",
+     "src22",
+     "src11",
+     "src4"
+    ]
+   },
+   "raisedNote": "Fathom Fund, TDK (co-leads), Foothill, M Ventures, Hitachi",
+   "angle": {
+    "text": "Heat already limits Samsung's own memory roadmap: its stacked zHBM is planned at about four layers because of heat. TDK and Hitachi, two electronics groups, are already NovoLINC investors.",
+    "src": [
+     "src4"
+    ],
+    "extra": [
+     {
+      "title": "Gelsinger-backed Nagare Labs' capacitorless Z2RAM promises SRAM speed with DRAM density (Tom's Hardware)",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/gelsinger-backed-nagare-labs-capacitorless-z2ram-promises-sram-speed-with-dram-density-latest-published-cell-retains-data-for-over-300-seconds-at-85-c-but-further-figures-are-projected",
+      "publisher": "Tom's Hardware",
+      "date": "2026-11-06"
+     }
+    ]
+   }
+  }
+ ]
+}

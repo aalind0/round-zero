@@ -1,0 +1,51 @@
+{
+ "_about": "Coordinator choices for Samsung Next. Thesis rating rule: 3 when a company directly matches one of the three areas Samsung Next's Frontier focus names (novel compute, advanced materials, energy systems); 2 when adjacent; 4 only with third-party-confirmed paid production use. Samsung Next joins rounds as a minority, non-lead investor at any size, so every company still before an exit is open to join.",
+ "phase": "final",
+ "snapshot": "2026-12-30",
+ "ready": [
+  "great-sky",
+  "nagare-labs",
+  "infinity-inc",
+  "kernelize",
+  "archgen-labs",
+  "deepsim",
+  "beacon-photonics",
+  "topolight",
+  "brightlight-photonics",
+  "epitactic",
+  "diamond-quanta",
+  "novolinc",
+  "hexaspec",
+  "renesin",
+  "kara-labs",
+  "discovered-materials",
+  "gallox-semiconductors",
+  "vertical-semiconductor",
+  "zentra-power-systems",
+  "palanquin-power"
+ ],
+ "themes": {},
+ "excludedAfterProfile": {},
+ "raising": {
+  "gallox-semiconductors": {
+   "label": "Raising now",
+   "note": "Confirmed by the founder on 28 Dec 2026."
+  }
+ },
+ "checkSize": {
+  "text": "Samsung Next publishes no check size. It joins rounds as a minority, non-lead investor at every stage: Foundation EGI's $7.6M seed and Aidin Robotics' ~$11.2M Series B, up to Dyna's $120M Series A and Base Power's $1B Series C (2024–2025).",
+  "url": "https://www.samsungnext.com/",
+  "rule": "Samsung Next can join: any company before an exit, since Samsung Next joins rounds of every size beside another lead. Grants are not counted.",
+  "range": "minority stake beside a lead",
+  "bands": [
+   {
+    "below": null,
+    "key": "open",
+    "note": "Disclosed equity so far: {total}. Samsung Next joins rounds of every size as a minority investor, beside a lead."
+   }
+  ],
+  "anySize": true
+ },
+ "fundMath": null,
+ "betsReady": []
+}

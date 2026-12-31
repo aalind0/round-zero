@@ -56,7 +56,7 @@ function roundFit(r) {
   // wins; key is open | closed | past (the page's colours). {total} and {range} are filled in. Without bands, the
   // seed-lead rule below applies.
   if (Array.isArray(CS.bands)) {
-    if (!known.length && money.length && !(r.stage && r.stage.value === 'grant-only')) return { key: 'unknown', label: 'Round size undisclosed', note: `It has raised money, but no amount is public, so the fit with a ${RANGE} is unknown.` };
+    if (!CS.anySize && !known.length && money.length && !(r.stage && r.stage.value === 'grant-only')) return { key: 'unknown', label: 'Round size undisclosed', note: `It has raised money, but no amount is public, so the fit with a ${RANGE} is unknown.` };
     const b = CS.bands.find((x) => x.below == null || total < x.below);
     const fill = (s) => String(s || '').replace(/\{total\}/g, total ? fmtM(total) : 'no equity').replace(/\{range\}/g, RANGE);
     return { key: b.key, label: b.key === 'open' ? firm.leadLabel : b.label, note: fill(b.note) };
@@ -312,6 +312,7 @@ if (briefRaw) {
       onePager: p.onePager || null, hook: p.hook || null, roundCheck: p.roundCheck || null, against: blk(lead, p.against, 'against'), foundVia: p.foundVia && p.foundVia.text ? { text: p.foundVia.text, short: p.foundVia.short || null, date: p.foundVia.date || null, url: humanUrl(p.foundVia.url || null) } : null,
       website: lead.website || null, how, team,
       raised: blk(lead, p.raised, 'raised'), edge: blk(lead, p.edge, 'edge'), goRight: blk(lead, p.goRight, 'goRight'), early: blk(lead, p.early, 'early'), why: blk(lead, p.why, 'why now'),
+      angle: p.angle ? { text: p.angle.text, links: [...resolve(lead, p.angle.src, 'angle'), ...(p.angle.extra || []).map((x) => ({ title: x.title, url: x.url, publisher: x.publisher || null, date: x.date || null, independent: true }))] } : null,
       trajectory: (p.trajectory || []).map((x, i) => ev(x, `trajectory ${i + 1}`)),
       next: p.next ? ev(p.next, 'next') : null,
       comparables: out && out.reviewStatus === 'reviewed' ? comparables : [],
@@ -320,7 +321,7 @@ if (briefRaw) {
   }).filter(Boolean);
   for (const n of briefRaw.next || []) if (!leads.some((l) => l.id === n.id)) problems.push(`next: ${n.id} not on the radar`);
   if (problems.length) { console.error(`brief.json:\n  ${problems.join('\n  ')}`); process.exit(1); }
-  brief = { snapshot: briefRaw.snapshot, title: briefRaw.title, author: briefRaw.author || null, newsletterCheck: briefRaw.newsletterCheck, dekNote: briefRaw.dekNote || null, market: briefRaw.market || null, picks, next: briefRaw.next || [], nextExclude: briefRaw.nextExclude || [] };
+  brief = { snapshot: briefRaw.snapshot, title: briefRaw.title, author: briefRaw.author || null, newsletterCheck: briefRaw.newsletterCheck, dekNote: briefRaw.dekNote || null, angleLabel: briefRaw.angleLabel || null, market: briefRaw.market || null, picks, next: briefRaw.next || [], nextExclude: briefRaw.nextExclude || [] };
 }
 
 const out = {

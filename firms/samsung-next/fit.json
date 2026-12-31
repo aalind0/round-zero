@@ -1,0 +1,446 @@
+{
+ "great-sky": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "direct",
+    "mechanism": "Superconducting optoelectronic neuromorphic chips: a new kind of AI compute, the area Samsung Next names first under Frontier."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c4",
+    "c6"
+   ],
+   "why": "Direct match to novel compute, the first area Samsung Next's Frontier focus names: neuromorphic chips built on superconducting neurons and single-photon links. Not 4: lab-scale chips only."
+  }
+ },
+ "nagare-labs": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "direct",
+    "mechanism": "Z2RAM, a capacitor-less oxide-transistor memory deposited in layers on top of AI accelerators."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c13"
+   ],
+   "why": "Direct match to novel compute: a new memory tier built on top of AI chips, in the business Samsung leads. Not 4: lab prototypes only."
+  }
+ },
+ "infinity-inc": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "An agent-built compiler that lets new AI chips run today's models."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Adjacent to novel compute: software that makes new AI chips usable, rather than a new chip."
+  }
+ },
+ "kernelize": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "Open-source Triton compiler backends that bring new, non-NVIDIA chips up to speed."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c11"
+   ],
+   "why": "Adjacent to novel compute: compiler backends for new AI chips, rather than a chip."
+  }
+ },
+ "archgen-labs": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "AI design tools for stacked (3D) chips, including a neural thermal model."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Adjacent to novel compute: design tools for stacked chips, the packaging behind high-bandwidth memory."
+  }
+ },
+ "deepsim": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "A GPU-accelerated thermal simulator that resolves transistor-scale hotspots across a chip."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3",
+    "c7"
+   ],
+   "why": "Adjacent to novel compute: a thermal simulator used in chip design, not a chip."
+  }
+ },
+ "beacon-photonics": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "Chip-scale lasers and amplifiers made in commercial silicon photonics foundries."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c2",
+    "c3",
+    "c14",
+    "c15"
+   ],
+   "why": "Adjacent to novel compute: chip-scale lasers whose near-term work is quantum, sensing and defense rather than AI links."
+  }
+ },
+ "topolight": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "Photonic-crystal surface-emitting lasers that stay single-mode at high power, aimed first at sensing."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c4"
+   ],
+   "why": "Adjacent to novel compute: high-power lasers aimed first at sensing."
+  }
+ },
+ "brightlight-photonics": {
+  "themes": [
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "Chip-scale titanium:sapphire lasers, first for quantum systems."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c4",
+    "c11"
+   ],
+   "why": "Adjacent to novel compute: chip-scale lasers sold first to quantum and optical-clock makers."
+  }
+ },
+ "epitactic": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "Thin-film barium titanate, an electro-optic material for silicon photonics modulators."
+   },
+   {
+    "themeId": "sn-3",
+    "fit": "adjacent",
+    "mechanism": "Faster, lower-power optical modulators for chip links."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c3",
+    "c9"
+   ],
+   "why": "Direct match to advanced materials: an electro-optic material for faster, lower-power optical chips. Not 4: no product yet."
+  }
+ },
+ "diamond-quanta": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "Thin engineered-diamond films on glass and silicon: scratch-proof display coatings and heat-spreading layers for chip packages."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Direct match to advanced materials: diamond films for device displays and for chip packages. Not 4: no paid production use confirmed."
+  }
+ },
+ "novolinc": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "A copper-nanowire thermal interface material for AI chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c9"
+   ],
+   "why": "Direct match to advanced materials: a thermal interface material for hot AI chips. Not 4: early sales only."
+  }
+ },
+ "hexaspec": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "Boron-nitride nanosheet fillers and molding compounds that carry heat out of chip packages."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c12"
+   ],
+   "why": "Direct match to advanced materials: heat-carrying fillers for chip packages, including stacked memory. Not 4: no product in use."
+  }
+ },
+ "renesin": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "Low-loss, heat-stable resins and laminates for AI circuit boards and package substrates."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c10"
+   ],
+   "why": "Direct match to advanced materials: low-loss resins for AI boards and chip substrates. Not 4: no product in use."
+  }
+ },
+ "kara-labs": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "CVD diamond heat spreaders, wafers and bondable plates for AI chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c13"
+   ],
+   "why": "Direct match to advanced materials: diamond heat spreaders for AI chips. Not 4: buyers not named."
+  }
+ },
+ "discovered-materials": {
+  "themes": [
+   {
+    "themeId": "sn-4",
+    "fit": "direct",
+    "mechanism": "AI agents, physics models and a wet lab searching for thermal and dielectric chip materials."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "why": "Direct match to advanced materials, found with AI-run discovery. Not 4: no licensed material yet."
+  }
+ },
+ "gallox-semiconductors": {
+  "themes": [
+   {
+    "themeId": "sn-5",
+    "fit": "direct",
+    "mechanism": "Vertical gallium oxide power devices for megawatt converters, starting with solid-state transformers for AI data centers."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c4",
+    "c18"
+   ],
+   "why": "Direct match to energy systems: next-generation power chips for the converters that feed AI racks. Not 4: no device is in a converter yet."
+  }
+ },
+ "vertical-semiconductor": {
+  "themes": [
+   {
+    "themeId": "sn-5",
+    "fit": "direct",
+    "mechanism": "Vertical gallium-nitride power transistors made on 200 mm substrates in CMOS foundries."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c10",
+    "c7"
+   ],
+   "why": "Direct match to energy systems: power transistors for AI-rack converters, made in foundries. Not 4: no device has shipped into a data-center converter."
+  }
+ },
+ "zentra-power-systems": {
+  "themes": [
+   {
+    "themeId": "sn-5",
+    "fit": "direct",
+    "mechanism": "Solid-state transformers from medium-voltage grid power straight to 800 V DC, with in-house switches."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c14"
+   ],
+   "why": "Direct match to energy systems: solid-state transformers from grid voltage to 800 V DC. Not 4: no product in use."
+  }
+ },
+ "palanquin-power": {
+  "themes": [
+   {
+    "themeId": "sn-5",
+    "fit": "direct",
+    "mechanism": "Rack power shelves that wire servers in series so converters only handle the mismatch."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Samsung Next's portfolio (samsungnext.com/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c2",
+    "c3",
+    "c15",
+    "c16"
+   ],
+   "why": "Direct match to energy systems: rack power conversion at 99%+ efficiency. Not 4: no product in use."
+  }
+ }
+}
