@@ -1,0 +1,28 @@
+{
+ "project": {
+  "name": "Round Zero",
+  "tagline": "B2B companies Mighty Capital could lead",
+  "port": 8131
+ },
+ "firm": {
+  "name": "Mighty Capital",
+  "short": "Mighty",
+  "possessive": "Mighty Capital's",
+  "website": "https://mighty.capital"
+ },
+ "call": {
+  "short": "Stated focus",
+  "noun": "Mighty Capital's focus areas",
+  "eyebrow": "Mighty Capital's stated focus",
+  "link": "stated focus"
+ },
+ "leadLabel": "Mighty can lead",
+ "leadVerb": "lead",
+ "portfolioList": null,
+ "author": {
+  "name": "Aalind Singh",
+  "linkedin": "https://www.linkedin.com/in/aalindsingh",
+  "credential": "Wharton MBA '27",
+  "mx": "1RWZu4mblBXdu42b0JXYodHQk5WasFWY"
+ }
+}

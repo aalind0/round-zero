@@ -1,0 +1,236 @@
+{
+ "aravolta": {
+  "themes": [
+   {
+    "themeId": "mc-2",
+    "fit": "direct",
+    "mechanism": "Data-center software whose on-site node reads GPU servers' health, now part of a GPU lender's loan onboarding."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c7"
+   ],
+   "why": "Direct match to B2B software that owns one workflow: nine named data-center customers and a lender that requires it. Not 4: the lender's payment is not public."
+  }
+ },
+ "thirdai-automation": {
+  "themes": [
+   {
+    "themeId": "mc-2",
+    "fit": "direct",
+    "mechanism": "Causal AI that ranks root causes of chip-equipment faults for toolmakers' field-service teams."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c3"
+   ],
+   "why": "Direct match to vertical AI that solves a specific workflow rather than wrapping a model, with one named deployment. Not 4: no confirmed paid production use."
+  }
+ },
+ "barkr": {
+  "themes": [
+   {
+    "themeId": "mc-2",
+    "fit": "direct",
+    "mechanism": "AI valuations of loan collateral, including GPUs, backed by a price warranty."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c4",
+    "c5"
+   ],
+   "why": "Direct match to vertical AI for one workflow, collateral marks for lenders, live on a GPU lender's book. Not 4: that lender narrowed the cover."
+  }
+ },
+ "deepsim": {
+  "themes": [
+   {
+    "themeId": "mc-2",
+    "fit": "adjacent",
+    "mechanism": "GPU-accelerated thermal simulation software for chip designers."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2"
+   ],
+   "why": "Adjacent: design software for chip teams, with no named customer yet."
+  }
+ },
+ "archgen-labs": {
+  "themes": [
+   {
+    "themeId": "mc-2",
+    "fit": "adjacent",
+    "mechanism": "AI physical-design tools for stacked (3D) chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2"
+   ],
+   "why": "Adjacent: vertical AI for chip designers, but the product is early and buyers are engineering teams."
+  }
+ },
+ "not-diamond": {
+  "themes": [
+   {
+    "themeId": "mc-1",
+    "fit": "direct",
+    "mechanism": "Model router that picks the model and effort for each turn of a coding agent, used beside enterprise gateways."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 3,
+   "claimIds": [
+    "c1",
+    "c2",
+    "c6"
+   ],
+   "why": "Direct match to enterprise AI with a product in use: SAP built its prompt optimizer with it. Not 4: no paying customer confirmed outside its investors."
+  }
+ },
+ "neurometric": {
+  "themes": [
+   {
+    "themeId": "mc-1",
+    "fit": "adjacent",
+    "mechanism": "OpenAI-compatible router that moves each task to the cheapest model that clears a quality bar."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c3"
+   ],
+   "why": "Adjacent: enterprise AI cost software, but its proof is its own benchmark and routing is becoming a platform feature."
+  }
+ },
+ "kernelize": {
+  "themes": [
+   {
+    "themeId": "mc-1",
+    "fit": "adjacent",
+    "mechanism": "Open-source Triton compiler backends for non-NVIDIA chips."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2"
+   ],
+   "why": "Adjacent: developer infrastructure whose early adopters are engineers, a weaker fit by Mighty's own description."
+  }
+ },
+ "infinity-inc": {
+  "themes": [
+   {
+    "themeId": "mc-1",
+    "fit": "adjacent",
+    "mechanism": "An AI agent that builds a compiler per chip and ports models across accelerators."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c2"
+   ],
+   "why": "Adjacent: infrastructure sold to chip and cloud engineers."
+  }
+ },
+ "tensormesh": {
+  "themes": [
+   {
+    "themeId": "mc-1",
+    "fit": "adjacent",
+    "mechanism": "The company behind LMCache, open-source KV-cache software used with vLLM, SGLang and NVIDIA Dynamo."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 2,
+   "claimIds": [
+    "c1",
+    "c3"
+   ],
+   "why": "Adjacent: strong developer adoption, but its buyers are engineers and it has raised past Mighty's range."
+  }
+ },
+ "onetriangle": {
+  "themes": [
+   {
+    "themeId": "mc-1",
+    "fit": "adjacent",
+    "mechanism": "Prefill speed-ups that translate a small model's KV cache into a large model's."
+   }
+  ],
+  "gate": {
+   "portfolio": "pass",
+   "reason": "Not in Mighty Capital's portfolio (mighty.capital/portfolio, checked 2026-12-30)."
+  },
+  "thesis": {
+   "rating": 1,
+   "claimIds": [
+    "c1",
+    "c2"
+   ],
+   "why": "Weak: a research-stage speed-up with little product to read yet."
+  }
+ }
+}

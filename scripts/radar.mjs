@@ -96,6 +96,7 @@ const FIRM_TERMS = {
   spc: [/South Park Commons/i, /southparkcommons/i, /\bSPC\b/],
   hof: [/HOF Capital/i, /hofcapital/i, /\bHOF\b/],
   'samsung-next': [/Samsung Next/i, /samsungnext/i],
+  mighty: [/Mighty Capital/i, /mighty\.capital/i, /\bMighty\b/],
 };
 function otherFirms(firm) {
   const res = Object.entries(FIRM_TERMS).filter(([k]) => k !== firm).flatMap(([, v]) => v);

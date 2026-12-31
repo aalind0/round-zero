@@ -1,0 +1,669 @@
+{
+ "snapshot": "2026-12-30",
+ "title": "Three B2B companies Mighty Capital can lead now.",
+ "author": {
+  "name": "Aalind Singh",
+  "linkedin": "https://www.linkedin.com/in/aalindsingh"
+ },
+ "dekNote": "Each has a product in use, so there are signals to read, for and against. Hardware and pre-product teams sit outside Mighty's focus, and three software companies were left out for portfolio overlap: Systalyze and OpenRelay sell inference APIs, as Groq does, and Gensee overlaps Glacis.",
+ "angleLabel": "Product signals",
+ "picks": [
+  {
+   "id": "aravolta",
+   "tag": "Most in use",
+   "website": "https://www.aravolta.com/",
+   "headline": "Data-center software that reads every GPU server's health, now part of a GPU lender's loan onboarding.",
+   "why": {
+    "text": "USD.AI's revised standards made an on-site monitoring node part of every GPU loan's onboarding, and its documents name Aravolta as the monitor for its whole book, about $531M of loans by November. More than $20B of GPU-backed debt had been announced by September.",
+    "src": [
+     "src7",
+     "src6",
+     "src13",
+     "src15"
+    ]
+   },
+   "angle": {
+    "text": "Nine data-center and cloud operators are named customers with case studies, including American Tower and DataCrunch, and USD.AI calls the integration a standard part of loan onboarding. The signal against: USD.AI is its only named lender.",
+    "src": [
+     "src3",
+     "src5",
+     "src6"
+    ]
+   },
+   "stage": "seed",
+   "raisedShort": "$5.1M seed",
+   "raised": {
+    "text": "$5.1M seed announced December 2025 from Topology, Wischoff, Crucible, Susa, Afore, Y Combinator, Pioneer Fund and Banyan, with angels including Guillermo Rauch. No lead was named and no Form D was found.",
+    "src": [
+     "src5",
+     "src17"
+    ]
+   },
+   "edge": {
+    "text": "One node per site reads each server's management controller over open standards (Redfish, IPMI), with nothing installed on the borrower's machines, and reports serials, location, temperature, power and per-GPU use. It also offers depreciation curves from measured wear.",
+    "src": [
+     "src1",
+     "src2"
+    ]
+   },
+   "goRight": {
+    "text": "Lenders beyond USD.AI that pay for the feed, while operators keep using it.",
+    "src": [
+     "src3",
+     "src6"
+    ]
+   },
+   "against": {
+    "text": "Its one lender is a crypto-native protocol whose deal score ignores telemetry and which has moved toward contract-based underwriting, so the node verifies collateral rather than pricing it. NVIDIA's own Fleet Intelligence agent streams similar GPU data.",
+    "src": [
+     "src7",
+     "src21",
+     "src22"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2025",
+     "lane": "money",
+     "text": "Y Combinator company",
+     "src": [
+      "src4"
+     ]
+    },
+    {
+     "date": "2025-12",
+     "lane": "money",
+     "text": "$5.1M seed; launch names data-center customers",
+     "src": [
+      "src5"
+     ]
+    },
+    {
+     "date": "2026-02",
+     "lane": "traction",
+     "text": "Lender product page goes live",
+     "src": [
+      "src11",
+      "src1"
+     ]
+    },
+    {
+     "date": "2026-05",
+     "lane": "traction",
+     "text": "USD.AI's underwriting standards describe its monitoring",
+     "src": [
+      "src7"
+     ]
+    },
+    {
+     "date": "2026-10",
+     "lane": "traction",
+     "text": "USD.AI makes the node part of every GPU loan's onboarding",
+     "src": [
+      "src6",
+      "src7"
+     ]
+    },
+    {
+     "date": "2026-11",
+     "lane": "traction",
+     "text": "USD.AI's GPU loans reach $531M",
+     "src": [
+      "src13"
+     ]
+    }
+   ],
+   "how": {
+    "title": "What one node tells a lender",
+    "steps": [
+     {
+      "label": "On site",
+      "text": "One node per site connects to each server's management controller over Redfish or IPMI; nothing is installed on the borrower's machines.",
+      "src": [
+       "src1"
+      ]
+     },
+     {
+      "label": "Per GPU",
+      "text": "It reports serial numbers, location checks, temperature, power and utilization for each GPU.",
+      "src": [
+       "src1"
+      ]
+     },
+     {
+      "label": "To the lender",
+      "text": "The lender sees that each financed server exists, is running and is where the loan says, within two to four weeks of a new deal (company figure).",
+      "src": [
+       "src1",
+       "src2"
+      ]
+     }
+    ],
+    "note": {
+     "text": "USD.AI says the data supports its underwriting standards, servicing and monitoring.",
+     "src": [
+      "src6"
+     ]
+    }
+   },
+   "team": {
+    "count": "2",
+    "countText": "founders, plus a COO who leads operations",
+    "countSrc": [
+     "src5"
+    ],
+    "people": [
+     {
+      "name": "Margarita Groisman",
+      "role": "Founder and CEO",
+      "core": true,
+      "text": "Georgia Tech industrial engineering and analytics; the company says she worked on chip and server deployments in Microsoft's data centers.",
+      "src": [
+       "src8",
+       "src5"
+      ]
+     },
+     {
+      "name": "Jack Sutton",
+      "role": "Founder and CTO",
+      "core": true,
+      "text": "Described by Y Combinator as a lifelong software engineer and a founding engineer at several startups.",
+      "src": [
+       "src4"
+      ]
+     },
+     {
+      "name": "Pietro Sette",
+      "role": "COO",
+      "core": false,
+      "text": "Leads operations; not listed as a founder.",
+      "src": [
+       "src5"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Backed by Y Combinator, Pioneer Fund and angels including Guillermo Rauch.",
+     "src": [
+      "src5"
+     ]
+    },
+    "strength": {
+     "text": "Builders from inside data centers, selling to operators first."
+    },
+    "gap": {
+     "text": "No founder has lending, structured-finance or insurance experience, and its newest buyer is a lender.",
+     "src": [
+      "src4",
+      "src5"
+     ]
+    }
+   },
+   "hook": "Monitor on every USD.AI GPU loan; nine operators named",
+   "foundVia": {
+    "text": "its lender page",
+    "date": "2026-02",
+    "url": "https://www.aravolta.com/lenders",
+    "short": "Lender page"
+   },
+   "raisedNote": "December 2025 seed, no lead named",
+   "onePager": {
+    "against": "Its only lender, crypto-native USD.AI, no longer prices loans on hardware; NVIDIA streams similar telemetry.",
+    "bull": "Software operators already use, now written into a lender's loan onboarding.",
+    "raisedNote": "YC; Topology, Afore, Pioneer Fund; angels incl. Guillermo Rauch",
+    "angle": "Nine named operator customers; USD.AI puts its node on every GPU loan. One lender so far."
+   }
+  },
+  {
+   "id": "not-diamond",
+   "tag": "Enterprise AI",
+   "website": "https://www.notdiamond.ai/",
+   "headline": "A router that picks the model and the effort for every turn of a coding agent.",
+   "why": {
+    "text": "Agent tokens are now the main AI cost, and teams send routine steps to the smallest model that can do them. Not Diamond launched a per-turn router for coding agents in August and published savings data from production on 21 December, with only $2.3M of disclosed funding.",
+    "src": [
+     "src27",
+     "src8",
+     "src10",
+     "src2"
+    ]
+   },
+   "stage": "preseed",
+   "raisedShort": "$2.3M+ raised",
+   "raised": {
+    "text": "$2.3M disclosed. A pre-seed led by Defy in 2024, plus an undisclosed May 2025 round with IBM Ventures, SAP.iO and others. Its size, lead and instrument are not public, so confirm on a first call that the seed is still open.",
+    "src": [
+     "src2",
+     "src29",
+     "src11"
+    ]
+   },
+   "edge": {
+    "text": "Three years of shipped routers: a free Hugging Face router in 2023, a routing API, an open-source router (RoRF) and, since August, a per-turn router for coding agents.",
+    "src": [
+     "src6",
+     "src2",
+     "src23",
+     "src8"
+    ]
+   },
+   "goRight": {
+    "text": "Paying customers who measure the savings on their own traffic, now that OpenRouter has built its own router.",
+    "src": [
+     "src30",
+     "src15",
+     "src10"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2023-12",
+     "lane": "traction",
+     "text": "Releases a free router on Hugging Face",
+     "src": [
+      "src6"
+     ]
+    },
+    {
+     "date": "2024-07",
+     "lane": "money",
+     "text": "$2.3M pre-seed led by Defy",
+     "src": [
+      "src2"
+     ]
+    },
+    {
+     "date": "2024-09",
+     "lane": "research",
+     "text": "Open-sources RoRF, a random-forest router",
+     "src": [
+      "src23"
+     ]
+    },
+    {
+     "date": "2024-12",
+     "lane": "traction",
+     "text": "Routing listed on AWS Marketplace",
+     "src": [
+      "src5"
+     ]
+    },
+    {
+     "date": "2025-01",
+     "lane": "traction",
+     "text": "OpenRouter tests its Auto Router on Not Diamond's model",
+     "src": [
+      "src15"
+     ]
+    },
+    {
+     "date": "2025-05",
+     "lane": "traction",
+     "text": "SAP builds its prompt optimizer with Not Diamond",
+     "src": [
+      "src13"
+     ]
+    },
+    {
+     "date": "2025-05",
+     "lane": "money",
+     "text": "New round with IBM Ventures and SAP.iO, amount undisclosed",
+     "src": [
+      "src29",
+      "src11"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "traction",
+     "text": "Rootly publishes SRE benchmark gains from its prompt adaptation",
+     "src": [
+      "src14"
+     ]
+    },
+    {
+     "date": "2026-08",
+     "lane": "traction",
+     "text": "Launches Not Diamond Code for coding agents",
+     "src": [
+      "src8"
+     ]
+    },
+    {
+     "date": "2026-09",
+     "lane": "research",
+     "text": "Publishes an interactive benchmark method for routers",
+     "src": [
+      "src9"
+     ]
+    },
+    {
+     "date": "2026-12",
+     "lane": "traction",
+     "text": "Publishes savings data from production deployments",
+     "src": [
+      "src10"
+     ]
+    }
+   ],
+   "how": {
+    "title": "What happens on each turn of a coding session",
+    "steps": [
+     {
+      "label": "Each turn",
+      "text": "Before every turn, it reads the session state and how hard the next step is.",
+      "src": [
+       "src8"
+      ]
+     },
+     {
+      "label": "The pick",
+      "text": "It predicts the reward and the cost, and sends the turn to the model and reasoning effort worth paying for.",
+      "src": [
+       "src8",
+       "src9"
+      ]
+     },
+     {
+      "label": "The claim to test",
+      "text": "Scores near the most expensive Claude setting at 39% lower cost on a standard coding benchmark (Poly-SWE-bench Verified), switching Claude Code between Haiku, Sonnet and Opus (company test).",
+      "src": [
+       "src8"
+      ]
+     }
+    ],
+    "note": {
+     "text": "In its own organization, 5% of agent sessions made up 96% of metered spend (company figure).",
+     "src": [
+      "src10"
+     ]
+    }
+   },
+   "team": {
+    "count": "3",
+    "countText": "co-founders, all still listed on the About page",
+    "countSrc": [
+     "src31"
+    ],
+    "people": [
+     {
+      "name": "Tomás Hernando Kofman",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "Started it after hitting the model-choice problem while building a no-code AI product.",
+      "src": [
+       "src2"
+      ]
+     },
+     {
+      "name": "Tze-Yang Tung",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "Imperial College PhD on deep learning for communication between ML systems; Nokia Bell Labs before this.",
+      "src": [
+       "src24"
+      ]
+     },
+     {
+      "name": "Jeffrey Akiki",
+      "role": "Co-founder and COO",
+      "core": true,
+      "text": "Named a co-founder and machine-learning colleague at launch; COO per the company's About page.",
+      "src": [
+       "src2",
+       "src31"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Angels include Jeff Dean, Ion Stoica, Julien Chaumond and Jeff Weiner.",
+     "src": [
+      "src2",
+      "src3"
+     ]
+    },
+    "strength": {
+     "text": "Three years of shipping routers, from before routing was a category."
+    },
+    "gap": {
+     "text": "Its biggest distribution partner, OpenRouter, built its own router in August, and no paying customer is confirmed outside its investors. The seed has to buy proof on customers' own traffic.",
+     "src": [
+      "src30",
+      "src13"
+     ]
+    }
+   },
+   "hook": "Cuts coding-agent model spend; production savings data out 21 Dec",
+   "foundVia": {
+    "text": "its launch post",
+    "date": "2024-07",
+    "url": "https://www.notdiamond.ai/blog/launching-not-diamond",
+    "short": "Launch post"
+   },
+   "raisedNote": "2024 pre-seed + May 2025 round, size undisclosed",
+   "onePager": {
+    "against": "OpenRouter moved its Auto Router off Not Diamond in August 2026, and SAP, its only named enterprise user, is also an investor.",
+    "bull": "Three years of shipped routers. SAP built its prompt adaptation into its AI hub, and it now routes each coding-agent turn.",
+    "raisedNote": "Defy (lead), IBM Ventures, SAP.iO; angels incl. Jeff Dean",
+    "angle": "SAP built on it and it publishes production savings; OpenRouter replaced its router in August."
+   },
+   "against": {
+    "text": "Its best-placed user moved on: OpenRouter, which began testing Not Diamond's routing in its Auto Router in January 2025, put all Auto Router users on a router of its own on 10 August 2026. SAP, its only named enterprise relationship, is also an investor.",
+    "src": [
+     "src15",
+     "src30",
+     "src13"
+    ]
+   },
+   "roundCheck": "round status",
+   "angle": {
+    "text": "SAP built its prompt optimizer with Not Diamond, Rootly published benchmark gains from its prompt adaptation, and it now publishes savings from production sessions. The signal against: OpenRouter, its widest distribution, replaced its router in August.",
+    "src": [
+     "src13",
+     "src14",
+     "src10",
+     "src30"
+    ]
+   }
+  },
+  {
+   "id": "thirdai-automation",
+   "tag": "Vertical AI",
+   "website": "https://www.thirdaiautomation.com/",
+   "headline": "Causal AI that finds why a chip-making tool failed, from its logs, sensors and service records.",
+   "why": {
+    "text": "It closed a $3M seed in February and published a named deployment at advanced-packaging toolmaker Yield Engineering Systems in June, so its first repeat customers, and where it is run from, are being set now.",
+    "src": [
+     "src9",
+     "src7"
+    ]
+   },
+   "angle": {
+    "text": "Yield Engineering Systems runs it with 65+ field-support users across five countries, and a second case study covers root-cause work in Jira at an unnamed equipment maker. The signal against: its defect-feedback module has no named deployment and its impact figures are labelled representative.",
+    "src": [
+     "src7",
+     "src22",
+     "src6"
+    ]
+   },
+   "stage": "seed",
+   "raisedShort": "$3M seed",
+   "raised": {
+    "text": "$3M seed co-led by Endiya Partners and Capria Ventures, announced 11 February 2026. No Form D or US company record was found.",
+    "src": [
+     "src9",
+     "src11",
+     "src16"
+    ]
+   },
+   "edge": {
+    "text": "Causal inference, not correlation: it links equipment logs, sensor telemetry, images and service records to rank root causes, runs on standard CPUs and installs fully on-premise in air-gapped sites. The CTO researches causal inference at Cornell.",
+    "src": [
+     "src12",
+     "src1",
+     "src14"
+    ]
+   },
+   "goRight": {
+    "text": "Repeat paid deployments at more toolmakers, and a clear answer on whether it is run from the US or India.",
+    "src": [
+     "src7",
+     "src2"
+    ]
+   },
+   "against": {
+    "text": "Both case studies are service-ticket and knowledge work, and the semiconductor focus is barely a year old in a market with PDF Solutions and Augury. Its US entity sits at two suite addresses while it claims a Bengaluru headquarters.",
+    "src": [
+     "src22",
+     "src21",
+     "src12",
+     "src2",
+     "src3"
+    ]
+   },
+   "trajectory": [
+    {
+     "date": "2025-06",
+     "lane": "traction",
+     "text": "Joins SEMI as ThirdAI Automation Inc",
+     "src": [
+      "src8"
+     ]
+    },
+    {
+     "date": "2025-10",
+     "lane": "research",
+     "text": "Site still sells general AI agents for industrial operations",
+     "src": [
+      "src21"
+     ]
+    },
+    {
+     "date": "2026-02",
+     "lane": "money",
+     "text": "$3M seed co-led by Endiya and Capria",
+     "src": [
+      "src9"
+     ]
+    },
+    {
+     "date": "2026-05",
+     "lane": "traction",
+     "text": "SemiWiki CEO interview; pilots claimed in four countries",
+     "src": [
+      "src12"
+     ]
+    },
+    {
+     "date": "2026-06",
+     "lane": "traction",
+     "text": "Yield Engineering Systems case study: 65+ field-support users",
+     "src": [
+      "src7"
+     ]
+    },
+    {
+     "date": "2026-07",
+     "lane": "traction",
+     "text": "Second case study: root-cause work in Jira",
+     "src": [
+      "src22"
+     ]
+    }
+   ],
+   "how": {
+    "title": "How a tool fault gets diagnosed",
+    "steps": [
+     {
+      "label": "Inputs",
+      "text": "Equipment logs, sensor telemetry, images and the field team's service records.",
+      "src": [
+       "src12"
+      ]
+     },
+     {
+      "label": "Causal ranking",
+      "text": "Causal-AI agents rank the likely root causes, on standard CPUs, fully on-premise.",
+      "src": [
+       "src12",
+       "src1"
+      ]
+     },
+     {
+      "label": "The claim to test",
+      "text": "Diagnosis falls from about 8 hours of expert time to about 12 minutes (company figure).",
+      "src": [
+       "src12"
+      ]
+     }
+    ],
+    "note": {
+     "text": "Yield Engineering Systems uses it to unify service knowledge for 65+ field-support users in five countries.",
+     "src": [
+      "src7"
+     ]
+    }
+   },
+   "team": {
+    "count": "2",
+    "countText": "co-founders",
+    "countSrc": [
+     "src4"
+    ],
+    "people": [
+     {
+      "name": "Vivek Vishwakarma",
+      "role": "Co-founder and CEO",
+      "core": true,
+      "text": "Former Intel technologist with 10+ patents (company description); Intel process-integration filings name him as an inventor through December 2024.",
+      "src": [
+       "src12",
+       "src20"
+      ]
+     },
+     {
+      "name": "Sainyam Galhotra",
+      "role": "Co-founder and CTO",
+      "core": true,
+      "text": "Assistant professor of computer science at Cornell, working on causal inference and data management.",
+      "src": [
+       "src14"
+      ]
+     }
+    ],
+    "bench": {
+     "text": "Seed co-led by Endiya Partners and Capria Ventures.",
+     "src": [
+      "src11"
+     ]
+    },
+    "strength": {
+     "text": "A former Intel process engineer paired with a causal-inference researcher."
+    },
+    "gap": {
+     "text": "The CTO holds a Cornell faculty post, and the seed was raised from Bengaluru with funds for hiring in India, so who runs the US business is open.",
+     "src": [
+      "src14",
+      "src9"
+     ]
+    }
+   },
+   "hook": "Named toolmaker deployment; seed in February",
+   "foundVia": {
+    "text": "its seed coverage",
+    "date": "2026-02",
+    "url": "https://analyticsindiamag.com/ai-news/thirdai-raises-3-mn-to-expand-causal-ai-for-semiconductor-fabs",
+    "short": "Seed coverage"
+   },
+   "raisedNote": "Endiya Partners and Capria Ventures (co-leads)",
+   "onePager": {
+    "against": "Case studies are service-ticket work, the chip focus is a year old, and it claims a Bengaluru headquarters.",
+    "bull": "Vertical AI that owns one workflow, tool-fault diagnosis, with causal methods a model wrapper can't copy.",
+    "raisedNote": "Endiya Partners, Capria Ventures (co-leads)",
+    "angle": "65+ field-support users at Yield Engineering Systems; the defect module has no named user."
+   }
+  }
+ ],
+ "next": [],
+ "nextExclude": []
+}

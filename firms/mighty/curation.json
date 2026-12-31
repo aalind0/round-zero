@@ -1,0 +1,48 @@
+{
+ "_about": "Coordinator choices for Mighty Capital. Thesis rating rule: 3 when a company is B2B software with a product in use that owns one workflow or serves enterprise AI; 2 when its buyers are engineers or the product is early; 4 only with third-party-confirmed paid production use. Mighty leads most rounds from pre-seed to Series A, writing $200K to $5M and above.",
+ "phase": "final",
+ "snapshot": "2026-12-30",
+ "ready": [
+  "aravolta",
+  "thirdai-automation",
+  "barkr",
+  "deepsim",
+  "archgen-labs",
+  "not-diamond",
+  "neurometric",
+  "kernelize",
+  "infinity-inc",
+  "tensormesh",
+  "onetriangle"
+ ],
+ "themes": {},
+ "excludedAfterProfile": {
+  "systalyze": "Its public inference API competes with Groq, a Mighty portfolio company.",
+  "openrelay": "It sells an inference API and GPU capacity, competing with Groq and DigitalOcean, both Mighty portfolio companies.",
+  "gensee": "Runtime security for AI agents overlaps Glacis, a Mighty portfolio company.",
+  "velum-labs": "Waitlist only: no product in use to read.",
+  "hoid": "Headquarters unresolved; the only operating entity found is in Belgrade."
+ },
+ "raising": {},
+ "checkSize": {
+  "text": "Mighty Capital writes from $200K at inception up to $5M and above at Series A, leads most of the rounds it enters, and is deploying Fund III, a $91M fund. It does not lead Series B or later rounds.",
+  "url": "https://mighty.capital/ai-info/",
+  "rule": "Mighty can lead: under $12M of equity disclosed, so the next round is a seed or Series A it could lead. Past Mighty's range: $12M or more, where the next round likely needs a single check above the roughly $5M to $10M it writes. Grants are not counted.",
+  "range": "$200K to $5M+ lead, pre-seed to Series A",
+  "bands": [
+   {
+    "below": 12000000,
+    "key": "open",
+    "note": "{total} disclosed so far, so the next round is a seed or Series A that Mighty could lead."
+   },
+   {
+    "below": null,
+    "key": "past",
+    "label": "Past Mighty's range",
+    "note": "{total} disclosed, so the next round likely needs a single check above the roughly $5M to $10M Mighty writes."
+   }
+  ]
+ },
+ "fundMath": null,
+ "betsReady": []
+}

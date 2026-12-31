@@ -558,7 +558,7 @@
   const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
   const nThemes = D.themes.length;
   const listOf = (xs) => xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
-  const covered = T.notCovered ? `${WORDS[nThemes] || nThemes} of ${ask}: ${esc(listOf(D.themes.map((t) => String(t.short || t.name).toLowerCase())))}` : ask;
+  const covered = T.notCovered ? `${WORDS[nThemes] || nThemes} of ${ask}: ${esc(listOf(D.themes.map((t) => String(t.short || t.name).replace(/^([A-Z])(?=[a-z])/, (c) => c.toLowerCase()))))}` : ask;
   const scoreOf = (r) => { let tot = 0, lo = 0, kn = 0; for (const d of DIMS) { const w = Math.max(0, Wt[d] || 0); tot += w; const v = r && r[d] ? r[d].rating : null; if (v != null) { lo += (w * v) / 4; kn += w; } } return tot ? { low: Math.round((100 * lo) / tot), coverage: (100 * kn) / tot } : { low: 0, coverage: 0 }; };
   const rankedLead = callCos.filter(isRanked).filter((x) => x.roundFit && x.roundFit.key === 'open').sort((a, b) => { const x = scoreOf(a.ratings), y = scoreOf(b.ratings); return y.low - x.low || y.coverage - x.coverage || a.id.localeCompare(b.id); });
   const isTop = B.picks.every((p) => rankedLead.slice(0, B.picks.length).some((x) => x.id === p.id));
@@ -648,6 +648,16 @@
           ${[['Small model', 'low effort'], ['Mid model', 'medium'], ['Large model', 'high effort']].map(([a, b], i) => `<rect x="${10 + i * 103}" y="236" width="94" height="50" rx="8" fill="var(--d-box)" stroke="var(--d-line)"/><text x="${57 + i * 103}" y="257" text-anchor="middle" font-size="13" font-weight="600" fill="var(--d-ink)" font-family="var(--sans)">${a}</text><text x="${57 + i * 103}" y="274" text-anchor="middle" font-size="11.5" fill="var(--d-ink2)" font-family="var(--sans)">${b}</text>`).join('')}
         </svg></div>`;
     },
+    aravolta: () => `<div class="chain">
+        <div class="node"><span class="nb">1</span><b>GPU servers</b><small>Each server's management controller</small></div><i class="wire lab"><em>Redfish / IPMI</em></i>
+        <div class="node hot"><span class="nb">2</span><b>Aravolta node</b><small>One per site · serials, location, power, heat, use per GPU</small></div><i class="wire"></i>
+        <div class="node"><span class="nb">3</span><b>Lender and operator</b><small>Collateral exists, runs, and is where the loan says</small></div>
+      </div>`,
+    'thirdai-automation': () => `<div class="chain">
+        <div class="node"><span class="nb">1</span><b>Tool data</b><small>Logs, sensor telemetry, images, service tickets</small></div><i class="wire"></i>
+        <div class="node hot"><span class="nb">2</span><b>Causal ranking</b><small>Agents rank root causes · on-premise, standard CPUs</small></div><i class="wire"></i>
+        <div class="node"><span class="nb">3</span><b>Field engineer</b><small>Fix the likeliest cause first</small></div>
+      </div>`,
     'nagare-labs': () => `<div class="chain">
         <div class="node"><span class="nb">1</span><b>AI chip</b><small>Logic, built as today</small></div><i class="wire"></i>
         <div class="node hot"><span class="nb">2</span><b>Z2RAM layers</b><small>Oxide gain cells deposited on top · six layers in Gen 1 (target)</small></div><i class="wire"></i>

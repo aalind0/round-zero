@@ -1,0 +1,171 @@
+{
+ "fund": "Mighty Capital",
+ "thesis": {
+  "title": "B2B technology, pre-seed to Series A, picked on product signals",
+  "authors": [
+   "Mighty Capital"
+  ],
+  "published": null,
+  "url": "https://mighty.capital/ai-info/",
+  "retrievedAt": "2026-12-30",
+  "also": [
+   {
+    "title": "Our Approach",
+    "url": "https://mighty.capital/approach/",
+    "published": null
+   },
+   {
+    "title": "Manifesto",
+    "url": "https://mighty.capital/manifesto/",
+    "published": null
+   }
+  ],
+  "note": "Theme summaries are our paraphrases of Mighty Capital's stated focus on its AI information page and approach page. This radar reuses a December 2026 screen of compute startups, so it covers only the software in it. Hardware, materials and pre-product teams from that screen sit outside what Mighty says it backs.",
+  "notCovered": "B2B software outside AI infrastructure, such as health tech, security, sales and HR software"
+ },
+ "policy": {
+  "region": "US",
+  "geography": "US headquarters (Mighty invests selectively in Canada)",
+  "stage": "pre-seed to Series A, with a product in use; not acquired or public",
+  "recency": "founded or first visible as a company in 2022 or later",
+  "gateLine": "US, pre-seed to Series A, a product in use, active in the last 12 months",
+  "searchLine": "accelerator batches, launch posts, customer case studies, Form D filings and round announcements"
+ },
+ "exclusions": {
+  "mightyPortfolio": {
+   "retrievedAt": "2026-12-30",
+   "sources": [
+    "https://mighty.capital/portfolio/"
+   ],
+   "note": "B2B and AI names from the active portfolio page.",
+   "companies": [
+    "Accern",
+    "Amplitude",
+    "Bit Discovery",
+    "Bluedot",
+    "Dasera",
+    "DigitalOcean",
+    "Groq",
+    "HYP3R",
+    "Netskope",
+    "Rookout",
+    "Abrial",
+    "Afference",
+    "Angle Health",
+    "bem",
+    "Blue Cedar",
+    "Calico",
+    "CandorIQ",
+    "Canela Media",
+    "CipherSonic Labs",
+    "Clerq",
+    "DefendLab",
+    "Degreed",
+    "DevPlan",
+    "Glacis",
+    "HuLoop",
+    "JourneyApps",
+    "Jupiter",
+    "Mission Bio",
+    "Neptune Medical",
+    "Niobium",
+    "Optimly",
+    "Paxos Health",
+    "Pensero",
+    "PeopleReign",
+    "PlayGTM",
+    "Revilico",
+    "Sapience AI",
+    "Segmed",
+    "Shuttlebase",
+    "SignalWire",
+    "Siren",
+    "Sorcero",
+    "SportsVisio",
+    "Wand AI"
+   ]
+  }
+ },
+ "themes": [
+  {
+   "id": "mc-1",
+   "label": "AI infrastructure software",
+   "short": "AI infrastructure",
+   "summary": "Mighty Capital backs AI infrastructure as well as applications; it first backed Groq in 2020. The screen covers software that runs, routes and speeds up AI models inside companies: model routers, inference engines, caches and compilers.",
+   "wants": "software that makes AI models cheaper or faster to run, with usage that shows before revenue",
+   "mechanisms": [
+    "model routing",
+    "inference serving and caching",
+    "compilers for new chips"
+   ],
+   "vocabulary": [
+    "model router",
+    "inference",
+    "KV cache",
+    "compiler"
+   ],
+   "sources": [
+    "launch posts",
+    "open-source repositories",
+    "Form D"
+   ],
+   "incumbents": [
+    "OpenRouter",
+    "Fireworks",
+    "NVIDIA"
+   ],
+   "negative": [
+    "AI chips and other hardware"
+   ],
+   "knownContext": [
+    "Mighty Capital already backs Groq."
+   ],
+   "askQuote": {
+    "who": "Mighty Capital's site",
+    "verb": "lists",
+    "quote": "Groq, which it first backed in 2020 for AI inference infrastructure",
+    "src": "AI information page",
+    "url": "https://mighty.capital/ai-info/"
+   }
+  },
+  {
+   "id": "mc-2",
+   "label": "Vertical AI and software for one workflow",
+   "short": "Vertical AI",
+   "summary": "Mighty Capital emphasizes enterprise and vertical AI that solves a specific workflow. The screen covers software that owns one job for the people who build, run and finance AI hardware: data-center operations, collateral checks for GPU lenders, and fault diagnosis for chip-equipment makers.",
+   "wants": "software that owns one workflow for a B2B buyer, with customers using it before an ARR curve shows",
+   "mechanisms": [
+    "data-center and GPU fleet software",
+    "collateral valuation and monitoring",
+    "root-cause analysis for equipment"
+   ],
+   "vocabulary": [
+    "vertical AI",
+    "workflow",
+    "telemetry",
+    "root cause"
+   ],
+   "sources": [
+    "customer case studies",
+    "accelerator batches",
+    "Form D"
+   ],
+   "incumbents": [
+    "Schneider Electric (DCIM)",
+    "PDF Solutions",
+    "NVIDIA Fleet Intelligence"
+   ],
+   "negative": [
+    "model wrappers with no workflow of their own"
+   ],
+   "knownContext": [],
+   "askQuote": {
+    "who": "Mighty Capital's site",
+    "verb": "says",
+    "quote": "vertical AI companies where the product solves a specific workflow rather than wrapping a model",
+    "src": "AI information page",
+    "url": "https://mighty.capital/ai-info/"
+   }
+  }
+ ]
+}

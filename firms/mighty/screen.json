@@ -1,0 +1,29 @@
+{
+ "_about": "Which candidates from the shared compute screen count as screened for each Mighty Capital theme. Rules run in order; first match wins. Hardware and materials lanes count only where a candidate sells software.",
+ "from": "research/screen/compute-2026-12",
+ "rules": [
+  {
+   "theme": "mc-1",
+   "from": [
+    "p2-5",
+    "p2-6"
+   ],
+   "match": "software|router|routing|compil|kernel|serving|inference API|\\bAPI\\b|cache|scheduler|orchestrat|runtime|open-source|platform|cloud"
+  },
+  {
+   "theme": "mc-2",
+   "from": [
+    "p2-8"
+   ]
+  },
+  {
+   "theme": "mc-2",
+   "from": [
+    "p2-1",
+    "p2-3",
+    "p2-4"
+   ],
+   "match": "software|causal|analytics|simulat|design tool|\\bEDA\\b|digital twin|machine learning|AI agent|platform"
+  }
+ ]
+}
